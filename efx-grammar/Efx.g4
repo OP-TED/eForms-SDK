@@ -697,7 +697,7 @@ noticeTypeRange
  *   - one or more --- TEMPLATE --- sections, each declaring a callable template, followed by
  *     the main section, which then starts with its --- MAIN --- heading, or
  *   - the main section alone, with an optional --- MAIN --- heading,
- * - optional navigation and/or summary sections.
+ * - optional header, navigation and summary sections, each at most once, in any order.
  * The main section contains zero or more template-lines organised hierarchically using
  * python-style indentation.
  * Any variables and functions declared globally can be used in the 
@@ -733,12 +733,39 @@ mainSection: MainSectionHeader? mainSectionLines;
 mainSectionLines: templateLine* | includeDirective;
 
 otherSections
-    : navigationSection summarySection? 
-    | summarySection navigationSection?
+    : headerSection (navigationSection summarySection? | summarySection navigationSection?)?
+    | navigationSection (headerSection summarySection? | summarySection headerSection?)?
+    | summarySection (headerSection navigationSection? | navigationSection headerSection?)?
     ;
 
 summarySection: SummarySectionHeader (templateLine* | includeDirective);
 navigationSection: NavigationSectionHeader (templateLine* | includeDirective);
+
+/*
+ * The header section displays the header of the notice. A line that starts with one of the names
+ * given here, as in #TITLE, displays that part of the header. These lines are written in the order
+ * given here, and each one at most once. The template-lines that follow them are displayed after
+ * them. The heading and the subheading are displayed with a heading template, the other parts with
+ * a normal template.
+ */
+headerSection: HeaderSectionHeader (headerSectionLines | includeDirective);
+headerSectionLines
+    : (HEADING headerHeadingTemplate Semicolon)?
+      (SUBHEADING headerHeadingTemplate Semicolon)?
+      (TITLE headerNormalTemplate Semicolon)?
+      (COUNTRY headerNormalTemplate Semicolon)?
+      (MAIN_CLASSIFICATION headerNormalTemplate Semicolon)?
+      (MAIN_NATURE headerNormalTemplate Semicolon)?
+      (FORM_TYPE headerNormalTemplate Semicolon)?
+      (NOTICE_TYPE headerNormalTemplate Semicolon)?
+      (PUBLICATION_NUMBER headerNormalTemplate Semicolon)?
+      (OJ_ISSUE headerNormalTemplate Semicolon)?
+      (PUBLICATION_DATE headerNormalTemplate Semicolon)?
+      templateLine*
+    ;
+
+headerHeadingTemplate: (WITH contextDeclarationBlock)? (chooseHeadingTemplate | displayHeadingTemplate);
+headerNormalTemplate: (WITH contextDeclarationBlock)? (chooseNormalTemplate | displayNormalTemplate);
 
 /* 
  * Global-declarations allow the definition of variables, dictionaries and/or functions that can be used throughout the entire template-file.

@@ -74,8 +74,23 @@ INVOKE: INVOKE_KEYWORD -> pushMode(EXPRESSION);
 MainSectionHeader: '---' '-'* (TAB | SPACE)* 'MAIN' (TAB | SPACE)* '---' '-'* EOL*;
 SummarySectionHeader: '---' '-'* (TAB | SPACE)* 'SUMMARY' (TAB | SPACE)* '---' '-'* EOL*;
 NavigationSectionHeader: '---' '-'* (TAB | SPACE)* 'NAVIGATION' (TAB | SPACE)* '---' '-'* EOL*;
+HeaderSectionHeader: '---' '-'* (TAB | SPACE)* 'HEADER' (TAB | SPACE)* '---' '-'* EOL*;
 StageHeaderStart: '---' '-'* (TAB | SPACE)* STAGE (TAB | SPACE)+ -> pushMode(STAGE_HEADER);
 TemplateSectionHeaderStart: '---' '-'* (TAB | SPACE)* 'TEMPLATE' (TAB | SPACE)+ -> pushMode(TEMPLATE_SECTION_HEADER);
+
+// A line of the header section can start with one of these names. As after an outline marker, the
+// whitespace that follows the name is not significant.
+HEADING: '#HEADING' -> pushMode(SKIP_WHITESPACE);
+SUBHEADING: '#SUBHEADING' -> pushMode(SKIP_WHITESPACE);
+TITLE: '#TITLE' -> pushMode(SKIP_WHITESPACE);
+COUNTRY: '#COUNTRY' -> pushMode(SKIP_WHITESPACE);
+MAIN_CLASSIFICATION: '#MAIN-CLASSIFICATION' -> pushMode(SKIP_WHITESPACE);
+MAIN_NATURE: '#MAIN-NATURE' -> pushMode(SKIP_WHITESPACE);
+FORM_TYPE: '#FORM-TYPE' -> pushMode(SKIP_WHITESPACE);
+NOTICE_TYPE: '#NOTICE-TYPE' -> pushMode(SKIP_WHITESPACE);
+PUBLICATION_NUMBER: '#PUBLICATION-NUMBER' -> pushMode(SKIP_WHITESPACE);
+OJ_ISSUE: '#OJ-ISSUE' -> pushMode(SKIP_WHITESPACE);
+PUBLICATION_DATE: '#PUBLICATION-DATE' -> pushMode(SKIP_WHITESPACE);
 
 // The PARAMETERS keyword starts the list of the parameters of a template section, which ends with a semicolon.
 PARAMETERS: 'PARAMETERS' -> pushMode(SKIP_WHITESPACE), pushMode(EXPRESSION);
@@ -327,6 +342,7 @@ WithInExpression: WITH_KEYWORD -> type(WITH);
 MainSectionHeaderInExpression: '---' '-'* (TAB | SPACE)* 'MAIN' (TAB | SPACE)* '---' '-'* EOL* -> popMode, type(MainSectionHeader);
 SummarySectionHeaderInExpression: '---' '-'* (TAB | SPACE)* 'SUMMARY' (TAB | SPACE)* '---' '-'* EOL* -> popMode, type(SummarySectionHeader);
 NavigationSectionHeaderInExpression: '---' '-'* (TAB | SPACE)* 'NAVIGATION' (TAB | SPACE)* '---' '-'* EOL* -> popMode, type(NavigationSectionHeader);
+HeaderSectionHeaderInExpression: '---' '-'* (TAB | SPACE)* 'HEADER' (TAB | SPACE)* '---' '-'* EOL* -> popMode, type(HeaderSectionHeader);
 StageHeaderStartInExpression: '---' '-'* (TAB | SPACE)* STAGE (TAB | SPACE)+ -> popMode, pushMode(STAGE_HEADER), type(StageHeaderStart);
 TemplateSectionHeaderStartInExpression: '---' '-'* (TAB | SPACE)* 'TEMPLATE' (TAB | SPACE)+ -> popMode, pushMode(TEMPLATE_SECTION_HEADER), type(TemplateSectionHeaderStart);
 
