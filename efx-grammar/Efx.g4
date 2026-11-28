@@ -744,9 +744,9 @@ navigationSection: NavigationSectionHeader (templateLine* | includeDirective);
 /*
  * The header section displays the header of the notice. A line that starts with one of the names
  * given here, as in #TITLE, displays that part of the header. These lines are written in the order
- * given here, and each one at most once. The template-lines that follow them are displayed after
- * them. The heading and the subheading are displayed with a heading template, the other parts with
- * a normal template.
+ * given here, and each one at most once. Normal lines can follow them and are displayed after them:
+ * the header section has no headings and no lines that invoke a template. The heading and the
+ * subheading are displayed with a heading template, the other parts with a normal template.
  */
 headerSection: HeaderSectionHeader (headerSectionLines | includeDirective);
 headerSectionLines
@@ -761,7 +761,7 @@ headerSectionLines
       (PUBLICATION_NUMBER headerNormalTemplate Semicolon)?
       (OJ_ISSUE headerNormalTemplate Semicolon)?
       (PUBLICATION_DATE headerNormalTemplate Semicolon)?
-      templateLine*
+      normalLine*
     ;
 
 headerHeadingTemplate: (WITH contextDeclarationBlock)? (chooseHeadingTemplate | displayHeadingTemplate);
@@ -798,11 +798,11 @@ dictionaryKeyClause: BY expression;
  * A template line that has an outline-number or tag is a heading and displays a heading template.
  * Any other template line that displays a template displays a normal template.
  */
-templateLine
-    : indentation? (OutlineNumber | AutoOutlineNumber | NoOutlineNumber | OutlineTag) (WITH contextDeclarationBlock)? (chooseHeadingTemplate | displayHeadingTemplate) Semicolon
-    | indentation? (WITH contextDeclarationBlock)? (chooseNormalTemplate | displayNormalTemplate) Semicolon
-    | indentation? (WITH contextDeclarationBlock)? (chooseInvokeTemplate | invokeTemplate) Semicolon
-    ;
+templateLine: headingLine | normalLine | invokingLine;
+
+headingLine: indentation? (OutlineNumber | AutoOutlineNumber | NoOutlineNumber | OutlineTag) (WITH contextDeclarationBlock)? (chooseHeadingTemplate | displayHeadingTemplate) Semicolon;
+normalLine: indentation? (WITH contextDeclarationBlock)? (chooseNormalTemplate | displayNormalTemplate) Semicolon;
+invokingLine: indentation? (WITH contextDeclarationBlock)? (chooseInvokeTemplate | invokeTemplate) Semicolon;
 
 indentation: Tabs | Spaces | MixedIndent;
 
