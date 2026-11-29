@@ -92,9 +92,6 @@ PUBLICATION_NUMBER: '#PUBLICATION-NUMBER' -> pushMode(SKIP_WHITESPACE);
 OJ_ISSUE: '#OJ-ISSUE' -> pushMode(SKIP_WHITESPACE);
 PUBLICATION_DATE: '#PUBLICATION-DATE' -> pushMode(SKIP_WHITESPACE);
 
-// The PARAMETERS keyword starts the list of the parameters of a template section, which ends with a semicolon.
-PARAMETERS: 'PARAMETERS' -> pushMode(SKIP_WHITESPACE), pushMode(EXPRESSION);
-
 /*
  * STAGE_HEADER mode
  * ------------------------------------------------------------------------------------------------

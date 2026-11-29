@@ -716,7 +716,7 @@ templateBody
 
 /*
  * A template section declares a callable template: its name in the heading, its parameters on
- * the optional PARAMETERS line, and what it displays in the template-lines that follow.
+ * the optional LET line, and what it displays in the template-lines that follow.
  * Callable templates can be reused across the templateFile by invoking them using the
  * invokeTemplate syntax.
  */
@@ -726,7 +726,7 @@ templateSection
       templateLine+
     ;
 
-parametersDeclaration: PARAMETERS parameterList Semicolon;
+parametersDeclaration: LET parameterList Semicolon;
 
 mainSectionWithHeader: MainSectionHeader mainSectionLines;
 mainSection: MainSectionHeader? mainSectionLines;
