@@ -49,6 +49,10 @@ AutoOutlineNumber: '?' -> pushMode(SKIP_WHITESPACE);
 NoOutlineNumber: SHARP -> pushMode(SKIP_WHITESPACE);
 OutlineTag: SHARP [a-z] [a-z0-9-]* -> pushMode(SKIP_WHITESPACE);
 
+// A template line can instead start with a bullet, '*', which makes it a bulleted line. As after
+// an outline marker, the whitespace that follows it is not significant.
+Bullet: STAR -> pushMode(SKIP_WHITESPACE);
+
 // Mode switching ---------------------------------------------------------------------------------
 
 
