@@ -49,6 +49,10 @@ AutoOutlineNumber: '?' -> pushMode(SKIP_WHITESPACE);
 NoOutlineNumber: SHARP -> pushMode(SKIP_WHITESPACE);
 OutlineTag: SHARP [a-z] [a-z0-9-]* -> pushMode(SKIP_WHITESPACE);
 
+// A template line can instead start with a bullet, '*', which makes it a bulleted line. As after
+// an outline marker, the whitespace that follows it is not significant.
+Bullet: STAR -> pushMode(SKIP_WHITESPACE);
+
 // Mode switching ---------------------------------------------------------------------------------
 
 
@@ -91,9 +95,6 @@ NOTICE_TYPE: '#NOTICE-TYPE' -> pushMode(SKIP_WHITESPACE);
 PUBLICATION_NUMBER: '#PUBLICATION-NUMBER' -> pushMode(SKIP_WHITESPACE);
 OJ_ISSUE: '#OJ-ISSUE' -> pushMode(SKIP_WHITESPACE);
 PUBLICATION_DATE: '#PUBLICATION-DATE' -> pushMode(SKIP_WHITESPACE);
-
-// The PARAMETERS keyword starts the list of the parameters of a template section, which ends with a semicolon.
-PARAMETERS: 'PARAMETERS' -> pushMode(SKIP_WHITESPACE), pushMode(EXPRESSION);
 
 /*
  * STAGE_HEADER mode

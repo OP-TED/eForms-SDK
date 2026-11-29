@@ -716,7 +716,7 @@ templateBody
 
 /*
  * A template section declares a callable template: its name in the heading, its parameters on
- * the optional PARAMETERS line, and what it displays in the template-lines that follow.
+ * the optional LET line, and what it displays in the template-lines that follow.
  * Callable templates can be reused across the templateFile by invoking them using the
  * invokeTemplate syntax.
  */
@@ -726,7 +726,7 @@ templateSection
       templateLine+
     ;
 
-parametersDeclaration: PARAMETERS parameterList Semicolon;
+parametersDeclaration: LET parameterList Semicolon;
 
 mainSectionWithHeader: MainSectionHeader mainSectionLines;
 mainSection: MainSectionHeader? mainSectionLines;
@@ -796,11 +796,14 @@ dictionaryKeyClause: BY expression;
  * line has no outline-number or tag.
  *
  * A template line that has an outline-number or tag is a heading and displays a heading template.
+ * A template line that starts with a bullet ('*') is a bulleted line: it displays a normal
+ * template and cannot invoke a template.
  * Any other template line that displays a template displays a normal template.
  */
-templateLine: headingLine | normalLine | invokingLine;
+templateLine: headingLine | bulletedLine | normalLine | invokingLine;
 
 headingLine: indentation? (OutlineNumber | AutoOutlineNumber | NoOutlineNumber | OutlineTag) (WITH contextDeclarationBlock)? (chooseHeadingTemplate | displayHeadingTemplate) Semicolon;
+bulletedLine: indentation? Bullet (WITH contextDeclarationBlock)? (chooseNormalTemplate | displayNormalTemplate) Semicolon;
 normalLine: indentation? (WITH contextDeclarationBlock)? (chooseNormalTemplate | displayNormalTemplate) Semicolon;
 invokingLine: indentation? (WITH contextDeclarationBlock)? (chooseInvokeTemplate | invokeTemplate) Semicolon;
 
