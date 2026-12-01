@@ -1,3 +1,11 @@
+# SDK 1.16.1 Release Notes
+This is a patch release of the SDK.
+It does not contain any backwards incompatible changes: software that was able to use version 1.16.0 should also be able to use this version.
+### Updates on Business Rules
+* Correction of two rules on 'Received Submissions Statistics' (BT-13713-LotResult) which required statistics on received tenders even when no statistics had been provided. Rules BR-BT-13713-0117 and BR-BT-13713-0118 now apply only when 'Received Submissions Type' (BT-760-LotResult) is present. A lot whose competition was closed without any tender received therefore no longer fails validation. The correction applies to notice subtypes 29 to 37, E4 and E5.
+
+A comprehensive list of changes between SDK 1.16.0 and SDK 1.16.1 can be seen at https://github.com/OP-TED/eForms-SDK/compare/1.16.0...1.16.1 or through the SDK Explorer https://docs.ted.europa.eu/eforms-sdk-explorer/.
+<br>
 # SDK 1.16.0 Release Notes
 
 This release of the SDK does not contain any backwards incompatible changes: software that was able to use version 1.15.1 should also be able to use this version.
