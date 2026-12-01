@@ -80,6 +80,8 @@
         <directory>${basedir}</directory>
         <targetPath>eforms-sdk</targetPath>
         <excludes>
+          <!-- Copied above, with the version filled in: copying it here again would overwrite it. -->
+          <exclude>VERSION</exclude>
           <exclude>**/.antlr/</exclude>
           <exclude>.classpath</exclude>
           <exclude>.git*/**</exclude>
