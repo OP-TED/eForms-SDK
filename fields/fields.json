@@ -1,6 +1,6 @@
 {
   "ublVersion" : "2.3",
-  "sdkVersion" : "eforms-sdk-1.16.0",
+  "sdkVersion" : "eforms-sdk-1.16.1",
   "metadataDatabase" : {
     "version" : "1.14.53",
     "createdOn" : "2026-10-28T14:43:30"
@@ -6335,11 +6335,13 @@
         "message" : "rule|text|BR-BT-13713-0119"
       }, {
         "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5" ],
+        "condition" : "{ND-LotResult} ${(BT-760-LotResult is present)}",
         "value" : "{ND-LotResult} ${((count(BT-759-LotResult[BT-760-LotResult == 't-small']) == 1) and (count(BT-759-LotResult[BT-760-LotResult == 't-micro']) == 1) and (count(BT-759-LotResult[BT-760-LotResult == 't-med']) == 1) and (count(BT-759-LotResult[BT-760-LotResult == 't-sme']) == 0)) or ((count(BT-759-LotResult[BT-760-LotResult == 't-small']) == 0) and (count(BT-759-LotResult[BT-760-LotResult == 't-micro']) == 0) and (count(BT-759-LotResult[BT-760-LotResult == 't-med']) == 0) and (count(BT-759-LotResult[BT-760-LotResult == 't-sme']) == 1))}",
         "severity" : "ERROR",
         "message" : "rule|text|BR-BT-13713-0117"
       }, {
         "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5" ],
+        "condition" : "{ND-LotResult} ${(BT-760-LotResult is present)}",
         "value" : "{ND-LotResult} ${(count(BT-759-LotResult[BT-760-LotResult == 't-no-eea']) == 1)}",
         "severity" : "ERROR",
         "message" : "rule|text|BR-BT-13713-0118"
