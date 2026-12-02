@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">Der skal angives et sprog for 'Beskrivelse' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Postadresse' (BT-5101(b)-Lot) må ikke være længere end 400 tegn</entry>
 <entry key="rule|text|R-28H-LGE">'Gruppe af delkontrakter' (BT-137-LotsGroup) er ikke tilladt</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part'  (BT-262-Part) og 'field|name|BT-263-Part'  (BT-263-Part) skal være forskellige</entry>
+<entry key="rule|text|R-295-V9H">'Primær klassifikation'  (BT-262-Part) og 'Supplerende klassifikation'  (BT-263-Part) skal være forskellige</entry>
 <entry key="rule|text|R-29H-VTU">'Tilbuddet blev rangordnet' (BT-1711-Tender) kan ikke gentages</entry>
 <entry key="rule|text|R-29Q-MU1">'Værdien er en tærskel' (BT-7532-Lot) er ikke tilladt, når: 'Kriteriet vil blive anvendt til at udvælge de ansøgere, som skal opfordres til at deltage i anden fase af proceduren' (BT-40) er ikke 'ja', eller 'Værdien er en vægt' (BT-7531) er udfyldt</entry>
 <entry key="rule|text|R-29Q-XK8">'Energiforbrug i kWh/år' (BT-813-LotResult) er ikke tilladt</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Bekendtgørelsens ID' (BT-701-notice) må ikke have foranstående eller efterfølgende mellemrum</entry>
 <entry key="rule|text|R-83Q-579">'Udbudsprocedure' (BT-105-Procedure) skal indeholde en værdi fra kodelisten (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Postnummer' (BT-5121-Lot) er ikke tilladt</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) og 'field|name|BT-263-Procedure'  (BT-263-Procedure) skal være forskellige</entry>
+<entry key="rule|text|R-83T-R62">'Primær klassifikation' (BT-262-Procedure) og 'Supplerende klassifikation'  (BT-263-Procedure) skal være forskellige</entry>
 <entry key="rule|text|R-84B-NYP">'Udbudsprocedure' (BT-105-Procedure) kan ikke gentages</entry>
 <entry key="rule|text|R-84F-J20">'Yderligere oplysninger' (BT-728-Part) kan kun være til stede 1 gang for hvert sprog</entry>
 <entry key="rule|text|R-84J-H6Z">En eller flere koder for 'Sprog, som udbudsdokumenterne (eller dele heraf) er uofficielt tilgængelige på' (BT-737-Lot) anvendes flere gange.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Indgivelsesadresse' (BT-18-Lot) skal svare til følgende mønster: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Natur af transporttjenester' (OPP-040-Procedure) kan ikke gentages</entry>
 <entry key="rule|text|R-MY2-0SB">'Teknisk ID på kontrakten' (OPT-316-Contract) skal svare til følgende mønster: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot'  (BT-262-Lot) og 'field|name|BT-263-Lot'  (BT-263-Lot) skal være forskellige</entry>
+<entry key="rule|text|R-MYC-2V3">'Primær klassifikation'  (BT-262-Lot) og 'Supplerende klassifikation'  (BT-263-Lot) skal være forskellige</entry>
 <entry key="rule|text|R-MYZ-6HR">'Foranstaltninger i henhold til det internationale instrument for offentlige udbud finder anvendelse' (BT-684-Lot) må ikke have foranstående eller efterfølgende mellemrum</entry>
 <entry key="rule|text|R-MZJ-ZZT">Attribut 'listName' skal være til stede for 'Natur af transporttjenester' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Den maksimale værdi for rammeaftalen' (BT-709-LotResult) er ikke tilladt, når: Der er ikke involveret nogen rammeaftale</entry>

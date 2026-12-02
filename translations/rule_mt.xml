@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">Għandha tiġi speċifikata lingwa għal 'Deskrizzjoni' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Indirizz postali' (BT-5101(b)-Lot) ma jistax ikun itwal minn 400 karattri</entry>
 <entry key="rule|text|R-28H-LGE">'Grupp ta’ lottijiet' (BT-137-LotsGroup) mhux permess</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part' (BT-262-Part) u 'field|name|BT-263-Part' (BT-263-Part) għandu jkun differenti</entry>
+<entry key="rule|text|R-295-V9H">'Klassifikazzjoni prinċipali' (BT-262-Part) u 'Klassifikazzjoni addizzjonali' (BT-263-Part) għandu jkun differenti</entry>
 <entry key="rule|text|R-29H-VTU">'L-offerta ġiet ikklassifikata' (BT-1711-Tender) ma jistax jiġi ripetut</entry>
 <entry key="rule|text|R-29Q-MU1">'In-numru hu tip ta’ limitu' (BT-7532-Lot) mhux permess, meta: 'Il-kriterji se jintużaw biex jintgħażlu l-kandidati li għandhom jiġu mistiedna għat-tieni stadju tal-proċedura' (BT-40) mhuwiex 'iva' jew 'In-numru hu tip ta’ ponderazzjoni' (BT-7531) huwa mimli</entry>
 <entry key="rule|text|R-29Q-XK8">'Konsum tal-Effiċjenza Enerġetika f'kWh/snin' (BT-813-LotResult) mhux permess</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Identifikatur tal-avviż' (BT-701-notice) m'għandux ikollu spazji vojta fil-bidu jew fl-aħħar</entry>
 <entry key="rule|text|R-83Q-579">'Tip ta’ proċedura' (BT-105-Procedure) għandu jkun fih valur mil-lista ta’ kodiċijiet (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Kodiċi postali' (BT-5121-Lot) mhux permess</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) u 'field|name|BT-263-Procedure' (BT-263-Procedure) għandu jkun differenti</entry>
+<entry key="rule|text|R-83T-R62">'Klassifikazzjoni prinċipali' (BT-262-Procedure) u 'Klassifikazzjoni addizzjonali' (BT-263-Procedure) għandu jkun differenti</entry>
 <entry key="rule|text|R-84B-NYP">'Tip ta’ proċedura' (BT-105-Procedure) ma jistax jiġi ripetut</entry>
 <entry key="rule|text|R-84F-J20">'Informazzjoni addizzjonali' (BT-728-Part) jista’ jkun preżenti darba biss għal kull lingwa</entry>
 <entry key="rule|text|R-84J-H6Z">Kodiċi wieħed jew aktar għal 'Lingwi li bihom id-dokumenti tal-akkwist (jew partijiet minnhom) huma disponibbli mhux uffiċjalment' (BT-737-Lot) jintużaw diversi drabi.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Indirizz għas-sottomissjoni' (BT-18-Lot) għandu jaqbel mal-mudell li ġej: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Natura tas-servizzi tat-trasport' (OPP-040-Procedure) ma jistax jiġi ripetut</entry>
 <entry key="rule|text|R-MY2-0SB">'ID tekniku tal-kuntratt' (OPT-316-Contract) għandu jaqbel mal-mudell li ġej: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot' (BT-262-Lot) u 'field|name|BT-263-Lot' (BT-263-Lot) għandu jkun differenti</entry>
+<entry key="rule|text|R-MYC-2V3">'Klassifikazzjoni prinċipali' (BT-262-Lot) u 'Klassifikazzjoni addizzjonali' (BT-263-Lot) għandu jkun differenti</entry>
 <entry key="rule|text|R-MYZ-6HR">'Il-miżuri tal-Istrument tal-Akkwist Internazzjonali huma applikabbli' (BT-684-Lot) m'għandux ikollu spazji vojta fil-bidu jew fl-aħħar</entry>
 <entry key="rule|text|R-MZJ-ZZT">Attribut 'listName' għandu jkun preżenti għal 'Natura tas-servizzi tat-trasport' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Valur massimu tal-ftehim qafas' (BT-709-LotResult) mhux permess, meta: Ebda ftehim ta' qafas mhuwiex involut</entry>

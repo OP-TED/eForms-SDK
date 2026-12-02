@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">Ett språk måste anges för 'Beskrivning' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Postadress' (BT-5101(b)-Lot) får inte vara längre än 400 tecken</entry>
 <entry key="rule|text|R-28H-LGE">'Grupp av delar' (BT-137-LotsGroup) är inte tillåtet</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part' (BT-262-Part) och 'field|name|BT-263-Part' (BT-263-Part) måste vara olika</entry>
+<entry key="rule|text|R-295-V9H">'Huvudklassificering' (BT-262-Part) och 'Ytterligare klassificering' (BT-263-Part) måste vara olika</entry>
 <entry key="rule|text|R-29H-VTU">'Anbudet rangordnades' (BT-1711-Tender) får inte upprepas</entry>
 <entry key="rule|text|R-29Q-MU1">'Sifferangivelsen är en typ av tröskel' (BT-7532-Lot) är inte tillåtet när: 'Kriterierna kommer att användas för att välja anbudssökande som bjuds in att delta i det andra steget i förfarandet' (BT-40) fylls inte i 'ja' eller 'Sifferangivelsen är en typ av viktning' (BT-7531) fylls i</entry>
 <entry key="rule|text|R-29Q-XK8">'Energianvändning i kWh/år' (BT-813-LotResult) är inte tillåtet</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Identifierare för meddelandet' (BT-701-notice) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-83Q-579">'Typ av förfarande' (BT-105-Procedure) måste innehålla ett värde från kodlistan (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Postnummer' (BT-5121-Lot) är inte tillåtet</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) och 'field|name|BT-263-Procedure' (BT-263-Procedure) måste vara olika</entry>
+<entry key="rule|text|R-83T-R62">'Huvudklassificering' (BT-262-Procedure) och 'Ytterligare klassificering' (BT-263-Procedure) måste vara olika</entry>
 <entry key="rule|text|R-84B-NYP">'Typ av förfarande' (BT-105-Procedure) får inte upprepas</entry>
 <entry key="rule|text|R-84F-J20">'Kompletterande information' (BT-728-Part) får endast förekomma en gång för varje språk</entry>
 <entry key="rule|text|R-84J-H6Z">En eller flera koder för 'Språk som upphandlingsdokumenten (eller delar av dem) är inofficiellt tillgängliga på' (BT-737-Lot) används flera gånger.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Adress för inlämning' (BT-18-Lot) skall motsvara följande mönster: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Karaktär på transporttjänster' (OPP-040-Procedure) får inte upprepas</entry>
 <entry key="rule|text|R-MY2-0SB">'Tekniskt ID för kontraktet' (OPT-316-Contract) skall motsvara följande mönster: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot' (BT-262-Lot) och 'field|name|BT-263-Lot' (BT-263-Lot) måste vara olika</entry>
+<entry key="rule|text|R-MYC-2V3">'Huvudklassificering' (BT-262-Lot) och 'Ytterligare klassificering' (BT-263-Lot) måste vara olika</entry>
 <entry key="rule|text|R-MYZ-6HR">'Åtgärder enligt instrumentet för internationell upphandling är tillämpliga' (BT-684-Lot) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-MZJ-ZZT">Attribut 'listName' måste finnas for 'Karaktär på transporttjänster' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Högsta värde på ramavtalet' (BT-709-LotResult) är inte tillåtet när: Inget ramavtal är inblandat</entry>

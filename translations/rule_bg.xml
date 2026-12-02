@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">Даден език трябва да бъде указан за 'Описание' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Пощенски адрес' (BT-5101(b)-Lot) не може да бъде по-дълго от 400 символа</entry>
 <entry key="rule|text|R-28H-LGE">'Група обособени позиции' (BT-137-LotsGroup) не е разрешен</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part'  (BT-262-Part) и 'field|name|BT-263-Part'  (BT-263-Part) трябва да бъдат различни</entry>
+<entry key="rule|text|R-295-V9H">'Основна класификация'  (BT-262-Part) и 'Допълнителна класификация'  (BT-263-Part) трябва да бъдат различни</entry>
 <entry key="rule|text|R-29H-VTU">'Офертата е била класирана' (BT-1711-Tender) не може да бъде повторено</entry>
 <entry key="rule|text|R-29Q-MU1">'Числото е вид праг' (BT-7532-Lot) не е разрешен, когато: 'Критериите ще бъдат използвани за подбор на кандидатите, които да бъдат поканени за втория етап на процедурата' (BT-40) не е 'да' или 'Числото е вид тегло' (BT-7531) се попълва</entry>
 <entry key="rule|text|R-29Q-XK8">'Енергийно потребление в kWh/година' (BT-813-LotResult) не е разрешен</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Идентификатор на обявлението' (BT-701-notice) не трябва да има начални или крайни интервали</entry>
 <entry key="rule|text|R-83Q-579">'Вид процедура' (BT-105-Procedure) трябва да съдържа стойност от списъка с кодове (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Пощенски код' (BT-5121-Lot) не е разрешен</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure'  (BT-262-Procedure) и 'field|name|BT-263-Procedure'  (BT-263-Procedure) трябва да бъдат различни</entry>
+<entry key="rule|text|R-83T-R62">'Основна класификация'  (BT-262-Procedure) и 'Допълнителна класификация'  (BT-263-Procedure) трябва да бъдат различни</entry>
 <entry key="rule|text|R-84B-NYP">'Вид процедура' (BT-105-Procedure) не може да бъде повторено</entry>
 <entry key="rule|text|R-84F-J20">'Допълнителна информация' (BT-728-Part) може да присъства само веднъж за всеки език</entry>
 <entry key="rule|text|R-84J-H6Z">Един или повече кодове за 'Езици, на които документацията за обществената поръчка (или части от нея) са неофициално достъпни' (BT-737-Lot) се използват многократно.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Адрес за подаване' (BT-18-Lot) трябва да отговаря на следния модел: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Характер на транспортните услуги' (OPP-040-Procedure) не може да бъде повторено</entry>
 <entry key="rule|text|R-MY2-0SB">'Технически идентификатор на договора' (OPT-316-Contract) трябва да отговаря на следния модел: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot'  (BT-262-Lot) и 'field|name|BT-263-Lot'  (BT-263-Lot) трябва да бъдат различни</entry>
+<entry key="rule|text|R-MYC-2V3">'Основна класификация'  (BT-262-Lot) и 'Допълнителна класификация'  (BT-263-Lot) трябва да бъдат различни</entry>
 <entry key="rule|text|R-MYZ-6HR">'Приложими са мерки по Акта за международните обществени поръчки' (BT-684-Lot) не трябва да има начални или крайни интервали</entry>
 <entry key="rule|text|R-MZJ-ZZT">Атрибут 'listName' трябва да присъства за 'Характер на транспортните услуги' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Максимална стойност на рамковото споразумение' (BT-709-LotResult) не е разрешен, когато: Не е засегнат рамков договор</entry>

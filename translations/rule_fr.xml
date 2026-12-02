@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">Une langue doit être indiquée pour 'Description' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Adresse postale' (BT-5101(b)-Lot) ne peut pas dépasser 400 caractères</entry>
 <entry key="rule|text|R-28H-LGE">'Groupe de lots' (BT-137-LotsGroup) n'est pas autorisé</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part' (BT-262-Part) et 'field|name|BT-263-Part'  (BT-263-Part) doit être différent</entry>
+<entry key="rule|text|R-295-V9H">'Nomenclature principale' (BT-262-Part) et 'Nomenclature complémentaire'  (BT-263-Part) doit être différent</entry>
 <entry key="rule|text|R-29H-VTU">'L’offre a été classée' (BT-1711-Tender) ne peut pas être répété</entry>
 <entry key="rule|text|R-29Q-MU1">'Le nombre est un type de seuil' (BT-7532-Lot) n'est pas autorisé, quand: 'Les critères seront appliqués pour sélectionner les candidats à inviter pour la seconde étape de la procédure' (BT-40) n’est pas 'oui' ou 'Le nombre est une pondération' (BT-7531) est rempli</entry>
 <entry key="rule|text|R-29Q-XK8">'Consommation d'énergie en kWh/an' (BT-813-LotResult) n'est pas autorisé</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Identifiant de l’avis' (BT-701-notice) ne doit pas avoir d'espaces en début ou en fin</entry>
 <entry key="rule|text|R-83Q-579">'Type de procédure' (BT-105-Procedure) doit contenir une valeur de la liste de codes (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Code postal' (BT-5121-Lot) n'est pas autorisé</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) et 'field|name|BT-263-Procedure'  (BT-263-Procedure) doit être différent</entry>
+<entry key="rule|text|R-83T-R62">'Nomenclature principale' (BT-262-Procedure) et 'Nomenclature complémentaire'  (BT-263-Procedure) doit être différent</entry>
 <entry key="rule|text|R-84B-NYP">'Type de procédure' (BT-105-Procedure) ne peut pas être répété</entry>
 <entry key="rule|text|R-84F-J20">'Informations complémentaires' (BT-728-Part) ne peut être présent qu’une seule fois par langue</entry>
 <entry key="rule|text|R-84J-H6Z">Un ou plusieurs codes pour 'Langues dans lesquelles les documents de marché (ou des parties de ceux-ci) sont officieusement disponibles' (BT-737-Lot) sont utilisés plusieurs fois.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Adresse de soumission' (BT-18-Lot) doit correspondre au modèle suivant: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Nature des services de transport' (OPP-040-Procedure) ne peut pas être répété</entry>
 <entry key="rule|text|R-MY2-0SB">'ID technique du contrat' (OPT-316-Contract) doit correspondre au modèle suivant: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot' (BT-262-Lot) et 'field|name|BT-263-Lot'  (BT-263-Lot) doit être différent</entry>
+<entry key="rule|text|R-MYC-2V3">'Nomenclature principale' (BT-262-Lot) et 'Nomenclature complémentaire'  (BT-263-Lot) doit être différent</entry>
 <entry key="rule|text|R-MYZ-6HR">'Les mesures relevant de l’instrument relatif aux marchés publics internationaux sont applicables' (BT-684-Lot) ne doit pas avoir d'espaces en début ou en fin</entry>
 <entry key="rule|text|R-MZJ-ZZT">La caractéristique 'listName' doit être présente pour 'Nature des services de transport' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Valeur maximale de l’accord-cadre' (BT-709-LotResult) n'est pas autorisé, quand: Aucun accord-cadre n'est impliqué</entry>

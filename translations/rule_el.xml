@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">Πρέπει να καθοριστεί μια γλώσσα για 'Περιγραφή' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Ταχυδρομική διεύθυνση' (BT-5101(b)-Lot) δεν μπορεί να είναι μεγαλύτερο από 400 χαρακτήρες</entry>
 <entry key="rule|text|R-28H-LGE">'Ομάδα παρτίδων' (BT-137-LotsGroup) δεν επιτρέπεται</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part'  (BT-262-Part) και 'field|name|BT-263-Part'  (BT-263-Part) πρέπει να είναι διαφορετικά</entry>
+<entry key="rule|text|R-295-V9H">'Κύρια ταξινόμηση'  (BT-262-Part) και 'Πρόσθετη ταξινόμηση'  (BT-263-Part) πρέπει να είναι διαφορετικά</entry>
 <entry key="rule|text|R-29H-VTU">'Η προσφορά κατατάχθηκε' (BT-1711-Tender) δεν μπορεί να επαναληφθεί</entry>
 <entry key="rule|text|R-29Q-MU1">'Ο αριθμός είναι ένα είδος κατώτατου ορίου' (BT-7532-Lot) δεν επιτρέπεται, όταν: 'Τα κριτήρια θα χρησιμοποιηθούν για την επιλογή των υποψηφίων που θα κληθούν να συμμετάσχουν στο δεύτερο στάδιο της διαδικασίας' (BT-40) δεν είναι 'ναι' ή 'Ο αριθμός είναι ένα είδος στάθμισης' (BT-7531) συμπληρώνεται</entry>
 <entry key="rule|text|R-29Q-XK8">'Κατανάλωση ενέργειας σε kWh/έτος' (BT-813-LotResult) δεν επιτρέπεται</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Αναγνωριστικό προκήρυξης' (BT-701-notice) δεν πρέπει να έχει κενά στην αρχή ή στο τέλος</entry>
 <entry key="rule|text|R-83Q-579">'Είδος διαδικασίας' (BT-105-Procedure) πρέπει να περιέχει αξία από τον κατάλογο κωδικών (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Ταχυδρομικός κώδικας' (BT-5121-Lot) δεν επιτρέπεται</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure'  (BT-262-Procedure) και 'field|name|BT-263-Procedure'  (BT-263-Procedure) πρέπει να είναι διαφορετικά</entry>
+<entry key="rule|text|R-83T-R62">'Κύρια ταξινόμηση'  (BT-262-Procedure) και 'Πρόσθετη ταξινόμηση'  (BT-263-Procedure) πρέπει να είναι διαφορετικά</entry>
 <entry key="rule|text|R-84B-NYP">'Είδος διαδικασίας' (BT-105-Procedure) δεν μπορεί να επαναληφθεί</entry>
 <entry key="rule|text|R-84F-J20">'Πρόσθετες πληροφορίες' (BT-728-Part) μπορεί να υπάρχει μόνο μια φορά για κάθε γλώσσα</entry>
 <entry key="rule|text|R-84J-H6Z">Ένας ή περισσότεροι κωδικοί για το 'Γλώσσες στις οποίες είναι ανεπισήμως διαθέσιμα τα έγγραφα της σύμβασης (ή μέρη αυτών)' (BT-737-Lot) χρησιμοποιούνται πολλές φορές.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Διεύθυνση για υποβολή' (BT-18-Lot) πρέπει να αντιστοιχεί στο ακόλουθο σχήμα: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Φύση των υπηρεσιών μεταφοράς' (OPP-040-Procedure) δεν μπορεί να επαναληφθεί</entry>
 <entry key="rule|text|R-MY2-0SB">'Τεχνικό ID του συμβολαίου' (OPT-316-Contract) πρέπει να αντιστοιχεί στο ακόλουθο σχήμα: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot'  (BT-262-Lot) και 'field|name|BT-263-Lot'  (BT-263-Lot) πρέπει να είναι διαφορετικά</entry>
+<entry key="rule|text|R-MYC-2V3">'Κύρια ταξινόμηση'  (BT-262-Lot) και 'Πρόσθετη ταξινόμηση'  (BT-263-Lot) πρέπει να είναι διαφορετικά</entry>
 <entry key="rule|text|R-MYZ-6HR">'Εφαρμόζονται μέτρα του μέσου για τις διεθνείς δημόσιες συμβάσεις' (BT-684-Lot) δεν πρέπει να έχει κενά στην αρχή ή στο τέλος</entry>
 <entry key="rule|text|R-MZJ-ZZT">Το χαρακτηριστικό γνώρισμα 'listName' πρέπει να υπάρχει για 'Φύση των υπηρεσιών μεταφοράς' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Μέγιστη αξία της συμφωνίας-πλαισίου' (BT-709-LotResult) δεν επιτρέπεται, όταν: Δεν εμπλέκεται καμία πλαισιακή συμφωνία</entry>

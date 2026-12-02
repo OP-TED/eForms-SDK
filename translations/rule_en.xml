@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">A language must be specified for 'Description' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Postal address' (BT-5101(b)-Lot) cannot be longer than 400 characters</entry>
 <entry key="rule|text|R-28H-LGE">'Group of lots' (BT-137-LotsGroup) is not allowed</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part' (BT-262-Part) and 'field|name|BT-263-Part' (BT-263-Part) must be different</entry>
+<entry key="rule|text|R-295-V9H">'Main classification' (BT-262-Part) and 'Additional classification' (BT-263-Part) must be different</entry>
 <entry key="rule|text|R-29H-VTU">'The tender was ranked' (BT-1711-Tender) cannot be repeated</entry>
 <entry key="rule|text|R-29Q-MU1">'Number is a type of threshold' (BT-7532-Lot) is not allowed when: 'The criteria will be used to select the candidates to be invited for the second stage of the procedure' (BT-40) is not 'yes' or 'Number is a type of weight' (BT-7531) is filled in</entry>
 <entry key="rule|text|R-29Q-XK8">'Energy efficiency consumption in kWh/year' (BT-813-LotResult) is not allowed</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Notice identifier' (BT-701-notice) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-83Q-579">'Type of procedure' (BT-105-Procedure) must contain a value from codelist (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Postcode' (BT-5121-Lot) is not allowed</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) and 'field|name|BT-263-Procedure' (BT-263-Procedure) must be different</entry>
+<entry key="rule|text|R-83T-R62">'Main classification' (BT-262-Procedure) and 'Additional classification' (BT-263-Procedure) must be different</entry>
 <entry key="rule|text|R-84B-NYP">'Type of procedure' (BT-105-Procedure) cannot be repeated</entry>
 <entry key="rule|text|R-84F-J20">'Additional information' (BT-728-Part) can only be present once for each language</entry>
 <entry key="rule|text|R-84J-H6Z">One or more codes for 'Languages in which the procurement documents (or their parts) are unofficially available' (BT-737-Lot) is used multiple times.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Address for submission' (BT-18-Lot) must match the following pattern: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Nature of the transport services' (OPP-040-Procedure) cannot be repeated</entry>
 <entry key="rule|text|R-MY2-0SB">'Technical ID of the contract' (OPT-316-Contract) must match the following pattern: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot' (BT-262-Lot) and 'field|name|BT-263-Lot' (BT-263-Lot) must be different</entry>
+<entry key="rule|text|R-MYC-2V3">'Main classification' (BT-262-Lot) and 'Additional classification' (BT-263-Lot) must be different</entry>
 <entry key="rule|text|R-MYZ-6HR">'International Procurement Instrument measures are applicable' (BT-684-Lot) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-MZJ-ZZT">Attribute 'listName' must be present for 'Nature of the transport services' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Maximum value of the framework agreement' (BT-709-LotResult) is not allowed when: No framework agreement is involved</entry>

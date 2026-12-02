@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">Eine Sprache muss angegeben werden für 'Beschreibung' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Postanschrift' (BT-5101(b)-Lot) kann nicht länger sein als 400 Zeichen</entry>
 <entry key="rule|text|R-28H-LGE">'Gruppe von Losen' (BT-137-LotsGroup) ist nicht erlaubt</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part'  (BT-262-Part) und 'field|name|BT-263-Part'  (BT-263-Part) muss anders sein</entry>
+<entry key="rule|text|R-295-V9H">'Haupteinstufung'  (BT-262-Part) und 'Zusätzliche Einstufung'  (BT-263-Part) muss anders sein</entry>
 <entry key="rule|text|R-29H-VTU">'Das Angebot wurde in die Rangfolge eingeordnet' (BT-1711-Tender) kann nicht wiederholt werden</entry>
 <entry key="rule|text|R-29Q-MU1">'Bei der Zahl handelt sich um einen Schwellenwert' (BT-7532-Lot) ist nicht erlaubt, wenn: 'Anhand der Kriterien werden die Bewerber ausgewählt, die zur zweiten Phase des Verfahrens eingeladen werden sollen' (BT-40) ist nicht 'ja' oder 'Bei der Zahl handelt sich um eine Gewichtung' (BT-7531) ist ausgefüllt</entry>
 <entry key="rule|text|R-29Q-XK8">'Energieverbrauch in kWh/Jahr' (BT-813-LotResult) ist nicht erlaubt</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Kennung der Bekanntmachung' (BT-701-notice) darf keine führenden oder nachfolgenden Leerzeichen haben</entry>
 <entry key="rule|text|R-83Q-579">'Verfahrensart' (BT-105-Procedure) muss einen Wert aus der Codeliste enthalten (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Postleitzahl' (BT-5121-Lot) ist nicht erlaubt</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure'  (BT-262-Procedure) und 'field|name|BT-263-Procedure'  (BT-263-Procedure) muss anders sein</entry>
+<entry key="rule|text|R-83T-R62">'Haupteinstufung'  (BT-262-Procedure) und 'Zusätzliche Einstufung'  (BT-263-Procedure) muss anders sein</entry>
 <entry key="rule|text|R-84B-NYP">'Verfahrensart' (BT-105-Procedure) kann nicht wiederholt werden</entry>
 <entry key="rule|text|R-84F-J20">'Zusätzliche Informationen' (BT-728-Part) kann nur einmal für jede Sprache vorhanden sein</entry>
 <entry key="rule|text|R-84J-H6Z">Ein oder mehrere Codes für 'Sprachen, in denen die Auftragsunterlagen (oder Teile davon) offiziell verfügbar sind' (BT-737-Lot) werden mehrfach verwendet.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Adresse für die Einreichung' (BT-18-Lot) muss dem folgenden Muster entsprechen: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Art der Transportdienstleistungen' (OPP-040-Procedure) kann nicht wiederholt werden</entry>
 <entry key="rule|text|R-MY2-0SB">'Technische ID des Vertrags' (OPT-316-Contract) muss dem folgenden Muster entsprechen: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot'  (BT-262-Lot) und 'field|name|BT-263-Lot'  (BT-263-Lot) muss anders sein</entry>
+<entry key="rule|text|R-MYC-2V3">'Haupteinstufung'  (BT-262-Lot) und 'Zusätzliche Einstufung'  (BT-263-Lot) muss anders sein</entry>
 <entry key="rule|text|R-MYZ-6HR">'Es gelten Maßnahmen im Rahmen des Instruments betreffend das internationale Beschaffungswesen' (BT-684-Lot) darf keine führenden oder nachfolgenden Leerzeichen haben</entry>
 <entry key="rule|text|R-MZJ-ZZT">Attribut 'listName' muss vorhanden sein für 'Art der Transportdienstleistungen' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Höchstwert der Rahmenvereinbarung' (BT-709-LotResult) ist nicht erlaubt, wenn: Es ist keine Rahmenvereinbarung beteiligt</entry>

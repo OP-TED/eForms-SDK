@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">Jezik je treba določiti za 'Opis' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Poštni naslov' (BT-5101(b)-Lot) ne sme biti daljše od 400 znakov</entry>
 <entry key="rule|text|R-28H-LGE">'Skupina sklopov' (BT-137-LotsGroup) ni dovoljeno</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part' (BT-262-Part) in 'field|name|BT-263-Part' (BT-263-Part) se morata razlikovati</entry>
+<entry key="rule|text|R-295-V9H">'Glavna klasifikacijska oznaka' (BT-262-Part) in 'Dodatna klasifikacija' (BT-263-Part) se morata razlikovati</entry>
 <entry key="rule|text|R-29H-VTU">'Ponudba je bila razvrščena' (BT-1711-Tender) se ne sme ponoviti</entry>
 <entry key="rule|text|R-29Q-MU1">'Številka je vrsta praga' (BT-7532-Lot) ni dovoljeno, ko: 'Merila se bodo uporabila za izbiro kandidatov, ki se povabijo k sodelovanju v drugi stopnji postopka' (BT-40) ni 'da' ali 'Številka je vrsta ponderja' (BT-7531) je izpolnjeno</entry>
 <entry key="rule|text|R-29Q-XK8">'Poraba energije v kWh/leto' (BT-813-LotResult) ni dovoljeno</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Identifikator obvestila' (BT-701-notice) ne sme imeti presledkov na začetku ali na koncu</entry>
 <entry key="rule|text|R-83Q-579">'Vrsta postopka' (BT-105-Procedure) mora vsebovati vrednost iz šifranta (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Poštna številka' (BT-5121-Lot) ni dovoljeno</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) in 'field|name|BT-263-Procedure' (BT-263-Procedure) se morata razlikovati</entry>
+<entry key="rule|text|R-83T-R62">'Glavna klasifikacijska oznaka' (BT-262-Procedure) in 'Dodatna klasifikacija' (BT-263-Procedure) se morata razlikovati</entry>
 <entry key="rule|text|R-84B-NYP">'Vrsta postopka' (BT-105-Procedure) se ne sme ponoviti</entry>
 <entry key="rule|text|R-84F-J20">'Dodatne informacije' (BT-728-Part) se lahko navede le enkrat za vsak jezik</entry>
 <entry key="rule|text|R-84J-H6Z">Ena ali več kod za 'Jeziki, v katerih so neuradno na voljo dokumenti v zvezi z oddajo javnega naročila (ali njihovi deli)' (BT-737-Lot) se uporablja večkrat.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Naslov za predložitev' (BT-18-Lot) se mora ujemati z naslednjim vzorcem: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Narava prevoznih storitev' (OPP-040-Procedure) se ne sme ponoviti</entry>
 <entry key="rule|text|R-MY2-0SB">'Tehnični ID pogodbe' (OPT-316-Contract) se mora ujemati z naslednjim vzorcem: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot' (BT-262-Lot) in 'field|name|BT-263-Lot' (BT-263-Lot) se morata razlikovati</entry>
+<entry key="rule|text|R-MYC-2V3">'Glavna klasifikacijska oznaka' (BT-262-Lot) in 'Dodatna klasifikacija' (BT-263-Lot) se morata razlikovati</entry>
 <entry key="rule|text|R-MYZ-6HR">'Uporabljajo se ukrepi instrumenta za mednarodno javno naročanje' (BT-684-Lot) ne sme imeti presledkov na začetku ali na koncu</entry>
 <entry key="rule|text|R-MZJ-ZZT">Podatek 'listName' mora biti naveden za 'Narava prevoznih storitev' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Najvišja vrednost okvirnega sporazuma' (BT-709-LotResult) ni dovoljeno, ko: Ni vključen noben okvirni sporazum</entry>

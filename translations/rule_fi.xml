@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">Kieli on määritettävä kohdalle 'Kuvaus' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Postiosoite' (BT-5101(b)-Lot) ei voi olla pidempi kuin 400 merkkiä</entry>
 <entry key="rule|text|R-28H-LGE">'Osien ryhmä' (BT-137-LotsGroup) ei ole sallittu</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part' (BT-262-Part) ja 'field|name|BT-263-Part' (BT-263-Part) on oltava erilaiset</entry>
+<entry key="rule|text|R-295-V9H">'Pääasiallinen luokitus' (BT-262-Part) ja 'Lisäluokitus' (BT-263-Part) on oltava erilaiset</entry>
 <entry key="rule|text|R-29H-VTU">'Tarjouksen sijoitus on tiedossa' (BT-1711-Tender) ei voida toistaa</entry>
 <entry key="rule|text|R-29Q-MU1">'Luku on tyypiltään kynnysarvo' (BT-7532-Lot) ei ole sallittu, kun: 'Soveltuvuusvaatimusta käytetään valittaessa menettelyn jälkimmäiseen vaiheeseen kutsuttavia ehdokkaita' (BT-40) ei ole 'kyllä' tai 'Luku on tyypiltään painotus' (BT-7531) on täytetty</entry>
 <entry key="rule|text|R-29Q-XK8">'Energiankulutus kWh/vuosi' (BT-813-LotResult) ei ole sallittu</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Ilmoituksen tunniste' (BT-701-notice) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-83Q-579">'Menettelyn tyyppi' (BT-105-Procedure) on sisällettävä arvo koodiluettelosta (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Postinumero' (BT-5121-Lot) ei ole sallittu</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) ja 'field|name|BT-263-Procedure' (BT-263-Procedure) on oltava erilaiset</entry>
+<entry key="rule|text|R-83T-R62">'Pääasiallinen luokitus' (BT-262-Procedure) ja 'Lisäluokitus' (BT-263-Procedure) on oltava erilaiset</entry>
 <entry key="rule|text|R-84B-NYP">'Menettelyn tyyppi' (BT-105-Procedure) ei voida toistaa</entry>
 <entry key="rule|text|R-84F-J20">'Lisätiedot' (BT-728-Part) voi esiintyä vain kerran jokaisella kielellä</entry>
 <entry key="rule|text|R-84J-H6Z">Yhtä tai useampaa kohteen 'Kielet, joilla hankinta-asiakirjat (tai niiden osat) ovat epävirallisesti saatavilla' (BT-737-Lot) koodia käytetään useita kertoja.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Tarjouksen/hakemuksen toimitusosoite' (BT-18-Lot) on vastattava seuraavaa mallia: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Liikennepalvelujen luonne' (OPP-040-Procedure) ei voida toistaa</entry>
 <entry key="rule|text|R-MY2-0SB">'Sopimuksen tekninen ID' (OPT-316-Contract) on vastattava seuraavaa mallia: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot' (BT-262-Lot) ja 'field|name|BT-263-Lot' (BT-263-Lot) on oltava erilaiset</entry>
+<entry key="rule|text|R-MYC-2V3">'Pääasiallinen luokitus' (BT-262-Lot) ja 'Lisäluokitus' (BT-263-Lot) on oltava erilaiset</entry>
 <entry key="rule|text|R-MYZ-6HR">'Sovelletaan kansainvälisten julkisten hankintojen välineen mukaisia toimenpiteitä' (BT-684-Lot) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-MZJ-ZZT">Attribuutin 'listName' on oltava läsnä kohteelle 'Liikennepalvelujen luonne' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Puitejärjestelyn enimmäisarvo' (BT-709-LotResult) ei ole sallittu, kun: Ei ole mukana puitesopimusta</entry>

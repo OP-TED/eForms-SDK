@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">'Kirjeldus' (BT-24-Part) jaoks peab täpsustama keele</entry>
 <entry key="rule|text|R-28H-BDZ">'Postiaadress' (BT-5101(b)-Lot) ei tohi olla pikem kui 400 tähemärki</entry>
 <entry key="rule|text|R-28H-LGE">'Osade rühm' (BT-137-LotsGroup) ei ole lubatud</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part' (BT-262-Part) ja 'field|name|BT-263-Part' (BT-263-Part) peavad olema erinevad</entry>
+<entry key="rule|text|R-295-V9H">'Peamine liigitus' (BT-262-Part) ja 'Täiendav liigitus' (BT-263-Part) peavad olema erinevad</entry>
 <entry key="rule|text|R-29H-VTU">'Pakkumus on pandud paremusjärjestusse' (BT-1711-Tender) ei saa korduda</entry>
 <entry key="rule|text|R-29Q-MU1">'Arv on teatavat liiki piirmäär' (BT-7532-Lot) ei ole lubatud, kui: 'Kriteeriume kasutatakse menetluse teise etappi kutsutavate taotlejate väljavalimiseks' (BT-40) ei ole 'jah' või 'Arv on teatavat liiki osakaal' (BT-7531) on täidetud</entry>
 <entry key="rule|text|R-29Q-XK8">'Energiaefektiivsuse tarbimine kWh/aastas' (BT-813-LotResult) ei ole lubatud</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Teate tunnus' (BT-701-notice) ei tohi olla alguses ega lõpus tühikuid</entry>
 <entry key="rule|text|R-83Q-579">'Menetluse liik' (BT-105-Procedure) peab sisaldama väärtust koodiloendist (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Sihtnumber' (BT-5121-Lot) ei ole lubatud</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) ja 'field|name|BT-263-Procedure' (BT-263-Procedure) peavad olema erinevad</entry>
+<entry key="rule|text|R-83T-R62">'Peamine liigitus' (BT-262-Procedure) ja 'Täiendav liigitus' (BT-263-Procedure) peavad olema erinevad</entry>
 <entry key="rule|text|R-84B-NYP">'Menetluse liik' (BT-105-Procedure) ei saa korduda</entry>
 <entry key="rule|text|R-84F-J20">'Lisateave' (BT-728-Part) võib iga keele kohta olla olemas ainult üks kord</entry>
 <entry key="rule|text|R-84J-H6Z">Ühte või mitut välja 'Keeled, milles hankedokumendid (või nende osad) on mitteametlikult kättesaadavad' (BT-737-Lot) koodi kasutatakse mitu korda.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Esitamise aadress' (BT-18-Lot) peab vastama järgmisele skeemile: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Transporditeenuste olemus' (OPP-040-Procedure) ei saa korduda</entry>
 <entry key="rule|text|R-MY2-0SB">'Lepingu tehniline ID' (OPT-316-Contract) peab vastama järgmisele skeemile: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot' (BT-262-Lot) ja 'field|name|BT-263-Lot' (BT-263-Lot) peavad olema erinevad</entry>
+<entry key="rule|text|R-MYC-2V3">'Peamine liigitus' (BT-262-Lot) ja 'Täiendav liigitus' (BT-263-Lot) peavad olema erinevad</entry>
 <entry key="rule|text|R-MYZ-6HR">'Kohaldatakse rahvusvaheliste hangete instrumendi meetmeid' (BT-684-Lot) ei tohi olla alguses ega lõpus tühikuid</entry>
 <entry key="rule|text|R-MZJ-ZZT">Transporditeenuste olemus' (OPP-040-Procedure-List) jaoks peab olema olemas atribuut 'listName'</entry>
 <entry key="rule|text|R-MZK-ZYT">'Raamlepingu maksimaalne maksumus' (BT-709-LotResult) ei ole lubatud, kui: Raamlepingut ei ole kaasatud</entry>

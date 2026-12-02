@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">Er moet een taal worden gespecificeerd voor 'Beschrijving' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Postadres' (BT-5101(b)-Lot) mag niet langer zijn dan 400 tekens</entry>
 <entry key="rule|text|R-28H-LGE">'Groep percelen' (BT-137-LotsGroup) is niet toegestaan</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part' (BT-262-Part) en 'field|name|BT-263-Part' (BT-263-Part) moeten anders zijn</entry>
+<entry key="rule|text|R-295-V9H">'Belangrijkste classificatie' (BT-262-Part) en 'Aanvullende classificatie' (BT-263-Part) moeten anders zijn</entry>
 <entry key="rule|text|R-29H-VTU">'De inschrijving is gerangschikt' (BT-1711-Tender) kan niet worden herhaald</entry>
 <entry key="rule|text|R-29Q-MU1">'Numerieke waarde is van het type drempel' (BT-7532-Lot) is niet toegestaan, wanneer: 'De criteria zullen worden gebruikt om de gegadigden te selecteren die voor de tweede fase van de procedure zullen worden uitgenodigd' (BT-40) is niet 'ja' of 'Numerieke waarde is van het type gewicht' (BT-7531) is ingevuld</entry>
 <entry key="rule|text|R-29Q-XK8">'Energieverbruik in kWh/jaar' (BT-813-LotResult) is niet toegestaan</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Identificatiecode van de aankondiging' (BT-701-notice) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-83Q-579">'Type procedure' (BT-105-Procedure) moet een waarde uit de codelijst (procedure-type-13) bevatten</entry>
 <entry key="rule|text|R-83S-MQM">'Postcode' (BT-5121-Lot) is niet toegestaan</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) en 'field|name|BT-263-Procedure' (BT-263-Procedure) moeten anders zijn</entry>
+<entry key="rule|text|R-83T-R62">'Belangrijkste classificatie' (BT-262-Procedure) en 'Aanvullende classificatie' (BT-263-Procedure) moeten anders zijn</entry>
 <entry key="rule|text|R-84B-NYP">'Type procedure' (BT-105-Procedure) kan niet worden herhaald</entry>
 <entry key="rule|text|R-84F-J20">'Aanvullende informatie' (BT-728-Part) kan slechts eenmaal aanwezig zijn voor elke taal</entry>
 <entry key="rule|text|R-84J-H6Z">Een of meer codes voor 'Talen waarin de aanbestedingsstukken (of delen ervan) niet-officieel beschikbaar zijn' (BT-737-Lot) worden meerdere keren gebruikt.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Adres voor indiening' (BT-18-Lot) moet overeenkomen met het volgende patroon: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Aard van de vervoersdiensten' (OPP-040-Procedure) kan niet worden herhaald</entry>
 <entry key="rule|text|R-MY2-0SB">'Technische ID van het contract' (OPT-316-Contract) moet overeenkomen met het volgende patroon: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot' (BT-262-Lot) en 'field|name|BT-263-Lot' (BT-263-Lot) moeten anders zijn</entry>
+<entry key="rule|text|R-MYC-2V3">'Belangrijkste classificatie' (BT-262-Lot) en 'Aanvullende classificatie' (BT-263-Lot) moeten anders zijn</entry>
 <entry key="rule|text|R-MYZ-6HR">'Er zijn maatregelen inzake het instrument voor internationale overheidsopdrachten van toepassing' (BT-684-Lot) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-MZJ-ZZT">Attribuut 'listName' moet aanwezig zijn voor 'Aard van de vervoersdiensten' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Maximumwaarde van de raamovereenkomst' (BT-709-LotResult) is niet toegestaan, wanneer: Er is geen raamovereenkomst bij betrokken</entry>

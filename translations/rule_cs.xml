@@ -261,7 +261,7 @@
 <entry key="rule|text|R-285-4TL">Musí být uveden jazyk u 'Popis' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Poštovní adresa' (BT-5101(b)-Lot) nesmí být delší než 400 znaky/znaků</entry>
 <entry key="rule|text|R-28H-LGE">'Skupina částí' (BT-137-LotsGroup) není povoleno</entry>
-<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part'  (BT-262-Part) a 'field|name|BT-263-Part'  (BT-263-Part) musí být odlišné</entry>
+<entry key="rule|text|R-295-V9H">'Hlavní klasifikace'  (BT-262-Part) a 'Další klasifikace'  (BT-263-Part) musí být odlišné</entry>
 <entry key="rule|text|R-29H-VTU">'Nabídka byla hodnocena' (BT-1711-Tender) nelze opakovat</entry>
 <entry key="rule|text|R-29Q-MU1">'Číslo je typem prahové hodnoty' (BT-7532-Lot) není povoleno, když: 'Kritéria budou použita k výběru uchazečů, kteří budou pozváni do druhé fáze řízení' (BT-40) není 'ano' nebo 'Číslo je typem váhy' (BT-7531) je vyplněn</entry>
 <entry key="rule|text|R-29Q-XK8">'Spotřeba energie v kWh/rok' (BT-813-LotResult) není povoleno</entry>
@@ -865,7 +865,7 @@
 <entry key="rule|text|R-82H-T1S">'Identifikátor oznámení' (BT-701-notice) nesmí mít na začátku ani na konci mezery</entry>
 <entry key="rule|text|R-83Q-579">'Typ řízení' (BT-105-Procedure) musí obsahovat hodnotu z číselníku (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'PSČ' (BT-5121-Lot) není povoleno</entry>
-<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure'  (BT-262-Procedure) a 'field|name|BT-263-Procedure'  (BT-263-Procedure) musí být odlišné</entry>
+<entry key="rule|text|R-83T-R62">'Hlavní klasifikace'  (BT-262-Procedure) a 'Další klasifikace'  (BT-263-Procedure) musí být odlišné</entry>
 <entry key="rule|text|R-84B-NYP">'Typ řízení' (BT-105-Procedure) nelze opakovat</entry>
 <entry key="rule|text|R-84F-J20">'Další informace' (BT-728-Part) může být přítomen pouze jednou pro každý jazyk</entry>
 <entry key="rule|text|R-84J-H6Z">Jeden nebo více kódů pro 'Jazyky, v nichž je zadávací dokumentace (nebo její části) neoficiálně k dispozici' (BT-737-Lot) je použito vícekrát.</entry>
@@ -2334,7 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Adresa pro podání' (BT-18-Lot) musí odpovídat tomuto vzoru: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Charakter dopravních služeb' (OPP-040-Procedure) nelze opakovat</entry>
 <entry key="rule|text|R-MY2-0SB">'Technické ID smlouvy' (OPT-316-Contract) musí odpovídat tomuto vzoru: ContractID</entry>
-<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot'  (BT-262-Lot) a 'field|name|BT-263-Lot'  (BT-263-Lot) musí být odlišné</entry>
+<entry key="rule|text|R-MYC-2V3">'Hlavní klasifikace'  (BT-262-Lot) a 'Další klasifikace'  (BT-263-Lot) musí být odlišné</entry>
 <entry key="rule|text|R-MYZ-6HR">'Použijí se opatření nástroje pro mezinárodní zadávání veřejných zakázek' (BT-684-Lot) nesmí mít na začátku ani na konci mezery</entry>
 <entry key="rule|text|R-MZJ-ZZT">Atribut 'listName' musí být přítomen u 'Charakter dopravních služeb' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Maximální hodnota rámcové dohody' (BT-709-LotResult) není povoleno, když: Není zahrnuta rámcová smlouva</entry>
