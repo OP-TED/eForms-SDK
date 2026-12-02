@@ -87,6 +87,7 @@
 <entry key="rule|text|R-0G3-D6Y">'Value of the lowest admissible tender' (BT-710-LotResult) is not allowed</entry>
 <entry key="rule|text|R-0GM-5FO">'Justification' (BT-755-Lot) must be present in all official languages of the notice</entry>
 <entry key="rule|text|R-0GM-R5N">'Postcode' (OPP-111-Business) is not allowed</entry>
+<entry key="rule|text|R-0H4-QFU">'Identifier of the previous contract award notice' (BT-1501(n)-Contract) must refer to a notice that is in ‘eForms’ format.</entry>
 <entry key="rule|text|R-0HL-B80">'Justification for restricting access to certain procurement documents' (BT-707-Part) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-0HZ-AFS">'Internet address' (BT-505-Organization-Company) must match the following pattern: URL</entry>
 <entry key="rule|text|R-0IU-8M5">'Description of modifications' (BT-202-Contract) is not allowed</entry>
@@ -146,6 +147,7 @@
 <entry key="rule|text|R-0Y6-N76">A language must be specified for 'Description of the method to be used if weighting cannot be expressed by criteria' (BT-543-Lot)</entry>
 <entry key="rule|text|R-0YR-FA4">'Review identifier' (BT-784-Review) is mandatory when: 'Review request or decision' (BT-783-Review) is present.</entry>
 <entry key="rule|text|R-0Z2-68K">'Postal address' (BT-510(c)-Business) cannot be repeated</entry>
+<entry key="rule|text|R-0Z4-8N4">One or more codes for 'Languages in which the procurement documents are officially available' (BT-708-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-0ZY-V9H">Attribute 'listName' must be present for 'Number is a type of threshold' (BT-5423-Lot-List)</entry>
 <entry key="rule|text|R-104-8VP">'Further details of EU funds' (BT-6110-Contract) cannot be longer than 6,000 characters</entry>
 <entry key="rule|text|R-10E-FFV">'Significance of the essential assets provided in relation to the overall assets needed for the provision of the public services' (OPP-022-Contract) is not allowed</entry>
@@ -161,6 +163,7 @@
 <entry key="rule|text|R-14R-QXL">'The procurement documents were changed on' (BT-718-notice) is not allowed</entry>
 <entry key="rule|text|R-14S-7S9">'Name' (BT-632-Part) is not allowed</entry>
 <entry key="rule|text|R-14S-N55">'Mediation organisation' (OPT-301-Part-Mediator) must not have leading or trailing whitespace</entry>
+<entry key="rule|text|R-153-S0E">One or more codes for 'Approach to reducing environmental impacts' (BT-774-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-158-J5V">'Tender payment value additional information' (BT-780-Tender) is not allowed</entry>
 <entry key="rule|text|R-15A-IUM">'EED List (Item)' (BT-811(b)-Lot) is not allowed when: 'EED applicable' (BT-810) is not 'yes'</entry>
 <entry key="rule|text|R-15W-Y6A">'Organisation or specific contact point' (OPT-301-Part-FiscalLegis-Scheme) must contain a value from codelist (player-type)</entry>
@@ -233,8 +236,8 @@
 <entry key="rule|text|R-1T6-VI9">Attribute 'listName' must be present for 'A non-disclosure agreement is required' (BT-801-Lot-List)</entry>
 <entry key="rule|text|R-1U4-4EB">A language must be specified for 'Official name' (BT-500-Organization-Company)</entry>
 <entry key="rule|text|R-1V9-T0T">'Description' (BT-122-Lot) can only be present once for each language</entry>
-<entry key="rule|text|R-1VD-2C8">If 'Legal basis' (BT-01) is 'Directive 2014/24/EU' and 'Notice type' (BT-02) is 'Contract or concession notice – standard regime' and 'Type of procedure' (BT-105) is 'Competitive dialogue', then 'Minimum number of candidates to be invited for the second stage of the procedure' (BT-50) must be greater than 2</entry>
 <entry key="rule|text|R-1W7-XBJ">'Postal address' (BT-5101(c)-Procedure) is not allowed</entry>
+<entry key="rule|text|R-1XE-15L">One or more codes for 'Name of EU-financed project or programme' (BT-722-Contract) is used multiple times.</entry>
 <entry key="rule|text|R-1XJ-7IU">'Variants' (BT-63-Lot) is not allowed</entry>
 <entry key="rule|text|R-1Y2-6KV">A language must be specified for 'Overriding reasons relating to the public interest' (BT-688-LotResult)</entry>
 <entry key="rule|text|R-1Y2-7ZG">'Justification' (BT-755-Lot) can only be present once for each language</entry>
@@ -258,6 +261,7 @@
 <entry key="rule|text|R-285-4TL">A language must be specified for 'Description' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Postal address' (BT-5101(b)-Lot) cannot be longer than 400 characters</entry>
 <entry key="rule|text|R-28H-LGE">'Group of lots' (BT-137-LotsGroup) is not allowed</entry>
+<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part' (BT-262-Part) and 'field|name|BT-263-Part' (BT-263-Part) must be different</entry>
 <entry key="rule|text|R-29H-VTU">'The tender was ranked' (BT-1711-Tender) cannot be repeated</entry>
 <entry key="rule|text|R-29Q-MU1">'Number is a type of threshold' (BT-7532-Lot) is not allowed when: 'The criteria will be used to select the candidates to be invited for the second stage of the procedure' (BT-40) is not 'yes' or 'Number is a type of weight' (BT-7531) is filled in</entry>
 <entry key="rule|text|R-29Q-XK8">'Energy efficiency consumption in kWh/year' (BT-813-LotResult) is not allowed</entry>
@@ -276,9 +280,11 @@
 <entry key="rule|text|R-2DL-YLF">'Technical ID of a received tender' (OPT-320-LotResult) is mandatory when: 'Results of lots' is filled in and tender for the lot covered by 'Procedure lot result' is filled in and a tender is filled in and a lot is specified for the 'Procedure lot result' and the competition is not ongoing.</entry>
 <entry key="rule|text|R-2E3-963">'Technical ID of a received tender' (OPT-320-LotResult) is not allowed when: There is no LotResult, or there is no tender for the lot covered by the LotResult and no tender for any group of lots that would contain the lot of the LotResult, or there is no tender and no lot is specified for the LotResult</entry>
 <entry key="rule|text|R-2EH-UCI">'The procurement falls within the scope of the European Parliament and Council 2009/33/EC (Clean Vehicles Directive – CVD)' (BT-717-Lot) cannot be repeated</entry>
+<entry key="rule|text|R-2EK-PWS">One or more codes for 'Contract conditions code' (OPP-030-Tender) is used multiple times.</entry>
 <entry key="rule|text|R-2EZ-KXZ">'List of assets used for the provision of the public services' (OPP-021-Contract-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-2F3-U3P">'Organisation technical ID (ORG-XXX)' (OPT-200-Organization-Company) is mandatory</entry>
 <entry key="rule|text|R-2FQ-K21">'URL of the announcement' (OPP-122-Business) must match the following pattern: URL</entry>
+<entry key="rule|text|R-2G2-JZV">'Identifier of the previous notice' (BT-125(i)-Lot) must refer to a notice that is in ‘eForms’ format.</entry>
 <entry key="rule|text|R-2GG-ETL">'The dynamic purchasing system is terminated' (BT-119-LotResult) cannot be repeated</entry>
 <entry key="rule|text|R-2GJ-U0Q">'Name' (BT-734-LotsGroup) is not allowed when: 'Description' (BT-540-LotsGroup) is not filled in</entry>
 <entry key="rule|text|R-2GK-01L">'Award criterion number' (BT-541-Lot-FixedNumber) cannot be repeated</entry>
@@ -311,6 +317,7 @@
 <entry key="rule|text|R-2MU-56X">'Innovation procurement' (BT-776-Lot) must contain a value from codelist (innovative-acquisition)</entry>
 <entry key="rule|text|R-2NO-W3R">'Applicable cross-border law' (BT-09(a)-Procedure) is not allowed</entry>
 <entry key="rule|text|R-2O2-GZ5">'Value of the lowest admissible tender' (BT-710-LotResult) must be positive.</entry>
+<entry key="rule|text|R-2O7-OSL">One or more codes for 'Contract tender identifier' (BT-3202-Contract) is used multiple times.</entry>
 <entry key="rule|text|R-2O9-U3M">'Postal address' (BT-5101(a)-Lot) is not allowed</entry>
 <entry key="rule|text|R-2OT-STD">'Members of the jury' (BT-46-Lot) is not allowed</entry>
 <entry key="rule|text|R-2OX-PDZ">'Town' (BT-513-Organization-TouchPoint) is not allowed when: 'Country' (BT-514-Organization-TouchPoint) is not filled in</entry>
@@ -360,6 +367,7 @@
 <entry key="rule|text|R-34C-A09">'Date on which the winner was chosen' (BT-1451-Contract) is mandatory when: 'Technical ID of the contract' (OPT-316-Contract) is filled in.</entry>
 <entry key="rule|text|R-34M-B6S">'Duration' (OPA-36-Lot-Number) is not allowed when: 'Start date' and 'Duration end date' (BT-536-Lot, BT-537-Lot) are present, or 'Other duration' (BT-538-Lot) is present</entry>
 <entry key="rule|text|R-34S-B3C">Attribute 'listName' must be present for 'Classification type' (BT-26(a)-Part)</entry>
+<entry key="rule|text|R-350-LF0">One or more codes for 'Social objective promoted' (BT-775-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-35B-HO0">'The winner is listed on a regulated market' (BT-746-Organization) is not allowed when: The organisation is not a tenderer or subcontractor</entry>
 <entry key="rule|text|R-35C-UQS">'Value of all contracts awarded in this notice' (BT-161-NoticeResult) is not allowed when: It is a framework contract</entry>
 <entry key="rule|text|R-35J-TJD">'Contract duration is extended due to essential assets necessary for the provision of the service' (OPP-020-Contract) cannot be repeated</entry>
@@ -398,6 +406,7 @@
 <entry key="rule|text|R-3GR-OJ4">'Date of registration' (OPP-113-Business-European) is mandatory when: 'Registration number' (BT-501-Business-European) is filled in.</entry>
 <entry key="rule|text|R-3GY-WF2">'Group framework value lot identifier' (BT-556-NoticeResult) must match the following pattern: GroupID</entry>
 <entry key="rule|text|R-3I3-VGQ">'Internal identifier' (BT-22-Part) must not have leading or trailing whitespace</entry>
+<entry key="rule|text|R-3I6-C4A">'Identifier of the previous notice' (BT-125(i)-Lot) cannot refer to a notice that has been cancelled.</entry>
 <entry key="rule|text|R-3I9-81L">'The decision of the jury is binding on the buyer' (BT-42-Lot) is mandatory</entry>
 <entry key="rule|text|R-3IA-EGN">'Quality target description' (OPT-072-Lot) is mandatory</entry>
 <entry key="rule|text|R-3IO-5VP">'Legal basis of the procedure' (BT-01-notice) must contain a value from codelist (legal-basis-24)</entry>
@@ -408,6 +417,7 @@
 <entry key="rule|text|R-3K4-290">'Re-estimated value of the framework agreements within a group of lots' (BT-1561-NoticeResult) must match the following pattern: AmountValue</entry>
 <entry key="rule|text|R-3KK-ZDO">'Postal address' (BT-5101(a)-Part) is not allowed when: 'Town' (BT-5131) is not filled in</entry>
 <entry key="rule|text|R-3L8-M5E">'EED List (Item)' (BT-811(b)-LotResult) must contain a value from codelist (energy-efficiency-item)</entry>
+<entry key="rule|text|R-3LC-YYC">One or more codes for 'Vehicle type' (OPT-155-LotResult) is used multiple times.</entry>
 <entry key="rule|text|R-3LL-3UB">'Maximum value of the framework agreements in this group of lots' (BT-156-NoticeResult) is mandatory when: 'Group framework value lot identifier' (BT-556) is filled in</entry>
 <entry key="rule|text|R-3M1-VOG">'Non-disclosure justification code' (BT-197-notice) cannot be repeated</entry>
 <entry key="rule|text|R-3M4-NKV">'Postal address' (BT-510(b)-Business) cannot be repeated</entry>
@@ -440,13 +450,13 @@
 <entry key="rule|text|R-3VW-WVH">'Fax' (BT-739-Business) is not allowed</entry>
 <entry key="rule|text|R-3W3-QW6">'Email' (BT-506-Organization-Company) cannot be repeated</entry>
 <entry key="rule|text|R-3W4-5AQ">'Organisation providing information on employment legislation' (OPT-301-Lot-EmployLegis) must not have leading or trailing whitespace</entry>
-<entry key="rule|text|R-3W6-9F2">If 'Legal basis' (BT-01) is 'Directive 2009/81/EC', 'The procedure is accelerated' (BT-106) can be 'Yes' only if 'Type of procedure' (BT-105) is 'Restricted' or 'Negotiated with prior publication of a call for competition / competitive with negotiation'</entry>
 <entry key="rule|text|R-3WI-XVA">'Description' (BT-24-LotsGroup) cannot be longer than 6,000 characters</entry>
 <entry key="rule|text|R-3X8-HHT">'Approach to reducing environmental impacts' (BT-774-Lot) is not allowed</entry>
 <entry key="rule|text|R-3XL-C0F">'List of assets used for the provision of the public services' (OPP-021-Contract) is mandatory when: 'Contract duration is extended due to essential assets necessary for the provision of the service' (OPP-020-Contract) is 'yes'.</entry>
 <entry key="rule|text|R-3Y1-TWR">'Rank of the tender' (BT-171-Tender) cannot be repeated</entry>
 <entry key="rule|text|R-3Y4-YQD">'Number is a type of threshold' (BT-7532-Lot) must contain a value from codelist (number-threshold)</entry>
 <entry key="rule|text|R-3Y4-ZYH">'Central purchasing body awarding public contracts or concluding framework agreements for works, supplies or services intended for other buyers' (OPP-051-Organization) is not allowed when: The organisation is not a 'Buyer'</entry>
+<entry key="rule|text|R-3Y9-519">One or more codes for 'Procurement documents ID' (OPT-140-Part) is used multiple times.</entry>
 <entry key="rule|text|R-3YH-YR3">'Reserved participation' (BT-71-Part) cannot be repeated</entry>
 <entry key="rule|text|R-3YP-47W">Every employment legislation information provider for a lot (OPT-301-Lot-EmployLegis) or part (OPT-301-Part-EmployLegis) must match one of the defined organisations (OPT-200-Organization-Company) or other contact points (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-3YY-P60">Attribute 'listName' must be present for 'The execution of the contract must be performed within the framework of sheltered employment programmes' (BT-736-Part-List)</entry>
@@ -496,6 +506,7 @@
 <entry key="rule|text|R-4ER-YWA">'Information about restricted documents is available at' (BT-615-Lot) cannot be repeated</entry>
 <entry key="rule|text|R-4FB-BWG">The 'Approximate value of the framework agreements' (BT-1118) value must be equal to the sum of 'Re-estimated value of the framework agreement' (BT-660)</entry>
 <entry key="rule|text|R-4FO-VSV">'Town' (BT-513-Business) is not allowed</entry>
+<entry key="rule|text|R-4HG-Z5F">One or more codes for 'Country of origin of the product or the service' (BT-191-Tender) is used multiple times.</entry>
 <entry key="rule|text|R-4HS-L2D">'Additional information' (BT-728-Procedure-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-4HU-JGJ">Attribute 'listName' must be present for 'Obligatory indication of subcontracting' (BT-651-Lot-List)</entry>
 <entry key="rule|text|R-4HZ-RTR">'Additional information' (OPP-130-Business) is not allowed</entry>
@@ -544,6 +555,7 @@
 <entry key="rule|text|R-4Z3-VLE">'Organisation providing offline access to the procurement documents' (OPT-301-Lot-DocProvider) is not allowed</entry>
 <entry key="rule|text|R-4ZM-110">'Justification for the duration of the framework agreement' (BT-109-Lot-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-4ZO-KIE">'Additional information' (OPP-130-Business) must be present in all official languages of the notice</entry>
+<entry key="rule|text|R-4ZT-6BK">One or more codes for 'Aim of strategic procurement' (BT-06-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-4ZU-5UE">Every signatory of a contract (OPT-300) must match one of the defined organisations (OPT-200)</entry>
 <entry key="rule|text|R-500-PG2">'Review notice section identifier' (BT-786-Review) must match the following pattern: AnySectionIdentifier</entry>
 <entry key="rule|text|R-506-DAW">'Main reason for change' (BT-140-notice) cannot be repeated</entry>
@@ -579,6 +591,7 @@
 <entry key="rule|text|R-5CF-VJC">'Postal address' (BT-5101(c)-Part) cannot be repeated</entry>
 <entry key="rule|text|R-5CL-CSZ">A language must be specified for 'Further details of EU funds' (BT-6110-Contract)</entry>
 <entry key="rule|text|R-5DD-4SZ">'Size of the economic operator' (BT-165-Organization-Company) is not allowed when: The organisation is not a tenderer or subcontractor</entry>
+<entry key="rule|text|R-5DY-WRA">One or more codes for 'Procurement documents ID' (OPT-140-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-5EF-TOW">'Technical ID of the contract' (OPT-316-Contract) is mandatory when: 'Winner selection status' (BT-142-LotResult) is 'At least one winner was chosen.'.</entry>
 <entry key="rule|text|R-5ES-NF4">'Tender penalties' (BT-782-Tender) cannot be repeated</entry>
 <entry key="rule|text|R-5EZ-3OO">'Change date of the procurement documents' (BT-719-notice) is not allowed when: Indicator 'The procurement documents have changed' (BT-718-notice) is not 'yes'</entry>
@@ -643,6 +656,7 @@
 <entry key="rule|text|R-62V-ADZ">'Additional information' (BT-728-Lot) is not allowed when: 'Place of performance – Geographical scope' (BT-727) and 'Country' (BT-5141) are not filled in</entry>
 <entry key="rule|text|R-63K-USI">A language must be specified for 'Description of modifications' (BT-202-Contract)</entry>
 <entry key="rule|text|R-640-0AA">'Energy efficiency quantity' (BT-815-LotResult) is not allowed</entry>
+<entry key="rule|text|R-641-FPR">One or more codes for 'Organisation signing the contract' (OPT-300-Contract-Signatory) is used multiple times.</entry>
 <entry key="rule|text|R-647-E7M">'Deadline for receipt of expressions of interest' (BT-630(t)-Lot) is mandatory</entry>
 <entry key="rule|text|R-64H-NE2">'Applicable cross-border law' (BT-09(a)-Procedure) cannot be repeated</entry>
 <entry key="rule|text|R-658-4VI">'Type of procedure' (BT-105-Procedure) must contain a value from codelist (procedure-type-30)</entry>
@@ -724,6 +738,7 @@
 <entry key="rule|text|R-6UU-FG6">'The contract is awarded within a framework agreement' (BT-768-Contract) cannot be repeated</entry>
 <entry key="rule|text|R-6VL-8OH">'Organisation whose budget is used to pay for the contract' (OPT-301-LotResult-Financing) cannot be repeated</entry>
 <entry key="rule|text|R-6VL-B10">'Place' (BT-133-Lot) can only be in one of the official languages of the notice</entry>
+<entry key="rule|text|R-6VN-7BL">One or more codes for 'Review decision type' (BT-790-Review) is used multiple times.</entry>
 <entry key="rule|text|R-6W0-3H4">'Central purchasing body awarding public contracts or concluding framework agreements for works, supplies or services intended for other buyers' (OPP-051-Organization) cannot be repeated</entry>
 <entry key="rule|text|R-6X2-5OH">'Contact point' (BT-502-Organization-TouchPoint) cannot be repeated</entry>
 <entry key="rule|text|R-6X3-JH6">'Access to certain procurement documents is restricted' (BT-14-Part) must not have leading or trailing whitespace</entry>
@@ -744,6 +759,7 @@
 <entry key="rule|text|R-738-QV9">'Legal basis of the procedure' (BT-01-notice) must contain a value from codelist (legal-basis-25)</entry>
 <entry key="rule|text|R-73S-7UE">'Duration end date' (BT-537-Part) is not allowed</entry>
 <entry key="rule|text|R-745-0Q8">'Additional information about the non-disclosure agreement' (BT-802-Lot-Language) must contain a value from codelist (eu-official-language)</entry>
+<entry key="rule|text|R-74D-21G">'Previous notice' (OPP-090-Procedure) must refer to a notice that is in ‘eForms’ format.</entry>
 <entry key="rule|text|R-74M-HPF">'Additional information' (BT-45-Lot) can only be present once for each language</entry>
 <entry key="rule|text|R-74W-QKQ">'Justification for restricting access to certain procurement documents' (BT-707-Lot) is mandatory when: 'Access to certain procurement documents is restricted' (BT-14-Lot) is restricted.</entry>
 <entry key="rule|text|R-759-611">'Type of procedure' (BT-105-Procedure) must contain a value from codelist (procedure-type-e3)</entry>
@@ -759,12 +775,12 @@
 <entry key="rule|text|R-78U-RA4">A language must be specified for 'Official name' (BT-500-Organization-TouchPoint)</entry>
 <entry key="rule|text|R-78W-5KF">'Review decision type' (BT-790-Review) must contain a value from codelist (review-decision-type)</entry>
 <entry key="rule|text|R-799-RVG">'Organisation providing offline access to the procurement documents' (OPT-301-Part-DocProvider) cannot be repeated</entry>
-<entry key="rule|text|R-79L-GAQ">If 'Legal basis' (BT-01) is 'Directive 2014/24/EU' and 'Notice type' (BT-02) is 'Contract or concession notice – standard regime' and 'Type of procedure' (BT-105) is 'Negotiated with prior publication of a call for competition / competitive with negotiation', then 'Minimum number of candidates to be invited for the second stage of the procedure' (BT-50) must be greater than 2</entry>
 <entry key="rule|text|R-79N-L1C">'Identifier of the modified contract' (BT-1501(c)-Contract) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-7A3-68C">'Type of procedure' (BT-105-Procedure) must contain a value from codelist (procedure-type-e5)</entry>
 <entry key="rule|text|R-7A6-0LY">'Maximum value of the framework agreement' (BT-709-LotResult) must be positive.</entry>
 <entry key="rule|text|R-7AA-KT0">'Maximum value of the framework agreement within the group of lots' (BT-157-LotsGroup-Currency) must contain a value from codelist (currency)</entry>
 <entry key="rule|text|R-7AV-ICK">'Justification for direct award' (BT-136-Procedure) must not have leading or trailing whitespace</entry>
+<entry key="rule|text|R-7BG-GRQ">'Version of the previous notice to be changed' (BT-758-notice) must refer to a notice that is in ‘eForms’ format.</entry>
 <entry key="rule|text|R-7BI-C5C">'Deadline for requesting additional information' (BT-13(d)-Part) cannot be repeated</entry>
 <entry key="rule|text|R-7BN-OH2">'Any service contract following the contest will be awarded to one of the winners of the contest' (BT-41-Lot) cannot be repeated</entry>
 <entry key="rule|text|R-7C4-XPJ">'Vehicle type' (OPT-155-LotResult) is not allowed</entry>
@@ -849,24 +865,27 @@
 <entry key="rule|text|R-82H-T1S">'Notice identifier' (BT-701-notice) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-83Q-579">'Type of procedure' (BT-105-Procedure) must contain a value from codelist (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Postcode' (BT-5121-Lot) is not allowed</entry>
+<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) and 'field|name|BT-263-Procedure' (BT-263-Procedure) must be different</entry>
 <entry key="rule|text|R-84B-NYP">'Type of procedure' (BT-105-Procedure) cannot be repeated</entry>
 <entry key="rule|text|R-84F-J20">'Additional information' (BT-728-Part) can only be present once for each language</entry>
+<entry key="rule|text|R-84J-H6Z">One or more codes for 'Languages in which the procurement documents (or their parts) are unofficially available' (BT-737-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-84K-WUG">Any existing 'Other contact points' must be associated with at least one of the following roles or subroles: 'Organisation providing additional information about the procurement procedure'; 'Organisation providing offline access to the procurement documents'; 'Organisation providing information concerning the general regulatory framework for employment protection and working conditions applicable in the place where the contract is to be performed'; 'Organisation providing information concerning the general regulatory framework for environmental protection applicable in the place where the contract is to be performed'; 'Organisation providing information concerning the general regulatory framework for taxes applicable in the place where the contract is to be performed'; 'Mediation organisation'; 'Organisation providing more information on the review procedures'; 'Review organisation', 'Organisation processing tenders', 'Organisation processing requests to participate'; 'Review body'; Review requester</entry>
 <entry key="rule|text|R-84P-BQY">'Maximum value of the framework agreements in this group of lots' (BT-156-NoticeResult) is not allowed when: 'Group framework value lot identifier' (BT-557) is not filled in</entry>
 <entry key="rule|text|R-84V-U4G">'Additional information' (BT-728-Procedure) can only be in one of the official languages of the notice</entry>
 <entry key="rule|text|R-853-P13">'Organisation or specific contact point' (OPT-301-Lot-AddInfo-Scheme) must contain a value from codelist (player-type)</entry>
 <entry key="rule|text|R-85F-07E">All order of importance values in 'Award criterion number' (BT-541) must be different from each other</entry>
 <entry key="rule|text|R-85G-XN1">'EED consumption metric' (OPT-080-LotResult) is mandatory when: 'EED list' (Basis) (BT-811(a)-LotResult) exists and is not set to 'Energy Label'.</entry>
+<entry key="rule|text|R-85H-DNU">One or more codes for 'Additional nature of the contract' (BT-531-Procedure) is used multiple times.</entry>
 <entry key="rule|text|R-85N-D68">'Additional information' (BT-45-Lot) is not allowed when: 'Type of procedure' (BT-105) is not 'Innovation partnership' or 'Competitive dialogue'</entry>
 <entry key="rule|text|R-860-JT7">'Code for revenues allocation of ticket sales' (OPP-035-Tender) is mandatory</entry>
 <entry key="rule|text|R-862-4Q8">'Notice that created the framework agreement' (OPT-100-Contract) cannot be repeated</entry>
 <entry key="rule|text|R-869-ZE9">'Review URL' (BT-794-Review) must match the following pattern: URL</entry>
 <entry key="rule|text|R-86R-H9G">'Postal address' (BT-5101(b)-Procedure) is not allowed</entry>
-<entry key="rule|text|R-875-79B">If 'Legal basis' (BT-01) is 'Directive 2014/25/EU', 'The procedure is accelerated' (BT-106) can be 'Yes' only if 'Type of procedure' (BT-105) is 'Open', 'Restricted', 'Negotiated with prior publication of a call for competition / competitive with negotiation' or 'Competitive dialogue'</entry>
 <entry key="rule|text|R-87J-1YY">'Technical ID of the contract' (OPT-316-Contract) is mandatory when: 'Identifier of the contract' (BT-150-Contract) exists.</entry>
 <entry key="rule|text|R-87T-C2A">Every tender recipient (OPT-301-Lot-TenderReceipt) or (OPT-301-Part-TenderReceipt) must match one of the defined organisations (OPT-200-Organization-Company) or other contact points (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-88C-ZK4">'Organisation providing information on fiscal legislation' (OPT-301-Part-FiscalLegis) must match the following pattern: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-88T-RD6">'Review remedy type' (BT-792-Review) is not allowed when: 'Review request or decision' (BT-783-Review) is not present or it is 'Decision' and 'Review decision type' (BT-790-Review) is neither 'Accepted' nor 'Other'</entry>
+<entry key="rule|text|R-896-2QY">'Previous notice' (OPP-090-Procedure) must refer to a notice that has been published.</entry>
 <entry key="rule|text|R-89L-YUS">'Procedure identifier' (BT-04-notice) cannot be repeated</entry>
 <entry key="rule|text|R-8AH-0G7">'Review request fee' (BT-795-Review) cannot be repeated</entry>
 <entry key="rule|text|R-8AP-SSJ">'Deadline for requesting additional information' (BT-13(d)-Lot) cannot be repeated</entry>
@@ -896,7 +915,9 @@
 <entry key="rule|text|R-8JD-5LS">'Technical ID of a received tender' (OPT-320-LotResult) cannot be repeated</entry>
 <entry key="rule|text|R-8JJ-Q1A">'Review decision type' (BT-790-Review) is not allowed when: 'Review request or decision' (BT-783-Review) is not present or it is not 'Decision' or the request has been withdrawn</entry>
 <entry key="rule|text|R-8JW-OE9">'The criteria will be used to select the candidates to be invited for the second stage of the procedure' (BT-40-Lot) must contain a value from codelist (indicator)</entry>
+<entry key="rule|text|R-8KH-1QO">One or more codes for 'Organisation whose budget is used to pay for the contract' (OPT-301-LotResult-Financing) is used multiple times.</entry>
 <entry key="rule|text|R-8KH-I9M">'Description' (BT-95-Lot-Language) must contain a value from codelist (eu-official-language)</entry>
+<entry key="rule|text|R-8KP-ERJ">'Identifier of the previous notice' (BT-125(i)-Part) must refer to a notice that is in ‘eForms’ format.</entry>
 <entry key="rule|text|R-8KU-E0U">'Predominant use of assets' (OPP-023-Contract) is not allowed</entry>
 <entry key="rule|text|R-8KZ-KRB">'Deadline for receipt of tenders' (BT-131(d)-Lot) must match the following pattern: Date</entry>
 <entry key="rule|text|R-8LF-NTW">'Country' (BT-514-Organization-TouchPoint) is not allowed</entry>
@@ -974,6 +995,7 @@
 <entry key="rule|text|R-9E1-MVH">'Part' (BT-137-Part) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-9E5-1EA">'Energy savings in kWh/year' (BT-814-LotResult) is not allowed</entry>
 <entry key="rule|text|R-9F0-Z1E">'Date on which the winner was chosen' (BT-1451-Contract) cannot be repeated</entry>
+<entry key="rule|text|R-9FQ-A49">One or more codes for 'Identifier of the previous notice' (BT-125(i)-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-9GQ-TQS">'Main nature of the contract' (BT-23-Lot) must contain a value from codelist (contract-nature)</entry>
 <entry key="rule|text|R-9HD-DIN">'Postal address' (BT-5101(a)-Procedure) is not allowed when: 'Town' (BT-5131) is not filled in</entry>
 <entry key="rule|text|R-9HT-GF5">'Type of received submissions' (BT-760-LotResult) is not allowed when: The value chosen for 'Winner selection status' (BT-142-LotResult) is equal to 'The winner was not yet chosen, but the competition is still ongoing.', or the value chosen for 'Winner selection status' (BT-142-LotResult) is equal to 'No winner was chosen and the competition is closed.' and 'The reason why a winner was not chosen' (BT-144-LotResult) is equal to 'No tenders, requests to participate or projects were received'</entry>
@@ -985,6 +1007,7 @@
 <entry key="rule|text|R-9KB-RN0">'Other justification' (BT-135-Procedure) is not allowed when: 'Justification for direct award' (BT-136-Result) is filled in</entry>
 <entry key="rule|text|R-9KO-YP7">'Technical ID of the tender' (OPT-321-Tender) is mandatory when: At least one lot has been awarded</entry>
 <entry key="rule|text|R-9KT-03L">'Procurement service provider' (OPT-300-Procedure-SProvider) cannot be repeated</entry>
+<entry key="rule|text|R-9KT-CGL">The value of 'Procedure identifier' (BT-04-notice) in the present notice must be the same as in the notice referred to in 'Version of the previous notice to be changed' (BT-758-notice).</entry>
 <entry key="rule|text|R-9LD-OGW">Attribute 'listName' must be present for 'Foreign subsidies measures' (BT-682-Tender-List)</entry>
 <entry key="rule|text|R-9LK-RQL">A language must be specified for 'Description' (BT-122-Lot)</entry>
 <entry key="rule|text|R-9LR-D20">'The reason why a winner was not chosen' (BT-144-LotResult) is not allowed when: 'Winner selection status' (BT-142-LotResult) is not 'No winner was chosen and the competition is closed.'</entry>
@@ -1047,6 +1070,7 @@
 <entry key="rule|text|R-A6U-WF5">'Rank of the tender' (BT-171-Tender) must match the following pattern: Integer</entry>
 <entry key="rule|text|R-A7Z-PII">'Title of the announcement' (OPP-121-Business) is not allowed</entry>
 <entry key="rule|text|R-A80-JR5">'Languages in which the procurement documents are officially available' (BT-708-Part) is not allowed</entry>
+<entry key="rule|text|R-A81-0D9">One or more codes for 'Additional classification' (BT-263-Procedure) is used multiple times.</entry>
 <entry key="rule|text|R-A87-VLI">'Contract duration is extended due to essential assets necessary for the provision of the service' (OPP-020-Contract) is mandatory when: 'Technical ID of the contract' (OPT-316-Contract) is filled in.</entry>
 <entry key="rule|text|R-A8E-QZT">'Method used for calculating the estimated value of the concession' (BT-163-Tender) cannot be longer than 6,000 characters</entry>
 <entry key="rule|text|R-A8Q-VDB">'Procedure identifier' (BT-04-notice) must match the following pattern: ProcedureOrNoticeID</entry>
@@ -1103,13 +1127,16 @@
 <entry key="rule|text|R-AR0-ASS">'Country' (BT-5141-Part) is mandatory when: 'Place of performance – Geographical scope' (BT-727-Part) is 'Anywhere' or 'Anywhere in the European Economic Area'.</entry>
 <entry key="rule|text|R-AR0-OPR">An organisation is missing its Technical Identifier (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-ARR-F5W">Main tenderer cannot act as 'Organisation providing offline access to the procurement documents'</entry>
+<entry key="rule|text|R-ARX-ZQK">One or more codes for 'Reference to the contract' (OPT-315-LotResult) is used multiple times.</entry>
 <entry key="rule|text|R-ARZ-PVM">'Number of tenders or requests to participate received' (BT-759-LotResult) must be lower than or equal to 9999 and greater than or equal to 0</entry>
 <entry key="rule|text|R-ASY-HWA">'Address of the procurement documents' (BT-15-Part) is not allowed when: 'Access to certain procurement documents is restricted' (BT-14-Part) is restricted</entry>
 <entry key="rule|text|R-ATK-LE9">'Maximum number of lots for which contracts can be awarded to one tenderer' (BT-33-Procedure) must be lower or the same as 'Maximum number of lots for which one tenderer can submit tenders' (BT-31-Procedure)</entry>
 <entry key="rule|text|R-ATN-2JG">'Type of procedure' (BT-105-Procedure) must contain a value from codelist (procedure-type-28)</entry>
 <entry key="rule|text|R-ATO-Z02">Attribute 'listName' must be present for 'Country' (BT-514-UBO-List)</entry>
+<entry key="rule|text|R-ATR-N27">The value of 'Main nature of the contract' (BT-23-Procedure) in the present notice must be the same as in the notice referred to in 'Version of the previous notice to be changed' (BT-758-notice).</entry>
 <entry key="rule|text|R-AU5-1Q3">'Selection criteria second stage invite number' (BT-752-Lot-ThresholdNumber) cannot be repeated</entry>
 <entry key="rule|text|R-AU7-NKG">Attribute 'listName' must be present for 'An obligation to be met by the tenderer concerning subcontracting' (BT-65-Lot-List)</entry>
+<entry key="rule|text|R-AUB-20A">'Previous notice' (OPP-090-Procedure) cannot refer to a notice that has a subsequent change notice.</entry>
 <entry key="rule|text|R-AUI-7B0">'The reason why a winner was not chosen' (BT-144-LotResult) is not allowed</entry>
 <entry key="rule|text|R-AUW-11O">'Subcontracting percentage is known' (BT-731-Tender) is not allowed</entry>
 <entry key="rule|text|R-AV1-UHQ">'Source of selection criteria' (BT-821-Lot) must not have leading or trailing whitespace</entry>
@@ -1121,6 +1148,7 @@
 <entry key="rule|text|R-AWY-5XJ">'Place receiving the prize' (BT-44-Lot) has been filled with an automatic placeholder value. Please provide a correct value as necessary.</entry>
 <entry key="rule|text|R-AY8-F36">'Reasons for review request withdrawal' (BT-798-Review) cannot be longer than 6,000 characters</entry>
 <entry key="rule|text|R-AY8-GW5">'Maximum number of participants' (BT-113-Lot) cannot be repeated</entry>
+<entry key="rule|text|R-AYD-85H">One or more codes for 'Source of selection criteria' (BT-821-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-AYM-VBT">'Official name' (BT-500-UBO) is not allowed when: 'Nationality of the owner' (BT-706) is not filled in</entry>
 <entry key="rule|text|R-AYU-A97">'Description' (BT-67(b)-Procedure) cannot be longer than 6,000 characters</entry>
 <entry key="rule|text|R-AZE-TWJ">'Organisation providing offline access to the procurement documents' (OPT-301-Part-DocProvider) must match the following pattern: OrgOrTouchPointID</entry>
@@ -1142,6 +1170,7 @@
 <entry key="rule|text|R-B5U-DBG">'Justification for direct award' (BT-136-Procedure) is mandatory when: 'Type of procedure' (BT-105) is 'Negotiated without prior call for competition'.</entry>
 <entry key="rule|text|R-B5X-9UN">Attribute 'schemeName' must be present for 'Lot' (BT-137-LotsGroup-Scheme)</entry>
 <entry key="rule|text|R-B68-CVW">'Lots included' (BT-1375-Procedure) cannot be repeated</entry>
+<entry key="rule|text|R-B6F-SLQ">One or more codes for 'Additional nature of the contract' (BT-531-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-B6S-SAS">'Contract conditions description (other than revenue allocation)' (OPP-031-Tender-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-B79-7QD">'Country' (OPP-112-Business) must contain a value from codelist (country)</entry>
 <entry key="rule|text|R-B7P-M8J">'Web address of tax legislation' (OPT-110-Lot-FiscalLegis) cannot be repeated</entry>
@@ -1217,13 +1246,16 @@
 <entry key="rule|text|R-BV9-5FL">Main tenderer cannot act as 'Organisation processing tenders'</entry>
 <entry key="rule|text|R-BVU-0OO">'Reason for modification' (BT-200-Contract) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-BWE-0QK">'Description of the financial guarantee' (BT-75-Lot) cannot be longer than 6,000 characters</entry>
+<entry key="rule|text|R-BXJ-MMD">The value of 'Procedure identifier' (BT-04-notice) in the present notice must be the same as in the notice referred to in 'Identifier of the previous contract award notice' (BT-1501(n)-Contract).</entry>
 <entry key="rule|text|R-BXT-YTN">You must provide all or none of the numbers of the total number of 'Tenders for which it has not been verified if they are admissible or inadmissible' (BT-760-LotResult = t-no-verif), 'Tenders verified and inadmissible' (BT-760-LotResult = t-verif-inad), and 'Tenders verified and inadmissible because of an abnormally low price or cost' (BT-760-LotResult = t-verif-inad-low)</entry>
 <entry key="rule|text|R-BY9-C49">'The procurement is covered by the Government Procurement Agreement (GPA)' (BT-115-Lot) must contain a value from codelist (indicator)</entry>
 <entry key="rule|text|R-BYS-RWD">A language must be specified for 'Place' (BT-133-Lot)</entry>
 <entry key="rule|text|R-BYY-BZS">'Classification type' (BT-26(m)-Procedure) must contain a value from codelist (classification-type)</entry>
 <entry key="rule|text|R-BZC-RE0">'Address for submission' (BT-18-Lot) cannot be longer than 400 characters</entry>
+<entry key="rule|text|R-BZI-D8T">'Notice that created the framework agreement' (OPT-100-Contract) cannot refer to a notice that has been cancelled.</entry>
 <entry key="rule|text|R-BZX-QUG">Attribute 'listName' must be present for 'Type of alleged irregularity' (BT-636-LotResult-List)</entry>
 <entry key="rule|text|R-C0I-53A">'The criteria will be used to select the candidates to be invited for the second stage of the procedure' (BT-40-Lot) is not allowed when: 'Selection criterion' (BT-809-Lot) does not exist or 'The procedure will take place in successive stages. At each stage, some participants may be eliminated' (BT-52-Lot) is not 'yes' or 'Type of procedure' (BT-105) is not 'Competitive dialogue', 'Innovation partnership', 'Negotiated with prior publication of a call for competition / competitive with negotiation', 'Other multiple stage procedure', or 'Restricted'</entry>
+<entry key="rule|text|R-C19-KO9">One or more codes for 'Category of vehicle' (BT-723-LotResult) is used multiple times.</entry>
 <entry key="rule|text|R-C1A-QH0">'Electronic submission' (BT-17-Lot) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-C2N-R12">'Legal basis of the procedure' (BT-01-notice) must contain a value from codelist (legal-basis-33)</entry>
 <entry key="rule|text|R-C2T-N1D">'Postcode' (BT-512-Business) cannot be repeated</entry>
@@ -1239,6 +1271,7 @@
 <entry key="rule|text|R-C80-A4I">'Value of the prize' (BT-644-Lot) is not allowed</entry>
 <entry key="rule|text|R-C87-8GT">'Identifier of review body' (BT-807-Review) is not allowed when: 'Review request or decision' (BT-783-Review) is not present</entry>
 <entry key="rule|text|R-C9F-E2I">'Description of changes' (BT-141(a)-notice) can only be in one of the official languages of the notice</entry>
+<entry key="rule|text|R-C9R-N3P">One or more codes for 'Innovation procurement' (BT-776-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-C9R-U66">'Additional information' (BT-300-LotsGroup-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-CA0-1WZ">'The reason why a winner was not chosen' (BT-144-LotResult) is mandatory when: 'Winner selection status' (BT-142-LotResult) is 'No winner was chosen and the competition is closed.'.</entry>
 <entry key="rule|text|R-CA6-XCV">'Review body type' (BT-799-ReviewBody) is mandatory when: 'Review request or decision' (BT-783-Review) is present.</entry>
@@ -1262,6 +1295,7 @@
 <entry key="rule|text|R-CGH-LX2">If 'Reserved participation' (BT-71) is 'Participation is reserved to organisations pursuing a public service mission and fulfilling other relevant conditions in the legislation.', then 'Duration' (BT-36) must be lower or the same as 3 years, or 'Start date' (BT-536) must be earlier than 'Duration end date' (BT-537) by maximum 3 years</entry>
 <entry key="rule|text|R-CGK-ZAT">'Touch point technical ID (TPO-XXX)' (OPT-201-Organization-TouchPoint) cannot be repeated</entry>
 <entry key="rule|text|R-CGP-QUH">'The buyer reserves the right to award the contract on the basis of the initial tenders without any further negotiations' (BT-120-Lot) is not allowed</entry>
+<entry key="rule|text|R-CH5-Q78">One or more codes for 'Main contractor to subcontractor' (OPT-301-Tenderer-MainCont) is used multiple times.</entry>
 <entry key="rule|text|R-CHP-9T7">'Postal address' (BT-5101(b)-Procedure) is not allowed when: 'Postal address' (BT-5101(a)-Procedure) is not filled in</entry>
 <entry key="rule|text|R-CHQ-XEL">'Date of the conclusion of the contract' (BT-145-Contract) must match the following pattern: Date</entry>
 <entry key="rule|text|R-CHV-UFF">'Legal basis of the procedure (description)' (BT-01(d)-Procedure) must be present in all official languages of the notice</entry>
@@ -1326,15 +1360,18 @@
 <entry key="rule|text|R-D6N-X3H">'Description of changes' (BT-141(a)-notice) must be present in all official languages of the notice</entry>
 <entry key="rule|text|R-D75-CZO">'Notice dispatch date' (BT-05(a)-notice) is mandatory</entry>
 <entry key="rule|text|R-D7C-U42">'Foreign Subsidies Measures' (BT-682-Tender) is not allowed when: The tender is neither submitted for a lot for which 'Foreign Subsidies Regulation' (BT-681-Lot) is set to 'yes', nor for a group of lots containing a lot for which 'Foreign Subsidies Regulation' (BT-681-Lot) is set to 'yes'</entry>
+<entry key="rule|text|R-D7Z-16P">One or more codes for 'Technical ID of a received tender' (OPT-320-LotResult) is used multiple times.</entry>
 <entry key="rule|text|R-D80-EP9">'Quality target description' (OPT-072-Lot-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-D8A-77K">'The procedure is accelerated' (BT-106-Procedure) is mandatory when: 'Type of procedure' (BT-105) is 'Open', 'Restricted' or 'Negotiated with prior publication of a call for competition / competitive with negotiation'.</entry>
 <entry key="rule|text|R-D8A-8PA">'Organisation receiving tenders' (OPT-301-Part-TenderReceipt) must match the following pattern: OrgOrTouchPointID</entry>
+<entry key="rule|text|R-D8N-S1D">'Identifier of the previous contract award notice' (BT-1501(n)-Contract) cannot refer to a notice that has a subsequent change notice.</entry>
 <entry key="rule|text|R-D92-E3B">'Title' (BT-21-LotsGroup-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-D9C-MQY">'Legal basis of the procedure' (BT-01-notice) must contain a value from codelist (legal-basis-1)</entry>
 <entry key="rule|text|R-D9W-2Q2">'The criteria will be used to select the candidates to be invited for the second stage of the procedure' (BT-40-Lot) cannot be repeated</entry>
 <entry key="rule|text|R-D9Z-AZY">'Country subdivision (NUTS)' (BT-5071-Part) is not allowed</entry>
 <entry key="rule|text|R-DAA-F9E">'Nationality of the owner' (BT-706-UBO) must contain a value from codelist (country)</entry>
 <entry key="rule|text|R-DAK-GU1">Attribute 'listName' must be present for 'Type' (BT-539-LotsGroup-List)</entry>
+<entry key="rule|text|R-DBF-8XX">One or more codes for 'Reserved participation' (BT-71-Part) is used multiple times.</entry>
 <entry key="rule|text|R-DCI-JBD">'Approximate value of the framework agreements' (BT-1118-NoticeResult) must be positive.</entry>
 <entry key="rule|text|R-DCS-FM2">'Information about review deadlines' (BT-99-Lot) must be present in all official languages of the notice</entry>
 <entry key="rule|text|R-DCV-QWD">'Review request or decision' (BT-783-Review) must not have leading or trailing whitespace</entry>
@@ -1348,6 +1385,7 @@
 <entry key="rule|text|R-DFE-SV4">'Aim of strategic procurement' (BT-06-Lot) is not allowed</entry>
 <entry key="rule|text|R-DFX-8SA">'Organisation providing more information on the review procedures' (OPT-301-Lot-ReviewInfo) cannot be repeated</entry>
 <entry key="rule|text|R-DFY-0OU">'A certain legal form must be taken by a group of tenderers that is awarded a contract' (BT-761-Lot) cannot be repeated</entry>
+<entry key="rule|text|R-DGA-09F">One or more codes for 'Identifier of EU funds' (BT-5011-Contract) is used multiple times.</entry>
 <entry key="rule|text|R-DGG-B2D">'Date of public opening' (BT-132(d)-Lot) must match the following pattern: Date</entry>
 <entry key="rule|text|R-DH7-Q55">'Classification type' (BT-26(a)-Lot) must contain a value from codelist (classification-type)</entry>
 <entry key="rule|text|R-DHB-GD6">'Obligatory indication of subcontracting' (BT-651-Lot) is not allowed when: 'An obligation to be met by the tenderer concerning subcontracting' (BT-66) is not filled in</entry>
@@ -1501,6 +1539,7 @@
 <entry key="rule|text|R-EY9-TNA">'Value of the lowest admissible tender' (BT-710-LotResult) is not allowed when: 'Value of the highest admissible tender' (BT-711-LotResult) is not filled in</entry>
 <entry key="rule|text|R-EYL-YTM">'Additional nature of the contract' (BT-531-Part) must contain a value from codelist (contract-nature)</entry>
 <entry key="rule|text|R-EYM-XDV">'Electronic invoicing' (BT-743-Lot) must contain a value from codelist (einvoicing)</entry>
+<entry key="rule|text|R-EZ4-9BN">One or more codes for 'Quality target code' (OPT-071-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-EZE-W7Q">'Postal address' (BT-510(b)-UBO) cannot be repeated</entry>
 <entry key="rule|text|R-EZS-9MF">'Kilometres of public passenger transport services' (OPP-080-Tender) cannot be repeated</entry>
 <entry key="rule|text|R-F0F-IJI">'Identifier of the previous procedure that justifies direct award' (BT-1252-Procedure) is not allowed</entry>
@@ -1556,6 +1595,7 @@
 <entry key="rule|text|R-FIG-XB6">If 'Legal basis' (BT-01) is 'Directive 2014/25/EU', 'The procedure is accelerated' (BT-106) can be 'Yes' only if 'Type of procedure' (BT-105) is 'Open', 'Restricted', 'Negotiated with prior publication of a call for competition / competitive with negotiation' or 'Competitive dialogue'</entry>
 <entry key="rule|text|R-FII-O9O">'Description' (BT-762-notice) cannot be longer than 6,000 characters</entry>
 <entry key="rule|text|R-FIS-JDP">'Ultimate beneficial owner' (OPT-160-UBO) is not allowed</entry>
+<entry key="rule|text|R-FJC-YA8">One or more codes for 'Additional nature of the contract' (BT-531-Part) is used multiple times.</entry>
 <entry key="rule|text|R-FJL-G72">'Postal address' (BT-5101(b)-Part) cannot be longer than 400 characters</entry>
 <entry key="rule|text|R-FJN-SJW">If 'Notice type' (BT-02) is 'Notice on the existence of a qualification system', then 'Notice subtype' (OPP-070) must be 15</entry>
 <entry key="rule|text|R-FKQ-L9Q">A language must be specified for 'Description' (BT-777-Lot)</entry>
@@ -1571,6 +1611,7 @@
 <entry key="rule|text|R-FN7-Y5E">'Address of the procurement documents' (BT-15-Lot) is not allowed</entry>
 <entry key="rule|text|R-FO2-OOM">'Revenues allocation' (OPP-032-Tender) cannot be repeated</entry>
 <entry key="rule|text|R-FO6-V3G">'Email' (BT-506-Organization-Company) must match the following pattern: Email</entry>
+<entry key="rule|text|R-FOG-SJL">'Version of the previous notice to be changed' (BT-758-notice) must refer to a notice that has been published.</entry>
 <entry key="rule|text|R-FOQ-UWA">A language must be specified for 'Additional information' (BT-45-Lot)</entry>
 <entry key="rule|text|R-FPA-DWD">If 'Notice type' (BT-02) is 'Contract or concession notice – standard regime', then 'Notice subtype' (OPP-070) must be 16, 17, 18, 19 or E3</entry>
 <entry key="rule|text|R-FQ2-UTZ">'Technical ID of the tender' (OPT-321-Tender) must match the following pattern: TenderID</entry>
@@ -1591,6 +1632,7 @@
 <entry key="rule|text|R-FX1-3BK">'Organisation providing additional information about the procurement procedure' (OPT-301-Part-AddInfo) cannot be repeated</entry>
 <entry key="rule|text|R-FXF-GC1">'Country' (BT-5141-Lot) is not allowed when: 'Place of performance – Geographical scope' (BT-727-Lot) is 'Anywhere' or 'Anywhere in the European Economic Area'</entry>
 <entry key="rule|text|R-FXL-HEO">'Award criterion number' (BT-541-LotsGroup-ThresholdNumber) cannot be repeated</entry>
+<entry key="rule|text|R-FXS-FBD">One or more codes for 'Review notice section identifier' (BT-786-Review) is used multiple times.</entry>
 <entry key="rule|text|R-FXT-O0Z">'Description' (BT-777-Lot-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-FYY-0NE">'The tenderer must submit tenders for all lots' (BT-763-Procedure) cannot be repeated</entry>
 <entry key="rule|text|R-FZ8-OB8">'Date of publication of the announcement' (OPP-123-Business) is mandatory</entry>
@@ -1614,6 +1656,7 @@
 <entry key="rule|text|R-G4L-Y99">Attribute 'listName' must be present for 'EED list' (BT-811(a)-LotResult-List)</entry>
 <entry key="rule|text|R-G4U-DH2">'Postal address' (BT-5101(b)-Procedure) cannot be repeated</entry>
 <entry key="rule|text|R-G51-FB4">'Place of performance – Geographical scope' (BT-727-Procedure) is not allowed</entry>
+<entry key="rule|text|R-G5B-4D6">One or more codes for 'Additional classification' (BT-263-Part) is used multiple times.</entry>
 <entry key="rule|text|R-G6N-V7J">'Section identifier' (BT-13716-notice) is not allowed</entry>
 <entry key="rule|text|R-G6R-MLP">'Tax legislation document ID' (OPT-111-Lot-FiscalLegis) cannot be repeated</entry>
 <entry key="rule|text|R-G6W-L0L">'Source of grounds for exclusion' (BT-806-Procedure) must contain a value from codelist (exclusion-grounds-source)</entry>
@@ -1641,6 +1684,7 @@
 <entry key="rule|text|R-GC6-X8V">'Description of modifications' (BT-202-Contract) must be present in all official languages of the notice</entry>
 <entry key="rule|text|R-GCQ-AYE">'Tendering party' (OPT-310-Tender) must match the following pattern: TenderPartyID</entry>
 <entry key="rule|text|R-GCU-EMY">'Tender payment value' (BT-779-Tender) is not allowed</entry>
+<entry key="rule|text|R-GCW-JSQ">One or more codes for 'Specific IPI measure' (BT-685-LotResult) is used multiple times.</entry>
 <entry key="rule|text|R-GDR-P7A">'Name' (BT-632-Lot) cannot be longer than 400 characters</entry>
 <entry key="rule|text|R-GE6-KC0">'Description' (BT-745-Lot-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-GFD-SH3">'Description' (BT-540-Lot) cannot be longer than 6,000 characters</entry>
@@ -1696,6 +1740,7 @@
 <entry key="rule|text|R-GYM-04B">A language must be specified for 'Legal form that must be taken by a group of tenderers that is awarded a contract' (BT-76-Lot)</entry>
 <entry key="rule|text|R-GYS-QL9">'Estimated date of publication of a contract notice within this procedure' (BT-127-notice) is not allowed</entry>
 <entry key="rule|text|R-H1B-C4O">Attribute 'listName' must be present for 'Code for revenues allocation of ticket sales' (OPP-035-Tender-List)</entry>
+<entry key="rule|text|R-H1O-WM9">One or more codes for 'Languages in which the procurement documents (or their parts) are unofficially available' (BT-737-Part) is used multiple times.</entry>
 <entry key="rule|text|R-H1W-J6T">'Financial arrangement' (BT-77-Lot) can only be in one of the official languages of the notice</entry>
 <entry key="rule|text|R-H1X-510">'Additional buyer coverage' (BT-111-Lot) cannot be longer than 6,000 characters</entry>
 <entry key="rule|text|R-H28-5VO">'Review identifier' (BT-784-Review) cannot be longer than 100 characters</entry>
@@ -1808,6 +1853,7 @@
 <entry key="rule|text|R-I74-V9N">'Justification for why electronic submission is not possible' (BT-19-Lot) must contain a value from codelist (no-esubmission-justification)</entry>
 <entry key="rule|text|R-I7G-1DZ">Every 'Result lot identifier' (BT-13713-LotResult) must be associated to an existing 'Lot' (BT-137-Lot)</entry>
 <entry key="rule|text|R-I7I-20Q">'Execution is reserved to a particular profession. Reference to the legal basis' (OPT-070-Lot) must be present in all official languages of the notice</entry>
+<entry key="rule|text|R-I7U-HEX">'Identifier of the previous notice' (BT-125(i)-Part) must refer to a notice that has been published.</entry>
 <entry key="rule|text|R-I7U-TJA">'Languages in which the procurement documents (or their parts) are unofficially available' (BT-737-Lot) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-I82-B1Z">A language must be specified for 'Description' (BT-67(b)-Procedure)</entry>
 <entry key="rule|text|R-I8A-14Q">'Identifier of EU funds' (BT-5010-Lot) cannot be repeated</entry>
@@ -1819,6 +1865,7 @@
 <entry key="rule|text|R-I9A-UIE">'Organisation processing tenders' (OPT-301-Part-TenderEval) must match the following pattern: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-I9F-1WR">'Further details of EU funds' (BT-6140-Lot-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-I9N-17I">'Security clearance is required' (BT-578-Lot) must not have leading or trailing whitespace</entry>
+<entry key="rule|text|R-IA8-2MI">One or more codes for 'Nationality of the owner' (BT-706-UBO) is used multiple times.</entry>
 <entry key="rule|text|R-IAB-TIB">'Country subdivision (NUTS)' (BT-507-Business) is not allowed</entry>
 <entry key="rule|text|R-IAO-UZA">'Address of the procurement documents' (BT-15-Lot) must match the following pattern: URL</entry>
 <entry key="rule|text|R-IAP-K2Y">If 'Main nature of the contract' (BT-23) is 'Services' and 'Classification type' (BT-26) is CPV, then 'Main classification' (BT-262) must start with 49 to 98</entry>
@@ -1836,6 +1883,7 @@
 <entry key="rule|text|R-IDO-DNT">An organisation acting as main contractor can not have 'Other contact points'</entry>
 <entry key="rule|text|R-IDP-M6E">'Any service contract following the contest will be awarded to one of the winners of the contest' (BT-41-Lot) is mandatory</entry>
 <entry key="rule|text|R-IE4-78B">'This lot will be relaunched' (BT-634-Lot) must contain a value from codelist (indicator)</entry>
+<entry key="rule|text|R-IE5-RYC">One or more codes for 'The CVD legal basis to establish which category of procurement procedure applies' (BT-735-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-IEQ-Y52">'Exception to the application of the IPI measure' (BT-687-LotResult) cannot be repeated</entry>
 <entry key="rule|text|R-IEU-4Q4">'Organisation or specific contact point' (OPT-301-Lot-ReviewInfo-Scheme) must contain a value from codelist (player-type)</entry>
 <entry key="rule|text|R-IF7-MO3">'Main classification' (BT-262-Part) is mandatory</entry>
@@ -1865,6 +1913,7 @@
 <entry key="rule|text|R-IO8-427">'The buyer reserves the right to award the contract on the basis of the initial tenders without any further negotiations' (BT-120-Lot) cannot be repeated</entry>
 <entry key="rule|text|R-IOH-BFA">'Other justification' (BT-135-Procedure) can only be present once for each language</entry>
 <entry key="rule|text|R-IOS-9NX">'Penalties and rewards description' (OPP-034-Tender) must be present in all official languages of the notice</entry>
+<entry key="rule|text|R-IOZ-EX2">One or more codes for 'Identifier of EU funds' (BT-5010-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-IP8-TT8">'Justification' (BT-755-Lot) is mandatory when: Accessibility criteria are not included with a justification.</entry>
 <entry key="rule|text|R-IQ0-79Q">'Country subdivision (NUTS)' (BT-5071-Procedure) must match one of the NUTS code for the specified 'Country' (BT-5141-Procedure)</entry>
 <entry key="rule|text|R-IQ6-ORT">'Web address of environmental legislation' (OPT-120-Part-EnvironLegis) cannot be repeated</entry>
@@ -1918,6 +1967,7 @@
 <entry key="rule|text|R-J61-TQ6">A language must be specified for 'Additional buyer coverage' (BT-111-Lot)</entry>
 <entry key="rule|text|R-J67-ID9">'Type of procedure' (BT-105-Procedure) must contain a value from codelist (procedure-type-22)</entry>
 <entry key="rule|text|R-J6A-ZY4">'Description' (BT-122-Lot) is not allowed</entry>
+<entry key="rule|text|R-J7E-Z3K">One or more codes for 'Source of grounds for exclusion' (BT-806-Procedure) is used multiple times.</entry>
 <entry key="rule|text|R-J7T-D1R">'Non-disclosure justification code' (BT-197-notice) is not allowed when: 'Field to publish later' (BT-195-notice) is empty</entry>
 <entry key="rule|text|R-J7W-X4X">'Employment legislation document ID' (OPT-113-Part-EmployLegis) cannot be repeated</entry>
 <entry key="rule|text|R-J81-2RF">'Name' (BT-632-Part) cannot be longer than 400 characters</entry>
@@ -1950,6 +2000,7 @@
 <entry key="rule|text|R-JHH-8H4">'Postal address' (BT-510(c)-Organization-TouchPoint) is not allowed</entry>
 <entry key="rule|text|R-JHH-W2J">'Main nature of the contract' (BT-23-Lot) is mandatory</entry>
 <entry key="rule|text|R-JHP-6IR">'Buyer' (OPT-300-Procedure-Buyer) cannot be repeated</entry>
+<entry key="rule|text|R-JI0-FGD">One or more codes for 'Organisation executing the payment' (OPT-301-LotResult-Paying) is used multiple times.</entry>
 <entry key="rule|text|R-JJ6-NWN">'Date of registration' (OPP-113-Business-European) is not allowed when: It applies to EU Business Registration</entry>
 <entry key="rule|text|R-JJ9-LJU">'Type of received submissions' (BT-760-LotResult) is mandatory when: The value chosen for 'Winner selection status' (BT-142-LotResult) is not equal to 'The winner was not yet chosen, but the competition is still ongoing.', and (the value chosen for 'Winner selection status' (BT-142-LotResult) is not equal to 'No winner was chosen and the competition is closed.' or 'The reason why a winner was not chosen' (BT-144-LotResult) is not equal to 'No tenders, requests to participate or projects were received'). and (it is not about a contract within a 'Framework agreement, without reopening of competition').</entry>
 <entry key="rule|text|R-JJO-Y8P">Attribute 'schemeName' must be present for 'Registration number' (BT-501-Business-National-Scheme)</entry>
@@ -1976,6 +2027,7 @@
 <entry key="rule|text|R-JQM-K79">'Postal address' (BT-5101(a)-Part) cannot be repeated</entry>
 <entry key="rule|text|R-JRA-L3U">'Estimated revenue coming from the buyer who granted the concession' (BT-160-Tender-Currency) must contain a value from codelist (currency)</entry>
 <entry key="rule|text|R-JS1-NVO">'Classification type' (BT-26(m)-Part) must contain a value from codelist (classification-type)</entry>
+<entry key="rule|text|R-JS4-9RM">One or more codes for 'Procurement service provider' (OPT-300-Procedure-SProvider) is used multiple times.</entry>
 <entry key="rule|text|R-JS4-MVI">Received submissions statistics: The 'Number of tenders or requests to participate received' (BT-759) of type 'Tenders verified and inadmissible' and 'Tenders for which it has not been verified if they are admissible or inadmissible' must be less or equal to the number of received tenders</entry>
 <entry key="rule|text|R-JSY-DPU">'The procedure will take place in successive stages. After the second stage, some participants may be eliminated in each following stage.' (BT-52-Lot) cannot be repeated</entry>
 <entry key="rule|text|R-JT4-6G1">'Postal address' (BT-510(c)-Business) is not allowed when: 'Postal address' (BT-510(b)-Business) is not filled in</entry>
@@ -1983,6 +2035,7 @@
 <entry key="rule|text|R-JU1-PZN">'Minimum number of candidates to be invited for the second stage of the procedure' (BT-50-Lot) is mandatory when: 'Type of procedure' (BT-105) is not 'Open', 'Other single stage procedure' or 'Negotiated without prior call for competition'</entry>
 <entry key="rule|text|R-JU4-93S">'Duration during which the tender must remain valid' (BT-98-Lot) is mandatory when: 'Type of procedure' (BT-105-Procedure) is 'Open'</entry>
 <entry key="rule|text|R-JUK-VQC">'Fax' (BT-739-Business) must match the following pattern: PhoneNumber</entry>
+<entry key="rule|text|R-JV0-5SU">One or more codes for 'The CVD legal basis to establish which category of procurement procedure applies' (BT-735-LotResult) is used multiple times.</entry>
 <entry key="rule|text|R-JVA-772">'Reserved participation' (BT-71-Part) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-JVP-HA1">'Description' (BT-24-Procedure-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-JVS-OT0">'Central purchasing body awarding public contracts or concluding framework agreements for works, supplies or services intended for other buyers' (OPP-051-Organization) must contain a value from codelist (indicator)</entry>
@@ -1995,6 +2048,7 @@
 <entry key="rule|text|R-JY1-HQZ">'Number of complainants' (BT-712(a)-LotResult) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-JY3-XUO">'Languages in which the procurement documents (or their parts) are unofficially available' (BT-737-Part) cannot be repeated</entry>
 <entry key="rule|text|R-JY6-ZCA">'Dynamic purchasing system is involved' (BT-766-Lot) is not allowed</entry>
+<entry key="rule|text|R-JZ8-LHZ">'Notice that created the framework agreement' (OPT-100-Contract) must refer to a notice that is in ‘eForms’ format.</entry>
 <entry key="rule|text|R-JZT-ARM">A language must be specified for 'Justification for not indicating the weighting of the award criteria' (BT-733-LotsGroup)</entry>
 <entry key="rule|text|R-K2B-HVV">'Additional information' (BT-772-Lot) can only be present once for each language</entry>
 <entry key="rule|text|R-K2D-YUJ">If 'Notice type' (BT-02) is 'Contract modification notice', then 'Notice subtype' (OPP-070) must be 38, 39 or 40</entry>
@@ -2018,6 +2072,7 @@
 <entry key="rule|text|R-K82-PDC">Attribute 'currencyID' must be present for 'Maximum value of the framework agreement' (BT-271-LotsGroup-Currency)</entry>
 <entry key="rule|text|R-K83-E0W">'Review irregularity type' (BT-791-Review) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-K8J-Z02">'Identifier of the contract' (BT-150-Contract) cannot be longer than 100 characters</entry>
+<entry key="rule|text|R-K9C-3NQ">One or more codes for 'Review remedy type' (BT-792-Review) is used multiple times.</entry>
 <entry key="rule|text|R-K9C-M9T">'Any service contract following the contest will be awarded to one of the winners of the contest' (BT-41-Lot) must contain a value from codelist (indicator)</entry>
 <entry key="rule|text|R-K9F-94S">'Description of selection criterion' (BT-750-Lot) is not allowed</entry>
 <entry key="rule|text|R-K9N-G9A">'Justification for the duration of the framework agreement' (BT-109-Lot) is not allowed when: Duration of the lot must be greater than 4 years</entry>
@@ -2035,6 +2090,7 @@
 <entry key="rule|text|R-KCK-FII">'Description of changes' (BT-141(a)-notice) is not allowed when: 'Section identifier' (BT-13716-notice) is not filled in</entry>
 <entry key="rule|text|R-KCP-BOB">Attribute 'schemeName' must be present for 'Organisation filling this role' (OPT-300-Contract-Signatory-Scheme)</entry>
 <entry key="rule|text|R-KDE-3U3">Attribute 'schemeName' must be present for 'Identifier of review body' (BT-807-Review-Scheme)</entry>
+<entry key="rule|text|R-KDN-YQK">'Identifier of the previous contract award notice' (BT-1501(n)-Contract) must refer to a notice that has been published.</entry>
 <entry key="rule|text|R-KDS-XM8">'Review organisation' (OPT-301-Lot-ReviewOrg) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-KDT-87Z">Attribute 'listName' must be present for 'The procedure is accelerated' (BT-106-Procedure-List)</entry>
 <entry key="rule|text|R-KDY-JH5">'Size of the economic operator' (BT-165-Organization-Company) cannot be repeated</entry>
@@ -2154,6 +2210,7 @@
 <entry key="rule|text|R-LRO-7N2">If 'Notice type' (BT-02) is 'Design contest result notice', then 'Notice subtype' (OPP-070) must be 36 or 37</entry>
 <entry key="rule|text|R-LRR-EKP">'Financial arrangement' (BT-77-Lot) can only be present once for each language</entry>
 <entry key="rule|text|R-LS1-XHT">'Description' (BT-24-Procedure) can only be in one of the official languages of the notice</entry>
+<entry key="rule|text|R-LSI-MIJ">One or more codes for 'Reason for modification' (BT-200-Contract) is used multiple times.</entry>
 <entry key="rule|text|R-LSL-GT5">'Telephone' (BT-503-UBO) cannot be repeated</entry>
 <entry key="rule|text|R-LSQ-KB2">The values for the order of importance in 'Award criterion number' (BT-541) must be whole numbers</entry>
 <entry key="rule|text|R-LSR-W0O">'Variants' (BT-63-Lot) must contain a value from codelist (permission)</entry>
@@ -2175,6 +2232,7 @@
 <entry key="rule|text|R-LWO-QQO">If 'Reserved participation' (BT-71) is 'Participation is reserved to organisations pursuing a public service mission and fulfilling other relevant conditions in the legislation.', then 'Duration' (BT-36) must be lower or the same as 3 years, or 'Start date' (BT-536) must be earlier than 'Duration end date' (BT-537) by maximum 3 years</entry>
 <entry key="rule|text|R-LX4-GC8">'The procedure will take place in successive stages. After the second stage, some participants may be eliminated in each following stage.' (BT-52-Lot) is not allowed when: 'Type of procedure' (BT-105) is 'Open' or 'Other single stage procedure' or 'Negotiated without prior call for competition'</entry>
 <entry key="rule|text|R-LY5-Y08">'Contact point' (BT-502-Organization-Company) cannot be repeated</entry>
+<entry key="rule|text|R-LYL-6W2">There cannot be more than one Buyer Group Leader</entry>
 <entry key="rule|text|R-LYN-FA4">'Organisation receiving tenders' (OPT-301-Part-TenderReceipt) is not allowed</entry>
 <entry key="rule|text|R-LYW-6GA">'Additional information' (BT-728-Part) can only be in one of the official languages of the notice</entry>
 <entry key="rule|text|R-LZZ-5XE">'Fax' (BT-739-UBO) is not allowed when: 'Official name' (BT-500-UBO) is not filled in</entry>
@@ -2182,6 +2240,7 @@
 <entry key="rule|text|R-M0D-1YQ">Attribute 'listName' must be present for 'Justification for why electronic submission is not possible' (BT-19-Lot-List)</entry>
 <entry key="rule|text|R-M0R-60V">'Postcode' (BT-5121-Lot) is not allowed when: 'Town' (BT-5131) is not filled in</entry>
 <entry key="rule|text|R-M0S-4UQ">'Date of review request withdrawal' (BT-797-Review) is not allowed when: 'Review request withdrawn' (BT-796-Review) is not set to 'yes'</entry>
+<entry key="rule|text|R-M0W-ZDV">One or more codes for 'Languages in which the procurement documents are officially available' (BT-708-Part) is used multiple times.</entry>
 <entry key="rule|text|R-M0Y-T7P">'Date on which the winner was chosen' (BT-1451-Contract) is not allowed when: 'Technical ID of the contract' (OPT-316-Contract) is not filled in</entry>
 <entry key="rule|text|R-M1R-PVG">'Country subdivision (NUTS)' (BT-507-Organization-TouchPoint) is mandatory when: 'Country' (BT-514-Organization-TouchPoint) has NUTS codes.</entry>
 <entry key="rule|text|R-M1W-HGJ">'Description' (BT-554-Tender) can only be in one of the official languages of the notice</entry>
@@ -2233,6 +2292,7 @@
 <entry key="rule|text|R-MJ6-YA8">'Maximum number of participants' (BT-113-Lot) must be lower than or equal to 9999 and greater than or equal to 0</entry>
 <entry key="rule|text|R-MJS-M95">'Description of the method to be used if weighting cannot be expressed by criteria' (BT-543-LotsGroup) is not allowed when: 'Award criterion number' (BT-541-LotsGroup) is not empty</entry>
 <entry key="rule|text|R-MKN-TDC">'Activity of the contracting authority' (BT-10-Procedure-Buyer) must contain a value from codelist (authority-activity)</entry>
+<entry key="rule|text|R-MKU-QPQ">One or more codes for 'Review irregularity type' (BT-791-Review) is used multiple times.</entry>
 <entry key="rule|text|R-MKU-T6V">'Postcode' (OPP-111-Business) is mandatory when: 'Registration number' (BT-501-Business-European) is filled in.</entry>
 <entry key="rule|text|R-MKV-GB2">'Classification type' (BT-26(m)-Lot) is not allowed when: 'Main classification' (BT-262-Lot) is not filled in</entry>
 <entry key="rule|text|R-MLA-LYX">'Information exchange endpoint (URL)' (BT-509-Organization-TouchPoint) cannot be repeated</entry>
@@ -2274,6 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Address for submission' (BT-18-Lot) must match the following pattern: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Nature of the transport services' (OPP-040-Procedure) cannot be repeated</entry>
 <entry key="rule|text|R-MY2-0SB">'Technical ID of the contract' (OPT-316-Contract) must match the following pattern: ContractID</entry>
+<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot' (BT-262-Lot) and 'field|name|BT-263-Lot' (BT-263-Lot) must be different</entry>
 <entry key="rule|text|R-MYZ-6HR">'International Procurement Instrument measures are applicable' (BT-684-Lot) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-MZJ-ZZT">Attribute 'listName' must be present for 'Nature of the transport services' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Maximum value of the framework agreement' (BT-709-LotResult) is not allowed when: No framework agreement is involved</entry>
@@ -2302,6 +2363,7 @@
 <entry key="rule|text|R-N84-P14">'Maximum value of the framework agreement' (BT-271-Procedure) cannot be repeated</entry>
 <entry key="rule|text|R-N8K-ETT">'Maximum value of the framework agreements in this notice' (BT-118-NoticeResult) is not allowed</entry>
 <entry key="rule|text|R-N8L-J6D">'Description' (BT-95-Lot) is not allowed when: 'This is a recurrent procurement' (BT-94-Lot) is not 'yes'</entry>
+<entry key="rule|text|R-N8O-ZTD">One or more codes for 'Reserved participation' (BT-71-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-N8R-LJM">'The use of accessibility criteria for persons with disabilities in the technical specifications' (BT-754-Lot) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-N8Z-537">'The winner is listed on a regulated market' (BT-746-Organization) cannot be repeated</entry>
 <entry key="rule|text|R-N98-U8D">'Undisclosed information group' (BT-195-notice) cannot be repeated</entry>
@@ -2321,6 +2383,7 @@
 <entry key="rule|text|R-NC5-EDU">'Legal basis of the procedure' (BT-01-notice) must contain a value from codelist (legal-basis-4)</entry>
 <entry key="rule|text|R-NCJ-HEI">'Reference to the contract' (OPT-315-LotResult) is not allowed when: 'Winner selection status' (BT-142-LotResult) is not 'At least one winner was chosen.'; 'Technical ID of the lot result (RES-XXX)' (OPT-322) is not filled in</entry>
 <entry key="rule|text|R-ND0-BYD">'Internet address' (BT-505-Organization-Company) cannot be repeated</entry>
+<entry key="rule|text|R-NDT-RX2">'Identifier of the previous notice' (BT-125(i)-Part) cannot refer to a notice that has been cancelled.</entry>
 <entry key="rule|text|R-NDZ-7WH">'Identifier of review applicant' (BT-808-Review) is not allowed when: 'Review request or decision' (BT-783-Review) is not present</entry>
 <entry key="rule|text|R-NE3-BFZ">'Additional nature of the contract' (BT-531-Procedure) is not allowed when: 'Main nature of the contract' (BT-23-Procedure) is not filled in</entry>
 <entry key="rule|text|R-NEB-QC8">'Postal address' (BT-510(b)-Organization-TouchPoint) is not allowed</entry>
@@ -2335,18 +2398,17 @@
 <entry key="rule|text|R-NGI-VCO">'Provided service type' (OPT-030-Procedure-SProvider) cannot be repeated</entry>
 <entry key="rule|text|R-NGV-GYI">'An electronic auction is held at the following address' (BT-123-Lot) is not allowed when: 'An electronic auction is used' (BT-767-Lot) is not 'yes'</entry>
 <entry key="rule|text|R-NGY-CKS">A language must be specified for 'Review title' (BT-788-Review)</entry>
-<entry key="rule|text|R-NHJ-EEF">If 'Legal basis' (BT-01) is 'Directive 2014/24/EU' or 'Regulation (EU, Euratom) 2018/1046' and 'Notice type' (BT-02) is 'Contract or concession notice – standard regime' and 'Type of procedure' (BT-105) is 'Restricted', then 'Minimum number of candidates to be invited for the second stage of the procedure' (BT-50) must be greater than 4</entry>
 <entry key="rule|text|R-NHL-J8N">'Maximum value of the framework agreement' (BT-271-Lot) is not allowed when: There is no framework agreement in the lot</entry>
 <entry key="rule|text|R-NHM-QS9">'Title' (BT-21-Procedure) is not allowed</entry>
 <entry key="rule|text|R-NHR-1G9">'International Procurement Instrument measures are applicable' (BT-684-Lot) cannot be repeated</entry>
 <entry key="rule|text|R-NHX-M6G">A language must be specified for 'Description' (BT-762-notice)</entry>
+<entry key="rule|text|R-NI6-766">One or more codes for 'Additional classification' (BT-263-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-NIF-YFB">'Email' (BT-506-Organization-TouchPoint) cannot be repeated</entry>
 <entry key="rule|text|R-NII-VGS">'Maximum value of the framework agreements in this group of lots' (BT-156-NoticeResult) cannot be repeated</entry>
 <entry key="rule|text|R-NIK-TDL">'Additional nature of the contract' (BT-531-Lot) is not allowed</entry>
 <entry key="rule|text|R-NJ3-HMC">'Name of publication' (OPP-120-Business) is mandatory</entry>
 <entry key="rule|text|R-NJF-SY5">'Code for revenues allocation of ticket sales' (OPP-035-Tender) is not allowed</entry>
 <entry key="rule|text|R-NJK-AW2">'Description of the options' (BT-54-Lot) can only be present once for each language</entry>
-<entry key="rule|text|R-NK0-YUT">If 'Legal basis' (BT-01) is 'Directive 2014/24/EU' and 'Notice type' (BT-02) is 'Contract or concession notice – standard regime' and 'Type of procedure' (BT-105) is 'Innovation partnership', then 'Minimum number of candidates to be invited for the second stage of the procedure' (BT-50) must be greater than 2</entry>
 <entry key="rule|text|R-NKJ-0QQ">'Activity of the contracting entity' (BT-610-Procedure-Buyer) is mandatory</entry>
 <entry key="rule|text|R-NLB-1WP">'Duration during which the tender must remain valid' (OPA-98-Lot-Number) is not allowed when: 'Type of procedure' (BT-105) value is not equal to 'Open' or 'Other single stage procedure'</entry>
 <entry key="rule|text|R-NM6-ZNV">'Innovation procurement' (BT-776-Lot) cannot be repeated</entry>
@@ -2356,11 +2418,13 @@
 <entry key="rule|text|R-NO4-JU5">'Foreign Subsidies Measures' (BT-682-Tender) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-NO5-2UV">'EED List (Basis)' (BT-811(a)-Lot) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-NPA-RR6">'Description' (BT-732-Lot-Language) must contain a value from codelist (eu-official-language)</entry>
+<entry key="rule|text|R-NPB-DVC">'Notice that created the framework agreement' (OPT-100-Contract) must refer to a notice that has been published.</entry>
 <entry key="rule|text|R-NQR-1YP">'Procedure identifier' (BT-04-notice) is mandatory</entry>
 <entry key="rule|text|R-NQS-0BU">'Central purchasing body acquiring supplies and/or services intended for other buyers' (OPP-052-Organization) must contain a value from codelist (indicator)</entry>
 <entry key="rule|text|R-NR2-XSY">'This notice contains information relevant to' (OPP-100-Business) cannot be repeated</entry>
 <entry key="rule|text|R-NRA-9OD">'Organisation technical ID (ORG-XXX)' (OPT-200-Organization-Company) must match the following pattern: OrganizationID</entry>
 <entry key="rule|text|R-NRM-M6T">'Description' (BT-24-Lot) must be present in all official languages of the notice</entry>
+<entry key="rule|text|R-NRO-EET">'Identifier of the previous notice' (BT-125(i)-Lot) cannot refer to a notice that has a subsequent change notice.</entry>
 <entry key="rule|text|R-NRP-9LX">'Additional information' (BT-300-Procedure) can only be in one of the official languages of the notice</entry>
 <entry key="rule|text|R-NS6-OYF">'Place of performance – Geographical scope' (BT-727-Part) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-NSE-K67">'Further details of EU funds' (BT-6140-Lot) is not allowed</entry>
@@ -2406,7 +2470,9 @@
 <entry key="rule|text|R-O6D-MVO">'Title' (BT-21-Procedure-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-O6I-37D">'Execution is reserved to a particular profession. Reference to the legal basis' (OPT-070-Lot) is mandatory when: 'The execution of the contract must be performed within the framework of sheltered employment programmes' (BT-736-Lot) is 'yes'.</entry>
 <entry key="rule|text|R-O7H-UC3">'Description of the method to be used if weighting cannot be expressed by criteria' (BT-543-LotsGroup) must be present in all official languages of the notice</entry>
+<entry key="rule|text|R-O7M-33I">One or more codes for 'Identifier of the previous contract award notice' (BT-1501(n)-Contract) is used multiple times.</entry>
 <entry key="rule|text|R-O7T-C62">Received submissions statistics: The total number of received 'Tenders' (BT-759-LotResult[BT-760-LotResult = tenders]) must be at least 1 if the lot has been awarded and at least 1 contract has been signed</entry>
+<entry key="rule|text|R-O7Z-LMR">'Identifier of the previous notice' (BT-125(i)-Part) cannot refer to a notice that has a subsequent change notice.</entry>
 <entry key="rule|text|R-O8D-DU9">'Duration' (BT-36-Part-Unit) must contain a value from codelist (duration-unit)</entry>
 <entry key="rule|text|R-O8T-P6S">'Name' (BT-734-LotsGroup) can only be present once for each language</entry>
 <entry key="rule|text|R-O9X-JA8">'Description' (BT-540-Lot) is not allowed</entry>
@@ -2452,6 +2518,7 @@
 <entry key="rule|text|R-OO2-8CS">'Postcode' (BT-512-Organization-Company) is mandatory when: The country of the organisation (BT-514-Organization-Company) uses postcodes</entry>
 <entry key="rule|text|R-OO4-S8S">'Reasons for review request withdrawal' (BT-798-Review-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-OOP-5JO">'Estimated value excluding VAT' (BT-27-LotsGroup) cannot be repeated</entry>
+<entry key="rule|text|R-OOW-K37">One or more codes for 'Section identifier' (BT-13716-notice) is used multiple times.</entry>
 <entry key="rule|text|R-OP5-SFT">'Description of exclusion grounds' (BT-67(b)-Procedure-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-OPB-4YL">'Description of the options' (BT-54-Lot) is not allowed</entry>
 <entry key="rule|text|R-OPL-XZL">'Date of registration' (OPP-113-Business-European) must match the following pattern: Date</entry>
@@ -2467,12 +2534,14 @@
 <entry key="rule|text|R-OTN-KIC">'Other justification' (BT-135-Procedure) is not allowed</entry>
 <entry key="rule|text|R-OTT-AB2">'Deadline for receipt of answers' (BT-800(t)-Lot) is not allowed</entry>
 <entry key="rule|text|R-OUJ-1QW">'Deadline for obtaining security clearance' (BT-78-Lot) cannot be repeated</entry>
+<entry key="rule|text|R-OUU-3K9">One or more codes for 'Type of received submissions' (BT-760-LotResult) is used multiple times.</entry>
 <entry key="rule|text|R-OVA-H2C">If 'Notice subtype' (OPP-070) is 'T02', then 'Winner selection status' (BT-142-LotResult) must be 'At least one winner was chosen.'</entry>
 <entry key="rule|text|R-OVA-HI2">'A certain legal form must be taken by a group of tenderers that is awarded a contract' (BT-761-Lot) is not allowed</entry>
 <entry key="rule|text|R-OVA-Z75">'EU funds programme' (BT-7220-Lot) must contain a value from codelist (eu-programme)</entry>
 <entry key="rule|text|R-OVZ-GEM">'Description' (BT-09(b)-Procedure) is mandatory when: 'Applicable cross-border law' (BT-09(a)-Procedure) is filled in.</entry>
 <entry key="rule|text|R-OW7-8QY">'Legal basis of the procedure' (BT-01-notice) must contain a value from codelist (legal-basis-26)</entry>
 <entry key="rule|text|R-OWD-66B">Attribute 'listName' must be present for 'Legal type of the buyer' (BT-11-Procedure-Buyer-List)</entry>
+<entry key="rule|text|R-OWU-D67">One or more codes for 'Sector of activity' (OPP-105-Business) is used multiple times.</entry>
 <entry key="rule|text|R-OWX-IL9">'Technical ID of a received tender' (OPT-320-LotResult) is not allowed</entry>
 <entry key="rule|text|R-OXE-TG2">Subcontractor cannot act as 'Organisation providing more information on the review procedures'</entry>
 <entry key="rule|text|R-OXK-VNA">'Postal address' (BT-510(c)-UBO) cannot be repeated</entry>
@@ -2557,6 +2626,8 @@
 <entry key="rule|text|R-PJD-QD1">'Classification type' (BT-26(a)-Procedure) must contain a value from codelist (classification-type)</entry>
 <entry key="rule|text|R-PJF-HTA">'Duration end date' (BT-537-Lot) is not allowed when: 'Start date' (BT-536-Lot) and 'Other duration' (BT-538-Lot) are present, or 'Start date' (BT-536-Lot) and 'Duration' (BT-36-Lot) are present, or 'Other duration' (BT-538-Lot) is present and equal to 'Unlimited'.</entry>
 <entry key="rule|text|R-PJU-PM5">Attribute 'listName' must be present for 'Execution requirement code' (OPT-060-Lot-List)</entry>
+<entry key="rule|text|R-PJV-Y9S">'Version of the previous notice to be changed' (BT-758-notice) cannot refer to a notice that has a subsequent change notice.</entry>
+<entry key="rule|text|R-PJW-Z6O">One or more codes for 'Organisation filling this role' (OPT-302-Organization) is used multiple times.</entry>
 <entry key="rule|text|R-PJX-WS0">The values for the order of importance in 'Award criterion number' (BT-541) must be whole numbers</entry>
 <entry key="rule|text|R-PK3-69D">Attribute 'listName' must be present for 'Other duration' (BT-538-Lot-List)</entry>
 <entry key="rule|text|R-PL0-I58">'Provided service type' (OPT-030-Procedure-SProvider) is mandatory when: The service provider is identified.</entry>
@@ -2571,6 +2642,7 @@
 <entry key="rule|text|R-PPJ-5TI">'Postal address' (BT-5101(c)-Procedure) cannot be repeated</entry>
 <entry key="rule|text|R-PPJ-YHZ">'Legal basis of the procedure' (BT-01-notice) must contain a value from codelist (legal-basis-x02)</entry>
 <entry key="rule|text|R-PQ5-GN0">'Languages in which tenders or requests to participate may be submitted' (BT-97-Lot) must not have leading or trailing whitespace</entry>
+<entry key="rule|text|R-PQC-1EJ">'EU funds programme' (BT-7220-Lot) is not allowed when: No EU Funds involved</entry>
 <entry key="rule|text|R-PQX-OB8">'Deadline for receipt of requests to participate' (BT-1311) must be the same as 'Duration end date' (BT-537), for a dynamic purchasing system</entry>
 <entry key="rule|text|R-PR7-YHL">'Value of subcontracting' (BT-553-Tender-Currency) must contain a value from codelist (currency)</entry>
 <entry key="rule|text|R-PRU-G8G">'Organisation receiving tenders' (OPT-301-Lot-TenderReceipt) is not allowed</entry>
@@ -2690,6 +2762,7 @@
 <entry key="rule|text|R-QTW-KPY">'Registration number' (BT-501-Business-European) is not allowed</entry>
 <entry key="rule|text|R-QU2-JJ2">Subcontractor cannot act as 'Organisation signing the contract'</entry>
 <entry key="rule|text|R-QUR-467">'Title' (BT-21-Procedure) is mandatory</entry>
+<entry key="rule|text|R-QUV-5GN">One or more codes for 'Lots included' (BT-1375-Procedure) is used multiple times.</entry>
 <entry key="rule|text|R-QV7-V0B">'Justification for the duration of the framework agreement' (BT-109-Lot) is mandatory when: Duration of the lot is not greater than 7 years.</entry>
 <entry key="rule|text|R-QVH-SKK">Every tender recipient (OPT-301-Lot-TenderReceipt) or (OPT-301-Part-TenderReceipt) must match one of the defined organisations (OPT-200-Organization-Company) or other contact points (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-QVU-VYH">'Number of complainants' (BT-712(a)-LotResult) is not allowed</entry>
@@ -2704,6 +2777,7 @@
 <entry key="rule|text|R-QZ8-IC0">'Date of publication of the announcement' (OPP-123-Business) must match the following pattern: Date</entry>
 <entry key="rule|text|R-QZB-ETK">'Access to certain procurement documents is restricted' (BT-14-Part) cannot be repeated</entry>
 <entry key="rule|text|R-QZO-2Q1">'Procurement documents ID' (OPT-140-Part) is not allowed</entry>
+<entry key="rule|text|R-QZV-MQW">One or more codes for 'Subcontractor' (OPT-301-Tenderer-SubCont) is used multiple times.</entry>
 <entry key="rule|text|R-R0C-TRC">'The CVD legal basis to establish which category of procurement procedure applies' (BT-735-Lot) cannot be repeated</entry>
 <entry key="rule|text|R-R0J-MWK">'Contract duration is extended due to essential assets necessary for the provision of the service' (OPP-020-Contract) must contain a value from codelist (indicator)</entry>
 <entry key="rule|text|R-R15-KUU">'Additional information' (BT-45-Lot-Language) must contain a value from codelist (eu-official-language)</entry>
@@ -2869,8 +2943,10 @@
 <entry key="rule|text|R-SRL-CUE">Attribute 'currencyID' must be present for 'Tender penalties' (BT-782-Tender-Currency)</entry>
 <entry key="rule|text|R-SRM-SIE">'The tender was ranked' (BT-1711-Tender) must contain a value from codelist (indicator)</entry>
 <entry key="rule|text|R-SRT-IVR">'Other justification' (BT-135-Procedure) can only be in one of the official languages of the notice</entry>
+<entry key="rule|text|R-SRW-OX5">'Identifier of the previous contract award notice' (BT-1501(n)-Contract) cannot refer to a notice that has been cancelled.</entry>
 <entry key="rule|text|R-SRY-PPE">'There is a maximum number of candidates to be invited for the second stage of the procedure' (BT-661-Lot) cannot be repeated</entry>
 <entry key="rule|text|R-SS6-YEM">'Change date of the procurement documents' (BT-719-notice) must match the following pattern: Date</entry>
+<entry key="rule|text|R-SS8-TXS">'Notice that created the framework agreement' (OPT-100-Contract) cannot refer to a notice that has a subsequent change notice.</entry>
 <entry key="rule|text|R-SSR-MQA">All order of importance values in 'Award criterion number' (BT-541) must be lower or equal to the total number of occurences</entry>
 <entry key="rule|text|R-ST8-ZKH">'Other duration' (BT-538-Lot) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-STU-Y0J">'Title' (BT-21-LotsGroup) is not allowed</entry>
@@ -2945,7 +3021,6 @@
 <entry key="rule|text|R-THI-6J9">'Access to certain procurement documents is restricted' (BT-14-Part) is not allowed</entry>
 <entry key="rule|text|R-THN-2EH">'Organisation providing more information on the review procedures' (OPT-301-Lot-ReviewInfo) is mandatory when: 'Information about review deadlines' (BT-99-Lot) is not filled in</entry>
 <entry key="rule|text|R-TI7-MI3">'Country' (BT-5141-Lot) must contain a value from codelist (country)</entry>
-<entry key="rule|text|R-TIF-EJ9">If 'Legal basis' (BT-01) is different from 'Other', then 'Electronic payment will be used' (BT-93) must be 'Yes'</entry>
 <entry key="rule|text|R-TIJ-YEM">'Additional information' (BT-45-Lot) can only be in one of the official languages of the notice</entry>
 <entry key="rule|text|R-TIM-FW1">'Other justification' (BT-135-Procedure) is mandatory when: 'Justification for direct award' (BT-136-Result) is not filled in.</entry>
 <entry key="rule|text|R-TIX-LG5">'Description' (BT-732-Lot) cannot be longer than 6,000 characters</entry>
@@ -3008,6 +3083,7 @@
 <entry key="rule|text|R-U42-PTX">'Legal form that must be taken by a group of tenderers that is awarded a contract' (BT-76-Lot) must be present in all official languages of the notice</entry>
 <entry key="rule|text|R-U4G-HRO">'Telephone' (BT-503-Organization-TouchPoint) is not allowed</entry>
 <entry key="rule|text|R-U4U-H53">'Code' (BT-67(a)-Procedure) must contain a value from codelist (exclusion-ground)</entry>
+<entry key="rule|text|R-U5C-1IG">One or more codes for 'Type of alleged irregularity' (BT-636-LotResult) is used multiple times.</entry>
 <entry key="rule|text|R-U67-LR2">'Penalties and rewards code' (OPP-033-Tender) cannot be repeated</entry>
 <entry key="rule|text|R-U6R-3XA">'Maximum value of the framework agreement' (BT-271-Procedure) is not allowed when: There is no framework agreement in any of the lots</entry>
 <entry key="rule|text|R-U7F-U45">'Time of public opening' (BT-132(t)-Lot) must match the following pattern: Time</entry>
@@ -3075,6 +3151,7 @@
 <entry key="rule|text|R-UW7-5K0">'Review request fee' (BT-795-Review) must match the following pattern: AmountValue</entry>
 <entry key="rule|text|R-UX0-FK9">Attribute 'listName' must be present for 'Advanced or qualified electronic signature or seal (as defined in Regulation (EU) No 910/2014) is required' (BT-744-Lot-List)</entry>
 <entry key="rule|text|R-UX9-G3Z">'The tender is a variant' (BT-193-Tender) is not allowed when: Procedure for the lot is finished and has not been awarded</entry>
+<entry key="rule|text|R-UXA-3RW">The value of 'Type of procedure' (BT-105-Procedure) in the present notice must be the same as in the notice referred to in 'Version of the previous notice to be changed' (BT-758-notice).</entry>
 <entry key="rule|text|R-UZN-BY6">'Type of alleged irregularity' (BT-636-LotResult) cannot be repeated</entry>
 <entry key="rule|text|R-UZN-OE3">'Source of selection criteria' (BT-821-Lot) cannot be repeated</entry>
 <entry key="rule|text|R-V00-H0E">'Size of the economic operator' (BT-165-Organization-Company) must not have leading or trailing whitespace</entry>
@@ -3207,6 +3284,7 @@
 <entry key="rule|text|R-W4X-DYE">Received submissions statistics: The total number of 'Tenders from tenders registered in countries outside of the European Economic Area' (BT-760-LotResult = t-no-eea) must be specified exactly once</entry>
 <entry key="rule|text|R-W50-182">'Additional information' (OPP-130-Business-Language) must contain a value from codelist (eu-official-language)</entry>
 <entry key="rule|text|R-W5D-ELV">Attribute 'listName' must be present for 'EED applicable' (BT-810-Lot-List)</entry>
+<entry key="rule|text|R-W5K-4JH">'Identifier of the previous notice' (BT-125(i)-Lot) must refer to a notice that has been published.</entry>
 <entry key="rule|text|R-W5K-89C">'Deadline for obtaining security clearance' (BT-78-Lot) is not allowed when: 'Security clearance is required' (BT-578) is 'no'</entry>
 <entry key="rule|text|R-W5U-HTX">'The procedure will take place in successive stages. After the second stage, some participants may be eliminated in each following stage.' (BT-52-Lot) is mandatory when: 'Type of procedure' (BT-105) must not be either 'Competitive dialogue', 'Innovation partnership'; 'Negotiated with prior publication of a call for competition / competitive with negotiation'</entry>
 <entry key="rule|text|R-W5Y-YUF">'Place of performance – Geographical scope' (BT-727-Part) must contain a value from codelist (other-place-service)</entry>
@@ -3214,6 +3292,7 @@
 <entry key="rule|text|R-W67-ZZ1">'The criteria will be used to select the candidates to be invited for the second stage of the procedure' (BT-40-Lot) is mandatory when: 'There is a maximum number of candidates to be invited for the second stage of the procedure' (BT-661-Lot) is 'yes' and the notice has been identified as a 'Source of selection criteria'.</entry>
 <entry key="rule|text|R-W6N-0Q2">A language must be specified for 'Additional information' (BT-300-Procedure)</entry>
 <entry key="rule|text|R-W70-F9B">'Technical ID of the tender' (OPT-321-Tender) is not allowed</entry>
+<entry key="rule|text|R-W77-VOF">One or more codes for 'Identifier of the previous notice' (BT-125(i)-Part) is used multiple times.</entry>
 <entry key="rule|text|R-W79-U40">Subcontractor cannot act as 'Organisation providing offline access to the procurement documents'</entry>
 <entry key="rule|text|R-W7R-5S9">Attribute 'listName' must be present for 'A certain legal form must be taken by a group of tenderers that is awarded a contract' (BT-761-Lot-List)</entry>
 <entry key="rule|text|R-W8E-8OB">Main tenderer cannot act as 'Organisation providing information concerning the general regulatory framework for taxes applicable in the place where the contract is to be performed'</entry>
@@ -3277,7 +3356,9 @@
 <entry key="rule|text|R-WTY-2GL">'URL' (BT-124-Part) is not allowed</entry>
 <entry key="rule|text|R-WU0-SUR">'Group framework value lot identifier' (BT-556-NoticeResult) is not allowed</entry>
 <entry key="rule|text|R-WUC-CEM">'Estimated revenue coming from the buyer who granted the concession' (BT-160-Tender) is mandatory when: 'Technical ID of the tender' (OPT-321-Tender) is filled in.</entry>
+<entry key="rule|text|R-WUG-3YV">'Previous notice' (OPP-090-Procedure) cannot refer to a notice that has been cancelled.</entry>
 <entry key="rule|text|R-WUI-CVI">'Electronic submission' (BT-17-Lot) must contain a value from codelist (esubmission)</entry>
+<entry key="rule|text|R-WV1-9BB">One or more codes for 'Obligatory indication of subcontracting' (BT-651-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-WVK-2NX">'Information exchange endpoint (URL)' (BT-509-Organization-TouchPoint) is not allowed when: 'Touch point technical ID (TPO-XXX)' (OPT-201-Organization-TouchPoint) is not filled in</entry>
 <entry key="rule|text|R-WVW-6J2">'Approximate value of the framework agreements' (BT-1118-NoticeResult) cannot be repeated</entry>
 <entry key="rule|text|R-WW2-LM3">'Justification for why electronic submission is not possible' (BT-19-Lot) is not allowed</entry>
@@ -3303,6 +3384,7 @@
 <entry key="rule|text|R-X5E-5CA">'Legal type of the buyer' (BT-11-Procedure-Buyer) is not allowed</entry>
 <entry key="rule|text|R-X5I-W0F">'Internet address' (BT-505-Organization-Company) cannot be longer than 400 characters</entry>
 <entry key="rule|text|R-X5K-F36">'Description' (BT-745-Lot) is not allowed</entry>
+<entry key="rule|text|R-X5L-7IK">One or more codes for 'Nature of the transport services' (OPP-040-Procedure) is used multiple times.</entry>
 <entry key="rule|text|R-X5U-WHH">'Postal address' (BT-5101(c)-Part) cannot be longer than 400 characters</entry>
 <entry key="rule|text|R-X5Z-YE6">'Country' (BT-514-Organization-Company) must contain a value from codelist (country)</entry>
 <entry key="rule|text|R-X64-71L">'Conditions relating to the performance of the contract' (BT-70-Lot) cannot be longer than 6,000 characters</entry>
@@ -3324,6 +3406,7 @@
 <entry key="rule|text|R-XCI-08U">'Method used for calculating the estimated value of the concession' (BT-163-Tender) can only be in one of the official languages of the notice</entry>
 <entry key="rule|text|R-XCS-EPU">'Number is a type of weight' (BT-7531-Lot) is not allowed</entry>
 <entry key="rule|text|R-XCV-Q2O">'Description' (BT-24-Lot) is not allowed</entry>
+<entry key="rule|text|R-XCZ-W1A">The value of 'Main nature of the contract' (BT-23-Procedure) in the present notice must be the same as in the notice referred to in 'Identifier of the previous contract award notice '(BT-1501(n)-Contract).</entry>
 <entry key="rule|text|R-XDN-62E">Every reference to a tender from (OPT-320-LotResult) must match one of the defined tenders (OPT-321-Tender)</entry>
 <entry key="rule|text|R-XDW-0OS">'Main nature of the contract' (BT-23-Part) is not allowed</entry>
 <entry key="rule|text|R-XE6-BDE">'Deadline for receipt of tenders' (BT-131(d)-Lot) cannot be repeated</entry>
@@ -3340,6 +3423,7 @@
 <entry key="rule|text|R-XIN-QAK">For a Result Notice, any Lot in the notice without DPS and Framework Agreement must have exactly one associated LotResult.</entry>
 <entry key="rule|text|R-XJ1-9AH">'Energy efficiency label' (BT-812-LotResult) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-XJ1-LLY">'Duration' (OPA-36-Lot-Number) cannot be repeated</entry>
+<entry key="rule|text|R-XK4-A7C">One or more codes for 'Green Procurement Criteria' (BT-805-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-XKG-C3J">'Undisclosed information group' (BT-195-notice) must contain a value from codelist (undisclosed-data-group)</entry>
 <entry key="rule|text|R-XL0-N2Q">'Notice version' (BT-757-notice) must match the following pattern: NoticeVersionID</entry>
 <entry key="rule|text|R-XL4-LC5">'Additional buyer coverage' (BT-111-Lot-Language) must contain a value from codelist (eu-official-language)</entry>
@@ -3367,6 +3451,7 @@
 <entry key="rule|text|R-XRY-8CI">'Identifier of the part of the previous notice' (BT-1251-Part) is not allowed</entry>
 <entry key="rule|text|R-XSJ-HJS">'Classification type' (BT-26(a)-Lot) is not allowed</entry>
 <entry key="rule|text|R-XSU-3GA">'Sector of activity' (OPP-105-Business) must not have leading or trailing whitespace</entry>
+<entry key="rule|text|R-XT2-D3M">'Version of the previous notice to be changed' (BT-758-notice) cannot refer to a notice that has been cancelled.</entry>
 <entry key="rule|text|R-XTC-324">'Legal basis of the procedure' (BT-01-notice) must contain a value from codelist (legal-basis-12)</entry>
 <entry key="rule|text|R-XTO-IX7">Attribute 'listName' must be present for 'EED savings metric' (OPT-081-LotResult-List)</entry>
 <entry key="rule|text|R-XVA-DRD">'A guarantee is required' (BT-751-Lot) must contain a value from codelist (tender-guarantee-required)</entry>
@@ -3391,6 +3476,7 @@
 <entry key="rule|text|R-Y03-TW0">'Place receiving the prize' (BT-44-Lot) cannot be repeated</entry>
 <entry key="rule|text|R-Y08-4SY">'Tenderer' (OPT-300-Tenderer) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-Y18-QDF">'Conditions relating to the performance of the contract' (BT-70-Lot-Language) must contain a value from codelist (eu-official-language)</entry>
+<entry key="rule|text|R-Y1J-EJJ">'Identifier of EU funds' (BT-5010-Lot) is not allowed when: No EU Funds involved</entry>
 <entry key="rule|text|R-Y1S-RV1">'Award criterion number' (BT-541-LotsGroup-ThresholdNumber) is mandatory when: 'Description' - 'Award criterion' (BT-540-LotsGroup) is present and 'Award criterion number' – 'Number is a type of weight' (BT-541-LotsGroup-WeightNumber), 'Award criterion number' – 'Number is a fixed value' (BT-541-LotsGroup-FixedNumber) &amp; 'Description of the method to be used if weighting cannot be expressed by criteria' (BT-543-LotsGroup) are not present</entry>
 <entry key="rule|text|R-Y1T-IX7">Attribute 'listName' must be present for 'Activity of the contracting entity' (BT-610-Procedure-Buyer-List)</entry>
 <entry key="rule|text|R-Y2N-9QI">'Type of procedure' (BT-105-Procedure) must contain a value from codelist (procedure-type-16)</entry>
@@ -3474,6 +3560,7 @@
 <entry key="rule|text|R-YWS-I8K">'Organisation providing information on fiscal legislation' (OPT-301-Part-FiscalLegis) cannot be repeated</entry>
 <entry key="rule|text|R-YY1-6NF">Attribute 'listName' must be present for 'Main nature of the contract' (BT-23-Part-List)</entry>
 <entry key="rule|text|R-Z0J-AVA">'Postal address' (BT-5101(b)-Procedure) cannot be longer than 400 characters</entry>
+<entry key="rule|text|R-Z0L-43E">One or more codes for 'Languages in which tenders or requests to participate may be submitted' (BT-97-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-Z0X-7DD">If 'Notice type' (BT-02) is 'Contract or concession award notice – light regime', then 'Notice subtype' (OPP-070) must be 33, 34 or 35</entry>
 <entry key="rule|text|R-Z10-F9I">'Duration end date' (BT-537-Part) is not allowed when: 'Start date' (BT-536-Part) and 'Other duration' (BT-538-Part) are present, or 'Start date' (BT-536-Part) and 'Duration' (BT-36-Part) are present, or 'Other duration' (BT-538-Part) is present and equal to 'Unlimited'.</entry>
 <entry key="rule|text|R-Z16-FZ0">'Identifier of the previous notice' (BT-125(i)-Lot) is not allowed</entry>
@@ -3499,6 +3586,7 @@
 <entry key="rule|text|R-Z6L-4OI">'Justification for not indicating the weighting of the award criteria' (BT-733-LotsGroup) can only be in one of the official languages of the notice</entry>
 <entry key="rule|text|R-Z6N-98M">'Review title' (BT-788-Review) cannot be longer than 400 characters</entry>
 <entry key="rule|text|R-Z76-WVJ">'Description' (BT-24-LotsGroup) is not allowed</entry>
+<entry key="rule|text|R-Z78-71V">One or more codes for 'EU funds programme' (BT-7220-Lot) is used multiple times.</entry>
 <entry key="rule|text|R-Z7F-8J9">'Organisation or specific contact point' (OPT-301-Lot-TenderEval-Scheme) must contain a value from codelist (player-type)</entry>
 <entry key="rule|text|R-Z7I-C3B">'Organisation or specific contact point' (OPT-301-Part-AddInfo-Scheme) must contain a value from codelist (player-type)</entry>
 <entry key="rule|text|R-Z81-MNC">'Type' (BT-539-LotsGroup) is not allowed when: Lot ID is not filled in</entry>
@@ -3563,6 +3651,7 @@
 <entry key="rule|text|R-ZRC-29B">'Mediation organisation' (OPT-301-Lot-Mediator) must match the following pattern: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-ZRL-17B">'Place' (BT-133-Lot) is not allowed when: 'Type of procedure' (BT-105-Procedure) is not 'Open'</entry>
 <entry key="rule|text|R-ZSL-9LA">'Description of the financial guarantee' (BT-75-Lot) can only be in one of the official languages of the notice</entry>
+<entry key="rule|text|R-ZSN-03P">One or more codes for 'Identifier of review applicant' (BT-808-Review) is used multiple times.</entry>
 <entry key="rule|text|R-ZSO-7ZC">'Minimum percentage of the contract value that the contractor must subcontract' (BT-64-Lot) cannot be repeated</entry>
 <entry key="rule|text|R-ZTB-9VZ">'Additional information' (BT-300-Part) can only be present once for each language</entry>
 <entry key="rule|text|R-ZTO-4LO">'The procedure is accelerated' (BT-106-Procedure) must not have leading or trailing whitespace</entry>

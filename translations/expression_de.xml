@@ -127,7 +127,6 @@
 <entry key="expression|name|353">'Verfahrensart' (BT-105) ist nicht 'Offenes Verfahren', 'Nichtoffenes Verfahren' oder 'Verhandlungsverfahren mit vorheriger Veröffentlichung eines Aufrufs zum Wettbewerb/Verhandlungsverfahren'</entry>
 <entry key="expression|name|354">'Verfahrensart' (BT-105) ist nicht 'Nichtoffenes Verfahren' oder 'Verhandlungsverfahren mit vorheriger Veröffentlichung eines Aufrufs zum Wettbewerb/Verhandlungsverfahren'</entry>
 <entry key="expression|name|355">Organisation ist kein Käufer oder es gibt nur einen Käufer</entry>
-<entry key="expression|name|357">'Rechtsgrundlage' (BT-01) ist 'Richtlinie 2014/23/EU', und 'Verfahrensart' (BT-105) ist 'Verhandlungsverfahren ohne Aufruf zum Wettbewerb' oder 'Sonstiges einstufiges Verfahren' oder 'Sonstiges zweistufiges Verfahren'</entry>
 <entry key="expression|name|358">'Art der behaupteten Unregelmäßigkeit' (BT-636-LotResult) ist nicht ausgefüllt</entry>
 <entry key="expression|name|359">'Anzahl der Beschwerdeführer' (BT-712(a)-LotResult) ist nicht ausgefüllt</entry>
 <entry key="expression|name|361">Die Laufzeit des Loses muss mehr als 4 Jahre betragen</entry>
@@ -248,9 +247,7 @@
 <entry key="expression|name|615">Der Auswahlkriterium (BT-809) Code existiert nicht</entry>
 <entry key="expression|name|616">Die Organisation ist ein Käufer, und das dynamische Beschaffungssystem kann auch von Käufern genutzt werden, die nicht in dieser Bekanntmachung aufgeführt sind, und 'Zentrale Beschaffungsstelle, die für andere Beschaffer bestimmte Lieferungen und/oder Dienstleistungen erwirbt' (OPP-052) ist nicht ausgefüllt</entry>
 <entry key="expression|name|617">Die Organisation ist ein Käufer, und das dynamische Beschaffungssystem kann auch von Käufern genutzt werden, die nicht in dieser Bekanntmachung aufgeführt sind, und 'Zentrale Beschaffungsstelle, die für andere Beschaffer bestimmte Lieferungen und/oder Dienstleistungen erwirbt' (OPP-052) ist nicht ausgefüllt</entry>
-<entry key="expression|name|619">'Das Verfahren wird beschleunigt' (BT-106-Procedure) ist 'ja'</entry>
 <entry key="expression|name|62">'Status der Preisträgerauswahl' (BT-142-LotResult) ist nicht 'Es wurde kein Wettbewerbsgewinner ermittelt, und der Wettbewerb ist abgeschlossen.'</entry>
-<entry key="expression|name|620">'Das Verfahren wird beschleunigt' (BT-106-Procedure) ist 'ja'</entry>
 <entry key="expression|name|621">Die Mitteilung wurde nicht als 'Ausschlussgründe – Quelle' identifiziert</entry>
 <entry key="expression|name|622">Das Land des Geschäfts (BT-514-Business) verwendet Postleitzahlen</entry>
 <entry key="expression|name|623">Das Land der Organisation (BT-514-Organization-Company) verwendet Postleitzahlen</entry>

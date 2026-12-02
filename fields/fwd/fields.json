@@ -101,6 +101,7 @@
       "cbc:ID" : 2
     } ],
     "type" : "id",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'LocalLegalBasis'",
     "legalType" : "CODE",
     "repeatable" : false,
     "forbidden" : {
@@ -605,27 +606,27 @@
       "value" : "WITH ND-Root COMPUTE TRUE",
       "severity" : "ERROR",
       "constraints" : [ {
-        "value" : "WITH ND-Root COMPUTE ((BT-03-notice == 'bri') and (BT-02-notice in [...bri])) or not(BT-03-notice == 'bri')",
+        "value" : "WITH ND-Root COMPUTE ((BT-03-notice == 'bri') and (BT-02-notice in #bri)) or not(BT-03-notice == 'bri')",
         "severity" : "ERROR",
         "message" : "rule|text|R-1H0-6AR"
       }, {
-        "value" : "WITH ND-Root COMPUTE ((BT-03-notice == 'dir-awa-pre') and (BT-02-notice in [...dir-awa-pre])) or not(BT-03-notice == 'dir-awa-pre')",
+        "value" : "WITH ND-Root COMPUTE ((BT-03-notice == 'dir-awa-pre') and (BT-02-notice in #dir-awa-pre)) or not(BT-03-notice == 'dir-awa-pre')",
         "severity" : "ERROR",
         "message" : "rule|text|R-K44-695"
       }, {
-        "value" : "WITH ND-Root COMPUTE ((BT-03-notice == 'cont-modif') and (BT-02-notice in [...cont-modif])) or not(BT-03-notice == 'cont-modif')",
+        "value" : "WITH ND-Root COMPUTE ((BT-03-notice == 'cont-modif') and (BT-02-notice in #cont-modif)) or not(BT-03-notice == 'cont-modif')",
         "severity" : "ERROR",
         "message" : "rule|text|R-OT5-XFM"
       }, {
-        "value" : "WITH ND-Root COMPUTE ((BT-03-notice == 'planning') and (BT-02-notice in [...planning])) or not(BT-03-notice == 'planning')",
+        "value" : "WITH ND-Root COMPUTE ((BT-03-notice == 'planning') and (BT-02-notice in #planning)) or not(BT-03-notice == 'planning')",
         "severity" : "ERROR",
         "message" : "rule|text|R-Q53-30O"
       }, {
-        "value" : "WITH ND-Root COMPUTE ((BT-03-notice == 'result') and (BT-02-notice in [...result])) or not(BT-03-notice == 'result')",
+        "value" : "WITH ND-Root COMPUTE ((BT-03-notice == 'result') and (BT-02-notice in #result)) or not(BT-03-notice == 'result')",
         "severity" : "ERROR",
         "message" : "rule|text|R-YD2-WDV"
       }, {
-        "value" : "WITH ND-Root COMPUTE ((BT-03-notice == 'competition') and (BT-02-notice in [...competition])) or not(BT-03-notice == 'competition')",
+        "value" : "WITH ND-Root COMPUTE ((BT-03-notice == 'competition') and (BT-02-notice in #competition)) or not(BT-03-notice == 'competition')",
         "severity" : "ERROR",
         "message" : "rule|text|R-YN8-HNM"
       } ]
@@ -708,6 +709,7 @@
     } ],
     "type" : "date",
     "timeFieldId" : "BT-05(b)-notice",
+    "calculatedValue" : "WITH ND-Root COMPUTE current-date()",
     "legalType" : "DATE",
     "repeatable" : false,
     "mandatory" : {
@@ -744,6 +746,7 @@
     } ],
     "type" : "time",
     "dateFieldId" : "BT-05(a)-notice",
+    "calculatedValue" : "WITH ND-Root COMPUTE current-time()",
     "legalType" : "DATE",
     "repeatable" : false,
     "mandatory" : {
@@ -788,6 +791,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E3", "E4", "E5", "E6" ],
+        "value" : "WITH ND-Lot COMPUTE count(BT-06-Lot) == count(distinct-values(BT-06-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-4ZT-6BK"
+      } ]
     }
   }, {
     "id" : "BT-06-Lot-List",
@@ -802,6 +815,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-06-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'strategic-procurement'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -815,6 +829,7 @@
       "cbc:ID" : 2
     } ],
     "type" : "id",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'CrossBorderLaw'",
     "legalType" : "TEXT",
     "repeatable" : false,
     "forbidden" : {
@@ -953,6 +968,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-10-Procedure-Buyer",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'authority-activity'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -1048,6 +1064,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-105-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'procurement-procedure-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -1128,6 +1145,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-106-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'accelerated-procedure'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -1263,6 +1281,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-11-Procedure-Buyer",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'buyer-legal-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -1871,6 +1890,16 @@
     "pattern" : {
       "value" : "^([a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}-(0[1-9]|[1-9][0-9])|([0-9]{1,8})-(19|20)[0-9][0-9])$",
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "E1", "E3", "E4" ],
+        "value" : "WITH ND-LotTenderingProcess COMPUTE count(BT-125(i)-Lot) == count(distinct-values(BT-125(i)-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-9FQ-A49"
+      } ]
     }
   }, {
     "id" : "BT-125(i)-Part",
@@ -1897,6 +1926,16 @@
     "pattern" : {
       "value" : "^([a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}-(0[1-9]|[1-9][0-9])|([0-9]{1,8})-(19|20)[0-9][0-9])$",
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "4", "5", "6", "E2" ],
+        "value" : "WITH ND-PartTenderingProcess COMPUTE count(BT-125(i)-Part) == count(distinct-values(BT-125(i)-Part))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-W77-VOF"
+      } ]
     }
   }, {
     "id" : "BT-1251-Lot",
@@ -2819,6 +2858,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-136-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'direct-award-justification'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -2897,6 +2937,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-137-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'Lot'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -2958,6 +2999,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-137-LotsGroup",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'LotsGroup'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -3019,6 +3061,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-137-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'Part'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -3141,11 +3184,13 @@
         "message" : "rule|text|R-SVB-MJ0"
       }, {
         "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5" ],
+        "condition" : "WITH ND-LotResult COMPUTE (BT-760-LotResult is present)",
         "value" : "WITH ND-LotResult COMPUTE ((count(BT-759-LotResult[BT-760-LotResult == 't-small']) == 1) and (count(BT-759-LotResult[BT-760-LotResult == 't-micro']) == 1) and (count(BT-759-LotResult[BT-760-LotResult == 't-med']) == 1) and (count(BT-759-LotResult[BT-760-LotResult == 't-sme']) == 0)) or ((count(BT-759-LotResult[BT-760-LotResult == 't-small']) == 0) and (count(BT-759-LotResult[BT-760-LotResult == 't-micro']) == 0) and (count(BT-759-LotResult[BT-760-LotResult == 't-med']) == 0) and (count(BT-759-LotResult[BT-760-LotResult == 't-sme']) == 1))",
         "severity" : "ERROR",
         "message" : "rule|text|R-VXR-RRM"
       }, {
         "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5" ],
+        "condition" : "WITH ND-LotResult COMPUTE (BT-760-LotResult is present)",
         "value" : "WITH ND-LotResult COMPUTE (count(BT-759-LotResult[BT-760-LotResult == 't-no-eea']) == 1)",
         "severity" : "ERROR",
         "message" : "rule|text|R-W4X-DYE"
@@ -3166,6 +3211,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-13713-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'Lot'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -3277,6 +3323,16 @@
     "pattern" : {
       "value" : "^(PROCEDURE|BUYER|RESULT|((PAR|LOT|GLO|RES|ORG|TPA|TPO|TEN|CON|UBO)-[0-9]{4}))$",
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E2", "E3", "E4", "E5", "E6", "T01", "T02" ],
+        "value" : "WITH ND-Change COMPUTE count(BT-13716-notice) == count(distinct-values(BT-13716-notice))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-OOW-K37"
+      } ]
     }
   }, {
     "id" : "BT-1375-Procedure",
@@ -3368,6 +3424,11 @@
         "value" : "WITH ND-GroupComposition COMPUTE every text:$lotA in BT-1375-Procedure, text:$lotB in BT-1375-Procedure, date:$interestA in BT-132(d)-Lot[BT-137-Lot == $lotA], date:$interestB in BT-132(d)-Lot[BT-137-Lot == $lotB] satisfies ($interestA == $interestB)",
         "severity" : "ERROR",
         "message" : "rule|text|R-Z9D-HA1"
+      }, {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E3", "E4", "E5", "E6" ],
+        "value" : "WITH ND-GroupComposition COMPUTE count(BT-1375-Procedure) == count(distinct-values(BT-1375-Procedure))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-QUV-5GN"
       } ]
     }
   }, {
@@ -3383,6 +3444,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-1375-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'Lot'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -3506,6 +3568,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-140-notice",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'change-corrig-justification'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -3626,6 +3689,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-142-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'winner-selection-status'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -3686,6 +3750,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-144-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'non-award-justification'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -4006,6 +4071,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-1501(c)-Contract",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'contract'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -4042,6 +4108,16 @@
     "pattern" : {
       "value" : "^([a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}-(0[1-9]|[1-9][0-9])|([0-9]{1,8})-(19|20)[0-9][0-9])$",
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "38", "39", "40", "E6", "T02" ],
+        "value" : "WITH ND-RootExtension COMPUTE count(BT-1501(n)-Contract) == count(distinct-values(BT-1501(n)-Contract))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-O7M-33I"
+      } ]
     }
   }, {
     "id" : "BT-1501(p)-Contract",
@@ -4694,6 +4770,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-165-Organization-Company",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'economic-operator-size'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -4748,6 +4825,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-17-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'esubmission'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -4925,6 +5003,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-19-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'no-esubmission-justification'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -4959,6 +5038,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "30" ],
+        "value" : "WITH ND-LotTender COMPUTE count(BT-191-Tender) == count(distinct-values(BT-191-Tender))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-4HG-Z5F"
+      } ]
     }
   }, {
     "id" : "BT-191-Tender-List",
@@ -4973,6 +5062,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-191-Tender",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'country'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -5247,6 +5337,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "38", "39", "40", "E6", "T02" ],
+        "value" : "WITH ND-ContractModification COMPUTE count(BT-200-Contract) == count(distinct-values(BT-200-Contract))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-LSI-MIJ"
+      } ]
     }
   }, {
     "id" : "BT-200-Contract-List",
@@ -5261,6 +5361,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-200-Contract",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'modification-justification'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -5635,6 +5736,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-22-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'InternalID'",
     "legalType" : "TEXT",
     "repeatable" : false
   }, {
@@ -5688,6 +5790,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-22-LotsGroup",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'InternalID'",
     "legalType" : "TEXT",
     "repeatable" : false
   }, {
@@ -5736,6 +5839,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-22-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'InternalID'",
     "legalType" : "TEXT",
     "repeatable" : false
   }, {
@@ -5775,6 +5879,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-22-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'InternalID'",
     "legalType" : "TEXT",
     "repeatable" : false
   }, {
@@ -5845,6 +5950,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-23-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'contract-nature'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -5909,6 +6015,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-23-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'contract-nature'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -5979,6 +6086,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-23-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'contract-nature'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -6233,6 +6341,7 @@
     "type" : "code",
     "attributeName" : "listName",
     "attributeOf" : "BT-263-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'cpv'",
     "legalType" : "CODE",
     "repeatable" : false,
     "forbidden" : {
@@ -6279,6 +6388,7 @@
     "type" : "code",
     "attributeName" : "listName",
     "attributeOf" : "BT-263-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'cpv'",
     "legalType" : "CODE",
     "repeatable" : false,
     "forbidden" : {
@@ -6325,6 +6435,7 @@
     "type" : "code",
     "attributeName" : "listName",
     "attributeOf" : "BT-263-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'cpv'",
     "legalType" : "CODE",
     "repeatable" : false,
     "forbidden" : {
@@ -6371,6 +6482,7 @@
     "type" : "code",
     "attributeName" : "listName",
     "attributeOf" : "BT-262-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'cpv'",
     "legalType" : "CODE",
     "repeatable" : false,
     "forbidden" : {
@@ -6417,6 +6529,7 @@
     "type" : "code",
     "attributeName" : "listName",
     "attributeOf" : "BT-262-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'cpv'",
     "legalType" : "CODE",
     "repeatable" : false,
     "forbidden" : {
@@ -6463,6 +6576,7 @@
     "type" : "code",
     "attributeName" : "listName",
     "attributeOf" : "BT-262-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'cpv'",
     "legalType" : "CODE",
     "repeatable" : false,
     "forbidden" : {
@@ -6558,6 +6672,12 @@
         "value" : "WITH ND-LotProcurementScope COMPUTE BT-262-Lot in ['75121000', '75122000', '75123000', '79622000', '79624000', '79625000', '80110000', '80300000', '80420000', '80430000', '80511000', '80520000', '80590000', '85000000', '85100000', '85110000', '85111000', '85111100', '85111200', '85111300', '85111310', '85111320', '85111400', '85111500', '85111600', '85111700', '85111800', '85111810', '85111820', '85111900', '85112000', '85112100', '85112200', '85120000', '85121000', '85121100', '85121200', '85121210', '85121220', '85121230', '85121231', '85121232', '85121240', '85121250', '85121251', '85121252', '85121270', '85121271', '85121280', '85121281', '85121282', '85121283', '85121290', '85121291', '85121292', '85121300', '85130000', '85131000', '85131100', '85131110', '85140000', '85141000', '85141100', '85141200', '85141210', '85141211', '85141220', '85142000', '85142100', '85142200', '85142300', '85142400', '85143000', '85144000', '85144100', '85145000', '85146000', '85146100', '85146200', '85147000', '85148000', '85149000', '85150000', '85160000', '85170000', '85171000', '85172000', '85200000', '85210000', '85300000', '85310000', '85311000', '85311100', '85311200', '85311300', '85312000', '85312100', '85312110', '85312120', '85312200', '85312300', '85312310', '85312320', '85312330', '85312400', '85312500', '85312510', '85320000', '85321000', '85322000', '85323000',  '92500000', '92600000', '98133000', '98133110']",
         "severity" : "ERROR",
         "message" : "rule|text|R-W0T-ORH"
+      }, {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E3", "E4", "E5", "E6", "T01", "T02" ],
+        "condition" : "WITH ND-LotMainClassification COMPUTE (BT-262-Lot is present) and (BT-263-Lot is present)",
+        "value" : "WITH ND-LotMainClassification COMPUTE not(BT-262-Lot in BT-263-Lot)",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-MYC-2V3"
       } ]
     }
   }, {
@@ -6622,6 +6742,12 @@
         "value" : "WITH ND-PartProcurementScope COMPUTE starts-with(BT-262-Part,'49') or starts-with(BT-262-Part,'5') or starts-with(BT-262-Part,'6') or starts-with(BT-262-Part,'7') or starts-with(BT-262-Part,'8') or starts-with(BT-262-Part,'9')",
         "severity" : "ERROR",
         "message" : "rule|text|R-TN6-QBC"
+      }, {
+        "noticeTypes" : [ "4", "5", "6", "E2" ],
+        "condition" : "WITH ND-PartMainClassification COMPUTE (BT-262-Part is present) and (BT-263-Part is present)",
+        "value" : "WITH ND-PartMainClassification COMPUTE not(BT-262-Part in BT-263-Part)",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-295-V9H"
       } ]
     }
   }, {
@@ -6663,14 +6789,6 @@
       },
       "severity" : "ERROR"
     },
-    "inChangeNotice" : {
-      "value" : {
-        "canAdd" : true,
-        "canModify" : true,
-        "canRemove" : true
-      },
-      "severity" : "ERROR"
-    },
     "assert" : {
       "value" : "WITH ND-Root COMPUTE TRUE",
       "severity" : "ERROR",
@@ -6689,6 +6807,12 @@
         "value" : "WITH ND-ProcedureProcurementScope COMPUTE starts-with(BT-262-Procedure,'45')",
         "severity" : "ERROR",
         "message" : "rule|text|R-N4X-O47"
+      }, {
+        "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E2", "E3", "E4", "E5", "E6", "T01", "T02" ],
+        "condition" : "WITH ND-ProcedureMainClassification COMPUTE (BT-262-Procedure is present) and (BT-263-Procedure is present)",
+        "value" : "WITH ND-ProcedureMainClassification COMPUTE BT-262-Procedure not in BT-263-Procedure",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-83T-R62"
       } ]
     }
   }, {
@@ -6720,6 +6844,16 @@
         "type" : "hierarchical"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E3", "E4", "E5", "E6", "T01", "T02" ],
+        "value" : "WITH ND-LotProcurementScope COMPUTE count(BT-263-Lot) == count(distinct-values(BT-263-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-NI6-766"
+      } ]
     }
   }, {
     "id" : "BT-263-Part",
@@ -6750,6 +6884,16 @@
         "type" : "hierarchical"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "4", "5", "6", "E2" ],
+        "value" : "WITH ND-PartProcurementScope COMPUTE count(BT-263-Part) == count(distinct-values(BT-263-Part))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-G5B-4D6"
+      } ]
     }
   }, {
     "id" : "BT-263-Procedure",
@@ -6780,6 +6924,16 @@
         "type" : "hierarchical"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E2", "E3", "E4", "E5", "E6", "T01", "T02" ],
+        "value" : "WITH ND-ProcedureProcurementScope COMPUTE count(BT-263-Procedure) == count(distinct-values(BT-263-Procedure))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-A81-0D9"
+      } ]
     }
   }, {
     "id" : "BT-27-Lot",
@@ -7525,6 +7679,11 @@
         "value" : "WITH ND-SettledContract COMPUTE every text:$tender in BT-3202-Contract satisfies ($tender in /OPT-321-Tender)",
         "severity" : "ERROR",
         "message" : "rule|text|R-BHP-KX2"
+      }, {
+        "noticeTypes" : [ "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E4", "E5", "E6", "T02" ],
+        "value" : "WITH ND-SettledContract COMPUTE count(BT-3202-Contract) == count(distinct-values(BT-3202-Contract))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-2O7-OSL"
       } ]
     }
   }, {
@@ -7540,6 +7699,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-3202-Contract",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'tender'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -7655,6 +7815,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-330-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'LotsGroup'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -7924,6 +8085,7 @@
       "cbc:RankCode" : 2
     } ],
     "type" : "integer",
+    "calculatedValue" : "WITH ND-Root COMPUTE 999",
     "legalType" : "NUMBER",
     "repeatable" : false,
     "forbidden" : {
@@ -8422,6 +8584,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-501-Business-European",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'EU'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -8461,6 +8624,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-501-Business-National",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'national'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -8521,6 +8685,21 @@
         "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E1", "E2", "E4", "E5", "E6", "T01", "T02", "X01", "X02" ],
         "value" : true,
         "severity" : "ERROR"
+      }, {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "CEI", "E3" ],
+        "condition" : "WITH ND-Lot COMPUTE BT-60-Lot == 'no-eu-funds'",
+        "value" : true,
+        "severity" : "ERROR"
+      } ]
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "CEI", "E3" ],
+        "value" : "WITH ND-NonUBLTenderingTerms COMPUTE count(BT-5010-Lot) == count(distinct-values(BT-5010-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-IOZ-EX2"
       } ]
     }
   }, {
@@ -8544,6 +8723,16 @@
         "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "CEI", "E1", "E2", "E3", "T01", "T02", "X01", "X02" ],
         "value" : true,
         "severity" : "ERROR"
+      } ]
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E4", "E5", "E6" ],
+        "value" : "WITH ND-SettledContract COMPUTE count(BT-5011-Contract) == count(distinct-values(BT-5011-Contract))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-DGA-09F"
       } ]
     }
   }, {
@@ -9021,7 +9210,7 @@
         "severity" : "ERROR"
       }, {
         "noticeTypes" : [ "X02" ],
-        "condition" : "WITH ND-BusinessAddress COMPUTE BT-514-Business not in [...nuts-country]",
+        "condition" : "WITH ND-BusinessAddress COMPUTE BT-514-Business not in #nuts-country",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -9031,7 +9220,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "X02" ],
-        "condition" : "WITH ND-BusinessAddress COMPUTE not(BT-514-Business not in [...nuts-country])",
+        "condition" : "WITH ND-BusinessAddress COMPUTE not(BT-514-Business not in #nuts-country)",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -9049,7 +9238,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "condition" : "WITH BT-507-Business COMPUTE ((BT-514-Business is present) and (BT-507-Business is present))",
-        "value" : "WITH BT-507-Business COMPUTE (BT-514-Business == 'ALB' and BT-507-Business in [...nuts-alb-lvl3]) or (BT-514-Business == 'AUT' and BT-507-Business in [...nuts-aut-lvl3]) or (BT-514-Business == 'BEL' and BT-507-Business in [...nuts-bel-lvl3]) or (BT-514-Business == 'BGR' and BT-507-Business in [...nuts-bgr-lvl3]) or (BT-514-Business == 'CHE' and BT-507-Business in [...nuts-che-lvl3]) or (BT-514-Business == 'CYP' and BT-507-Business in [...nuts-cyp-lvl3]) or (BT-514-Business == 'CZE' and BT-507-Business in [...nuts-cze-lvl3]) or (BT-514-Business == 'DEU' and BT-507-Business in [...nuts-deu-lvl3]) or (BT-514-Business == 'DNK' and BT-507-Business in [...nuts-dnk-lvl3]) or (BT-514-Business == 'ESP' and BT-507-Business in [...nuts-esp-lvl3]) or (BT-514-Business == 'EST' and BT-507-Business in [...nuts-est-lvl3]) or (BT-514-Business == 'FIN' and BT-507-Business in [...nuts-fin-lvl3]) or (BT-514-Business == 'FRA' and BT-507-Business in [...nuts-fra-lvl3]) or (BT-514-Business == 'GRC' and BT-507-Business in [...nuts-grc-lvl3]) or (BT-514-Business == 'HRV' and BT-507-Business in [...nuts-hrv-lvl3]) or (BT-514-Business == 'HUN' and BT-507-Business in [...nuts-hun-lvl3]) or (BT-514-Business == 'IRL' and BT-507-Business in [...nuts-irl-lvl3]) or (BT-514-Business == 'ISL' and BT-507-Business in [...nuts-isl-lvl3]) or (BT-514-Business == 'ITA' and BT-507-Business in [...nuts-ita-lvl3]) or (BT-514-Business == 'LIE' and BT-507-Business in [...nuts-lie-lvl3]) or (BT-514-Business == 'LTU' and BT-507-Business in [...nuts-ltu-lvl3]) or (BT-514-Business == 'LUX' and BT-507-Business in [...nuts-lux-lvl3]) or (BT-514-Business == 'LVA' and BT-507-Business in [...nuts-lva-lvl3]) or (BT-514-Business == 'MKD' and BT-507-Business in [...nuts-mkd-lvl3]) or (BT-514-Business == 'MLT' and BT-507-Business in [...nuts-mlt-lvl3]) or (BT-514-Business == 'MNE' and BT-507-Business in [...nuts-mne-lvl3]) or (BT-514-Business == 'NLD' and BT-507-Business in [...nuts-nld-lvl3]) or (BT-514-Business == 'NOR' and BT-507-Business in [...nuts-nor-lvl3]) or (BT-514-Business == 'POL' and BT-507-Business in [...nuts-pol-lvl3]) or (BT-514-Business == 'PRT' and BT-507-Business in [...nuts-prt-lvl3]) or (BT-514-Business == 'ROU' and BT-507-Business in [...nuts-rou-lvl3]) or (BT-514-Business == 'SRB' and BT-507-Business in [...nuts-srb-lvl3]) or (BT-514-Business == 'SVK' and BT-507-Business in [...nuts-svk-lvl3]) or (BT-514-Business == 'SVN' and BT-507-Business in [...nuts-svn-lvl3]) or (BT-514-Business == 'SWE' and BT-507-Business in [...nuts-swe-lvl3]) or (BT-514-Business == 'TUR' and BT-507-Business in [...nuts-tur-lvl3]) or (BT-514-Business == 'UKR' and BT-507-Business in [...nuts-ukr-lvl3]) or (BT-514-Business == 'XKX' and BT-507-Business in [...nuts-xkx-lvl3])",
+        "value" : "WITH BT-507-Business COMPUTE (BT-514-Business == 'ALB' and BT-507-Business in #nuts-alb-lvl3) or (BT-514-Business == 'AUT' and BT-507-Business in #nuts-aut-lvl3) or (BT-514-Business == 'BEL' and BT-507-Business in #nuts-bel-lvl3) or (BT-514-Business == 'BGR' and BT-507-Business in #nuts-bgr-lvl3) or (BT-514-Business == 'CHE' and BT-507-Business in #nuts-che-lvl3) or (BT-514-Business == 'CYP' and BT-507-Business in #nuts-cyp-lvl3) or (BT-514-Business == 'CZE' and BT-507-Business in #nuts-cze-lvl3) or (BT-514-Business == 'DEU' and BT-507-Business in #nuts-deu-lvl3) or (BT-514-Business == 'DNK' and BT-507-Business in #nuts-dnk-lvl3) or (BT-514-Business == 'ESP' and BT-507-Business in #nuts-esp-lvl3) or (BT-514-Business == 'EST' and BT-507-Business in #nuts-est-lvl3) or (BT-514-Business == 'FIN' and BT-507-Business in #nuts-fin-lvl3) or (BT-514-Business == 'FRA' and BT-507-Business in #nuts-fra-lvl3) or (BT-514-Business == 'GRC' and BT-507-Business in #nuts-grc-lvl3) or (BT-514-Business == 'HRV' and BT-507-Business in #nuts-hrv-lvl3) or (BT-514-Business == 'HUN' and BT-507-Business in #nuts-hun-lvl3) or (BT-514-Business == 'IRL' and BT-507-Business in #nuts-irl-lvl3) or (BT-514-Business == 'ISL' and BT-507-Business in #nuts-isl-lvl3) or (BT-514-Business == 'ITA' and BT-507-Business in #nuts-ita-lvl3) or (BT-514-Business == 'LIE' and BT-507-Business in #nuts-lie-lvl3) or (BT-514-Business == 'LTU' and BT-507-Business in #nuts-ltu-lvl3) or (BT-514-Business == 'LUX' and BT-507-Business in #nuts-lux-lvl3) or (BT-514-Business == 'LVA' and BT-507-Business in #nuts-lva-lvl3) or (BT-514-Business == 'MKD' and BT-507-Business in #nuts-mkd-lvl3) or (BT-514-Business == 'MLT' and BT-507-Business in #nuts-mlt-lvl3) or (BT-514-Business == 'MNE' and BT-507-Business in #nuts-mne-lvl3) or (BT-514-Business == 'NLD' and BT-507-Business in #nuts-nld-lvl3) or (BT-514-Business == 'NOR' and BT-507-Business in #nuts-nor-lvl3) or (BT-514-Business == 'POL' and BT-507-Business in #nuts-pol-lvl3) or (BT-514-Business == 'PRT' and BT-507-Business in #nuts-prt-lvl3) or (BT-514-Business == 'ROU' and BT-507-Business in #nuts-rou-lvl3) or (BT-514-Business == 'SRB' and BT-507-Business in #nuts-srb-lvl3) or (BT-514-Business == 'SVK' and BT-507-Business in #nuts-svk-lvl3) or (BT-514-Business == 'SVN' and BT-507-Business in #nuts-svn-lvl3) or (BT-514-Business == 'SWE' and BT-507-Business in #nuts-swe-lvl3) or (BT-514-Business == 'TUR' and BT-507-Business in #nuts-tur-lvl3) or (BT-514-Business == 'UKR' and BT-507-Business in #nuts-ukr-lvl3) or (BT-514-Business == 'XKX' and BT-507-Business in #nuts-xkx-lvl3)",
         "severity" : "ERROR",
         "message" : "rule|text|R-WWG-K53"
       } ]
@@ -9067,6 +9256,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-507-Business",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'nuts'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -9097,7 +9287,7 @@
         "severity" : "ERROR"
       }, {
         "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E2", "E3", "E4", "E5", "E6", "T01", "T02" ],
-        "condition" : "WITH ND-Company COMPUTE BT-514-Organization-Company not in [...nuts-country]",
+        "condition" : "WITH ND-Company COMPUTE BT-514-Organization-Company not in #nuts-country",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -9107,7 +9297,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E6", "T01", "T02" ],
-        "condition" : "WITH ND-Company COMPUTE not(BT-514-Organization-Company not in [...nuts-country])",
+        "condition" : "WITH ND-Company COMPUTE not(BT-514-Organization-Company not in #nuts-country)",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -9125,7 +9315,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "condition" : "WITH BT-507-Organization-Company COMPUTE ((BT-514-Organization-Company is present) and (BT-507-Organization-Company is present))",
-        "value" : "WITH BT-507-Organization-Company COMPUTE (BT-514-Organization-Company == 'ALB' and BT-507-Organization-Company in [...nuts-alb-lvl3]) or (BT-514-Organization-Company == 'AUT' and BT-507-Organization-Company in [...nuts-aut-lvl3]) or (BT-514-Organization-Company == 'BEL' and BT-507-Organization-Company in [...nuts-bel-lvl3]) or (BT-514-Organization-Company == 'BGR' and BT-507-Organization-Company in [...nuts-bgr-lvl3]) or (BT-514-Organization-Company == 'CHE' and BT-507-Organization-Company in [...nuts-che-lvl3]) or (BT-514-Organization-Company == 'CYP' and BT-507-Organization-Company in [...nuts-cyp-lvl3]) or (BT-514-Organization-Company == 'CZE' and BT-507-Organization-Company in [...nuts-cze-lvl3]) or (BT-514-Organization-Company == 'DEU' and BT-507-Organization-Company in [...nuts-deu-lvl3]) or (BT-514-Organization-Company == 'DNK' and BT-507-Organization-Company in [...nuts-dnk-lvl3]) or (BT-514-Organization-Company == 'ESP' and BT-507-Organization-Company in [...nuts-esp-lvl3]) or (BT-514-Organization-Company == 'EST' and BT-507-Organization-Company in [...nuts-est-lvl3]) or (BT-514-Organization-Company == 'FIN' and BT-507-Organization-Company in [...nuts-fin-lvl3]) or (BT-514-Organization-Company == 'FRA' and BT-507-Organization-Company in [...nuts-fra-lvl3]) or (BT-514-Organization-Company == 'GRC' and BT-507-Organization-Company in [...nuts-grc-lvl3]) or (BT-514-Organization-Company == 'HRV' and BT-507-Organization-Company in [...nuts-hrv-lvl3]) or (BT-514-Organization-Company == 'HUN' and BT-507-Organization-Company in [...nuts-hun-lvl3]) or (BT-514-Organization-Company == 'IRL' and BT-507-Organization-Company in [...nuts-irl-lvl3]) or (BT-514-Organization-Company == 'ISL' and BT-507-Organization-Company in [...nuts-isl-lvl3]) or (BT-514-Organization-Company == 'ITA' and BT-507-Organization-Company in [...nuts-ita-lvl3]) or (BT-514-Organization-Company == 'LIE' and BT-507-Organization-Company in [...nuts-lie-lvl3]) or (BT-514-Organization-Company == 'LTU' and BT-507-Organization-Company in [...nuts-ltu-lvl3]) or (BT-514-Organization-Company == 'LUX' and BT-507-Organization-Company in [...nuts-lux-lvl3]) or (BT-514-Organization-Company == 'LVA' and BT-507-Organization-Company in [...nuts-lva-lvl3]) or (BT-514-Organization-Company == 'MKD' and BT-507-Organization-Company in [...nuts-mkd-lvl3]) or (BT-514-Organization-Company == 'MLT' and BT-507-Organization-Company in [...nuts-mlt-lvl3]) or (BT-514-Organization-Company == 'MNE' and BT-507-Organization-Company in [...nuts-mne-lvl3]) or (BT-514-Organization-Company == 'NLD' and BT-507-Organization-Company in [...nuts-nld-lvl3]) or (BT-514-Organization-Company == 'NOR' and BT-507-Organization-Company in [...nuts-nor-lvl3]) or (BT-514-Organization-Company == 'POL' and BT-507-Organization-Company in [...nuts-pol-lvl3]) or (BT-514-Organization-Company == 'PRT' and BT-507-Organization-Company in [...nuts-prt-lvl3]) or (BT-514-Organization-Company == 'ROU' and BT-507-Organization-Company in [...nuts-rou-lvl3]) or (BT-514-Organization-Company == 'SRB' and BT-507-Organization-Company in [...nuts-srb-lvl3]) or (BT-514-Organization-Company == 'SVK' and BT-507-Organization-Company in [...nuts-svk-lvl3]) or (BT-514-Organization-Company == 'SVN' and BT-507-Organization-Company in [...nuts-svn-lvl3]) or (BT-514-Organization-Company == 'SWE' and BT-507-Organization-Company in [...nuts-swe-lvl3]) or (BT-514-Organization-Company == 'TUR' and BT-507-Organization-Company in [...nuts-tur-lvl3]) or (BT-514-Organization-Company == 'UKR' and BT-507-Organization-Company in [...nuts-ukr-lvl3]) or (BT-514-Organization-Company == 'XKX' and BT-507-Organization-Company in [...nuts-xkx-lvl3])",
+        "value" : "WITH BT-507-Organization-Company COMPUTE (BT-514-Organization-Company == 'ALB' and BT-507-Organization-Company in #nuts-alb-lvl3) or (BT-514-Organization-Company == 'AUT' and BT-507-Organization-Company in #nuts-aut-lvl3) or (BT-514-Organization-Company == 'BEL' and BT-507-Organization-Company in #nuts-bel-lvl3) or (BT-514-Organization-Company == 'BGR' and BT-507-Organization-Company in #nuts-bgr-lvl3) or (BT-514-Organization-Company == 'CHE' and BT-507-Organization-Company in #nuts-che-lvl3) or (BT-514-Organization-Company == 'CYP' and BT-507-Organization-Company in #nuts-cyp-lvl3) or (BT-514-Organization-Company == 'CZE' and BT-507-Organization-Company in #nuts-cze-lvl3) or (BT-514-Organization-Company == 'DEU' and BT-507-Organization-Company in #nuts-deu-lvl3) or (BT-514-Organization-Company == 'DNK' and BT-507-Organization-Company in #nuts-dnk-lvl3) or (BT-514-Organization-Company == 'ESP' and BT-507-Organization-Company in #nuts-esp-lvl3) or (BT-514-Organization-Company == 'EST' and BT-507-Organization-Company in #nuts-est-lvl3) or (BT-514-Organization-Company == 'FIN' and BT-507-Organization-Company in #nuts-fin-lvl3) or (BT-514-Organization-Company == 'FRA' and BT-507-Organization-Company in #nuts-fra-lvl3) or (BT-514-Organization-Company == 'GRC' and BT-507-Organization-Company in #nuts-grc-lvl3) or (BT-514-Organization-Company == 'HRV' and BT-507-Organization-Company in #nuts-hrv-lvl3) or (BT-514-Organization-Company == 'HUN' and BT-507-Organization-Company in #nuts-hun-lvl3) or (BT-514-Organization-Company == 'IRL' and BT-507-Organization-Company in #nuts-irl-lvl3) or (BT-514-Organization-Company == 'ISL' and BT-507-Organization-Company in #nuts-isl-lvl3) or (BT-514-Organization-Company == 'ITA' and BT-507-Organization-Company in #nuts-ita-lvl3) or (BT-514-Organization-Company == 'LIE' and BT-507-Organization-Company in #nuts-lie-lvl3) or (BT-514-Organization-Company == 'LTU' and BT-507-Organization-Company in #nuts-ltu-lvl3) or (BT-514-Organization-Company == 'LUX' and BT-507-Organization-Company in #nuts-lux-lvl3) or (BT-514-Organization-Company == 'LVA' and BT-507-Organization-Company in #nuts-lva-lvl3) or (BT-514-Organization-Company == 'MKD' and BT-507-Organization-Company in #nuts-mkd-lvl3) or (BT-514-Organization-Company == 'MLT' and BT-507-Organization-Company in #nuts-mlt-lvl3) or (BT-514-Organization-Company == 'MNE' and BT-507-Organization-Company in #nuts-mne-lvl3) or (BT-514-Organization-Company == 'NLD' and BT-507-Organization-Company in #nuts-nld-lvl3) or (BT-514-Organization-Company == 'NOR' and BT-507-Organization-Company in #nuts-nor-lvl3) or (BT-514-Organization-Company == 'POL' and BT-507-Organization-Company in #nuts-pol-lvl3) or (BT-514-Organization-Company == 'PRT' and BT-507-Organization-Company in #nuts-prt-lvl3) or (BT-514-Organization-Company == 'ROU' and BT-507-Organization-Company in #nuts-rou-lvl3) or (BT-514-Organization-Company == 'SRB' and BT-507-Organization-Company in #nuts-srb-lvl3) or (BT-514-Organization-Company == 'SVK' and BT-507-Organization-Company in #nuts-svk-lvl3) or (BT-514-Organization-Company == 'SVN' and BT-507-Organization-Company in #nuts-svn-lvl3) or (BT-514-Organization-Company == 'SWE' and BT-507-Organization-Company in #nuts-swe-lvl3) or (BT-514-Organization-Company == 'TUR' and BT-507-Organization-Company in #nuts-tur-lvl3) or (BT-514-Organization-Company == 'UKR' and BT-507-Organization-Company in #nuts-ukr-lvl3) or (BT-514-Organization-Company == 'XKX' and BT-507-Organization-Company in #nuts-xkx-lvl3)",
         "severity" : "ERROR",
         "message" : "rule|text|R-9C5-DG7"
       } ]
@@ -9143,6 +9333,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-507-Organization-Company",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'nuts'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -9168,7 +9359,7 @@
         "severity" : "ERROR"
       }, {
         "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E2", "E3", "E4", "E5", "E6", "T01", "T02" ],
-        "condition" : "WITH ND-Touchpoint COMPUTE BT-514-Organization-TouchPoint not in [...nuts-country]",
+        "condition" : "WITH ND-Touchpoint COMPUTE BT-514-Organization-TouchPoint not in #nuts-country",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -9178,7 +9369,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E2", "E3", "E4", "E5", "E6", "T01", "T02" ],
-        "condition" : "WITH ND-Touchpoint COMPUTE not(BT-514-Organization-TouchPoint not in [...nuts-country])",
+        "condition" : "WITH ND-Touchpoint COMPUTE not(BT-514-Organization-TouchPoint not in #nuts-country)",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -9196,7 +9387,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "condition" : "WITH BT-507-Organization-TouchPoint COMPUTE ((BT-514-Organization-TouchPoint is present) and (BT-507-Organization-TouchPoint is present))",
-        "value" : "WITH BT-507-Organization-TouchPoint COMPUTE (BT-514-Organization-TouchPoint == 'ALB' and BT-507-Organization-TouchPoint in [...nuts-alb-lvl3]) or (BT-514-Organization-TouchPoint == 'AUT' and BT-507-Organization-TouchPoint in [...nuts-aut-lvl3]) or (BT-514-Organization-TouchPoint == 'BEL' and BT-507-Organization-TouchPoint in [...nuts-bel-lvl3]) or (BT-514-Organization-TouchPoint == 'BGR' and BT-507-Organization-TouchPoint in [...nuts-bgr-lvl3]) or (BT-514-Organization-TouchPoint == 'CHE' and BT-507-Organization-TouchPoint in [...nuts-che-lvl3]) or (BT-514-Organization-TouchPoint == 'CYP' and BT-507-Organization-TouchPoint in [...nuts-cyp-lvl3]) or (BT-514-Organization-TouchPoint == 'CZE' and BT-507-Organization-TouchPoint in [...nuts-cze-lvl3]) or (BT-514-Organization-TouchPoint == 'DEU' and BT-507-Organization-TouchPoint in [...nuts-deu-lvl3]) or (BT-514-Organization-TouchPoint == 'DNK' and BT-507-Organization-TouchPoint in [...nuts-dnk-lvl3]) or (BT-514-Organization-TouchPoint == 'ESP' and BT-507-Organization-TouchPoint in [...nuts-esp-lvl3]) or (BT-514-Organization-TouchPoint == 'EST' and BT-507-Organization-TouchPoint in [...nuts-est-lvl3]) or (BT-514-Organization-TouchPoint == 'FIN' and BT-507-Organization-TouchPoint in [...nuts-fin-lvl3]) or (BT-514-Organization-TouchPoint == 'FRA' and BT-507-Organization-TouchPoint in [...nuts-fra-lvl3]) or (BT-514-Organization-TouchPoint == 'GRC' and BT-507-Organization-TouchPoint in [...nuts-grc-lvl3]) or (BT-514-Organization-TouchPoint == 'HRV' and BT-507-Organization-TouchPoint in [...nuts-hrv-lvl3]) or (BT-514-Organization-TouchPoint == 'HUN' and BT-507-Organization-TouchPoint in [...nuts-hun-lvl3]) or (BT-514-Organization-TouchPoint == 'IRL' and BT-507-Organization-TouchPoint in [...nuts-irl-lvl3]) or (BT-514-Organization-TouchPoint == 'ISL' and BT-507-Organization-TouchPoint in [...nuts-isl-lvl3]) or (BT-514-Organization-TouchPoint == 'ITA' and BT-507-Organization-TouchPoint in [...nuts-ita-lvl3]) or (BT-514-Organization-TouchPoint == 'LIE' and BT-507-Organization-TouchPoint in [...nuts-lie-lvl3]) or (BT-514-Organization-TouchPoint == 'LTU' and BT-507-Organization-TouchPoint in [...nuts-ltu-lvl3]) or (BT-514-Organization-TouchPoint == 'LUX' and BT-507-Organization-TouchPoint in [...nuts-lux-lvl3]) or (BT-514-Organization-TouchPoint == 'LVA' and BT-507-Organization-TouchPoint in [...nuts-lva-lvl3]) or (BT-514-Organization-TouchPoint == 'MKD' and BT-507-Organization-TouchPoint in [...nuts-mkd-lvl3]) or (BT-514-Organization-TouchPoint == 'MLT' and BT-507-Organization-TouchPoint in [...nuts-mlt-lvl3]) or (BT-514-Organization-TouchPoint == 'MNE' and BT-507-Organization-TouchPoint in [...nuts-mne-lvl3]) or (BT-514-Organization-TouchPoint == 'NLD' and BT-507-Organization-TouchPoint in [...nuts-nld-lvl3]) or (BT-514-Organization-TouchPoint == 'NOR' and BT-507-Organization-TouchPoint in [...nuts-nor-lvl3]) or (BT-514-Organization-TouchPoint == 'POL' and BT-507-Organization-TouchPoint in [...nuts-pol-lvl3]) or (BT-514-Organization-TouchPoint == 'PRT' and BT-507-Organization-TouchPoint in [...nuts-prt-lvl3]) or (BT-514-Organization-TouchPoint == 'ROU' and BT-507-Organization-TouchPoint in [...nuts-rou-lvl3]) or (BT-514-Organization-TouchPoint == 'SRB' and BT-507-Organization-TouchPoint in [...nuts-srb-lvl3]) or (BT-514-Organization-TouchPoint == 'SVK' and BT-507-Organization-TouchPoint in [...nuts-svk-lvl3]) or (BT-514-Organization-TouchPoint == 'SVN' and BT-507-Organization-TouchPoint in [...nuts-svn-lvl3]) or (BT-514-Organization-TouchPoint == 'SWE' and BT-507-Organization-TouchPoint in [...nuts-swe-lvl3]) or (BT-514-Organization-TouchPoint == 'TUR' and BT-507-Organization-TouchPoint in [...nuts-tur-lvl3]) or (BT-514-Organization-TouchPoint == 'UKR' and BT-507-Organization-TouchPoint in [...nuts-ukr-lvl3]) or (BT-514-Organization-TouchPoint == 'XKX' and BT-507-Organization-TouchPoint in [...nuts-xkx-lvl3])",
+        "value" : "WITH BT-507-Organization-TouchPoint COMPUTE (BT-514-Organization-TouchPoint == 'ALB' and BT-507-Organization-TouchPoint in #nuts-alb-lvl3) or (BT-514-Organization-TouchPoint == 'AUT' and BT-507-Organization-TouchPoint in #nuts-aut-lvl3) or (BT-514-Organization-TouchPoint == 'BEL' and BT-507-Organization-TouchPoint in #nuts-bel-lvl3) or (BT-514-Organization-TouchPoint == 'BGR' and BT-507-Organization-TouchPoint in #nuts-bgr-lvl3) or (BT-514-Organization-TouchPoint == 'CHE' and BT-507-Organization-TouchPoint in #nuts-che-lvl3) or (BT-514-Organization-TouchPoint == 'CYP' and BT-507-Organization-TouchPoint in #nuts-cyp-lvl3) or (BT-514-Organization-TouchPoint == 'CZE' and BT-507-Organization-TouchPoint in #nuts-cze-lvl3) or (BT-514-Organization-TouchPoint == 'DEU' and BT-507-Organization-TouchPoint in #nuts-deu-lvl3) or (BT-514-Organization-TouchPoint == 'DNK' and BT-507-Organization-TouchPoint in #nuts-dnk-lvl3) or (BT-514-Organization-TouchPoint == 'ESP' and BT-507-Organization-TouchPoint in #nuts-esp-lvl3) or (BT-514-Organization-TouchPoint == 'EST' and BT-507-Organization-TouchPoint in #nuts-est-lvl3) or (BT-514-Organization-TouchPoint == 'FIN' and BT-507-Organization-TouchPoint in #nuts-fin-lvl3) or (BT-514-Organization-TouchPoint == 'FRA' and BT-507-Organization-TouchPoint in #nuts-fra-lvl3) or (BT-514-Organization-TouchPoint == 'GRC' and BT-507-Organization-TouchPoint in #nuts-grc-lvl3) or (BT-514-Organization-TouchPoint == 'HRV' and BT-507-Organization-TouchPoint in #nuts-hrv-lvl3) or (BT-514-Organization-TouchPoint == 'HUN' and BT-507-Organization-TouchPoint in #nuts-hun-lvl3) or (BT-514-Organization-TouchPoint == 'IRL' and BT-507-Organization-TouchPoint in #nuts-irl-lvl3) or (BT-514-Organization-TouchPoint == 'ISL' and BT-507-Organization-TouchPoint in #nuts-isl-lvl3) or (BT-514-Organization-TouchPoint == 'ITA' and BT-507-Organization-TouchPoint in #nuts-ita-lvl3) or (BT-514-Organization-TouchPoint == 'LIE' and BT-507-Organization-TouchPoint in #nuts-lie-lvl3) or (BT-514-Organization-TouchPoint == 'LTU' and BT-507-Organization-TouchPoint in #nuts-ltu-lvl3) or (BT-514-Organization-TouchPoint == 'LUX' and BT-507-Organization-TouchPoint in #nuts-lux-lvl3) or (BT-514-Organization-TouchPoint == 'LVA' and BT-507-Organization-TouchPoint in #nuts-lva-lvl3) or (BT-514-Organization-TouchPoint == 'MKD' and BT-507-Organization-TouchPoint in #nuts-mkd-lvl3) or (BT-514-Organization-TouchPoint == 'MLT' and BT-507-Organization-TouchPoint in #nuts-mlt-lvl3) or (BT-514-Organization-TouchPoint == 'MNE' and BT-507-Organization-TouchPoint in #nuts-mne-lvl3) or (BT-514-Organization-TouchPoint == 'NLD' and BT-507-Organization-TouchPoint in #nuts-nld-lvl3) or (BT-514-Organization-TouchPoint == 'NOR' and BT-507-Organization-TouchPoint in #nuts-nor-lvl3) or (BT-514-Organization-TouchPoint == 'POL' and BT-507-Organization-TouchPoint in #nuts-pol-lvl3) or (BT-514-Organization-TouchPoint == 'PRT' and BT-507-Organization-TouchPoint in #nuts-prt-lvl3) or (BT-514-Organization-TouchPoint == 'ROU' and BT-507-Organization-TouchPoint in #nuts-rou-lvl3) or (BT-514-Organization-TouchPoint == 'SRB' and BT-507-Organization-TouchPoint in #nuts-srb-lvl3) or (BT-514-Organization-TouchPoint == 'SVK' and BT-507-Organization-TouchPoint in #nuts-svk-lvl3) or (BT-514-Organization-TouchPoint == 'SVN' and BT-507-Organization-TouchPoint in #nuts-svn-lvl3) or (BT-514-Organization-TouchPoint == 'SWE' and BT-507-Organization-TouchPoint in #nuts-swe-lvl3) or (BT-514-Organization-TouchPoint == 'TUR' and BT-507-Organization-TouchPoint in #nuts-tur-lvl3) or (BT-514-Organization-TouchPoint == 'UKR' and BT-507-Organization-TouchPoint in #nuts-ukr-lvl3) or (BT-514-Organization-TouchPoint == 'XKX' and BT-507-Organization-TouchPoint in #nuts-xkx-lvl3)",
         "severity" : "ERROR",
         "message" : "rule|text|R-7V1-55U"
       } ]
@@ -9214,6 +9405,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-507-Organization-TouchPoint",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'nuts'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -9242,7 +9434,7 @@
         "severity" : "ERROR"
       }, {
         "noticeTypes" : [ "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5", "T02" ],
-        "condition" : "WITH ND-UBO COMPUTE not(BT-514-UBO in [...nuts-country])",
+        "condition" : "WITH ND-UBO COMPUTE not(BT-514-UBO in #nuts-country)",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -9252,7 +9444,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "E4", "E5" ],
-        "condition" : "WITH ND-UBO COMPUTE BT-514-UBO in [...nuts-country]",
+        "condition" : "WITH ND-UBO COMPUTE BT-514-UBO in #nuts-country",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -9270,7 +9462,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "condition" : "WITH BT-507-UBO COMPUTE ((BT-514-UBO is present) and (BT-507-UBO is present))",
-        "value" : "WITH BT-507-UBO COMPUTE (BT-514-UBO == 'ALB' and BT-507-UBO in [...nuts-alb-lvl3]) or (BT-514-UBO == 'AUT' and BT-507-UBO in [...nuts-aut-lvl3]) or (BT-514-UBO == 'BEL' and BT-507-UBO in [...nuts-bel-lvl3]) or (BT-514-UBO == 'BGR' and BT-507-UBO in [...nuts-bgr-lvl3]) or (BT-514-UBO == 'CHE' and BT-507-UBO in [...nuts-che-lvl3]) or (BT-514-UBO == 'CYP' and BT-507-UBO in [...nuts-cyp-lvl3]) or (BT-514-UBO == 'CZE' and BT-507-UBO in [...nuts-cze-lvl3]) or (BT-514-UBO == 'DEU' and BT-507-UBO in [...nuts-deu-lvl3]) or (BT-514-UBO == 'DNK' and BT-507-UBO in [...nuts-dnk-lvl3]) or (BT-514-UBO == 'ESP' and BT-507-UBO in [...nuts-esp-lvl3]) or (BT-514-UBO == 'EST' and BT-507-UBO in [...nuts-est-lvl3]) or (BT-514-UBO == 'FIN' and BT-507-UBO in [...nuts-fin-lvl3]) or (BT-514-UBO == 'FRA' and BT-507-UBO in [...nuts-fra-lvl3]) or (BT-514-UBO == 'GRC' and BT-507-UBO in [...nuts-grc-lvl3]) or (BT-514-UBO == 'HRV' and BT-507-UBO in [...nuts-hrv-lvl3]) or (BT-514-UBO == 'HUN' and BT-507-UBO in [...nuts-hun-lvl3]) or (BT-514-UBO == 'IRL' and BT-507-UBO in [...nuts-irl-lvl3]) or (BT-514-UBO == 'ISL' and BT-507-UBO in [...nuts-isl-lvl3]) or (BT-514-UBO == 'ITA' and BT-507-UBO in [...nuts-ita-lvl3]) or (BT-514-UBO == 'LIE' and BT-507-UBO in [...nuts-lie-lvl3]) or (BT-514-UBO == 'LTU' and BT-507-UBO in [...nuts-ltu-lvl3]) or (BT-514-UBO == 'LUX' and BT-507-UBO in [...nuts-lux-lvl3]) or (BT-514-UBO == 'LVA' and BT-507-UBO in [...nuts-lva-lvl3]) or (BT-514-UBO == 'MKD' and BT-507-UBO in [...nuts-mkd-lvl3]) or (BT-514-UBO == 'MLT' and BT-507-UBO in [...nuts-mlt-lvl3]) or (BT-514-UBO == 'MNE' and BT-507-UBO in [...nuts-mne-lvl3]) or (BT-514-UBO == 'NLD' and BT-507-UBO in [...nuts-nld-lvl3]) or (BT-514-UBO == 'NOR' and BT-507-UBO in [...nuts-nor-lvl3]) or (BT-514-UBO == 'POL' and BT-507-UBO in [...nuts-pol-lvl3]) or (BT-514-UBO == 'PRT' and BT-507-UBO in [...nuts-prt-lvl3]) or (BT-514-UBO == 'ROU' and BT-507-UBO in [...nuts-rou-lvl3]) or (BT-514-UBO == 'SRB' and BT-507-UBO in [...nuts-srb-lvl3]) or (BT-514-UBO == 'SVK' and BT-507-UBO in [...nuts-svk-lvl3]) or (BT-514-UBO == 'SVN' and BT-507-UBO in [...nuts-svn-lvl3]) or (BT-514-UBO == 'SWE' and BT-507-UBO in [...nuts-swe-lvl3]) or (BT-514-UBO == 'TUR' and BT-507-UBO in [...nuts-tur-lvl3]) or (BT-514-UBO == 'UKR' and BT-507-UBO in [...nuts-ukr-lvl3]) or (BT-514-UBO == 'XKX' and BT-507-UBO in [...nuts-xkx-lvl3])",
+        "value" : "WITH BT-507-UBO COMPUTE (BT-514-UBO == 'ALB' and BT-507-UBO in #nuts-alb-lvl3) or (BT-514-UBO == 'AUT' and BT-507-UBO in #nuts-aut-lvl3) or (BT-514-UBO == 'BEL' and BT-507-UBO in #nuts-bel-lvl3) or (BT-514-UBO == 'BGR' and BT-507-UBO in #nuts-bgr-lvl3) or (BT-514-UBO == 'CHE' and BT-507-UBO in #nuts-che-lvl3) or (BT-514-UBO == 'CYP' and BT-507-UBO in #nuts-cyp-lvl3) or (BT-514-UBO == 'CZE' and BT-507-UBO in #nuts-cze-lvl3) or (BT-514-UBO == 'DEU' and BT-507-UBO in #nuts-deu-lvl3) or (BT-514-UBO == 'DNK' and BT-507-UBO in #nuts-dnk-lvl3) or (BT-514-UBO == 'ESP' and BT-507-UBO in #nuts-esp-lvl3) or (BT-514-UBO == 'EST' and BT-507-UBO in #nuts-est-lvl3) or (BT-514-UBO == 'FIN' and BT-507-UBO in #nuts-fin-lvl3) or (BT-514-UBO == 'FRA' and BT-507-UBO in #nuts-fra-lvl3) or (BT-514-UBO == 'GRC' and BT-507-UBO in #nuts-grc-lvl3) or (BT-514-UBO == 'HRV' and BT-507-UBO in #nuts-hrv-lvl3) or (BT-514-UBO == 'HUN' and BT-507-UBO in #nuts-hun-lvl3) or (BT-514-UBO == 'IRL' and BT-507-UBO in #nuts-irl-lvl3) or (BT-514-UBO == 'ISL' and BT-507-UBO in #nuts-isl-lvl3) or (BT-514-UBO == 'ITA' and BT-507-UBO in #nuts-ita-lvl3) or (BT-514-UBO == 'LIE' and BT-507-UBO in #nuts-lie-lvl3) or (BT-514-UBO == 'LTU' and BT-507-UBO in #nuts-ltu-lvl3) or (BT-514-UBO == 'LUX' and BT-507-UBO in #nuts-lux-lvl3) or (BT-514-UBO == 'LVA' and BT-507-UBO in #nuts-lva-lvl3) or (BT-514-UBO == 'MKD' and BT-507-UBO in #nuts-mkd-lvl3) or (BT-514-UBO == 'MLT' and BT-507-UBO in #nuts-mlt-lvl3) or (BT-514-UBO == 'MNE' and BT-507-UBO in #nuts-mne-lvl3) or (BT-514-UBO == 'NLD' and BT-507-UBO in #nuts-nld-lvl3) or (BT-514-UBO == 'NOR' and BT-507-UBO in #nuts-nor-lvl3) or (BT-514-UBO == 'POL' and BT-507-UBO in #nuts-pol-lvl3) or (BT-514-UBO == 'PRT' and BT-507-UBO in #nuts-prt-lvl3) or (BT-514-UBO == 'ROU' and BT-507-UBO in #nuts-rou-lvl3) or (BT-514-UBO == 'SRB' and BT-507-UBO in #nuts-srb-lvl3) or (BT-514-UBO == 'SVK' and BT-507-UBO in #nuts-svk-lvl3) or (BT-514-UBO == 'SVN' and BT-507-UBO in #nuts-svn-lvl3) or (BT-514-UBO == 'SWE' and BT-507-UBO in #nuts-swe-lvl3) or (BT-514-UBO == 'TUR' and BT-507-UBO in #nuts-tur-lvl3) or (BT-514-UBO == 'UKR' and BT-507-UBO in #nuts-ukr-lvl3) or (BT-514-UBO == 'XKX' and BT-507-UBO in #nuts-xkx-lvl3)",
         "severity" : "ERROR",
         "message" : "rule|text|R-BAP-LIK"
       } ]
@@ -9288,6 +9480,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-507-UBO",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'nuts'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -9323,7 +9516,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "29", "30", "31", "32", "33", "34", "35", "36", "37", "CEI", "E1", "E3", "E4", "E5", "T01", "T02" ],
-        "condition" : "WITH ND-LotPlacePerformance COMPUTE (BT-727-Lot is not present) and BT-5141-Lot in [...nuts-country]",
+        "condition" : "WITH ND-LotPlacePerformance COMPUTE (BT-727-Lot is not present) and BT-5141-Lot in #nuts-country",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -9341,7 +9534,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "condition" : "WITH BT-5071-Lot COMPUTE ((BT-5141-Lot is present) and (BT-5071-Lot is present))",
-        "value" : "WITH BT-5071-Lot COMPUTE (BT-5141-Lot == 'ALB' and BT-5071-Lot in [...nuts-alb-lvl3]) or (BT-5141-Lot == 'AUT' and BT-5071-Lot in [...nuts-aut-lvl3]) or (BT-5141-Lot == 'BEL' and BT-5071-Lot in [...nuts-bel-lvl3]) or (BT-5141-Lot == 'BGR' and BT-5071-Lot in [...nuts-bgr-lvl3]) or (BT-5141-Lot == 'CHE' and BT-5071-Lot in [...nuts-che-lvl3]) or (BT-5141-Lot == 'CYP' and BT-5071-Lot in [...nuts-cyp-lvl3]) or (BT-5141-Lot == 'CZE' and BT-5071-Lot in [...nuts-cze-lvl3]) or (BT-5141-Lot == 'DEU' and BT-5071-Lot in [...nuts-deu-lvl3]) or (BT-5141-Lot == 'DNK' and BT-5071-Lot in [...nuts-dnk-lvl3]) or (BT-5141-Lot == 'ESP' and BT-5071-Lot in [...nuts-esp-lvl3]) or (BT-5141-Lot == 'EST' and BT-5071-Lot in [...nuts-est-lvl3]) or (BT-5141-Lot == 'FIN' and BT-5071-Lot in [...nuts-fin-lvl3]) or (BT-5141-Lot == 'FRA' and BT-5071-Lot in [...nuts-fra-lvl3]) or (BT-5141-Lot == 'GRC' and BT-5071-Lot in [...nuts-grc-lvl3]) or (BT-5141-Lot == 'HRV' and BT-5071-Lot in [...nuts-hrv-lvl3]) or (BT-5141-Lot == 'HUN' and BT-5071-Lot in [...nuts-hun-lvl3]) or (BT-5141-Lot == 'IRL' and BT-5071-Lot in [...nuts-irl-lvl3]) or (BT-5141-Lot == 'ISL' and BT-5071-Lot in [...nuts-isl-lvl3]) or (BT-5141-Lot == 'ITA' and BT-5071-Lot in [...nuts-ita-lvl3]) or (BT-5141-Lot == 'LIE' and BT-5071-Lot in [...nuts-lie-lvl3]) or (BT-5141-Lot == 'LTU' and BT-5071-Lot in [...nuts-ltu-lvl3]) or (BT-5141-Lot == 'LUX' and BT-5071-Lot in [...nuts-lux-lvl3]) or (BT-5141-Lot == 'LVA' and BT-5071-Lot in [...nuts-lva-lvl3]) or (BT-5141-Lot == 'MKD' and BT-5071-Lot in [...nuts-mkd-lvl3]) or (BT-5141-Lot == 'MLT' and BT-5071-Lot in [...nuts-mlt-lvl3]) or (BT-5141-Lot == 'MNE' and BT-5071-Lot in [...nuts-mne-lvl3]) or (BT-5141-Lot == 'NLD' and BT-5071-Lot in [...nuts-nld-lvl3]) or (BT-5141-Lot == 'NOR' and BT-5071-Lot in [...nuts-nor-lvl3]) or (BT-5141-Lot == 'POL' and BT-5071-Lot in [...nuts-pol-lvl3]) or (BT-5141-Lot == 'PRT' and BT-5071-Lot in [...nuts-prt-lvl3]) or (BT-5141-Lot == 'ROU' and BT-5071-Lot in [...nuts-rou-lvl3]) or (BT-5141-Lot == 'SRB' and BT-5071-Lot in [...nuts-srb-lvl3]) or (BT-5141-Lot == 'SVK' and BT-5071-Lot in [...nuts-svk-lvl3]) or (BT-5141-Lot == 'SVN' and BT-5071-Lot in [...nuts-svn-lvl3]) or (BT-5141-Lot == 'SWE' and BT-5071-Lot in [...nuts-swe-lvl3]) or (BT-5141-Lot == 'TUR' and BT-5071-Lot in [...nuts-tur-lvl3]) or (BT-5141-Lot == 'UKR' and BT-5071-Lot in [...nuts-ukr-lvl3]) or (BT-5141-Lot == 'XKX' and BT-5071-Lot in [...nuts-xkx-lvl3])",
+        "value" : "WITH BT-5071-Lot COMPUTE (BT-5141-Lot == 'ALB' and BT-5071-Lot in #nuts-alb-lvl3) or (BT-5141-Lot == 'AUT' and BT-5071-Lot in #nuts-aut-lvl3) or (BT-5141-Lot == 'BEL' and BT-5071-Lot in #nuts-bel-lvl3) or (BT-5141-Lot == 'BGR' and BT-5071-Lot in #nuts-bgr-lvl3) or (BT-5141-Lot == 'CHE' and BT-5071-Lot in #nuts-che-lvl3) or (BT-5141-Lot == 'CYP' and BT-5071-Lot in #nuts-cyp-lvl3) or (BT-5141-Lot == 'CZE' and BT-5071-Lot in #nuts-cze-lvl3) or (BT-5141-Lot == 'DEU' and BT-5071-Lot in #nuts-deu-lvl3) or (BT-5141-Lot == 'DNK' and BT-5071-Lot in #nuts-dnk-lvl3) or (BT-5141-Lot == 'ESP' and BT-5071-Lot in #nuts-esp-lvl3) or (BT-5141-Lot == 'EST' and BT-5071-Lot in #nuts-est-lvl3) or (BT-5141-Lot == 'FIN' and BT-5071-Lot in #nuts-fin-lvl3) or (BT-5141-Lot == 'FRA' and BT-5071-Lot in #nuts-fra-lvl3) or (BT-5141-Lot == 'GRC' and BT-5071-Lot in #nuts-grc-lvl3) or (BT-5141-Lot == 'HRV' and BT-5071-Lot in #nuts-hrv-lvl3) or (BT-5141-Lot == 'HUN' and BT-5071-Lot in #nuts-hun-lvl3) or (BT-5141-Lot == 'IRL' and BT-5071-Lot in #nuts-irl-lvl3) or (BT-5141-Lot == 'ISL' and BT-5071-Lot in #nuts-isl-lvl3) or (BT-5141-Lot == 'ITA' and BT-5071-Lot in #nuts-ita-lvl3) or (BT-5141-Lot == 'LIE' and BT-5071-Lot in #nuts-lie-lvl3) or (BT-5141-Lot == 'LTU' and BT-5071-Lot in #nuts-ltu-lvl3) or (BT-5141-Lot == 'LUX' and BT-5071-Lot in #nuts-lux-lvl3) or (BT-5141-Lot == 'LVA' and BT-5071-Lot in #nuts-lva-lvl3) or (BT-5141-Lot == 'MKD' and BT-5071-Lot in #nuts-mkd-lvl3) or (BT-5141-Lot == 'MLT' and BT-5071-Lot in #nuts-mlt-lvl3) or (BT-5141-Lot == 'MNE' and BT-5071-Lot in #nuts-mne-lvl3) or (BT-5141-Lot == 'NLD' and BT-5071-Lot in #nuts-nld-lvl3) or (BT-5141-Lot == 'NOR' and BT-5071-Lot in #nuts-nor-lvl3) or (BT-5141-Lot == 'POL' and BT-5071-Lot in #nuts-pol-lvl3) or (BT-5141-Lot == 'PRT' and BT-5071-Lot in #nuts-prt-lvl3) or (BT-5141-Lot == 'ROU' and BT-5071-Lot in #nuts-rou-lvl3) or (BT-5141-Lot == 'SRB' and BT-5071-Lot in #nuts-srb-lvl3) or (BT-5141-Lot == 'SVK' and BT-5071-Lot in #nuts-svk-lvl3) or (BT-5141-Lot == 'SVN' and BT-5071-Lot in #nuts-svn-lvl3) or (BT-5141-Lot == 'SWE' and BT-5071-Lot in #nuts-swe-lvl3) or (BT-5141-Lot == 'TUR' and BT-5071-Lot in #nuts-tur-lvl3) or (BT-5141-Lot == 'UKR' and BT-5071-Lot in #nuts-ukr-lvl3) or (BT-5141-Lot == 'XKX' and BT-5071-Lot in #nuts-xkx-lvl3)",
         "severity" : "ERROR",
         "message" : "rule|text|R-MMP-FHY"
       } ]
@@ -9359,6 +9552,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-5071-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'nuts'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -9394,7 +9588,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "4", "5", "6", "E2" ],
-        "condition" : "WITH ND-PartPlacePerformance COMPUTE (BT-727-Part is not present) and BT-5141-Part in [...nuts-country]",
+        "condition" : "WITH ND-PartPlacePerformance COMPUTE (BT-727-Part is not present) and BT-5141-Part in #nuts-country",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -9412,7 +9606,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "condition" : "WITH BT-5071-Part COMPUTE ((BT-5141-Part is present) and (BT-5071-Part is present))",
-        "value" : "WITH BT-5071-Part COMPUTE (BT-5141-Part == 'ALB' and BT-5071-Part in [...nuts-alb-lvl3]) or (BT-5141-Part == 'AUT' and BT-5071-Part in [...nuts-aut-lvl3]) or (BT-5141-Part == 'BEL' and BT-5071-Part in [...nuts-bel-lvl3]) or (BT-5141-Part == 'BGR' and BT-5071-Part in [...nuts-bgr-lvl3]) or (BT-5141-Part == 'CHE' and BT-5071-Part in [...nuts-che-lvl3]) or (BT-5141-Part == 'CYP' and BT-5071-Part in [...nuts-cyp-lvl3]) or (BT-5141-Part == 'CZE' and BT-5071-Part in [...nuts-cze-lvl3]) or (BT-5141-Part == 'DEU' and BT-5071-Part in [...nuts-deu-lvl3]) or (BT-5141-Part == 'DNK' and BT-5071-Part in [...nuts-dnk-lvl3]) or (BT-5141-Part == 'ESP' and BT-5071-Part in [...nuts-esp-lvl3]) or (BT-5141-Part == 'EST' and BT-5071-Part in [...nuts-est-lvl3]) or (BT-5141-Part == 'FIN' and BT-5071-Part in [...nuts-fin-lvl3]) or (BT-5141-Part == 'FRA' and BT-5071-Part in [...nuts-fra-lvl3]) or (BT-5141-Part == 'GRC' and BT-5071-Part in [...nuts-grc-lvl3]) or (BT-5141-Part == 'HRV' and BT-5071-Part in [...nuts-hrv-lvl3]) or (BT-5141-Part == 'HUN' and BT-5071-Part in [...nuts-hun-lvl3]) or (BT-5141-Part == 'IRL' and BT-5071-Part in [...nuts-irl-lvl3]) or (BT-5141-Part == 'ISL' and BT-5071-Part in [...nuts-isl-lvl3]) or (BT-5141-Part == 'ITA' and BT-5071-Part in [...nuts-ita-lvl3]) or (BT-5141-Part == 'LIE' and BT-5071-Part in [...nuts-lie-lvl3]) or (BT-5141-Part == 'LTU' and BT-5071-Part in [...nuts-ltu-lvl3]) or (BT-5141-Part == 'LUX' and BT-5071-Part in [...nuts-lux-lvl3]) or (BT-5141-Part == 'LVA' and BT-5071-Part in [...nuts-lva-lvl3]) or (BT-5141-Part == 'MKD' and BT-5071-Part in [...nuts-mkd-lvl3]) or (BT-5141-Part == 'MLT' and BT-5071-Part in [...nuts-mlt-lvl3]) or (BT-5141-Part == 'MNE' and BT-5071-Part in [...nuts-mne-lvl3]) or (BT-5141-Part == 'NLD' and BT-5071-Part in [...nuts-nld-lvl3]) or (BT-5141-Part == 'NOR' and BT-5071-Part in [...nuts-nor-lvl3]) or (BT-5141-Part == 'POL' and BT-5071-Part in [...nuts-pol-lvl3]) or (BT-5141-Part == 'PRT' and BT-5071-Part in [...nuts-prt-lvl3]) or (BT-5141-Part == 'ROU' and BT-5071-Part in [...nuts-rou-lvl3]) or (BT-5141-Part == 'SRB' and BT-5071-Part in [...nuts-srb-lvl3]) or (BT-5141-Part == 'SVK' and BT-5071-Part in [...nuts-svk-lvl3]) or (BT-5141-Part == 'SVN' and BT-5071-Part in [...nuts-svn-lvl3]) or (BT-5141-Part == 'SWE' and BT-5071-Part in [...nuts-swe-lvl3]) or (BT-5141-Part == 'TUR' and BT-5071-Part in [...nuts-tur-lvl3]) or (BT-5141-Part == 'UKR' and BT-5071-Part in [...nuts-ukr-lvl3]) or (BT-5141-Part == 'XKX' and BT-5071-Part in [...nuts-xkx-lvl3])",
+        "value" : "WITH BT-5071-Part COMPUTE (BT-5141-Part == 'ALB' and BT-5071-Part in #nuts-alb-lvl3) or (BT-5141-Part == 'AUT' and BT-5071-Part in #nuts-aut-lvl3) or (BT-5141-Part == 'BEL' and BT-5071-Part in #nuts-bel-lvl3) or (BT-5141-Part == 'BGR' and BT-5071-Part in #nuts-bgr-lvl3) or (BT-5141-Part == 'CHE' and BT-5071-Part in #nuts-che-lvl3) or (BT-5141-Part == 'CYP' and BT-5071-Part in #nuts-cyp-lvl3) or (BT-5141-Part == 'CZE' and BT-5071-Part in #nuts-cze-lvl3) or (BT-5141-Part == 'DEU' and BT-5071-Part in #nuts-deu-lvl3) or (BT-5141-Part == 'DNK' and BT-5071-Part in #nuts-dnk-lvl3) or (BT-5141-Part == 'ESP' and BT-5071-Part in #nuts-esp-lvl3) or (BT-5141-Part == 'EST' and BT-5071-Part in #nuts-est-lvl3) or (BT-5141-Part == 'FIN' and BT-5071-Part in #nuts-fin-lvl3) or (BT-5141-Part == 'FRA' and BT-5071-Part in #nuts-fra-lvl3) or (BT-5141-Part == 'GRC' and BT-5071-Part in #nuts-grc-lvl3) or (BT-5141-Part == 'HRV' and BT-5071-Part in #nuts-hrv-lvl3) or (BT-5141-Part == 'HUN' and BT-5071-Part in #nuts-hun-lvl3) or (BT-5141-Part == 'IRL' and BT-5071-Part in #nuts-irl-lvl3) or (BT-5141-Part == 'ISL' and BT-5071-Part in #nuts-isl-lvl3) or (BT-5141-Part == 'ITA' and BT-5071-Part in #nuts-ita-lvl3) or (BT-5141-Part == 'LIE' and BT-5071-Part in #nuts-lie-lvl3) or (BT-5141-Part == 'LTU' and BT-5071-Part in #nuts-ltu-lvl3) or (BT-5141-Part == 'LUX' and BT-5071-Part in #nuts-lux-lvl3) or (BT-5141-Part == 'LVA' and BT-5071-Part in #nuts-lva-lvl3) or (BT-5141-Part == 'MKD' and BT-5071-Part in #nuts-mkd-lvl3) or (BT-5141-Part == 'MLT' and BT-5071-Part in #nuts-mlt-lvl3) or (BT-5141-Part == 'MNE' and BT-5071-Part in #nuts-mne-lvl3) or (BT-5141-Part == 'NLD' and BT-5071-Part in #nuts-nld-lvl3) or (BT-5141-Part == 'NOR' and BT-5071-Part in #nuts-nor-lvl3) or (BT-5141-Part == 'POL' and BT-5071-Part in #nuts-pol-lvl3) or (BT-5141-Part == 'PRT' and BT-5071-Part in #nuts-prt-lvl3) or (BT-5141-Part == 'ROU' and BT-5071-Part in #nuts-rou-lvl3) or (BT-5141-Part == 'SRB' and BT-5071-Part in #nuts-srb-lvl3) or (BT-5141-Part == 'SVK' and BT-5071-Part in #nuts-svk-lvl3) or (BT-5141-Part == 'SVN' and BT-5071-Part in #nuts-svn-lvl3) or (BT-5141-Part == 'SWE' and BT-5071-Part in #nuts-swe-lvl3) or (BT-5141-Part == 'TUR' and BT-5071-Part in #nuts-tur-lvl3) or (BT-5141-Part == 'UKR' and BT-5071-Part in #nuts-ukr-lvl3) or (BT-5141-Part == 'XKX' and BT-5071-Part in #nuts-xkx-lvl3)",
         "severity" : "ERROR",
         "message" : "rule|text|R-1CY-092"
       } ]
@@ -9430,6 +9624,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-5071-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'nuts'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -9465,7 +9660,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "29", "30", "31", "32", "33", "34", "35", "36", "37", "CEI", "E1", "E2", "E3", "E4", "E5" ],
-        "condition" : "WITH ND-ProcedurePlacePerformance COMPUTE (BT-727-Procedure is not present) and BT-5141-Procedure in [...nuts-country]",
+        "condition" : "WITH ND-ProcedurePlacePerformance COMPUTE (BT-727-Procedure is not present) and BT-5141-Procedure in #nuts-country",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -9483,7 +9678,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "condition" : "WITH BT-5071-Procedure COMPUTE ((BT-5141-Procedure is present) and (BT-5071-Procedure is present))",
-        "value" : "WITH BT-5071-Procedure COMPUTE (BT-5141-Procedure == 'ALB' and BT-5071-Procedure in [...nuts-alb-lvl3]) or (BT-5141-Procedure == 'AUT' and BT-5071-Procedure in [...nuts-aut-lvl3]) or (BT-5141-Procedure == 'BEL' and BT-5071-Procedure in [...nuts-bel-lvl3]) or (BT-5141-Procedure == 'BGR' and BT-5071-Procedure in [...nuts-bgr-lvl3]) or (BT-5141-Procedure == 'CHE' and BT-5071-Procedure in [...nuts-che-lvl3]) or (BT-5141-Procedure == 'CYP' and BT-5071-Procedure in [...nuts-cyp-lvl3]) or (BT-5141-Procedure == 'CZE' and BT-5071-Procedure in [...nuts-cze-lvl3]) or (BT-5141-Procedure == 'DEU' and BT-5071-Procedure in [...nuts-deu-lvl3]) or (BT-5141-Procedure == 'DNK' and BT-5071-Procedure in [...nuts-dnk-lvl3]) or (BT-5141-Procedure == 'ESP' and BT-5071-Procedure in [...nuts-esp-lvl3]) or (BT-5141-Procedure == 'EST' and BT-5071-Procedure in [...nuts-est-lvl3]) or (BT-5141-Procedure == 'FIN' and BT-5071-Procedure in [...nuts-fin-lvl3]) or (BT-5141-Procedure == 'FRA' and BT-5071-Procedure in [...nuts-fra-lvl3]) or (BT-5141-Procedure == 'GRC' and BT-5071-Procedure in [...nuts-grc-lvl3]) or (BT-5141-Procedure == 'HRV' and BT-5071-Procedure in [...nuts-hrv-lvl3]) or (BT-5141-Procedure == 'HUN' and BT-5071-Procedure in [...nuts-hun-lvl3]) or (BT-5141-Procedure == 'IRL' and BT-5071-Procedure in [...nuts-irl-lvl3]) or (BT-5141-Procedure == 'ISL' and BT-5071-Procedure in [...nuts-isl-lvl3]) or (BT-5141-Procedure == 'ITA' and BT-5071-Procedure in [...nuts-ita-lvl3]) or (BT-5141-Procedure == 'LIE' and BT-5071-Procedure in [...nuts-lie-lvl3]) or (BT-5141-Procedure == 'LTU' and BT-5071-Procedure in [...nuts-ltu-lvl3]) or (BT-5141-Procedure == 'LUX' and BT-5071-Procedure in [...nuts-lux-lvl3]) or (BT-5141-Procedure == 'LVA' and BT-5071-Procedure in [...nuts-lva-lvl3]) or (BT-5141-Procedure == 'MKD' and BT-5071-Procedure in [...nuts-mkd-lvl3]) or (BT-5141-Procedure == 'MLT' and BT-5071-Procedure in [...nuts-mlt-lvl3]) or (BT-5141-Procedure == 'MNE' and BT-5071-Procedure in [...nuts-mne-lvl3]) or (BT-5141-Procedure == 'NLD' and BT-5071-Procedure in [...nuts-nld-lvl3]) or (BT-5141-Procedure == 'NOR' and BT-5071-Procedure in [...nuts-nor-lvl3]) or (BT-5141-Procedure == 'POL' and BT-5071-Procedure in [...nuts-pol-lvl3]) or (BT-5141-Procedure == 'PRT' and BT-5071-Procedure in [...nuts-prt-lvl3]) or (BT-5141-Procedure == 'ROU' and BT-5071-Procedure in [...nuts-rou-lvl3]) or (BT-5141-Procedure == 'SRB' and BT-5071-Procedure in [...nuts-srb-lvl3]) or (BT-5141-Procedure == 'SVK' and BT-5071-Procedure in [...nuts-svk-lvl3]) or (BT-5141-Procedure == 'SVN' and BT-5071-Procedure in [...nuts-svn-lvl3]) or (BT-5141-Procedure == 'SWE' and BT-5071-Procedure in [...nuts-swe-lvl3]) or (BT-5141-Procedure == 'TUR' and BT-5071-Procedure in [...nuts-tur-lvl3]) or (BT-5141-Procedure == 'UKR' and BT-5071-Procedure in [...nuts-ukr-lvl3]) or (BT-5141-Procedure == 'XKX' and BT-5071-Procedure in [...nuts-xkx-lvl3])",
+        "value" : "WITH BT-5071-Procedure COMPUTE (BT-5141-Procedure == 'ALB' and BT-5071-Procedure in #nuts-alb-lvl3) or (BT-5141-Procedure == 'AUT' and BT-5071-Procedure in #nuts-aut-lvl3) or (BT-5141-Procedure == 'BEL' and BT-5071-Procedure in #nuts-bel-lvl3) or (BT-5141-Procedure == 'BGR' and BT-5071-Procedure in #nuts-bgr-lvl3) or (BT-5141-Procedure == 'CHE' and BT-5071-Procedure in #nuts-che-lvl3) or (BT-5141-Procedure == 'CYP' and BT-5071-Procedure in #nuts-cyp-lvl3) or (BT-5141-Procedure == 'CZE' and BT-5071-Procedure in #nuts-cze-lvl3) or (BT-5141-Procedure == 'DEU' and BT-5071-Procedure in #nuts-deu-lvl3) or (BT-5141-Procedure == 'DNK' and BT-5071-Procedure in #nuts-dnk-lvl3) or (BT-5141-Procedure == 'ESP' and BT-5071-Procedure in #nuts-esp-lvl3) or (BT-5141-Procedure == 'EST' and BT-5071-Procedure in #nuts-est-lvl3) or (BT-5141-Procedure == 'FIN' and BT-5071-Procedure in #nuts-fin-lvl3) or (BT-5141-Procedure == 'FRA' and BT-5071-Procedure in #nuts-fra-lvl3) or (BT-5141-Procedure == 'GRC' and BT-5071-Procedure in #nuts-grc-lvl3) or (BT-5141-Procedure == 'HRV' and BT-5071-Procedure in #nuts-hrv-lvl3) or (BT-5141-Procedure == 'HUN' and BT-5071-Procedure in #nuts-hun-lvl3) or (BT-5141-Procedure == 'IRL' and BT-5071-Procedure in #nuts-irl-lvl3) or (BT-5141-Procedure == 'ISL' and BT-5071-Procedure in #nuts-isl-lvl3) or (BT-5141-Procedure == 'ITA' and BT-5071-Procedure in #nuts-ita-lvl3) or (BT-5141-Procedure == 'LIE' and BT-5071-Procedure in #nuts-lie-lvl3) or (BT-5141-Procedure == 'LTU' and BT-5071-Procedure in #nuts-ltu-lvl3) or (BT-5141-Procedure == 'LUX' and BT-5071-Procedure in #nuts-lux-lvl3) or (BT-5141-Procedure == 'LVA' and BT-5071-Procedure in #nuts-lva-lvl3) or (BT-5141-Procedure == 'MKD' and BT-5071-Procedure in #nuts-mkd-lvl3) or (BT-5141-Procedure == 'MLT' and BT-5071-Procedure in #nuts-mlt-lvl3) or (BT-5141-Procedure == 'MNE' and BT-5071-Procedure in #nuts-mne-lvl3) or (BT-5141-Procedure == 'NLD' and BT-5071-Procedure in #nuts-nld-lvl3) or (BT-5141-Procedure == 'NOR' and BT-5071-Procedure in #nuts-nor-lvl3) or (BT-5141-Procedure == 'POL' and BT-5071-Procedure in #nuts-pol-lvl3) or (BT-5141-Procedure == 'PRT' and BT-5071-Procedure in #nuts-prt-lvl3) or (BT-5141-Procedure == 'ROU' and BT-5071-Procedure in #nuts-rou-lvl3) or (BT-5141-Procedure == 'SRB' and BT-5071-Procedure in #nuts-srb-lvl3) or (BT-5141-Procedure == 'SVK' and BT-5071-Procedure in #nuts-svk-lvl3) or (BT-5141-Procedure == 'SVN' and BT-5071-Procedure in #nuts-svn-lvl3) or (BT-5141-Procedure == 'SWE' and BT-5071-Procedure in #nuts-swe-lvl3) or (BT-5141-Procedure == 'TUR' and BT-5071-Procedure in #nuts-tur-lvl3) or (BT-5141-Procedure == 'UKR' and BT-5071-Procedure in #nuts-ukr-lvl3) or (BT-5141-Procedure == 'XKX' and BT-5071-Procedure in #nuts-xkx-lvl3)",
         "severity" : "ERROR",
         "message" : "rule|text|R-IQ0-79Q"
       } ]
@@ -9501,6 +9696,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-5071-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'nuts'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -10324,7 +10520,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "X02" ],
-        "condition" : "WITH ND-BusinessAddress COMPUTE BT-514-Business in [...postcode-country]",
+        "condition" : "WITH ND-BusinessAddress COMPUTE BT-514-Business in #postcode-country",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -10362,7 +10558,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E6", "T01", "T02" ],
-        "condition" : "WITH ND-Company COMPUTE BT-514-Organization-Company in [...postcode-country]",
+        "condition" : "WITH ND-Company COMPUTE BT-514-Organization-Company in #postcode-country",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -10395,7 +10591,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E2", "E3", "E4", "E5", "E6", "T01", "T02" ],
-        "condition" : "WITH ND-Touchpoint COMPUTE BT-514-Organization-TouchPoint in [...postcode-country]",
+        "condition" : "WITH ND-Touchpoint COMPUTE BT-514-Organization-TouchPoint in #postcode-country",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -10431,7 +10627,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "E4", "E5" ],
-        "condition" : "WITH ND-UBO COMPUTE BT-514-UBO in [...postcode-country]",
+        "condition" : "WITH ND-UBO COMPUTE BT-514-UBO in #postcode-country",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -10469,7 +10665,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E3", "E4", "E5", "E6" ],
-        "condition" : "WITH ND-LotPlacePerformance COMPUTE BT-5141-Lot in [...postcode-country] and BT-5101(a)-Lot is present",
+        "condition" : "WITH ND-LotPlacePerformance COMPUTE BT-5141-Lot in #postcode-country and BT-5101(a)-Lot is present",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -10507,7 +10703,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "4", "5", "6", "E2" ],
-        "condition" : "WITH ND-PartPlacePerformance COMPUTE BT-5141-Part in [...postcode-country] and BT-5101(a)-Part is present",
+        "condition" : "WITH ND-PartPlacePerformance COMPUTE BT-5141-Part in #postcode-country and BT-5101(a)-Part is present",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -10545,7 +10741,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E2", "E3", "E4", "E5", "E6" ],
-        "condition" : "WITH ND-ProcedurePlacePerformance COMPUTE BT-5141-Procedure in [...postcode-country] and BT-5101(a)-Procedure is present",
+        "condition" : "WITH ND-ProcedurePlacePerformance COMPUTE BT-5141-Procedure in #postcode-country and BT-5101(a)-Procedure is present",
         "value" : true,
         "severity" : "ERROR"
       } ]
@@ -10844,6 +11040,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-514-Business",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'country'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -10907,6 +11104,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-514-Organization-Company",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'country'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -10971,6 +11169,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-514-Organization-TouchPoint",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'country'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -11038,6 +11237,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-514-UBO",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'country'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -11102,6 +11302,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-5141-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'country'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -11166,6 +11367,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-5141-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'country'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -11230,6 +11432,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-5141-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'country'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -11310,6 +11513,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E3", "E4", "E5", "E6", "T01", "T02" ],
+        "value" : "WITH ND-LotProcurementScope COMPUTE count(BT-531-Lot) == count(distinct-values(BT-531-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-B6F-SLQ"
+      } ]
     }
   }, {
     "id" : "BT-531-Lot-List",
@@ -11324,6 +11537,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-531-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'contract-nature'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -11360,6 +11574,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "4", "5", "6", "E2" ],
+        "value" : "WITH ND-PartProcurementScope COMPUTE count(BT-531-Part) == count(distinct-values(BT-531-Part))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-FJC-YA8"
+      } ]
     }
   }, {
     "id" : "BT-531-Part-List",
@@ -11374,6 +11598,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-531-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'contract-nature'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -11410,6 +11635,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E2", "E3", "E4", "E5", "E6", "T01", "T02" ],
+        "value" : "WITH ND-ProcedureProcurementScope COMPUTE count(BT-531-Procedure) == count(distinct-values(BT-531-Procedure))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-85H-DNU"
+      } ]
     }
   }, {
     "id" : "BT-531-Procedure-List",
@@ -11424,6 +11659,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-531-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'contract-nature'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -11636,6 +11872,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-538-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'timeperiod'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -11687,6 +11924,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-538-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'timeperiod'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -11763,6 +12001,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-539-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'award-criterion-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -11837,6 +12076,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-539-LotsGroup",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'award-criterion-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -12330,6 +12570,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-5421-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'number-weight'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -12400,6 +12641,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-5421-LotsGroup",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'number-weight'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -12463,6 +12705,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-5422-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'number-fixed'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -12523,6 +12766,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-5422-LotsGroup",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'number-fixed'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -12586,6 +12830,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-5423-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'number-threshold'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -12646,6 +12891,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-5423-LotsGroup",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'number-threshold'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -13018,6 +13264,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-556-NoticeResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'LotsGroup'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -13124,6 +13371,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-578-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'required'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -13220,6 +13468,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-60-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'eu-funded'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -13284,6 +13533,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-610-Procedure-Buyer",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'entity-activity'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -13550,6 +13800,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-63-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'permission'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -13945,6 +14196,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E4", "E5", "E6" ],
+        "value" : "WITH ND-LotResult COMPUTE count(BT-636-LotResult) == count(distinct-values(BT-636-LotResult))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-U5C-1IG"
+      } ]
     }
   }, {
     "id" : "BT-636-LotResult-List",
@@ -13959,6 +14220,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-636-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'irregularity-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -14119,6 +14381,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-65-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'subcontracting-obligation'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -14169,6 +14432,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "9", "18", "E3" ],
+        "value" : "WITH ND-LotTenderingTerms COMPUTE count(BT-651-Lot) == count(distinct-values(BT-651-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-WV1-9BB"
+      } ]
     }
   }, {
     "id" : "BT-651-Lot-List",
@@ -14183,6 +14456,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-651-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'subcontracting-indication'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -14363,6 +14637,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-67(a)-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'exclusion-ground'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -14459,6 +14734,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-681-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'fsr'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -14519,6 +14795,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-682-Tender",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'foreign-subsidy-measure-conclusion'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -14564,6 +14841,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-684-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'ipi-scope'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -14619,6 +14897,11 @@
         "value" : "WITH BT-685-LotResult COMPUTE BT-13713-LotResult in /BT-137-Lot[starts-with(BT-262-Lot, '331') or BT-263-Lot[starts-with(BT-263-Lot, '331')] is present]",
         "severity" : "ERROR",
         "message" : "rule|text|R-2ZE-53X"
+      }, {
+        "noticeTypes" : [ "29", "30", "32", "33", "34", "35", "36", "37" ],
+        "value" : "WITH ND-IPIInformation COMPUTE count(BT-685-LotResult) == count(distinct-values(BT-685-LotResult))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-GCW-JSQ"
       } ]
     }
   }, {
@@ -14634,6 +14917,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-685-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'international-procurement-instrument-measure'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -14742,6 +15026,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-687-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'international-procurement-instrument-application'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -14905,6 +15190,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-701-notice",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'notice-id'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -15025,6 +15311,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5", "T02" ],
+        "value" : "WITH ND-UBO COMPUTE count(BT-706-UBO) == count(distinct-values(BT-706-UBO))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-IA8-2MI"
+      } ]
     }
   }, {
     "id" : "BT-707-Lot",
@@ -15137,6 +15433,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "CEI", "E1", "E3", "T01" ],
+        "value" : "WITH ND-LotProcurementDocument COMPUTE count(BT-708-Lot) == count(distinct-values(BT-708-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-0Z4-8N4"
+      } ]
     }
   }, {
     "id" : "BT-708-Part",
@@ -15171,6 +15477,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "4", "5", "6", "E2" ],
+        "value" : "WITH ND-PartProcurementDocument COMPUTE count(BT-708-Part) == count(distinct-values(BT-708-Part))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-M0W-ZDV"
+      } ]
     }
   }, {
     "id" : "BT-709-LotResult",
@@ -15277,6 +15593,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "E3" ],
+        "value" : "WITH ND-LotReservedParticipation COMPUTE count(BT-71-Lot) == count(distinct-values(BT-71-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-N8O-ZTD"
+      } ]
     }
   }, {
     "id" : "BT-71-Lot-List",
@@ -15291,6 +15617,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-71-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'reserved-procurement'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -15322,6 +15649,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "4", "5", "6", "E2" ],
+        "value" : "WITH ND-PartReservedParticipation COMPUTE count(BT-71-Part) == count(distinct-values(BT-71-Part))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-DBF-8XX"
+      } ]
     }
   }, {
     "id" : "BT-71-Part-List",
@@ -15336,6 +15673,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-71-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'reserved-procurement'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -15520,6 +15858,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-712(a)-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'review-type'",
     "legalType" : "NUMBER",
     "repeatable" : false
   }, {
@@ -15626,6 +15965,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-717-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'cvd-scope'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -15859,6 +16199,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E4", "E5", "E6" ],
+        "value" : "WITH ND-SettledContract COMPUTE count(BT-722-Contract) == count(distinct-values(BT-722-Contract))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-Z78-71V"
+      } ]
     }
   }, {
     "id" : "BT-722-Contract-List",
@@ -15873,6 +16223,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-722-Contract",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'eu-programme'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -15896,6 +16247,11 @@
         "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E1", "E2", "E4", "E5", "E6", "T01", "T02", "X01", "X02" ],
         "value" : true,
         "severity" : "ERROR"
+      }, {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "CEI", "E3" ],
+        "condition" : "WITH ND-Lot COMPUTE BT-60-Lot == 'no-eu-funds'",
+        "value" : true,
+        "severity" : "ERROR"
       } ]
     },
     "codelist" : {
@@ -15904,6 +16260,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "CEI", "E3" ],
+        "value" : "WITH ND-Lot COMPUTE count(BT-7220-Lot) == count(distinct-values(BT-7220-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-1XE-15L"
+      } ]
     }
   }, {
     "id" : "BT-7220-Lot-List",
@@ -15918,6 +16284,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-7220-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'eu-programme'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -15954,6 +16321,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "38", "39", "40", "E4", "E5", "E6", "T02" ],
+        "value" : "WITH ND-StrategicProcurementInformationLotResult COMPUTE count(BT-723-LotResult) == count(distinct-values(BT-723-LotResult))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-C19-KO9"
+      } ]
     }
   }, {
     "id" : "BT-723-LotResult-List",
@@ -15968,6 +16345,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-723-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'vehicle-category'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -16808,6 +17186,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "29", "30", "31", "32", "33", "34", "35", "38", "39", "40", "E3", "E4", "E5", "E6", "T01", "T02" ],
+        "value" : "WITH ND-Lot COMPUTE count(BT-735-Lot) == count(distinct-values(BT-735-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-IE5-RYC"
+      } ]
     }
   }, {
     "id" : "BT-735-Lot-List",
@@ -16822,6 +17210,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-735-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'cvd-contract-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -16863,6 +17252,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "38", "39", "40", "E4", "E5", "E6", "T02" ],
+        "value" : "WITH ND-LotResult COMPUTE count(BT-735-LotResult) == count(distinct-values(BT-735-LotResult))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-JV0-5SU"
+      } ]
     }
   }, {
     "id" : "BT-735-LotResult-List",
@@ -16877,6 +17276,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-735-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'cvd-contract-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -16931,6 +17331,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-736-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'reserved-execution'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -16976,6 +17377,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-736-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'reserved-execution'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -17011,6 +17413,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "CEI", "E1", "E3", "T01" ],
+        "value" : "WITH ND-LotProcurementDocument COMPUTE count(BT-737-Lot) == count(distinct-values(BT-737-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-84J-H6Z"
+      } ]
     }
   }, {
     "id" : "BT-737-Part",
@@ -17045,6 +17457,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "4", "5", "6", "E2" ],
+        "value" : "WITH ND-PartProcurementDocument COMPUTE count(BT-737-Part) == count(distinct-values(BT-737-Part))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-H1O-WM9"
+      } ]
     }
   }, {
     "id" : "BT-738-notice",
@@ -17278,6 +17700,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-740-Procedure-Buyer",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'buyer-contracting-type'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -17332,6 +17755,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-743-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'einvoicing'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -17377,6 +17801,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-744-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'esignature-submission'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -17653,6 +18078,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-751-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'tender-guarantee-required'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -17767,6 +18193,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-7531-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'number-weight'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -17827,6 +18254,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-7532-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'number-threshold'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -17872,6 +18300,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-754-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'accessibility'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -18171,6 +18600,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5" ],
+        "value" : "WITH ND-LotResult COMPUTE count(BT-760-LotResult) == count(distinct-values(BT-760-LotResult))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-OUU-3K9"
+      } ]
     }
   }, {
     "id" : "BT-760-LotResult-List",
@@ -18185,6 +18624,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-760-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'received-submission-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -18239,6 +18679,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-761-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'required'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -18336,6 +18777,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-763-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'tenderlot-presentation'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -18390,6 +18832,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-764-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'ecatalog-submission'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -18444,6 +18887,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-765-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'framework-agreement'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -18489,6 +18933,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-765-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'framework-agreement'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -18543,6 +18988,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-766-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'dps-usage'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -18588,6 +19034,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-766-Part",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'dps-usage'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -18720,6 +19167,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-769-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'permission'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -18820,6 +19268,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-771-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'missing-info-submission'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -18944,6 +19393,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-773-Tender",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'applicability'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -18975,6 +19425,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E3", "E4", "E5", "E6" ],
+        "value" : "WITH ND-LotProcurementScope COMPUTE count(BT-774-Lot) == count(distinct-values(BT-774-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-153-S0E"
+      } ]
     }
   }, {
     "id" : "BT-774-Lot-List",
@@ -18989,6 +19449,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-774-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'environmental-impact'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -19020,6 +19481,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E3", "E4", "E5", "E6" ],
+        "value" : "WITH ND-LotProcurementScope COMPUTE count(BT-775-Lot) == count(distinct-values(BT-775-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-350-LF0"
+      } ]
     }
   }, {
     "id" : "BT-775-Lot-List",
@@ -19034,6 +19505,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-775-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'social-objective'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -19065,6 +19537,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E3", "E4", "E5", "E6" ],
+        "value" : "WITH ND-LotProcurementScope COMPUTE count(BT-776-Lot) == count(distinct-values(BT-776-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-C9R-N3P"
+      } ]
     }
   }, {
     "id" : "BT-776-Lot-List",
@@ -19079,6 +19561,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-776-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'innovative-acquisition'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -19458,6 +19941,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-783-Review",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'review-information-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -19557,6 +20041,16 @@
     "pattern" : {
       "value" : "^(PROCEDURE|BUYER|RESULT|((PAR|LOT|GLO|RES|ORG|TPA|TPO|TEN|CON|UBO)-[0-9]{4}))$",
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5" ],
+        "value" : "WITH ND-ReviewStatus COMPUTE count(BT-786-Review) == count(distinct-values(BT-786-Review))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-FXS-FBD"
+      } ]
     }
   }, {
     "id" : "BT-787-Review",
@@ -19774,6 +20268,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-79-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'requirement-stage'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -19820,6 +20315,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5" ],
+        "value" : "WITH ND-ReviewStatus COMPUTE count(BT-790-Review) == count(distinct-values(BT-790-Review))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-6VN-7BL"
+      } ]
     }
   }, {
     "id" : "BT-790-Review-List",
@@ -19834,6 +20339,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-790-Review",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'review-decision-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -19880,6 +20386,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5" ],
+        "value" : "WITH ND-ReviewStatus COMPUTE count(BT-791-Review) == count(distinct-values(BT-791-Review))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-MKU-QPQ"
+      } ]
     }
   }, {
     "id" : "BT-791-Review-List",
@@ -19894,6 +20410,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-791-Review",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'irregularity-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -19940,6 +20457,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5" ],
+        "value" : "WITH ND-ReviewStatus COMPUTE count(BT-792-Review) == count(distinct-values(BT-792-Review))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-K9C-3NQ"
+      } ]
     }
   }, {
     "id" : "BT-792-Review-List",
@@ -19954,6 +20481,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-792-Review",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'remedy-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -20300,6 +20828,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-799-ReviewBody",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'review-body-type'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -20417,6 +20946,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-801-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'nda'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -20571,6 +21101,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-804-Review",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'review'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -20602,6 +21133,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E3", "E4", "E5", "E6" ],
+        "value" : "WITH ND-Lot COMPUTE count(BT-805-Lot) == count(distinct-values(BT-805-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-XK4-A7C"
+      } ]
     }
   }, {
     "id" : "BT-805-Lot-List",
@@ -20616,6 +21157,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-805-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'gpp-criteria'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -20656,6 +21198,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "CEI", "E3" ],
+        "value" : "WITH ND-TendererQualificationRequestSources COMPUTE count(BT-806-Procedure) == count(distinct-values(BT-806-Procedure))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-J7E-Z3K"
+      } ]
     }
   }, {
     "id" : "BT-806-Procedure-List",
@@ -20670,6 +21222,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-806-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'exclusion-grounds-source'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -20726,6 +21279,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-807-Review",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'organization'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -20764,6 +21318,16 @@
     "pattern" : {
       "value" : "^ORG-[0-9]{4}$",
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5" ],
+        "value" : "WITH ND-ReviewStatus COMPUTE count(BT-808-Review) == count(distinct-values(BT-808-Review))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-ZSN-03P"
+      } ]
     }
   }, {
     "id" : "BT-808-Review-Scheme",
@@ -20782,6 +21346,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "BT-808-Review",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'organization'",
     "legalType" : "IDENTIFIER",
     "repeatable" : false
   }, {
@@ -20855,6 +21420,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-809-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'selection-criterion'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -20900,6 +21466,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-810-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'eed-scope'",
     "legalType" : "INDICATOR",
     "repeatable" : false
   }, {
@@ -20950,6 +21517,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-811(a)-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'energy-efficiency-basis'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -21010,6 +21578,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-811(a)-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'energy-efficiency-basis'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -21070,6 +21639,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-811(b)-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'energy-efficiency-item'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -21140,6 +21710,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-811(b)-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'energy-efficiency-item'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -21200,6 +21771,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-812-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'energy-efficiency-label'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -21351,6 +21923,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "CEI", "E3" ],
+        "value" : "WITH ND-SelectionCriteriaSources COMPUTE count(BT-821-Lot) == count(distinct-values(BT-821-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-AYD-85H"
+      } ]
     }
   }, {
     "id" : "BT-821-Lot-List",
@@ -21365,6 +21947,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "BT-821-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'selection-criteria-source'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -21615,6 +22198,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "CEI", "E1", "E3" ],
+        "value" : "WITH ND-Lot COMPUTE count(BT-97-Lot) == count(distinct-values(BT-97-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-Z0L-43E"
+      } ]
     }
   }, {
     "id" : "BT-98-Lot",
@@ -21872,6 +22465,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPP-010-notice",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'ojs-notice-id'",
     "repeatable" : false
   }, {
     "id" : "OPP-011-notice",
@@ -21903,6 +22497,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPP-011-notice",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'ojs-id'",
     "repeatable" : false
   }, {
     "id" : "OPP-012-notice",
@@ -22134,6 +22729,16 @@
         "listName" : "contract-detail"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "T02" ],
+        "value" : "WITH ND-LotTender COMPUTE count(OPP-030-Tender) == count(distinct-values(OPP-030-Tender))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-2EK-PWS"
+      } ]
     }
   }, {
     "id" : "OPP-030-Tender-List",
@@ -22148,6 +22753,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPP-030-Tender",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'contract-detail'",
     "repeatable" : false
   }, {
     "id" : "OPP-031-Tender",
@@ -22283,6 +22889,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPP-033-Tender",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'rewards-penalties'",
     "repeatable" : false
   }, {
     "id" : "OPP-034-Tender",
@@ -22349,6 +22956,7 @@
     } ],
     "type" : "code",
     "attributes" : [ "OPP-035-Tender-List" ],
+    "calculatedValue" : "WITH ND-Root COMPUTE 'all-rev-tic'",
     "repeatable" : false,
     "forbidden" : {
       "value" : false,
@@ -22389,6 +22997,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPP-035-Tender",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'contract-detail'",
     "repeatable" : false
   }, {
     "id" : "OPP-040-Procedure",
@@ -22435,6 +23044,11 @@
         "value" : "WITH OPP-040-Procedure COMPUTE OPP-040-Procedure is unique in /OPP-040-Procedure",
         "severity" : "ERROR",
         "message" : "rule|text|R-YJ9-NS4"
+      }, {
+        "noticeTypes" : [ "T01", "T02" ],
+        "value" : "WITH ND-ProcedureProcurementScope COMPUTE count(OPP-040-Procedure) == count(distinct-values(OPP-040-Procedure))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-X5L-7IK"
       } ]
     }
   }, {
@@ -22450,6 +23064,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPP-040-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'transport-service'",
     "repeatable" : false
   }, {
     "id" : "OPP-050-Organization",
@@ -22716,6 +23331,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPP-070-notice",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'notice-subtype'",
     "repeatable" : false
   }, {
     "id" : "OPP-080-Tender",
@@ -22756,6 +23372,7 @@
     "type" : "text",
     "attributeName" : "unitCode",
     "attributeOf" : "OPP-080-Tender",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'KTM'",
     "repeatable" : false
   }, {
     "id" : "OPP-090-Procedure",
@@ -22805,6 +23422,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPP-090-Procedure",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'ojs-notice-id'",
     "repeatable" : false
   }, {
     "id" : "OPP-100-Business",
@@ -22857,6 +23475,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPP-100-Business",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'notice-purpose'",
     "repeatable" : false
   }, {
     "id" : "OPP-105-Business",
@@ -22903,6 +23522,11 @@
         "value" : "WITH OPP-105-Business COMPUTE OPP-105-Business is unique in /OPP-105-Business",
         "severity" : "ERROR",
         "message" : "rule|text|R-GSS-X32"
+      }, {
+        "noticeTypes" : [ "X02" ],
+        "value" : "WITH ND-Root COMPUTE count(OPP-105-Business) == count(distinct-values(OPP-105-Business))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-OWU-D67"
       } ]
     }
   }, {
@@ -22918,6 +23542,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPP-105-Business",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'main-activity'",
     "repeatable" : false
   }, {
     "id" : "OPP-110-Business",
@@ -23054,6 +23679,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPP-112-Business",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'country'",
     "repeatable" : false
   }, {
     "id" : "OPP-113-Business-European",
@@ -23455,6 +24081,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPT-030-Procedure-SProvider",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'organisation-role'",
     "repeatable" : false
   }, {
     "id" : "OPT-060-Lot",
@@ -23468,6 +24095,7 @@
     } ],
     "type" : "code",
     "attributes" : [ "OPT-060-Lot-List" ],
+    "calculatedValue" : "WITH ND-Root COMPUTE 'performance'",
     "legalType" : "CODE",
     "repeatable" : false,
     "forbidden" : {
@@ -23508,6 +24136,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPT-060-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'conditions'",
     "legalType" : "CODE",
     "repeatable" : false
   }, {
@@ -23606,6 +24235,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "T02" ],
+        "value" : "WITH ND-LotTenderingTerms COMPUTE count(OPT-071-Lot) == count(distinct-values(OPT-071-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-EZ4-9BN"
+      } ]
     }
   }, {
     "id" : "OPT-071-Lot-List",
@@ -23620,6 +24259,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPT-071-Lot",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'customer-service'",
     "repeatable" : false
   }, {
     "id" : "OPT-072-Lot",
@@ -23686,6 +24326,7 @@
     } ],
     "type" : "code",
     "attributes" : [ "OPT-080-LotResult-List" ],
+    "calculatedValue" : "WITH ND-Root COMPUTE 'nrg-con-yr'",
     "repeatable" : false,
     "forbidden" : {
       "value" : false,
@@ -23731,6 +24372,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPT-080-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'metric-type'",
     "repeatable" : false
   }, {
     "id" : "OPT-081-LotResult",
@@ -23744,6 +24386,7 @@
     } ],
     "type" : "code",
     "attributes" : [ "OPT-081-LotResult-List" ],
+    "calculatedValue" : "WITH ND-Root COMPUTE 'nrg-sav-yr'",
     "repeatable" : false,
     "forbidden" : {
       "value" : false,
@@ -23789,6 +24432,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPT-081-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'metric-type'",
     "repeatable" : false
   }, {
     "id" : "OPT-090-Lot",
@@ -23801,6 +24445,7 @@
       "cbc:Name" : 2
     } ],
     "type" : "code",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'buyer-categories'",
     "repeatable" : false,
     "forbidden" : {
       "value" : false,
@@ -23936,6 +24581,7 @@
       "cbc:ID" : 2
     } ],
     "type" : "id",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'unused-id'",
     "repeatable" : false,
     "forbidden" : {
       "value" : false,
@@ -23957,6 +24603,7 @@
       "cbc:ID" : 2
     } ],
     "type" : "id",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'unused-id'",
     "repeatable" : false,
     "forbidden" : {
       "value" : false,
@@ -23978,6 +24625,7 @@
       "cbc:ID" : 2
     } ],
     "type" : "id",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'unused-id'",
     "repeatable" : false,
     "forbidden" : {
       "value" : false,
@@ -23999,6 +24647,7 @@
       "cbc:ID" : 2
     } ],
     "type" : "id",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'unused-id'",
     "repeatable" : false,
     "forbidden" : {
       "value" : false,
@@ -24020,6 +24669,7 @@
       "cbc:ID" : 2
     } ],
     "type" : "id",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'unused-id'",
     "repeatable" : false,
     "forbidden" : {
       "value" : false,
@@ -24041,6 +24691,7 @@
       "cbc:ID" : 2
     } ],
     "type" : "id",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'unused-id'",
     "repeatable" : false,
     "forbidden" : {
       "value" : false,
@@ -24182,6 +24833,7 @@
       "cbc:ID" : 2
     } ],
     "type" : "id",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'procurement_document_id'",
     "maxLength" : 100,
     "repeatable" : false,
     "forbidden" : {
@@ -24207,6 +24859,16 @@
         "value" : true,
         "severity" : "ERROR"
       } ]
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "CEI", "E1", "E3", "T01" ],
+        "value" : "WITH ND-Lot COMPUTE count(OPT-140-Lot) == count(distinct-values(OPT-140-Lot))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-5DY-WRA"
+      } ]
     }
   }, {
     "id" : "OPT-140-Part",
@@ -24219,6 +24881,7 @@
       "cbc:ID" : 2
     } ],
     "type" : "id",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'procurement_document_id'",
     "maxLength" : 100,
     "repeatable" : false,
     "forbidden" : {
@@ -24243,6 +24906,16 @@
         "condition" : "WITH ND-PartProcurementDocument COMPUTE not(BT-14-Part is not present)",
         "value" : true,
         "severity" : "ERROR"
+      } ]
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "4", "5", "6", "E2" ],
+        "value" : "WITH ND-Part COMPUTE count(OPT-140-Part) == count(distinct-values(OPT-140-Part))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-3Y9-519"
       } ]
     }
   }, {
@@ -24278,6 +24951,16 @@
         "type" : "flat"
       },
       "severity" : "ERROR"
+    },
+    "assert" : {
+      "value" : "WITH ND-Root COMPUTE TRUE",
+      "severity" : "ERROR",
+      "constraints" : [ {
+        "noticeTypes" : [ "29", "30", "31", "32", "33", "34", "35", "38", "39", "40", "E4", "E5", "E6", "T02" ],
+        "value" : "WITH ND-ProcurementDetailsLotResult COMPUTE count(OPT-155-LotResult) == count(distinct-values(OPT-155-LotResult))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-3LC-YYC"
+      } ]
     }
   }, {
     "id" : "OPT-155-LotResult-List",
@@ -24292,6 +24975,7 @@
     "type" : "text",
     "attributeName" : "listName",
     "attributeOf" : "OPT-155-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'vehicles'",
     "repeatable" : false
   }, {
     "id" : "OPT-156-LotResult",
@@ -24464,6 +25148,11 @@
         "value" : "WITH ND-Company COMPUTE ((OPT-200-Organization-Company in OPT-300-Contract-Signatory) or (OPT-200-Organization-Company in OPT-300-Procedure-Buyer) or (OPT-200-Organization-Company in OPT-300-Procedure-SProvider) or (OPT-200-Organization-Company in OPT-300-Tenderer) or (OPT-200-Organization-Company in OPT-301-Lot-AddInfo) or (OPT-200-Organization-Company in OPT-301-Lot-DocProvider) or (OPT-200-Organization-Company in OPT-301-Lot-EmployLegis) or (OPT-200-Organization-Company in OPT-301-Lot-EnvironLegis) or (OPT-200-Organization-Company in OPT-301-Lot-FiscalLegis) or (OPT-200-Organization-Company in OPT-301-Lot-Mediator) or (OPT-200-Organization-Company in OPT-301-Lot-ReviewInfo) or (OPT-200-Organization-Company in OPT-301-Lot-ReviewOrg) or (OPT-200-Organization-Company in OPT-301-Lot-TenderEval) or (OPT-200-Organization-Company in OPT-301-Lot-TenderReceipt) or (OPT-200-Organization-Company in OPT-301-LotResult-Financing) or (OPT-200-Organization-Company in OPT-301-LotResult-Paying) or (OPT-200-Organization-Company in OPT-301-Part-AddInfo) or (OPT-200-Organization-Company in OPT-301-Part-DocProvider) or (OPT-200-Organization-Company in OPT-301-Part-EmployLegis) or (OPT-200-Organization-Company in OPT-301-Part-EnvironLegis) or (OPT-200-Organization-Company in OPT-301-Part-FiscalLegis) or (OPT-200-Organization-Company in OPT-301-Part-Mediator) or (OPT-200-Organization-Company in OPT-301-Part-ReviewInfo) or (OPT-200-Organization-Company in OPT-301-Part-ReviewOrg) or (OPT-200-Organization-Company in OPT-301-Part-TenderEval) or (OPT-200-Organization-Company in OPT-301-Part-TenderReceipt) or (OPT-200-Organization-Company in BT-807-Review) or (OPT-200-Organization-Company in BT-808-Review) or (OPT-200-Organization-Company in OPT-301-Tenderer-MainCont) or (OPT-200-Organization-Company in OPT-301-Tenderer-SubCont))",
         "severity" : "ERROR",
         "message" : "rule|text|R-REA-SY4"
+      }, {
+        "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E2", "E3", "E4", "E5", "E6", "T01", "T02" ],
+        "value" : "WITH ND-Root COMPUTE count(OPT-200-Organization-Company[OPP-050-Organization == TRUE]) < 2",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-LYL-6W2"
       } ]
     }
   }, {
@@ -24481,6 +25170,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-200-Organization-Company",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'organization'",
     "repeatable" : false
   }, {
     "id" : "OPT-201-Organization-TouchPoint",
@@ -24545,6 +25235,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-201-Organization-TouchPoint",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'touchpoint'",
     "repeatable" : false
   }, {
     "id" : "OPT-202-UBO",
@@ -24615,6 +25306,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-202-UBO",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'ubo'",
     "repeatable" : false
   }, {
     "id" : "OPT-210-Tenderer",
@@ -24688,6 +25380,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-210-Tenderer",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'tendering-party'",
     "repeatable" : false
   }, {
     "id" : "OPT-211-Tenderer",
@@ -24751,6 +25444,11 @@
         "value" : "WITH ND-SettledContract COMPUTE every text:$signatory in OPT-300-Contract-Signatory satisfies ($signatory in /OPT-200-Organization-Company)",
         "severity" : "ERROR",
         "message" : "rule|text|R-4ZU-5UE"
+      }, {
+        "noticeTypes" : [ "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E4", "E5", "E6" ],
+        "value" : "WITH ND-SettledContract COMPUTE count(OPT-300-Contract-Signatory) == count(distinct-values(OPT-300-Contract-Signatory))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-641-FPR"
       } ]
     }
   }, {
@@ -24768,6 +25466,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-300-Contract-Signatory",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'organization'",
     "repeatable" : false
   }, {
     "id" : "OPT-300-Procedure-Buyer",
@@ -24840,6 +25539,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-300-Procedure-Buyer",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'organization'",
     "repeatable" : false
   }, {
     "id" : "OPT-300-Procedure-SProvider",
@@ -24878,6 +25578,11 @@
         "value" : "WITH ND-Buyer COMPUTE every text:$provider in OPT-300-Procedure-SProvider satisfies ($provider in /OPT-200-Organization-Company)",
         "severity" : "ERROR",
         "message" : "rule|text|R-6SO-EH5"
+      }, {
+        "noticeTypes" : [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "CEI", "E1", "E2", "E3", "E4", "E5", "E6", "T01", "T02" ],
+        "value" : "WITH ND-ContractingParty COMPUTE count(OPT-300-Procedure-SProvider) == count(distinct-values(OPT-300-Procedure-SProvider))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-JS4-9RM"
       } ]
     }
   }, {
@@ -24895,6 +25600,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-300-Procedure-SProvider",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'organization'",
     "repeatable" : false
   }, {
     "id" : "OPT-300-Tenderer",
@@ -25013,6 +25719,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-300-Tenderer",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'organization'",
     "repeatable" : false
   }, {
     "id" : "OPT-301-Lot-AddInfo",
@@ -25740,6 +26447,11 @@
         "value" : "WITH ND-LotResult COMPUTE every text:$financing in OPT-301-LotResult-Financing satisfies ($financing in /OPT-200-Organization-Company)",
         "severity" : "ERROR",
         "message" : "rule|text|R-OYW-GFQ"
+      }, {
+        "noticeTypes" : [ "25", "26", "27", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E4", "E5", "E6" ],
+        "value" : "WITH ND-LotResult COMPUTE count(OPT-301-LotResult-Financing) == count(distinct-values(OPT-301-LotResult-Financing))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-8KH-1QO"
       } ]
     }
   }, {
@@ -25757,6 +26469,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-301-LotResult-Financing",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'organization'",
     "repeatable" : false
   }, {
     "id" : "OPT-301-LotResult-Paying",
@@ -25795,6 +26508,11 @@
         "value" : "WITH ND-LotResult COMPUTE every text:$payer in OPT-301-LotResult-Paying satisfies ($payer in /OPT-200-Organization-Company)",
         "severity" : "ERROR",
         "message" : "rule|text|R-7RA-6G3"
+      }, {
+        "noticeTypes" : [ "25", "26", "27", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E4", "E5", "E6" ],
+        "value" : "WITH ND-LotResult COMPUTE count(OPT-301-LotResult-Paying) == count(distinct-values(OPT-301-LotResult-Paying))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-JI0-FGD"
       } ]
     }
   }, {
@@ -25812,6 +26530,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-301-LotResult-Paying",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'organization'",
     "repeatable" : false
   }, {
     "id" : "OPT-301-Part-AddInfo",
@@ -26532,6 +27251,11 @@
         "value" : "WITH ND-SubContractor COMPUTE every text:$main in OPT-301-Tenderer-MainCont satisfies ($main in OPT-300-Tenderer)",
         "severity" : "ERROR",
         "message" : "rule|text|R-E0N-SIV"
+      }, {
+        "noticeTypes" : [ "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E4", "E5", "E6", "T02" ],
+        "value" : "WITH ND-SubContractor COMPUTE count(OPT-301-Tenderer-MainCont) == count(distinct-values(OPT-301-Tenderer-MainCont))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-CH5-Q78"
       } ]
     }
   }, {
@@ -26547,6 +27271,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-301-Tenderer-MainCont",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'organization'",
     "repeatable" : false
   }, {
     "id" : "OPT-301-Tenderer-SubCont",
@@ -26663,6 +27388,11 @@
         "value" : "WITH ND-TenderingParty COMPUTE every text:$mediator in /OPT-301-Lot-Mediator satisfies $mediator not in OPT-301-Tenderer-SubCont",
         "severity" : "ERROR",
         "message" : "rule|text|R-ZZN-FX4"
+      }, {
+        "noticeTypes" : [ "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E4", "E5", "E6", "T02" ],
+        "value" : "WITH ND-TenderingParty COMPUTE count(OPT-301-Tenderer-SubCont) == count(distinct-values(OPT-301-Tenderer-SubCont))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-QZV-MQW"
       } ]
     }
   }, {
@@ -26678,6 +27408,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-301-Tenderer-SubCont",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'organization'",
     "repeatable" : false
   }, {
     "id" : "OPT-302-Organization",
@@ -26719,6 +27450,11 @@
         "value" : "WITH ND-Organization COMPUTE every text:$ubo in OPT-302-Organization satisfies ($ubo in OPT-202-UBO)",
         "severity" : "ERROR",
         "message" : "rule|text|R-IWN-04T"
+      }, {
+        "noticeTypes" : [ "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "E4", "E5", "T02" ],
+        "value" : "WITH ND-Organization COMPUTE count(OPT-302-Organization) == count(distinct-values(OPT-302-Organization))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-PJW-Z6O"
       } ]
     }
   }, {
@@ -26734,6 +27470,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-302-Organization",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'ubo'",
     "repeatable" : false
   }, {
     "id" : "OPT-310-Tender",
@@ -26803,6 +27540,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-310-Tender",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'tendering-party'",
     "repeatable" : false
   }, {
     "id" : "OPT-315-LotResult",
@@ -26864,6 +27602,11 @@
         "value" : "WITH ND-LotResult COMPUTE every text:$contract in OPT-315-LotResult satisfies ($contract in OPT-316-Contract)",
         "severity" : "ERROR",
         "message" : "rule|text|R-AL8-1DG"
+      }, {
+        "noticeTypes" : [ "25", "26", "27", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E4", "E5", "E6", "T02" ],
+        "value" : "WITH ND-LotResult COMPUTE count(OPT-315-LotResult) == count(distinct-values(OPT-315-LotResult))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-ARX-ZQK"
       } ]
     }
   }, {
@@ -26879,6 +27622,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-315-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'contract'",
     "repeatable" : false
   }, {
     "id" : "OPT-316-Contract",
@@ -26963,6 +27707,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-316-Contract",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'contract'",
     "repeatable" : false
   }, {
     "id" : "OPT-320-LotResult",
@@ -27028,6 +27773,11 @@
         "value" : "WITH ND-LotResult COMPUTE every text:$tender in OPT-320-LotResult satisfies ($tender in OPT-321-Tender)",
         "severity" : "ERROR",
         "message" : "rule|text|R-XDN-62E"
+      }, {
+        "noticeTypes" : [ "25", "26", "27", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "E4", "E5", "E6", "T02" ],
+        "value" : "WITH ND-LotResult COMPUTE count(OPT-320-LotResult) == count(distinct-values(OPT-320-LotResult))",
+        "severity" : "ERROR",
+        "message" : "rule|text|R-D7Z-16P"
       } ]
     }
   }, {
@@ -27043,6 +27793,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-320-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'tender'",
     "repeatable" : false
   }, {
     "id" : "OPT-321-Tender",
@@ -27117,6 +27868,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-321-Tender",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'tender'",
     "repeatable" : false
   }, {
     "id" : "OPT-322-LotResult",
@@ -27182,6 +27934,7 @@
     "type" : "text",
     "attributeName" : "schemeName",
     "attributeOf" : "OPT-322-LotResult",
+    "calculatedValue" : "WITH ND-Root COMPUTE 'result'",
     "repeatable" : false
   }, {
     "id" : "OPT-999-notice",
@@ -27196,6 +27949,7 @@
       "cbc:AwardDate" : 6
     } ],
     "type" : "date",
+    "calculatedValue" : "WITH ND-Root COMPUTE 2000-01-01Z",
     "repeatable" : false,
     "forbidden" : {
       "value" : false,

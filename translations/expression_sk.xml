@@ -127,7 +127,6 @@
 <entry key="expression|name|353">'Druh postupu' (BT-105) nie je 'Verejná súťaž', 'Užšia súťaž' alebo 'Rokovacie konanie so zverejnením výzvy na súťaž/súťažné obstarávanie s rokovacím konaním'</entry>
 <entry key="expression|name|354">'Druh postupu' (BT-105) nie je 'Užšia súťaž' alebo 'Rokovacie konanie so zverejnením výzvy na súťaž/súťažné obstarávanie s rokovacím konaním'</entry>
 <entry key="expression|name|355">Organizácia nie je kupujúcim alebo je len jeden kupujúci</entry>
-<entry key="expression|name|357">'Právny základ' (BT-01) je 'Smernica 2014/23/EÚ', a 'Druh postupu' (BT-105) je 'Rokovacie konanie bez zverejnenia výzvy na súťaž' alebo 'Iný jednofázový postup' alebo 'Iný viacfázový postup'</entry>
 <entry key="expression|name|358">'Typ údajnej nezrovnalosti' (BT-636-LotResult) nie je vyplnený</entry>
 <entry key="expression|name|359">'Počet sťažovateľov' (BT-712(a)-LotResult) nie je vyplnený</entry>
 <entry key="expression|name|361">Trvanie časti musí byť dlhšie ako 4 roky</entry>
@@ -248,9 +247,7 @@
 <entry key="expression|name|615">Kód kritéria výberu (BT-809) neexistuje</entry>
 <entry key="expression|name|616">Organizácia je kupujúci, a dynamický nákupný systém je tiež použiteľný kupujúcimi, ktorí nie sú uvedení v tomto oznámení, a 'Centrálna obstarávacia organizácia, ktorá obstaráva dodávky tovaru a/alebo služby určené pre iných kupujúcich' (OPP-052) nie je vyplnený</entry>
 <entry key="expression|name|617">Organizácia je kupujúci, a dynamický nákupný systém je tiež použiteľný kupujúcimi, ktorí nie sú uvedení v tomto oznámení, a 'Centrálna obstarávacia organizácia, ktorá obstaráva dodávky tovaru a/alebo služby určené pre iných kupujúcich' (OPP-052) nie je vyplnený</entry>
-<entry key="expression|name|619">'Postup je zrýchlený' (BT-106-Procedure) je 'áno'</entry>
 <entry key="expression|name|62">'Stav výberu víťaza' (BT-142-LotResult) nie je 'Nebol vybratý žiadny víťaz a súťaž je ukončená.'</entry>
-<entry key="expression|name|620">'Postup je zrýchlený' (BT-106-Procedure) je 'áno'</entry>
 <entry key="expression|name|621">Oznámenie nebolo identifikované ako 'Zdroj dôvodov na vylúčenie'</entry>
 <entry key="expression|name|622">Krajina podnikania (BT-514-Business) používa poštové smerové čísla</entry>
 <entry key="expression|name|623">Krajina organizácie (BT-514-Organization-Company) používa poštové smerové čísla</entry>
