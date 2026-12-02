@@ -7,7 +7,8 @@
     "displayTypes" : [ "TEXTBOX" ],
     "attribute" : {
       "name" : "currencyID",
-      "description" : "ISO 4217 currency code"
+      "description" : "ISO 4217 currency code",
+      "type" : "currency"
     }
   }, {
     "type" : "code",
@@ -17,8 +18,16 @@
     "displayTypes" : [ "COMBOBOX", "RADIO" ],
     "attribute" : {
       "name" : "listName",
-      "description" : "Codelist identifier"
+      "description" : "Codelist identifier",
+      "type" : "text"
     }
+  }, {
+    "type" : "currency",
+    "description" : "Currency code (ISO 4217)",
+    "valueType" : "string",
+    "maskingValue" : "unpublished",
+    "displayTypes" : [ "COMBOBOX" ],
+    "listName" : "currency"
   }, {
     "type" : "date",
     "description" : "Date value with timezone",
@@ -28,8 +37,21 @@
   }, {
     "type" : "duration",
     "description" : "DateTime duration",
+    "valueType" : "integer",
     "maskingValue" : "-1",
-    "displayTypes" : [ "TEXTBOX" ]
+    "displayTypes" : [ "TEXTBOX" ],
+    "attribute" : {
+      "name" : "unitCode",
+      "description" : "Unit of the duration",
+      "type" : "duration-unit"
+    }
+  }, {
+    "type" : "duration-unit",
+    "description" : "Unit of a duration",
+    "valueType" : "string",
+    "maskingValue" : "unpublished",
+    "displayTypes" : [ "COMBOBOX" ],
+    "listName" : "timeperiod"
   }, {
     "type" : "email",
     "description" : "Email address string",
@@ -44,7 +66,8 @@
     "displayTypes" : [ "TEXTBOX" ],
     "attribute" : {
       "name" : "schemeName",
-      "description" : "Identifier scheme name"
+      "description" : "Identifier scheme name",
+      "type" : "text"
     }
   }, {
     "type" : "id-ref",
@@ -54,7 +77,8 @@
     "displayTypes" : [ "COMBOBOX" ],
     "attribute" : {
       "name" : "schemeName",
-      "description" : "Identifier scheme name"
+      "description" : "Identifier scheme name",
+      "type" : "text"
     }
   }, {
     "type" : "indicator",
@@ -76,8 +100,16 @@
     "displayTypes" : [ "COMBOBOX", "RADIO" ],
     "attribute" : {
       "name" : "listName",
-      "description" : "Codelist identifier"
+      "description" : "Codelist identifier",
+      "type" : "text"
     }
+  }, {
+    "type" : "language",
+    "description" : "Language code",
+    "valueType" : "string",
+    "maskingValue" : "unpublished",
+    "displayTypes" : [ "COMBOBOX" ],
+    "listName" : "language"
   }, {
     "type" : "measure",
     "description" : "Numeric value with unit of measure",
@@ -86,8 +118,16 @@
     "displayTypes" : [ "TEXTBOX" ],
     "attribute" : {
       "name" : "unitCode",
-      "description" : "UN/ECE Recommendation 20 unit code"
+      "description" : "UN/ECE Recommendation 20 unit code",
+      "type" : "measurement-unit"
     }
+  }, {
+    "type" : "measurement-unit",
+    "description" : "Unit of measure",
+    "valueType" : "string",
+    "maskingValue" : "unpublished",
+    "displayTypes" : [ "COMBOBOX" ],
+    "listName" : "measurement-unit"
   }, {
     "type" : "number",
     "description" : "Numeric value with optional decimals",
@@ -114,7 +154,8 @@
     "displayTypes" : [ "TEXTBOX", "TEXTAREA" ],
     "attribute" : {
       "name" : "languageID",
-      "description" : "ISO 639-1 language code"
+      "description" : "ISO 639-1 language code",
+      "type" : "language"
     }
   }, {
     "type" : "time",
