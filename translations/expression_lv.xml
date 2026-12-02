@@ -127,7 +127,6 @@
 <entry key="expression|name|353">'Procedūras veids' (BT-105) nav 'Atklāta', 'Slēgta' vai 'Sarunu procedūra ar iepirkuma iepriekšēju izsludināšanu/konkursa procedūra ar sarunām'</entry>
 <entry key="expression|name|354">'Procedūras veids' (BT-105) nav 'Slēgta' vai 'Sarunu procedūra ar iepirkuma iepriekšēju izsludināšanu/konkursa procedūra ar sarunām'</entry>
 <entry key="expression|name|355">Organizācija nav pircējs, vai ir tikai viens pircējs</entry>
-<entry key="expression|name|357">'Juridiskais pamats' (BT-01) ir 'Direktīva 2014/23/ES', un 'Procedūras veids' (BT-105) ir 'Sarunu procedūra bez iepirkuma iepriekšējas izsludināšanas' vai 'Cita vienpakāpes procedūra' vai 'Cita daudzpakāpju procedūra'</entry>
 <entry key="expression|name|358">'Norādīto pārkāpumu raksturs' (BT-636-LotResult) nav aizpildīta</entry>
 <entry key="expression|name|359">'Sūdzību skaits' (BT-712(a)-LotResult) nav aizpildīta</entry>
 <entry key="expression|name|361">Daļas ilgumam ir jābūt lielākam par 4 gadiem</entry>
@@ -248,9 +247,7 @@
 <entry key="expression|name|615">Izvēles kritērija (BT-809) kods neeksistē</entry>
 <entry key="expression|name|616">Organizācija ir pircējs, un dinamiskā iepirkuma sistēma ir arī izmantojama pircējiem, kas nav norādīti šajā paziņojumā, un 'Centralizēto iepirkumu struktūra, kas iegādājas citiem pircējiem paredzētas preces un/vai pakalpojumus' (OPP-052) nav aizpildīts</entry>
 <entry key="expression|name|617">Organizācija ir pircējs, un dinamiskā iepirkuma sistēma ir arī izmantojama pircējiem, kas nav norādīti šajā paziņojumā, un 'Centralizēto iepirkumu struktūra, kas iegādājas citiem pircējiem paredzētas preces un/vai pakalpojumus' (OPP-052) nav aizpildīts</entry>
-<entry key="expression|name|619">'Procedūra ir paātrināta' (BT-106-Procedure) ir 'jā'</entry>
 <entry key="expression|name|62">'Uzvarētāja atlases statuss' (BT-142-LotResult) nav 'Uzvarētājs netika izraudzīts, un konkurss ir slēgts.'</entry>
-<entry key="expression|name|620">'Procedūra ir paātrināta' (BT-106-Procedure) ir 'jā'</entry>
 <entry key="expression|name|621">Paziņojums nav identificēts kā 'Izslēgšanas iemeslu avots'</entry>
 <entry key="expression|name|622">Biznesa valsts (BT-514-Business) izmanto pasta kodus</entry>
 <entry key="expression|name|623">Organizācijas valsts (BT-514-Organization-Company) izmanto pasta kodus</entry>

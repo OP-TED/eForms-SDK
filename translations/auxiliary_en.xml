@@ -4,6 +4,8 @@
 <comment>auxiliary in English. File generated from metadata database.</comment>
 <entry key="auxiliary|text|accessibility">Accessibility criteria</entry>
 <entry key="auxiliary|text|adhoc-communication">Ad hoc communication channel</entry>
+<entry key="auxiliary|text|api-error">An external validation service returned an error.</entry>
+<entry key="auxiliary|text|api-warning">An external validation service was unavailable. The result could not be verified.</entry>
 <entry key="auxiliary|text|award-criteria">Award criteria</entry>
 <entry key="auxiliary|text|award-criterion-fixed-dimension">Category of award fixed criterion</entry>
 <entry key="auxiliary|text|award-criterion-threshold-dimension">Category of award threshold criterion</entry>
@@ -11,9 +13,7 @@
 <entry key="auxiliary|text|beneficial-owner">Beneficial owner</entry>
 <entry key="auxiliary|text|buyer">Buyer</entry>
 <entry key="auxiliary|text|buyer-competent">Competent authority</entry>
-<entry key="auxiliary|text|buyer.plural">Buyers</entry>
 <entry key="auxiliary|text|change">Change</entry>
-<entry key="auxiliary|text|change-notice">Change notice</entry>
 <entry key="auxiliary|text|company">Name and address of the company/society</entry>
 <entry key="auxiliary|text|concession-value">Concession value</entry>
 <entry key="auxiliary|text|conditions-contract">Conditions relating to the contract</entry>
@@ -50,12 +50,10 @@
 <entry key="auxiliary|text|legal-basis">Legal basis</entry>
 <entry key="auxiliary|text|legaltype-competent">Legal type of the competent authority</entry>
 <entry key="auxiliary|text|lot">Lot</entry>
-<entry key="auxiliary|text|lot.plural">Lots</entry>
 <entry key="auxiliary|text|modification">Modification</entry>
 <entry key="auxiliary|text|non-leaders-tendering-party">Official names of the non-leaders of the tendering party</entry>
 <entry key="auxiliary|text|non-winning-tender">Non-winning tenderers</entry>
 <entry key="auxiliary|text|notice-information">Notice information</entry>
-<entry key="auxiliary|text|notice-on-ted">See the notice on TED website</entry>
 <entry key="auxiliary|text|object">Object</entry>
 <entry key="auxiliary|text|options">Options</entry>
 <entry key="auxiliary|text|organisation-esender">TED eSender</entry>
@@ -108,8 +106,6 @@
 <entry key="auxiliary|text|strategic-procurement">Strategic procurement</entry>
 <entry key="auxiliary|text|subcontracting-terms">Subcontracting</entry>
 <entry key="auxiliary|text|submission-terms">Terms of submission</entry>
-<entry key="auxiliary|text|summary">Summary</entry>
-<entry key="auxiliary|text|table-of-contents">Table of contents</entry>
 <entry key="auxiliary|text|techniques">Techniques</entry>
 <entry key="auxiliary|text|tender">Tender</entry>
 <entry key="auxiliary|text|tenderer-subcontractor">Subcontractors of the tenderer</entry>

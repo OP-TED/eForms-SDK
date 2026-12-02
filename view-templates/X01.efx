@@ -2,6 +2,7 @@
 // File generated from metadata database
 LET $lot-by-lot-or-gol-id INDEX BT-137-Lot BY BT-137-Lot;
 LET $lot-name-by-lot-or-gol-id INDEX BT-21-Lot BY BT-137-Lot;
+LET text*:$tender_ids_global = OPT-321-Tender;
 LET indicator:?exists-common-value(text*:$seq1, text*:$seq2) = (count(value-intersect($seq1, $seq2)) > 0); 
  // GLOBALS 
 // LET $lot-name-by-gol-id INDEX BT-21-Lot BY ( for text:$this-lot-id in BT-137-Lot return BT-330-Procedure[ $this-lot-id in BT-1375-Procedure]);
@@ -19,6 +20,17 @@ WHEN $org-tpo-id in OPT-200-Organization-Company DISPLAY #{${$label-id}}: ${BT-5
 --- TEMPLATE roles-and-org-names ---
 LET text:$label-id, text*:$org-ids;
 DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organization-Company[OPT-200-Organization-Company == $org-id]:preferredLanguageText};
+
+--- TEMPLATE tenderer-and-subcontractors ---
+LET text:$label-id, text*:$org-ids;
+DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organization-Company[OPT-200-Organization-Company == $org-id]:preferredLanguageText};
+// Draft lines (TEDEMD-790, TEDEMD-957), kept as comments until they are ready: the subcontractors of the tenderer.
+// To activate them: remove the "// " of the lines for the leader or for the non-leader, and give this template two more
+// parameters, because they use $tenderer_id and $tpaid of the calling line, which a template does not see.
+// WITH OPT-300-Tenderer[OPT-300-Tenderer[OPT-210-Tenderer in $tpaid] == $tenderer_id] WHEN count(OPT-301-Tenderer-SubCont[OPT-210-Tenderer[$tenderer_id in OPT-301-Tenderer-MainCont] in $tpaid]) > 0 DISPLAY #{auxiliary|text|tenderer-subcontractor}; // TEDEMD-957 Subcontractors of this leader $tenderer_id
+// WITH OPT-301-Tenderer-SubCont[$tenderer_id in OPT-301-Tenderer-MainCont] INVOKE roles-and-org-names('field|name|BT-500-Organization-Company', OPT-301-Tenderer-SubCont); // Subcontractor of this leader $tenderer_id
+// WITH OPT-300-Tenderer[OPT-300-Tenderer[OPT-210-Tenderer in $tpaid] == $tenderer_id] WHEN count(OPT-301-Tenderer-SubCont[OPT-210-Tenderer[$tenderer_id in OPT-301-Tenderer-MainCont] in $tpaid]) > 0 DISPLAY #{auxiliary|text|tenderer-subcontractor}; // Subcontractors of this non-leader
+// WITH OPT-301-Tenderer-SubCont[$tenderer_id in OPT-301-Tenderer-MainCont] INVOKE roles-and-org-names('field|name|BT-500-Organization-Company', OPT-301-Tenderer-SubCont); // Subcontractor of this non-leader
 
 --- MAIN ---
 9 WITH ND-Root DISPLAY #{auxiliary|text|object}; // 9 Object
@@ -43,7 +55,7 @@ DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organizati
 	WITH BT-758-notice DISPLAY #{name}: $value; // Change Notice Version Identifier
 	WITH BT-140-notice DISPLAY #{name}: #value; // Change Reason Code
 	WITH ND-ChangeReason[BT-762-notice is present] DISPLAY #{field|name|BT-762-notice}: ${BT-762-notice}; // Change Reason Description
-#notice-info WITH ND-Root DISPLAY #{auxiliary|text|notice-information}; // Notice information
+WITH ND-Root DISPLAY #{auxiliary|text|notice-information}; // Notice information
 	WITH BT-701-notice DISPLAY #{name}: ${BT-701-notice} - ${BT-757-notice} ; // Notice identifier / version
 	WITH BT-03-notice DISPLAY #{name}: #value; // Form type
 	WITH BT-02-notice DISPLAY #{name}: #value; // Notice type
@@ -55,36 +67,5 @@ DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organizati
 	WITH OPP-010-notice DISPLAY #{name}: $value; // Notice publication number
 	WITH OPP-011-notice DISPLAY #{name}: $value; // OJ S issue number
 	WITH OPP-012-notice DISPLAY #{name}: $value; // Publication date
-
---- HEADER ---
-// The header of the notice, as the TED website shows it: the publication number and the form type,
-// then the country of registration and the title of the announcement.
-#HEADING WITH ND-Root WHEN OPP-010-notice is present DISPLAY ${format-number(number(substring(OPP-010-notice, 1, 8)), '0')}-${substring(OPP-010-notice, 10, 4)} - #{BT-03-notice} OTHERWISE DISPLAY #{BT-03-notice}; // Publication number - form type
-#SUBHEADING WITH ND-Root WHEN OPP-112-Business is present DISPLAY #{OPP-112-Business} – ${OPP-121-Business} OTHERWISE DISPLAY #{BT-514-Business} – ${OPP-121-Business}; // Country of registration – title of the announcement
-#TITLE WITH OPP-121-Business DISPLAY $value; // Title of the announcement
-#COUNTRY WITH ND-Root WHEN OPP-112-Business is present DISPLAY #{field|name|OPP-112-Business}: #{OPP-112-Business} OTHERWISE DISPLAY #{field|name|BT-514-Business}: #{BT-514-Business}; // Country of registration
-#FORM-TYPE WITH BT-03-notice DISPLAY #{name}: #value; // Form type
-#NOTICE-TYPE WITH BT-02-notice WHEN BT-758-notice is present DISPLAY #{name}: #value - #{auxiliary|text|change-notice} OTHERWISE DISPLAY #{name}: #value; // Notice type, followed by "Change notice" when the notice changes another one, as the TED website shows it
-#PUBLICATION-NUMBER WITH OPP-010-notice DISPLAY #{name}: $value; // Publication number
-#OJ-ISSUE WITH OPP-011-notice DISPLAY #{name}: $value; // OJ S issue number
-#PUBLICATION-DATE WITH OPP-012-notice DISPLAY #{name}: $value; // Publication date
-
---- SUMMARY ---
-// Summary of notice subtype X01 (European economic interest grouping), after its summary on the TED
-// website (TEDWEB notice-processing, viewer/src/main/resources/eforms/xsl/summary/summary-X01.xsl): the
-// form type, then the name of the grouping as registered at European level. That summary also shows
-// two values of notice results (BT-118 and BT-156), which an X01 notice does not have, so they are
-// left out.
-WITH BT-03-notice DISPLAY #value; // Form type: "Business registration information"
-WITH BT-500-Business-European DISPLAY $value; // Name of the grouping
-
---- NAVIGATION ---
-// Generated by mknav.py from the main section, after the navigation of the TED website.
-// The "Notice information" line of the main section must start with #notice-info.
-9 WITH ND-Root DISPLAY #{auxiliary|text|object};
-	1 WITH BT-500-Business-European DISPLAY #{auxiliary|text|grouping};
-	3 WITH ND-Root DISPLAY #{auxiliary|text|place-registration};
-	4 WITH ND-Root DISPLAY #{auxiliary|text|publication-gazette};
-	5 WITH ND-Root[OPP-130-Business is present] DISPLAY #{name|OPP-130};
-10 WITH ND-Root[BT-758-notice is present] DISPLAY #{auxiliary|text|change};
-#notice-info WITH ND-Root DISPLAY #{auxiliary|text|notice-information};
+DISPLAY Navigation first line ${BT-01-notice}; // NAVIGATION
+DISPLAY Summary first line  #{BT-03-notice}; // Notice Form Type
