@@ -1,5 +1,10 @@
 name: Benchmark Schematron rules with the SDK Analyzer
 
+# Measures the Schematron validation time of this commit (the change) and of the latest release
+# on main (the reference), one after the other on the same runner, and fails when the change is
+# slower than the reference by more than the margin below. Both are measured with the SDK
+# Analyzer version pinned in the change's pom.
+
 on:
   # Build on pushes to the trunk only (i.e. merges). Source branches are built
   # via pull_request, so pushing one with an open PR runs the checks just once.
@@ -10,21 +15,49 @@ on:
   pull_request:
   # Allows to also run this workflow manually from the Actions tab
   workflow_dispatch:
-  # Run this workflow every Tuesday and Friday at 05:00
-  schedule:
-    # * is a special character in YAML so you have to quote this string
-    - cron:  '0 5 * * 2,5'
+    inputs:
+      compare-reference-with-itself:
+        description: Measure the reference against itself, to see how much the ratio varies on CI
+        type: boolean
+        default: false
 
+env:
+  # Largest slowdown accepted, in percent: 10 accepts a change up to 1.10 times the reference time
+  BENCHMARK_MARGIN: 10
 
 jobs:
   benchmark:
     name: Run Schematron benchmark
     runs-on: ubuntu-latest
     permissions:
-      # Contents permission needed to create a commit comment
-      contents: write
+      contents: read
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out the change
+        uses: actions/checkout@v4
+        with:
+          path: change
+          # The full history with tags, to find the latest release on main
+          fetch-depth: 0
+
+      - name: Find the latest release on main
+        id: reference
+        working-directory: change
+        run: |
+          git fetch --no-tags origin main:refs/remotes/origin/main
+          tags="$(git tag --merged origin/main --sort=-v:refname)"
+          tag="$(grep -m 1 -E '^[0-9]+\.[0-9]+\.[0-9]+$' <<< "$tags" || true)"
+          if [[ -z "$tag" ]]; then
+            echo "::error::No release tag found on main."
+            exit 1
+          fi
+          echo "Reference: release $tag"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+      - name: Check out the reference
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.reference.outputs.tag }}
+          path: reference
 
       - name: Set up Java
         uses: actions/setup-java@v4
@@ -32,28 +65,40 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: Run benchmark
-        run: mvn clean install -Pbenchmark --no-transfer-progress
+      # The Schematron files are committed, so neither side needs a build. Each run validates the
+      # benchmark notices with the Schematron of one side; the runs alternate between the sides so
+      # that a slower period of the runner affects both of them.
+      - name: Run the benchmark on the reference and on the change, alternately
+        env:
+          SELF_CHECK: ${{ inputs.compare-reference-with-itself && 'true' || 'false' }}
+        run: |
+          mkdir results
+          for round in 1 2; do
+            for side in reference change; do
+              folder="$GITHUB_WORKSPACE/$side"
+              if [[ "$side" == change && "$SELF_CHECK" == true ]]; then
+                folder="$GITHUB_WORKSPACE/reference"
+              fi
+              echo "::group::Round $round, $side ($folder)"
+              mvn --file change/pom.xml --no-transfer-progress -Pbenchmark validate \
+                -Dbenchmark.sdk.root="$folder"
+              mv change/jmh-result.json "results/$side-$round.json"
+              echo "::endgroup::"
+            done
+          done
 
-      # Download previous benchmark result from cache (if exists)
-      - name: Download previous benchmark data
-        uses: actions/cache@v4
-        with:
-          path: ./cache
-          key: ${{ runner.os }}-benchmark
+      - name: Compare the change with the reference
+        run: |
+          python3 change/.github/scripts/compare-benchmarks.py \
+            --margin "$BENCHMARK_MARGIN" \
+            --reference-name "release ${{ steps.reference.outputs.tag }}" \
+            --reference results/reference-*.json \
+            --change results/change-*.json
 
-      - name: Process benchmark result
-        uses: benchmark-action/github-action-benchmark@v1
+      - name: Upload the benchmark results
+        if: always()
+        uses: actions/upload-artifact@v4
         with:
-          name: JMH Benchmark
-          tool: 'jmh'
-          output-file-path: jmh-result.json
-          external-data-json-path: ./cache/benchmark-data.json
-          # Alert if new results are significantly worse than previous results
-          alert-threshold: "125%"
-          # Mark the workflow as failed if an alert happens
-          fail-on-alert: true
-          # Set to true to add a comment on the commit that caused the alert
-          comment-on-alert: false
-          # GitHub API token to make a commit comment
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+          name: benchmark-results
+          path: results
+          if-no-files-found: warn
