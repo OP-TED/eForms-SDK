@@ -87,6 +87,7 @@
 <entry key="rule|text|R-0G3-D6Y">'Zemākā pieņemamā piedāvājuma vērtība' (BT-710-LotResult) nav atļauts</entry>
 <entry key="rule|text|R-0GM-5FO">'Pamatojums' (BT-755-Lot) jābūt iekļautai visās paziņojuma oficiālajās valodās</entry>
 <entry key="rule|text|R-0GM-R5N">'Pasta indekss' (OPP-111-Business) nav atļauts</entry>
+<entry key="rule|text|R-0H4-QFU"></entry>
 <entry key="rule|text|R-0HL-B80">'Pamatojums, kāpēc piekļuve konkrētiem iepirkuma procedūras dokumentiem ir ierobežota' (BT-707-Part) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-0HZ-AFS">'Interneta adrese' (BT-505-Organization-Company) jāatbilst šādam modelim: URL</entry>
 <entry key="rule|text|R-0IU-8M5">'Grozījumu apraksts' (BT-202-Contract) nav atļauts</entry>
@@ -146,6 +147,7 @@
 <entry key="rule|text|R-0Y6-N76">Jānorāda valoda attiecībā uz 'Izmantojamās metodes apraksts, ja svērumu nevar izteikt ar kritērijiem' (BT-543-Lot)</entry>
 <entry key="rule|text|R-0YR-FA4">'Pārskatīšana – ID' (BT-784-Review) ir obligāts, kad: 'Pārskatīšanas pieprasījums vai lēmums' (BT-783-Review) ir klāt un tas ir 'Lēmums' un pieprasījums nav atsaukts.</entry>
 <entry key="rule|text|R-0Z2-68K">'Pasta adrese' (BT-510(c)-Business) nevar atkārtot</entry>
+<entry key="rule|text|R-0Z4-8N4">Viens vai vairāki 'Valodas, kurās ir oficiāli pieejami iepirkuma dokumenti' (BT-708-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-0ZY-V9H">Ir jābūt atribūtam 'listName' attiecībā uz 'Skaitlis ir sliekšņa veids' (BT-5423-Lot-List)</entry>
 <entry key="rule|text|R-104-8VP">'Līgums – sīkāki dati par ES fondiem' (BT-6110-Contract) nedrīkst būt garāka par 6 000 rakstzīmēm</entry>
 <entry key="rule|text|R-10E-FFV">'Nodrošināto būtisko aktīvu nozīmīgums attiecībā uz visiem aktīviem, kas nepieciešami sabiedrisko pakalpojumu sniegšanai' (OPP-022-Contract) nav atļauts</entry>
@@ -161,6 +163,7 @@
 <entry key="rule|text|R-14R-QXL">'Datums, kad veiktas izmaiņas iepirkuma dokumentos' (BT-718-notice) nav atļauts</entry>
 <entry key="rule|text|R-14S-7S9">'Nosaukums' (BT-632-Part) nav atļauts</entry>
 <entry key="rule|text|R-14S-N55">'Starpniecības jeb mediācijas organizācija' (OPT-301-Part-Mediator) nedrīkst būt sākuma vai beigu atstarpes</entry>
+<entry key="rule|text|R-153-S0E">Viens vai vairāki 'Pieeja ietekmes uz vidi mazināšanai' (BT-774-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-158-J5V">'Piedāvājuma maksājumu vērtība – papildu informācija' (BT-780-Tender) nav atļauts</entry>
 <entry key="rule|text|R-15A-IUM">'EED saraksts (postenis)' (BT-811(b)-Lot) nav atļauts, kad: 'EED piemērojama' (BT-810) nav 'jā'</entry>
 <entry key="rule|text|R-15W-Y6A">'Organizācija vai konkrēts kontaktpunkts' (OPT-301-Part-FiscalLegis-Scheme) jānorāda vērtība no kodu saraksta (player-type)</entry>
@@ -233,8 +236,8 @@
 <entry key="rule|text|R-1T6-VI9">Ir jābūt atribūtam 'listName' attiecībā uz 'Tiek prasīts informācijas neizpaušanas līgums' (BT-801-Lot-List)</entry>
 <entry key="rule|text|R-1U4-4EB">Jānorāda valoda attiecībā uz 'Oficiālais nosaukums' (BT-500-Organization-Company)</entry>
 <entry key="rule|text|R-1V9-T0T">'Apraksts' (BT-122-Lot) katrai valodai var izmantot tikai vienu reizi</entry>
-<entry key="rule|text|R-1VD-2C8">Ja 'Juridiskais pamats' (BT-01) ir 'Direktīva 2014/24/ES' un 'Paziņojuma veids' (BT-02) ir 'Paziņojums par līgumu vai paziņojums par koncesiju — standarta režīms' un 'Procedūras veids' (BT-105) ir 'Konkursa dialogs', tad 'Minimālais kandidātu skaits, ko paredzēts uzaicināt uz procedūras otro posmu' (BT-50) jābūt lielākai par 2</entry>
 <entry key="rule|text|R-1W7-XBJ">'Pasta adrese' (BT-5101(c)-Procedure) nav atļauts</entry>
+<entry key="rule|text|R-1XE-15L">Viens vai vairāki 'ES finansētā projekta vai programmas nosaukums' (BT-722-Contract) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-1XJ-7IU">'Varianti' (BT-63-Lot) nav atļauts</entry>
 <entry key="rule|text|R-1Y2-6KV">Jānorāda valoda attiecībā uz 'Pārākās sabiedriskās intereses iemesli' (BT-688-LotResult)</entry>
 <entry key="rule|text|R-1Y2-7ZG">'Pamatojums' (BT-755-Lot) katrai valodai var izmantot tikai vienu reizi</entry>
@@ -258,6 +261,7 @@
 <entry key="rule|text|R-285-4TL">Jānorāda valoda attiecībā uz 'Apraksts' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Pasta adrese' (BT-5101(b)-Lot) nedrīkst būt garāka par 400 rakstzīmēm</entry>
 <entry key="rule|text|R-28H-LGE">'Daļu grupa' (BT-137-LotsGroup) nav atļauts</entry>
+<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part' (BT-262-Part) un 'field|name|BT-263-Part' (BT-263-Part) jābūt atšķirīgiem</entry>
 <entry key="rule|text|R-29H-VTU">'Piedāvājums ticis sarindots' (BT-1711-Tender) nevar atkārtot</entry>
 <entry key="rule|text|R-29Q-MU1">'Skaitlis ir sliekšņa veids' (BT-7532-Lot) nav atļauts, kad: 'Kritērijus izmantos, lai atlasītu kandidātus, kurus uzaicinās uz procedūras otro posmu' (BT-40) nav 'jā' vai 'Skaitlis ir svēruma veids' (BT-7531) ir aizpildīta</entry>
 <entry key="rule|text|R-29Q-XK8">'Energijas patēriņš kWh/gadā' (BT-813-LotResult) nav atļauts</entry>
@@ -276,9 +280,11 @@
 <entry key="rule|text|R-2DL-YLF">'Saņemtā piedāvājuma tehniskais ID' (OPT-320-LotResult) ir obligāts, kad: 'Daļu rezultāti' ir aizpildīta un piedāvājums par partiju, ko aptver 'Procedūras daļas rezultāts', ir aizpildīts un piedāvājums ir aizpildīts un partija ir norādīta 'Procedūras daļas rezultāts' un konkurss nav notiekošs.</entry>
 <entry key="rule|text|R-2E3-963">'Saņemtā piedāvājuma tehniskais ID' (OPT-320-LotResult) nav atļauts, kad: Nepastāv LotResult, vai nav piedāvājuma par LotResult aptverto partiju un nav piedāvājuma par nevienu partiju grupu, kas saturētu LotResult partiju, vai nav piedāvājuma un LotResult nav norādīta neviena partija</entry>
 <entry key="rule|text|R-2EH-UCI">'Iepirkums ietilpst Eiropas Parlamenta un Padomes Direktīvas 2009/33/EK (“Tīro transportlīdzekļu direktīvas” – TTD) darbības jomā' (BT-717-Lot) nevar atkārtot</entry>
+<entry key="rule|text|R-2EK-PWS">Viens vai vairāki 'Līguma nosacījumu kods' (OPP-030-Tender) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-2EZ-KXZ">'Sabiedrisko pakalpojumu sniegšanai izmantoto aktīvu saraksts' (OPP-021-Contract-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-2F3-U3P">'Organizācijas tehniskais ID (ORG-XXX)' (OPT-200-Organization-Company) ir obligāts</entry>
 <entry key="rule|text|R-2FQ-K21">'Paziņojuma URL' (OPP-122-Business) jāatbilst šādam modelim: URL</entry>
+<entry key="rule|text|R-2G2-JZV"></entry>
 <entry key="rule|text|R-2GG-ETL">'Dinamiskās iepirkumu sistēmas darbība ir izbeigta' (BT-119-LotResult) nevar atkārtot</entry>
 <entry key="rule|text|R-2GJ-U0Q">'Nosaukums' (BT-734-LotsGroup) nav atļauts, kad: 'Apraksts' (BT-540-LotsGroup) nav aizpildīta</entry>
 <entry key="rule|text|R-2GK-01L">'Piešķiršanas kritērija skaitlis' (BT-541-Lot-FixedNumber) nevar atkārtot</entry>
@@ -311,6 +317,7 @@
 <entry key="rule|text|R-2MU-56X">'Inovācijas iepirkums' (BT-776-Lot) jānorāda vērtība no kodu saraksta (innovative-acquisition)</entry>
 <entry key="rule|text|R-2NO-W3R">'Pārrobežu situācijās piemērojamie tiesību akti' (BT-09(a)-Procedure) nav atļauts</entry>
 <entry key="rule|text|R-2O2-GZ5">'Zemākā pieņemamā piedāvājuma vērtība' (BT-710-LotResult) ir jābūt pozitīvam.</entry>
+<entry key="rule|text|R-2O7-OSL">Viens vai vairāki 'Līgumslēgšanas tiesības saņēmušais piedāvājums – ID' (BT-3202-Contract) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-2O9-U3M">'Pasta adrese' (BT-5101(a)-Lot) nav atļauts</entry>
 <entry key="rule|text|R-2OT-STD">'Žūrijas locekļi' (BT-46-Lot) nav atļauts</entry>
 <entry key="rule|text|R-2OX-PDZ">'Pilsēta' (BT-513-Organization-TouchPoint) nav atļauts, kad: 'Valsts' (BT-514-Organization-TouchPoint) nav aizpildīta</entry>
@@ -360,6 +367,7 @@
 <entry key="rule|text|R-34C-A09">'Datums, kad tika izraudzīts uzvarētājs' (BT-1451-Contract) ir obligāts, kad: 'Līguma tehniskais ID' (OPT-316-Contract) ir aizpildīts.</entry>
 <entry key="rule|text|R-34M-B6S">'Darbības termiņš' (OPA-36-Lot-Number) nav atļauts, kad: 'Sākuma datums' un 'Ilguma beigu datums' (BT-536-Lot, BT-537-Lot) ir klāt, vai 'Ilgums – cits' (BT-538-Lot) ir klāt</entry>
 <entry key="rule|text|R-34S-B3C">Ir jābūt atribūtam 'listName' attiecībā uz 'Klasifikācijas veids' (BT-26(a)-Part)</entry>
+<entry key="rule|text|R-350-LF0">Viens vai vairāki 'Veicinātais sociālais mērķis' (BT-775-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-35B-HO0">'Uzvarētājs ir kotēts regulētā tirgū' (BT-746-Organization) nav atļauts, kad: Organizācija nav piedāvātājs vai apakšuzņēmējs</entry>
 <entry key="rule|text|R-35C-UQS">'Visu šajā paziņojumā piešķirto līgumu vērtība' (BT-161-NoticeResult) nav atļauts, kad: Tas ir pamatnolīgums</entry>
 <entry key="rule|text|R-35J-TJD">'Līguma darbības termiņš ir pagarināts, jo pakalpojuma sniegšanai ir nepieciešami būtiski aktīvi' (OPP-020-Contract) nevar atkārtot</entry>
@@ -398,6 +406,7 @@
 <entry key="rule|text|R-3GR-OJ4">'Reģistrācijas datums' (OPP-113-Business-European) ir obligāts, kad: 'Reģistrācijas numurs' (BT-501-Business-European) ir aizpildīts.</entry>
 <entry key="rule|text|R-3GY-WF2">'Pamatnolīguma grupas vērtība – daļas ID' (BT-556-NoticeResult) jāatbilst šādam modelim: GroupID</entry>
 <entry key="rule|text|R-3I3-VGQ">'Iekšējais identifikators' (BT-22-Part) nedrīkst būt sākuma vai beigu atstarpes</entry>
+<entry key="rule|text|R-3I6-C4A"></entry>
 <entry key="rule|text|R-3I9-81L">'Žūrijas lēmums ir saistošs pircējam' (BT-42-Lot) ir obligāts</entry>
 <entry key="rule|text|R-3IA-EGN">'Kvalitātes mērķrādītāja apraksts' (OPT-072-Lot) ir obligāts</entry>
 <entry key="rule|text|R-3IO-5VP">'Procedūras juridiskais pamats' (BT-01-notice) jānorāda vērtība no kodu saraksta (legal-basis-24)</entry>
@@ -408,6 +417,7 @@
 <entry key="rule|text|R-3K4-290">'Pamatnolīgumu pārrēķinātā aplēstā vērtība daļu grupā' (BT-1561-NoticeResult) jāatbilst šādam modelim: AmountValue</entry>
 <entry key="rule|text|R-3KK-ZDO">'Pasta adrese' (BT-5101(a)-Part) nav atļauts, kad: 'Pilsēta' (BT-5131) nav aizpildīta</entry>
 <entry key="rule|text|R-3L8-M5E">'EED saraksts (postenis)' (BT-811(b)-LotResult) jānorāda vērtība no kodu saraksta (energy-efficiency-item)</entry>
+<entry key="rule|text|R-3LC-YYC">Viens vai vairāki 'Transportlīdzekļa tips' (OPT-155-LotResult) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-3LL-3UB"></entry>
 <entry key="rule|text|R-3M1-VOG">'Neizpaušanas pamatojuma kods' (BT-197-notice) nevar atkārtot</entry>
 <entry key="rule|text|R-3M4-NKV">'Pasta adrese' (BT-510(b)-Business) nevar atkārtot</entry>
@@ -440,13 +450,13 @@
 <entry key="rule|text|R-3VW-WVH">'Fakss' (BT-739-Business) nav atļauts</entry>
 <entry key="rule|text|R-3W3-QW6">'E-pasts' (BT-506-Organization-Company) nevar atkārtot</entry>
 <entry key="rule|text|R-3W4-5AQ">'Organizācija, kas sniedz informāciju par nodarbinātības tiesību aktiem' (OPT-301-Lot-EmployLegis) nedrīkst būt sākuma vai beigu atstarpes</entry>
-<entry key="rule|text|R-3W6-9F2">Ja 'Juridiskais pamats' (BT-01) ir 'Direktīva 2009/81/EK', tad 'Procedūra ir paātrināta' (BT-106) var būt 'Jā' tikai, ja 'Procedūras veids' (BT-105) ir 'Slēgta' vai 'Sarunu procedūra ar iepirkuma iepriekšēju izsludināšanu/konkursa procedūra ar sarunām'</entry>
 <entry key="rule|text|R-3WI-XVA">'Apraksts' (BT-24-LotsGroup) nedrīkst būt garāka par 6 000 rakstzīmēm</entry>
 <entry key="rule|text|R-3X8-HHT">'Pieeja ietekmes uz vidi mazināšanai' (BT-774-Lot) nav atļauts</entry>
 <entry key="rule|text|R-3XL-C0F">'Sabiedrisko pakalpojumu sniegšanai izmantoto aktīvu saraksts' (OPP-021-Contract) ir obligāts, kad: 'Līguma darbības termiņš ir pagarināts, jo pakalpojuma sniegšanai ir nepieciešami būtiski aktīvi' (OPP-020-Contract) ir 'jā'.</entry>
 <entry key="rule|text|R-3Y1-TWR">'Piedāvājuma rangs' (BT-171-Tender) nevar atkārtot</entry>
 <entry key="rule|text|R-3Y4-YQD">'Skaitlis ir sliekšņa veids' (BT-7532-Lot) jānorāda vērtība no kodu saraksta (number-threshold)</entry>
 <entry key="rule|text|R-3Y4-ZYH">'Centralizēto iepirkumu struktūra, kas piešķir publiskā iepirkuma līgumus vai slēdz pamatnolīgumus par citiem pircējiem paredzētiem būvdarbiem, piegādēm vai pakalpojumiem' (OPP-051-Organization) nav atļauts, kad: Organizācija nav 'Pircējs'</entry>
+<entry key="rule|text|R-3Y9-519">Viens vai vairāki 'Iepirkuma dokumentu ID' (OPT-140-Part) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-3YH-YR3">'Rezervēta dalība' (BT-71-Part) nevar atkārtot</entry>
 <entry key="rule|text|R-3YP-47W">Katram nodarbinātības likumdošanas informācijas sniedzējam par (OPT-301-Lot-EmployLegis) daļu vai (OPT-301-Part-EmployLegis) daļu jāatbilst vienai no noteiktajām organizācijām (OPT-200-Organization-Company) citi kontaktpunkti (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-3YY-P60">Ir jābūt atribūtam 'listName' attiecībā uz 'Līguma izpilde jāveic saskaņā ar aizsargātas nodarbinātības programmām' (BT-736-Part-List)</entry>
@@ -496,6 +506,7 @@
 <entry key="rule|text|R-4ER-YWA">'Adrese, kur pieejama informācija par dokumentiem ar ierobežotu piekļuvi' (BT-615-Lot) nevar atkārtot</entry>
 <entry key="rule|text|R-4FB-BWG">'Pamatnolīgumu aptuvenā vērtība' (BT-1118) vērtībai jābūt vienādai ar 'Pamatnolīguma pārrēķinātā aplēstā vērtība' (BT-660) summu</entry>
 <entry key="rule|text|R-4FO-VSV">'Pilsēta' (BT-513-Business) nav atļauts</entry>
+<entry key="rule|text|R-4HG-Z5F">Viens vai vairāki 'Produkta vai pakalpojuma izcelsmes valsts' (BT-191-Tender) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-4HS-L2D">'Papildu informācija' (BT-728-Procedure-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-4HU-JGJ">Ir jābūt atribūtam 'listName' attiecībā uz 'Obligāti jānorāda, vai tiks piesaistīti apakšuzņēmēji' (BT-651-Lot-List)</entry>
 <entry key="rule|text|R-4HZ-RTR">'Papildu informācija' (OPP-130-Business) nav atļauts</entry>
@@ -544,6 +555,7 @@
 <entry key="rule|text|R-4Z3-VLE">'Organizācija, kas nodrošina bezsaistes piekļuvi iepirkuma procedūras dokumentiem' (OPT-301-Lot-DocProvider) nav atļauts</entry>
 <entry key="rule|text|R-4ZM-110">'Pamatnolīguma darbības ilguma pamatojums' (BT-109-Lot-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-4ZO-KIE">'Papildu informācija' (OPP-130-Business) jābūt iekļautai visās paziņojuma oficiālajās valodās</entry>
+<entry key="rule|text|R-4ZT-6BK">Viens vai vairāki 'Stratēģiskā iepirkuma mērķis' (BT-06-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-4ZU-5UE">Katram līguma parakstītājam (OPT-300) jāatbilst vienai no noteiktām organizācijām (OPT-200)</entry>
 <entry key="rule|text|R-500-PG2">'Pārskatīšanas paziņojumi – iedaļas ID' (BT-786-Review) jāatbilst šādam modelim: AnySectionIdentifier</entry>
 <entry key="rule|text|R-506-DAW">'Galvenais izmaiņu iemesls' (BT-140-notice) nevar atkārtot</entry>
@@ -579,6 +591,7 @@
 <entry key="rule|text|R-5CF-VJC">'Pasta adrese' (BT-5101(c)-Part) nevar atkārtot</entry>
 <entry key="rule|text|R-5CL-CSZ">Jānorāda valoda attiecībā uz 'Līgums – sīkāki dati par ES fondiem' (BT-6110-Contract)</entry>
 <entry key="rule|text|R-5DD-4SZ">'Ekonomikas dalībnieka lielums' (BT-165-Organization-Company) nav atļauts, kad: Organizācija nav piedāvātājs vai apakšuzņēmējs</entry>
+<entry key="rule|text|R-5DY-WRA">Viens vai vairāki 'Iepirkuma dokumentu ID' (OPT-140-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-5EF-TOW">'Līguma tehniskais ID' (OPT-316-Contract) ir obligāts, kad: 'Uzvarētāja atlases statuss' (BT-142-LotResult) ir 'Ir izraudzīts vismaz viens uzvarētājs.'.</entry>
 <entry key="rule|text|R-5ES-NF4">'Piedāvājuma līgumsods' (BT-782-Tender) nevar atkārtot</entry>
 <entry key="rule|text|R-5EZ-3OO">'Izmaiņas iepirkuma dokumentos – datums' (BT-719-notice) nav atļauts, kad: Indikators 'Iepirkuma dokumenti ir mainījušies' (BT-718-notice) nav 'jā'</entry>
@@ -643,6 +656,7 @@
 <entry key="rule|text|R-62V-ADZ">'Papildu informācija' (BT-728-Lot) nav atļauts, kad: 'Izpildes vieta – Ģeogrāfiskais tvērums' (BT-727) un 'Valsts' (BT-5141) nav aizpildītas</entry>
 <entry key="rule|text|R-63K-USI">Jānorāda valoda attiecībā uz 'Grozījumu apraksts' (BT-202-Contract)</entry>
 <entry key="rule|text|R-640-0AA">'Energoefektivitātes daudzums' (BT-815-LotResult) nav atļauts</entry>
+<entry key="rule|text|R-641-FPR">Viens vai vairāki 'Organizācija, kas paraksta līgumu' (OPT-300-Contract-Signatory) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-647-E7M">'Ieinteresētības apstiprinājumu saņemšanas termiņš' (BT-630(t)-Lot) ir obligāts</entry>
 <entry key="rule|text|R-64H-NE2">'Pārrobežu situācijās piemērojamie tiesību akti' (BT-09(a)-Procedure) nevar atkārtot</entry>
 <entry key="rule|text|R-658-4VI">'Procedūras veids' (BT-105-Procedure) jānorāda vērtība no kodu saraksta (procedure-type-30)</entry>
@@ -724,6 +738,7 @@
 <entry key="rule|text|R-6UU-FG6">'Līguma slēgšanas tiesības piešķir saskaņā ar pamatnolīgumu' (BT-768-Contract) nevar atkārtot</entry>
 <entry key="rule|text|R-6VL-8OH">'Organizācija, kuras budžetu izmanto, lai samaksātu par līgumu' (OPT-301-LotResult-Financing) nevar atkārtot</entry>
 <entry key="rule|text|R-6VL-B10">'Vieta' (BT-133-Lot) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
+<entry key="rule|text|R-6VN-7BL">Viens vai vairāki 'Pārskatīšanas lēmuma veids' (BT-790-Review) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-6W0-3H4">'Centralizēto iepirkumu struktūra, kas piešķir publiskā iepirkuma līgumus vai slēdz pamatnolīgumus par citiem pircējiem paredzētiem būvdarbiem, piegādēm vai pakalpojumiem' (OPP-051-Organization) nevar atkārtot</entry>
 <entry key="rule|text|R-6X2-5OH">'Kontaktpunkts' (BT-502-Organization-TouchPoint) nevar atkārtot</entry>
 <entry key="rule|text|R-6X3-JH6">'Piekļuve konkrētiem iepirkuma procedūras dokumentiem ir ierobežota' (BT-14-Part) nedrīkst būt sākuma vai beigu atstarpes</entry>
@@ -744,6 +759,7 @@
 <entry key="rule|text|R-738-QV9">'Procedūras juridiskais pamats' (BT-01-notice) jānorāda vērtība no kodu saraksta (legal-basis-25)</entry>
 <entry key="rule|text|R-73S-7UE">'Ilguma beigu datums' (BT-537-Part) nav atļauts</entry>
 <entry key="rule|text|R-745-0Q8">'Papildu informācija par informācijas neizpaušanas līgumu' (BT-802-Lot-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
+<entry key="rule|text|R-74D-21G"></entry>
 <entry key="rule|text|R-74M-HPF">'Papildu informācija' (BT-45-Lot) katrai valodai var izmantot tikai vienu reizi</entry>
 <entry key="rule|text|R-74W-QKQ">'Pamatojums, kāpēc piekļuve konkrētiem iepirkuma procedūras dokumentiem ir ierobežota' (BT-707-Lot) ir obligāts, kad: 'Piekļuve konkrētiem iepirkuma procedūras dokumentiem ir ierobežota' (BT-14-Lot) ir ierobežots.</entry>
 <entry key="rule|text|R-759-611">'Procedūras veids' (BT-105-Procedure) jānorāda vērtība no kodu saraksta (procedure-type-e3)</entry>
@@ -759,12 +775,12 @@
 <entry key="rule|text|R-78U-RA4">Jānorāda valoda attiecībā uz 'Oficiālais nosaukums' (BT-500-Organization-TouchPoint)</entry>
 <entry key="rule|text|R-78W-5KF">'Pārskatīšanas lēmuma veids' (BT-790-Review) jānorāda vērtība no kodu saraksta (review-decision-type)</entry>
 <entry key="rule|text|R-799-RVG">'Organizācija, kas nodrošina bezsaistes piekļuvi iepirkuma procedūras dokumentiem' (OPT-301-Part-DocProvider) nevar atkārtot</entry>
-<entry key="rule|text|R-79L-GAQ">Ja 'Juridiskais pamats' (BT-01) ir 'Direktīva 2014/24/ES' un 'Paziņojuma veids' (BT-02) ir 'Paziņojums par līgumu vai paziņojums par koncesiju — standarta režīms' un 'Procedūras veids' (BT-105) ir 'Sarunu procedūra ar iepirkuma iepriekšēju izsludināšanu/konkursa procedūra ar sarunām', tad 'Minimālais kandidātu skaits, ko paredzēts uzaicināt uz procedūras otro posmu' (BT-50) jābūt lielākai par 2</entry>
 <entry key="rule|text|R-79N-L1C">'Modificētā līguma identifikators' (BT-1501(c)-Contract) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-7A3-68C">'Procedūras veids' (BT-105-Procedure) jānorāda vērtība no kodu saraksta (procedure-type-e5)</entry>
 <entry key="rule|text|R-7A6-0LY">'Pamatnolīguma maksimālā vērtība' (BT-709-LotResult) ir jābūt pozitīvam.</entry>
 <entry key="rule|text|R-7AA-KT0">'Pamatnolīguma maksimālā vērtība daļu grupā' (BT-157-LotsGroup-Currency) jānorāda vērtība no kodu saraksta (currency)</entry>
 <entry key="rule|text|R-7AV-ICK">'Tiešas piešķiršanas pamatojums' (BT-136-Procedure) nedrīkst būt sākuma vai beigu atstarpes</entry>
+<entry key="rule|text|R-7BG-GRQ"></entry>
 <entry key="rule|text|R-7BI-C5C">'Termiņš papildu informācijas pieprasīšanai' (BT-13(d)-Part) nevar atkārtot</entry>
 <entry key="rule|text|R-7BN-OH2">'Pakalpojumu līgums pēc konkursa tiks piešķirts vienam no konkursa uzvarētājiem' (BT-41-Lot) nevar atkārtot</entry>
 <entry key="rule|text|R-7C4-XPJ">'Transportlīdzekļa tips' (OPT-155-LotResult) nav atļauts</entry>
@@ -849,24 +865,27 @@
 <entry key="rule|text|R-82H-T1S">'Paziņojuma identifikators' (BT-701-notice) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-83Q-579">'Procedūras veids' (BT-105-Procedure) jānorāda vērtība no kodu saraksta (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Pasta indekss' (BT-5121-Lot) nav atļauts</entry>
+<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) un 'field|name|BT-263-Procedure' (BT-263-Procedure) jābūt atšķirīgiem</entry>
 <entry key="rule|text|R-84B-NYP">'Procedūras veids' (BT-105-Procedure) nevar atkārtot</entry>
 <entry key="rule|text|R-84F-J20">'Papildu informācija' (BT-728-Part) katrai valodai var izmantot tikai vienu reizi</entry>
+<entry key="rule|text|R-84J-H6Z">Viens vai vairāki 'Valodas, kurās neoficiāli pieejami iepirkuma dokumenti (vai to daļas)' (BT-737-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-84K-WUG">Jebkurai esošajai 'Citi kontaktpunkti' ir jābūt saistītai ar vismaz vienu no šādām lomām vai apakšlomām: 'Organizācija, kas sniedz papildu informāciju par iepirkuma procedūru'; 'Organizācija, kas nodrošina bezsaistes piekļuvi iepirkuma procedūras dokumentiem'; 'Organizācija, kas sniedz informāciju par darba aizsardzības un darba apstākļu vispārējo tiesisko regulējumu, kas piemērojams līguma izpildes vietā'; 'Organizācija, kas sniedz informāciju par vides aizsardzības jomas vispārējo tiesisko regulējumu, kas piemērojams līguma izpildes vietā'; 'Organizācija, kas sniedz informāciju par vispārējo tiesisko regulējumu attiecībā uz nodokļiem, kas piemērojami līguma izpildes vietā'; 'Starpniecības jeb mediācijas organizācija'; 'Organizācija, kas sniedz sīkāku informāciju par pārskatīšanas procedūru'; 'Pārskatīšanas organizācija', 'Organizācija, kas apstrādā piedāvājumus', 'Organizācija, kas apstrādā dalības pieprasījumus'; 'Pārskatīšanas struktūra'; Pārskatīšanas pieprasījuma iesniedzējs</entry>
 <entry key="rule|text|R-84P-BQY">'Pamatnolīgumu maksimālā vērtība šajā daļu grupā' (BT-156-NoticeResult) nav atļauts, kad: 'Pamatnolīguma grupas vērtība – daļas ID' (BT-557) nav aizpildīta</entry>
 <entry key="rule|text|R-84V-U4G">'Papildu informācija' (BT-728-Procedure) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
 <entry key="rule|text|R-853-P13">'Organizācija vai konkrēts kontaktpunkts' (OPT-301-Lot-AddInfo-Scheme) jānorāda vērtība no kodu saraksta (player-type)</entry>
 <entry key="rule|text|R-85F-07E">Visām 'Piešķiršanas kritērija skaitlis' (BT-541) nozīmības secības vērtībām jābūt atšķirīgām</entry>
 <entry key="rule|text|R-85G-XN1">'EED patēriņa metriks' (OPT-080-LotResult) ir obligāts, kad: 'EED saraksts' (Bāze) (BT-811(a)-LotResult) pastāv un nav iestatīts uz 'Energomarķējums'.</entry>
+<entry key="rule|text|R-85H-DNU">Viens vai vairāki 'Līguma papildveids' (BT-531-Procedure) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-85N-D68">'Papildu informācija' (BT-45-Lot) nav atļauts, kad: 'Procedūras veids' (BT-105) nav 'Inovācijas partnerība' vai 'Konkursa dialogs'</entry>
 <entry key="rule|text|R-860-JT7">'Kods biļešu pārdošanas ieņēmumu sadalei' (OPP-035-Tender) ir obligāts</entry>
 <entry key="rule|text|R-862-4Q8">'Paziņojums, kas radīja ietvaru līgumu' (OPT-100-Contract) nevar atkārtot</entry>
 <entry key="rule|text|R-869-ZE9">'Pārskatīšana – URL' (BT-794-Review) jāatbilst šādam modelim: URL</entry>
 <entry key="rule|text|R-86R-H9G">'Pasta adrese' (BT-5101(b)-Procedure) nav atļauts</entry>
-<entry key="rule|text|R-875-79B">Ja 'Juridiskais pamats' (BT-01) ir 'Direktīva 2014/25/ES', tad 'Procedūra ir paātrināta' (BT-106) var būt 'Jā' tikai, ja 'Procedūras veids' (BT-105) ir 'Atklāta', 'Slēgta', 'Sarunu procedūra ar iepirkuma iepriekšēju izsludināšanu/konkursa procedūra ar sarunām' vai 'Konkursa dialogs'</entry>
 <entry key="rule|text|R-87J-1YY">'Līguma tehniskais ID' (OPT-316-Contract) ir obligāts, kad: 'Līguma identifikators' (BT-150-Contract) pastāv.</entry>
 <entry key="rule|text|R-87T-C2A">Katram piedāvājuma saņēmējam (OPT-301-Lot-TenderReceipt) vai (OPT-301-Part-TenderReceipt) jāatbilst vienai no noteiktajām organizācijām (OPT-200-Organization-Company) citi kontaktpunkti (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-88C-ZK4">'Organizācija, kas sniedz informāciju par nodokļu tiesību aktiem' (OPT-301-Part-FiscalLegis) jāatbilst šādam modelim: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-88T-RD6">'Pārskatīšanas tiesiskās aizsardzības līdzekļa veids' (BT-792-Review) nav atļauts, kad: 'Pārskatīšanas pieprasījums vai lēmums' (BT-783-Review) nav klāt vai tas ir 'Lēmums' un 'Pārskatīšanas lēmuma veids' (BT-790-Review) nav ne 'Pārskatīšanas pieprasījums pieņemts' ne 'Cits'</entry>
+<entry key="rule|text|R-896-2QY"></entry>
 <entry key="rule|text|R-89L-YUS">'Procedūras identifikators' (BT-04-notice) nevar atkārtot</entry>
 <entry key="rule|text|R-8AH-0G7">'Pārskatīšanas pieprasījuma nodeva' (BT-795-Review) nevar atkārtot</entry>
 <entry key="rule|text|R-8AP-SSJ">'Termiņš papildu informācijas pieprasīšanai' (BT-13(d)-Lot) nevar atkārtot</entry>
@@ -896,7 +915,9 @@
 <entry key="rule|text|R-8JD-5LS">'Saņemtā piedāvājuma tehniskais ID' (OPT-320-LotResult) nevar atkārtot</entry>
 <entry key="rule|text|R-8JJ-Q1A">'Pārskatīšanas lēmuma veids' (BT-790-Review) nav atļauts, kad: 'Pārskatīšanas pieprasījums vai lēmums' (BT-783-Review) nav klāt vai tas nav 'Lēmums' vai pieprasījums ir atsaukts</entry>
 <entry key="rule|text|R-8JW-OE9">'Kritērijus izmantos, lai atlasītu kandidātus, kurus uzaicinās uz procedūras otro posmu' (BT-40-Lot) jānorāda vērtība no kodu saraksta (indicator)</entry>
+<entry key="rule|text|R-8KH-1QO">Viens vai vairāki 'Organizācija, kuras budžetu izmanto, lai samaksātu par līgumu' (OPT-301-LotResult-Financing) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-8KH-I9M">'Apraksts' (BT-95-Lot-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
+<entry key="rule|text|R-8KP-ERJ"></entry>
 <entry key="rule|text|R-8KU-E0U">'Aktīvu galvenais izmantojums' (OPP-023-Contract) nav atļauts</entry>
 <entry key="rule|text|R-8KZ-KRB">'Piedāvājumu saņemšanas termiņš' (BT-131(d)-Lot) jāatbilst šādam modelim: Date</entry>
 <entry key="rule|text|R-8LF-NTW">'Valsts' (BT-514-Organization-TouchPoint) nav atļauts</entry>
@@ -974,6 +995,7 @@
 <entry key="rule|text|R-9E1-MVH">'Iedaļa' (BT-137-Part) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-9E5-1EA">'Enerģijas ietaupījums kWh/gadā' (BT-814-LotResult) nav atļauts</entry>
 <entry key="rule|text|R-9F0-Z1E">'Datums, kad tika izraudzīts uzvarētājs' (BT-1451-Contract) nevar atkārtot</entry>
+<entry key="rule|text|R-9FQ-A49">Viens vai vairāki 'Iepriekšējā paziņojuma identifikators' (BT-125(i)-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-9GQ-TQS">'Līguma veids' (BT-23-Lot) jānorāda vērtība no kodu saraksta (contract-nature)</entry>
 <entry key="rule|text|R-9HD-DIN">'Pasta adrese' (BT-5101(a)-Procedure) nav atļauts, kad: 'Pilsēta' (BT-5131) nav aizpildīta</entry>
 <entry key="rule|text|R-9HT-GF5">'Saņemto piedāvājumu un pieteikumu veids' (BT-760-LotResult) nav atļauts, kad: Izvēlētā vērtība 'Uzvarētāja atlases statuss' (BT-142-LotResult) ir vienāda ar 'Uzvarētājs vēl nav izraudzīts, taču konkurss joprojām turpinās.', vai izvēlētā vērtība 'Uzvarētāja atlases statuss' (BT-142-LotResult) ir vienāda ar 'Uzvarētājs netika izraudzīts, un konkurss ir slēgts.' un 'Iemesls, kāpēc netika izraudzīts uzvarētājs' (BT-144-LotResult) ir vienāda ar 'Netika saņemts neviens piedāvājums, dalības pieprasījums vai projekts'</entry>
@@ -985,6 +1007,7 @@
 <entry key="rule|text|R-9KB-RN0">'Cits pamatojums' (BT-135-Procedure) nav atļauts, kad: 'Tiešas piešķiršanas pamatojums' (BT-136-Result) ir aizpildīta</entry>
 <entry key="rule|text|R-9KO-YP7">'Piedāvājuma tehniskais ID' (OPT-321-Tender) ir obligāts, kad: Ir piešķirta vismaz 1 daļa</entry>
 <entry key="rule|text|R-9KT-03L">'Iepirkuma pakalpojumu sniedzējs' (OPT-300-Procedure-SProvider) nevar atkārtot</entry>
+<entry key="rule|text|R-9KT-CGL"></entry>
 <entry key="rule|text|R-9LD-OGW">Ir jābūt atribūtam 'listName' attiecībā uz 'Ārvalstu subsīdiju pasākumi' (BT-682-Tender-List)</entry>
 <entry key="rule|text|R-9LK-RQL">Jānorāda valoda attiecībā uz 'Apraksts' (BT-122-Lot)</entry>
 <entry key="rule|text|R-9LR-D20">'Iemesls, kāpēc netika izraudzīts uzvarētājs' (BT-144-LotResult) nav atļauts, kad: 'Uzvarētāja atlases statuss' (BT-142-LotResult) nav 'Uzvarētājs netika izraudzīts, un konkurss ir slēgts.'</entry>
@@ -1047,6 +1070,7 @@
 <entry key="rule|text|R-A6U-WF5">'Piedāvājuma rangs' (BT-171-Tender) jāatbilst šādam modelim: Integer</entry>
 <entry key="rule|text|R-A7Z-PII">'Paziņojuma nosaukums' (OPP-121-Business) nav atļauts</entry>
 <entry key="rule|text|R-A80-JR5">'Valodas, kurās ir oficiāli pieejami iepirkuma dokumenti' (BT-708-Part) nav atļauts</entry>
+<entry key="rule|text|R-A81-0D9">Viens vai vairāki 'Papildu klasifikācija' (BT-263-Procedure) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-A87-VLI">'Līguma darbības termiņš ir pagarināts, jo pakalpojuma sniegšanai ir nepieciešami būtiski aktīvi' (OPP-020-Contract) ir obligāts, kad: 'Līguma tehniskais ID' (OPT-316-Contract) ir aizpildīts.</entry>
 <entry key="rule|text|R-A8E-QZT">'Koncesijas paredzamās vērtības aprēķināšanai izmantotā metode' (BT-163-Tender) nedrīkst būt garāka par 6 000 rakstzīmēm</entry>
 <entry key="rule|text|R-A8Q-VDB">'Procedūras identifikators' (BT-04-notice) jāatbilst šādam modelim: ProcedureOrNoticeID</entry>
@@ -1103,13 +1127,16 @@
 <entry key="rule|text|R-AR0-ASS">'Valsts' (BT-5141-Part) ir obligāts, kad: 'Izpildes vieta – Ģeogrāfiskais tvērums' (BT-727-Part) ir 'Jebkur' vai 'Jebkur Eiropas Ekonomikas zonā'.</entry>
 <entry key="rule|text|R-AR0-OPR">Organizācijai trūkst tehniskā identifikatora (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-ARR-F5W">Galvenais pretendents nevar darboties kā 'Organizācija, kas nodrošina bezsaistes piekļuvi iepirkuma procedūras dokumentiem'</entry>
+<entry key="rule|text|R-ARX-ZQK">Viens vai vairāki 'Atsauce uz līgumu' (OPT-315-LotResult) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-ARZ-PVM">'Saņemto piedāvājumu vai dalības pieprasījumu skaits' (BT-759-LotResult) jābūt lielākam vai vienādam ar 0. 'Saņemto piedāvājumu vai dalības pieprasījumu skaits' (BT-759-LotResult) jābūt mazākam vai vienādam ar 9999</entry>
 <entry key="rule|text|R-ASY-HWA">'Adrese, kur pieejami iepirkuma dokumenti' (BT-15-Part) nav atļauts, kad: 'Piekļuve konkrētiem iepirkuma procedūras dokumentiem ir ierobežota' (BT-14-Part) ir ierobežota</entry>
 <entry key="rule|text|R-ATK-LE9">'Maksimālais daļu skaits, par kuru var piešķirt līgumus vienam pretendentam' (BT-33-Procedure) jābūt mazākai vai vienādai ar 'Maksimālais daļu skaits, par kuru pretendents var iesniegt piedāvājumus' (BT-31-Procedure)</entry>
 <entry key="rule|text|R-ATN-2JG">'Procedūras veids' (BT-105-Procedure) jānorāda vērtība no kodu saraksta (procedure-type-28)</entry>
 <entry key="rule|text|R-ATO-Z02">Ir jābūt atribūtam 'listName' attiecībā uz 'Valsts' (BT-514-UBO-List)</entry>
+<entry key="rule|text|R-ATR-N27"></entry>
 <entry key="rule|text|R-AU5-1Q3">'Atlases kritēriji – otrais posms – uzaicinājuma skaitlis' (BT-752-Lot-ThresholdNumber) nevar atkārtot</entry>
 <entry key="rule|text|R-AU7-NKG">Ir jābūt atribūtam 'listName' attiecībā uz 'Pienākums, kas pretendentam jāizpilda attiecībā uz apakšuzņēmuma līgumiem' (BT-65-Lot-List)</entry>
+<entry key="rule|text|R-AUB-20A"></entry>
 <entry key="rule|text|R-AUI-7B0">'Iemesls, kāpēc netika izraudzīts uzvarētājs' (BT-144-LotResult) nav atļauts</entry>
 <entry key="rule|text|R-AUW-11O">'Apakšuzņēmuma līgumu procentuālā daļa ir zināma' (BT-731-Tender) nav atļauts</entry>
 <entry key="rule|text|R-AV1-UHQ">'Atlases kritēriju avots' (BT-821-Lot) nedrīkst būt sākuma vai beigu atstarpes</entry>
@@ -1121,6 +1148,7 @@
 <entry key="rule|text|R-AWY-5XJ">'Vieta, par kuru tiek piešķirta balva' (BT-44-Lot) ir aizpildīts ar automātisku viettura vērtību. Ja nepieciešams, norādiet pareizu vērtību.</entry>
 <entry key="rule|text|R-AY8-F36">'Pārskatīšanas pieprasījuma atsaukšanas pamatojums' (BT-798-Review) nedrīkst būt garāka par 6 000 rakstzīmēm</entry>
 <entry key="rule|text|R-AY8-GW5">'Maksimālais dalībnieku skaits' (BT-113-Lot) nevar atkārtot</entry>
+<entry key="rule|text|R-AYD-85H">Viens vai vairāki 'Atlases kritēriju avots' (BT-821-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-AYM-VBT">'Oficiālais nosaukums' (BT-500-UBO) nav atļauts, kad: 'Īpašnieka valstspiederība' (BT-706) nav aizpildīta</entry>
 <entry key="rule|text|R-AYU-A97">'Apraksts' (BT-67(b)-Procedure) nedrīkst būt garāka par 6 000 rakstzīmēm</entry>
 <entry key="rule|text|R-AZE-TWJ">'Organizācija, kas nodrošina bezsaistes piekļuvi iepirkuma procedūras dokumentiem' (OPT-301-Part-DocProvider) jāatbilst šādam modelim: OrgOrTouchPointID</entry>
@@ -1142,6 +1170,7 @@
 <entry key="rule|text|R-B5U-DBG">'Tiešas piešķiršanas pamatojums' (BT-136-Procedure) ir obligāts, kad: 'Procedūras veids' (BT-105) ir 'Sarunu procedūra bez iepirkuma iepriekšējas izsludināšanas'.</entry>
 <entry key="rule|text|R-B5X-9UN">Ir jābūt atribūtam 'schemeName' attiecībā uz 'Daļa' (BT-137-LotsGroup-Scheme)</entry>
 <entry key="rule|text|R-B68-CVW">'Iekļautās daļas' (BT-1375-Procedure) nevar atkārtot</entry>
+<entry key="rule|text|R-B6F-SLQ">Viens vai vairāki 'Līguma papildveids' (BT-531-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-B6S-SAS">'Līguma nosacījumu apraksts (izņemot ieņēmumu sadali)' (OPP-031-Tender-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-B79-7QD">'Valsts' (OPP-112-Business) jānorāda vērtība no kodu saraksta (country)</entry>
 <entry key="rule|text|R-B7P-M8J">'Nodokļu likumdošanas tīmekļa adrese' (OPT-110-Lot-FiscalLegis) nevar atkārtot</entry>
@@ -1217,13 +1246,16 @@
 <entry key="rule|text|R-BV9-5FL">Galvenais pretendents nevar darboties kā 'Organizācija, kas apstrādā piedāvājumus'</entry>
 <entry key="rule|text|R-BVU-0OO">'Grozīšanas iemesls' (BT-200-Contract) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-BWE-0QK">'Finanšu garantijas apraksts' (BT-75-Lot) nedrīkst būt garāka par 6 000 rakstzīmēm</entry>
+<entry key="rule|text|R-BXJ-MMD"></entry>
 <entry key="rule|text|R-BXT-YTN">Jums jānorāda visi vai neviens no kopējā skaita 'Attiecībā uz piedāvājumiem nav pārbaudīts, vai tie ir pieņemami vai nepieņemami' (BT-760-LotResult = t-no-verif), 'Piedāvājumi pārbaudīti, un ir konstatēts, ka tie nav pieņemami' (BT-760-LotResult = t-verif-inad) un 'Piedāvājumi pārbaudīti, un ir konstatēts, ka tie nav pieņemami nepamatoti zemas cenas vai izmaksu dēļ' (BT-760-LotResult = t-verif-inad-low) numuriem</entry>
 <entry key="rule|text|R-BY9-C49">'Uz iepirkumu attiecas Nolīgums par valsts iepirkumu' (BT-115-Lot) jānorāda vērtība no kodu saraksta (indicator)</entry>
 <entry key="rule|text|R-BYS-RWD">Jānorāda valoda attiecībā uz 'Vieta' (BT-133-Lot)</entry>
 <entry key="rule|text|R-BYY-BZS">'Klasifikācijas veids' (BT-26(m)-Procedure) jānorāda vērtība no kodu saraksta (classification-type)</entry>
 <entry key="rule|text|R-BZC-RE0">'Iesniegšanas adrese' (BT-18-Lot) nedrīkst būt garāka par 400 rakstzīmēm</entry>
+<entry key="rule|text|R-BZI-D8T"></entry>
 <entry key="rule|text|R-BZX-QUG">Ir jābūt atribūtam 'listName' attiecībā uz 'Norādīto pārkāpumu raksturs' (BT-636-LotResult-List)</entry>
 <entry key="rule|text|R-C0I-53A">'Kritērijus izmantos, lai atlasītu kandidātus, kurus uzaicinās uz procedūras otro posmu' (BT-40-Lot) nav atļauts, kad: 'Atlases kritēriji' (BT-809-Lot) neeksistē vai 'Procedūra notiks secīgos posmos. Katrā posmā daži dalībnieki var tikt izslēgti' (BT-52-Lot) nav 'jā' vai 'Procedūras veids' (BT-105) nav 'Konkursa dialogs', 'Inovācijas partnerība', 'Sarunu procedūra ar iepirkuma iepriekšēju izsludināšanu/konkursa procedūra ar sarunām', 'Cita daudzpakāpju procedūra' vai 'Slēgta'</entry>
+<entry key="rule|text|R-C19-KO9">Viens vai vairāki 'Transportlīdzekļa kategorija' (BT-723-LotResult) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-C1A-QH0">'Elektroniskā iesniegšana' (BT-17-Lot) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-C2N-R12">'Procedūras juridiskais pamats' (BT-01-notice) jānorāda vērtība no kodu saraksta (legal-basis-33)</entry>
 <entry key="rule|text|R-C2T-N1D">'Pasta indekss' (BT-512-Business) nevar atkārtot</entry>
@@ -1239,6 +1271,7 @@
 <entry key="rule|text|R-C80-A4I">'Balvas vērtība' (BT-644-Lot) nav atļauts</entry>
 <entry key="rule|text|R-C87-8GT">'Pārskata ķermeņa identifikators' (BT-807-Review) nav atļauts, kad: 'Pārskatīšanas pieprasījums vai lēmums' (BT-783-Review) nav klāt</entry>
 <entry key="rule|text|R-C9F-E2I">'Izmaiņu apraksts' (BT-141(a)-notice) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
+<entry key="rule|text|R-C9R-N3P">Viens vai vairāki 'Inovācijas iepirkums' (BT-776-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-C9R-U66">'Papildu informācija' (BT-300-LotsGroup-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-CA0-1WZ">'Iemesls, kāpēc netika izraudzīts uzvarētājs' (BT-144-LotResult) ir obligāts, kad: 'Uzvarētāja atlases statuss' (BT-142-LotResult) ir 'Uzvarētājs netika izraudzīts, un konkurss ir slēgts.'.</entry>
 <entry key="rule|text|R-CA6-XCV">'Pārskatīšanas struktūras veids' (BT-799-ReviewBody) ir obligāts, kad: 'Pārskatīšanas pieprasījums vai lēmums' (BT-783-Review) ir klāt un tas ir 'Lēmums' un pieprasījums nav atsaukts.</entry>
@@ -1262,6 +1295,7 @@
 <entry key="rule|text|R-CGH-LX2">Ja 'Rezervēta dalība' (BT-71) ir 'Dalība ir paredzēta organizācijām, kuras īsteno valsts pārvaldes uzdevumu un atbilst citiem attiecīgiem tiesību aktu nosacījumiem.', tad 'Darbības termiņš' (BT-36) jābūt mazākai vai vienādai ar 3 gadiem, vai arī 'Sākuma datums' (BT-536) jābūt agrākam par 'Ilguma beigu datums' (BT-537) par ne vairāk kā 3 gadiem</entry>
 <entry key="rule|text|R-CGK-ZAT">'Kontaktpunkta tehniskais ID (TPO-XXX)' (OPT-201-Organization-TouchPoint) nevar atkārtot</entry>
 <entry key="rule|text|R-CGP-QUH">'Pircējs patur tiesības piešķirt līguma slēgšanas tiesības, pamatojoties uz sākotnējiem piedāvājumiem, bez turpmākām sarunām' (BT-120-Lot) nav atļauts</entry>
+<entry key="rule|text|R-CH5-Q78">Viens vai vairāki 'Galvenais darbuzņēmējs apakšuzņēmējam' (OPT-301-Tenderer-MainCont) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-CHP-9T7">'Pasta adrese' (BT-5101(b)-Procedure) nav atļauts, kad: 'Pasta adrese' (BT-5101(a)-Procedure) nav aizpildīta</entry>
 <entry key="rule|text|R-CHQ-XEL">'Līguma slēgšanas datums' (BT-145-Contract) jāatbilst šādam modelim: Date</entry>
 <entry key="rule|text|R-CHV-UFF">'Procedūras juridiskais pamats (apraksts)' (BT-01(d)-Procedure) jābūt iekļautai visās paziņojuma oficiālajās valodās</entry>
@@ -1326,15 +1360,18 @@
 <entry key="rule|text|R-D6N-X3H">'Izmaiņu apraksts' (BT-141(a)-notice) jābūt iekļautai visās paziņojuma oficiālajās valodās</entry>
 <entry key="rule|text|R-D75-CZO">'Paziņojuma nosūtīšanas datums' (BT-05(a)-notice) ir obligāts</entry>
 <entry key="rule|text|R-D7C-U42">'Ārvalstu subsīdiju pasākumi' (BT-682-Tender) nav atļauts, kad: Piedāvājums nav iesniegts ne partijai, kurai 'Ārvalstu subsīdiju regulā' (BT-681-Lot) ir iestatīts 'jā', ne partiju grupai, kas ietver partiju, kurai 'Ārvalstu subsīdiju regulā' (BT-681-Lot) ir iestatīts 'jā'</entry>
+<entry key="rule|text|R-D7Z-16P">Viens vai vairāki 'Saņemtā piedāvājuma tehniskais ID' (OPT-320-LotResult) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-D80-EP9">'Kvalitātes mērķrādītāja apraksts' (OPT-072-Lot-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-D8A-77K">'Procedūra ir paātrināta' (BT-106-Procedure) ir obligāts, kad: 'Procedūras veids' (BT-105) ir 'Atklāta', 'Slēgta' vai 'Sarunu procedūra ar iepirkuma iepriekšēju izsludināšanu/konkursa procedūra ar sarunām'.</entry>
 <entry key="rule|text|R-D8A-8PA">'Organizācija, kas saņem piedāvājumus' (OPT-301-Part-TenderReceipt) jāatbilst šādam modelim: OrgOrTouchPointID</entry>
+<entry key="rule|text|R-D8N-S1D"></entry>
 <entry key="rule|text|R-D92-E3B">'Nosaukums' (BT-21-LotsGroup-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-D9C-MQY">'Procedūras juridiskais pamats' (BT-01-notice) jānorāda vērtība no kodu saraksta (legal-basis-1)</entry>
 <entry key="rule|text|R-D9W-2Q2">'Kritērijus izmantos, lai atlasītu kandidātus, kurus uzaicinās uz procedūras otro posmu' (BT-40-Lot) nevar atkārtot</entry>
 <entry key="rule|text|R-D9Z-AZY">'Valsts apakšiedalījums (NUTS)' (BT-5071-Part) nav atļauts</entry>
 <entry key="rule|text|R-DAA-F9E">'Īpašnieka valstspiederība' (BT-706-UBO) jānorāda vērtība no kodu saraksta (country)</entry>
 <entry key="rule|text|R-DAK-GU1">Ir jābūt atribūtam 'listName' attiecībā uz 'Veids' (BT-539-LotsGroup-List)</entry>
+<entry key="rule|text|R-DBF-8XX">Viens vai vairāki 'Rezervēta dalība' (BT-71-Part) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-DCI-JBD">'Pamatnolīgumu aptuvenā vērtība' (BT-1118-NoticeResult) ir jābūt pozitīvam.</entry>
 <entry key="rule|text|R-DCS-FM2">'Informācija par pārskatīšanas termiņiem' (BT-99-Lot) jābūt iekļautai visās paziņojuma oficiālajās valodās</entry>
 <entry key="rule|text|R-DCV-QWD">'Pārskatīšanas pieprasījums vai lēmums' (BT-783-Review) nedrīkst būt sākuma vai beigu atstarpes</entry>
@@ -1348,6 +1385,7 @@
 <entry key="rule|text|R-DFE-SV4">'Stratēģiskā iepirkuma mērķis' (BT-06-Lot) nav atļauts</entry>
 <entry key="rule|text|R-DFX-8SA">'Organizācija, kas sniedz sīkāku informāciju par pārskatīšanas procedūru' (OPT-301-Lot-ReviewInfo) nevar atkārtot</entry>
 <entry key="rule|text|R-DFY-0OU">'Pretendentam, kam ir piešķirtas līgumslēgšanas tiesības, ir vajadzīga noteikta juridiskā forma' (BT-761-Lot) nevar atkārtot</entry>
+<entry key="rule|text|R-DGA-09F">Viens vai vairāki 'ES finansējuma identifikators' (BT-5011-Contract) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-DGG-B2D">'Publiskās atvēršanas datums' (BT-132(d)-Lot) jāatbilst šādam modelim: Date</entry>
 <entry key="rule|text|R-DH7-Q55">'Klasifikācijas veids' (BT-26(a)-Lot) jānorāda vērtība no kodu saraksta (classification-type)</entry>
 <entry key="rule|text|R-DHB-GD6">'Obligāti jānorāda, vai tiks piesaistīti apakšuzņēmēji' (BT-651-Lot) nav atļauts, kad: 'Pienākums, kas pretendentam jāizpilda attiecībā uz apakšuzņēmuma līgumiem' (BT-66) nav aizpildīta</entry>
@@ -1501,6 +1539,7 @@
 <entry key="rule|text|R-EY9-TNA">'Zemākā pieņemamā piedāvājuma vērtība' (BT-710-LotResult) nav atļauts, kad: 'Augstākā pieņemamā piedāvājuma vērtība' (BT-711-LotResult) nav aizpildīta</entry>
 <entry key="rule|text|R-EYL-YTM">'Līguma papildveids' (BT-531-Part) jānorāda vērtība no kodu saraksta (contract-nature)</entry>
 <entry key="rule|text|R-EYM-XDV">'Elektroniskie rēķini' (BT-743-Lot) jānorāda vērtība no kodu saraksta (einvoicing)</entry>
+<entry key="rule|text|R-EZ4-9BN">Viens vai vairāki 'Kvalitātes mērķrādītāja kods' (OPT-071-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-EZE-W7Q">'Pasta adrese' (BT-510(b)-UBO) nevar atkārtot</entry>
 <entry key="rule|text|R-EZS-9MF">'Sabiedriskā pasažieru transporta pakalpojumi (km)' (OPP-080-Tender) nevar atkārtot</entry>
 <entry key="rule|text|R-F0F-IJI">'Tādas iepriekšējas procedūras identifikators, kas attaisno tiešu piešķiršanu' (BT-1252-Procedure) nav atļauts</entry>
@@ -1556,6 +1595,7 @@
 <entry key="rule|text|R-FIG-XB6">Ja 'Juridiskais pamats' (BT-01) ir 'Direktīva 2014/25/ES', tad 'Procedūra ir paātrināta' (BT-106) var būt 'Jā' tikai, ja 'Procedūras veids' (BT-105) ir 'Atklāta', 'Slēgta', 'Sarunu procedūra ar iepirkuma iepriekšēju izsludināšanu/konkursa procedūra ar sarunām' vai 'Konkursa dialogs'</entry>
 <entry key="rule|text|R-FII-O9O">'Apraksts' (BT-762-notice) nedrīkst būt garāka par 6 000 rakstzīmēm</entry>
 <entry key="rule|text|R-FIS-JDP">'Gala labvēlīgais īpašnieks' (OPT-160-UBO) nav atļauts</entry>
+<entry key="rule|text|R-FJC-YA8">Viens vai vairāki 'Līguma papildveids' (BT-531-Part) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-FJL-G72">'Pasta adrese' (BT-5101(b)-Part) nedrīkst būt garāka par 400 rakstzīmēm</entry>
 <entry key="rule|text|R-FJN-SJW">Ja 'Paziņojuma veids' (BT-02) ir 'Paziņojums par kvalifikācijas sistēmu', tad 'Paziņojuma apakšveids' (OPP-070) jābūt 15</entry>
 <entry key="rule|text|R-FKQ-L9Q">Jānorāda valoda attiecībā uz 'Apraksts' (BT-777-Lot)</entry>
@@ -1571,6 +1611,7 @@
 <entry key="rule|text|R-FN7-Y5E">'Adrese, kur pieejami iepirkuma dokumenti' (BT-15-Lot) nav atļauts</entry>
 <entry key="rule|text|R-FO2-OOM">'Ieņēmumu piešķiršana' (OPP-032-Tender) nevar atkārtot</entry>
 <entry key="rule|text|R-FO6-V3G">'E-pasts' (BT-506-Organization-Company) jāatbilst šādam modelim: Email</entry>
+<entry key="rule|text|R-FOG-SJL"></entry>
 <entry key="rule|text|R-FOQ-UWA">Jānorāda valoda attiecībā uz 'Papildu informācija' (BT-45-Lot)</entry>
 <entry key="rule|text|R-FPA-DWD">Ja 'Paziņojuma veids' (BT-02) ir 'Paziņojums par līgumu vai paziņojums par koncesiju — standarta režīms', tad 'Paziņojuma apakšveids' (OPP-070) jābūt 16, 17, 18, 19 vai E3</entry>
 <entry key="rule|text|R-FQ2-UTZ">'Piedāvājuma tehniskais ID' (OPT-321-Tender) jāatbilst šādam modelim: TenderID</entry>
@@ -1591,6 +1632,7 @@
 <entry key="rule|text|R-FX1-3BK">'Organizācija, kas sniedz papildu informāciju par iepirkuma procedūru' (OPT-301-Part-AddInfo) nevar atkārtot</entry>
 <entry key="rule|text|R-FXF-GC1">'Valsts' (BT-5141-Lot) nav atļauts, kad: 'Izpildes vieta – Ģeogrāfiskais tvērums' (BT-727-Lot) ir 'Jebkur' vai 'Jebkur Eiropas Ekonomikas zonā'</entry>
 <entry key="rule|text|R-FXL-HEO">'Piešķiršanas kritērija skaitlis' (BT-541-LotsGroup-ThresholdNumber) nevar atkārtot</entry>
+<entry key="rule|text|R-FXS-FBD">Viens vai vairāki 'Pārskatīšanas paziņojumi – iedaļas ID' (BT-786-Review) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-FXT-O0Z">'Apraksts' (BT-777-Lot-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-FYY-0NE">'Pretendentam jāiesniedz piedāvājumi par visām daļām' (BT-763-Procedure) nevar atkārtot</entry>
 <entry key="rule|text|R-FZ8-OB8">'Paziņojuma publicēšanas datums' (OPP-123-Business) ir obligāts</entry>
@@ -1614,6 +1656,7 @@
 <entry key="rule|text|R-G4L-Y99">Ir jābūt atribūtam 'listName' attiecībā uz 'EED saraksts' (BT-811(a)-LotResult-List)</entry>
 <entry key="rule|text|R-G4U-DH2">'Pasta adrese' (BT-5101(b)-Procedure) nevar atkārtot</entry>
 <entry key="rule|text|R-G51-FB4">'Izpildes vieta – Ģeogrāfiskais tvērums' (BT-727-Procedure) nav atļauts</entry>
+<entry key="rule|text|R-G5B-4D6">Viens vai vairāki 'Papildu klasifikācija' (BT-263-Part) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-G6N-V7J">'Iedaļas identifikators' (BT-13716-notice) nav atļauts</entry>
 <entry key="rule|text|R-G6R-MLP">'Nodokļu likumdošanas dokumenta ID' (OPT-111-Lot-FiscalLegis) nevar atkārtot</entry>
 <entry key="rule|text|R-G6W-L0L">'Izslēgšanas iemeslu avots' (BT-806-Procedure) jānorāda vērtība no kodu saraksta (exclusion-grounds-source)</entry>
@@ -1641,6 +1684,7 @@
 <entry key="rule|text|R-GC6-X8V">'Grozījumu apraksts' (BT-202-Contract) jābūt iekļautai visās paziņojuma oficiālajās valodās</entry>
 <entry key="rule|text|R-GCQ-AYE">'Piedāvājuma sniedzējs' (OPT-310-Tender) jāatbilst šādam modelim: TenderPartyID</entry>
 <entry key="rule|text|R-GCU-EMY">'Piedāvājuma maksājumu vērtība' (BT-779-Tender) nav atļauts</entry>
+<entry key="rule|text|R-GCW-JSQ">Viens vai vairāki 'Konkrēts IPI pasākums' (BT-685-LotResult) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-GDR-P7A">'Nosaukums' (BT-632-Lot) nedrīkst būt garāka par 400 rakstzīmēm</entry>
 <entry key="rule|text|R-GE6-KC0">'Apraksts' (BT-745-Lot-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-GFD-SH3">'Apraksts' (BT-540-Lot) nedrīkst būt garāka par 6 000 rakstzīmēm</entry>
@@ -1696,6 +1740,7 @@
 <entry key="rule|text|R-GYM-04B">Jānorāda valoda attiecībā uz 'Juridiskā forma, kas vajadzīga pretendentu grupai, kurai piešķirtas līgumslēgšanas tiesības' (BT-76-Lot)</entry>
 <entry key="rule|text|R-GYS-QL9">'Paredzamais datums, kad saskaņā ar šo procedūru tiks publicēts paziņojums par līgumu' (BT-127-notice) nav atļauts</entry>
 <entry key="rule|text|R-H1B-C4O">Ir jābūt atribūtam 'listName' attiecībā uz 'Kods biļešu pārdošanas ieņēmumu sadalei' (OPP-035-Tender-List)</entry>
+<entry key="rule|text|R-H1O-WM9">Viens vai vairāki 'Valodas, kurās neoficiāli pieejami iepirkuma dokumenti (vai to daļas)' (BT-737-Part) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-H1W-J6T">'Finansēšanas kārtība' (BT-77-Lot) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
 <entry key="rule|text|R-H1X-510">'Papildu pircēju aptvērums' (BT-111-Lot) nedrīkst būt garāka par 6 000 rakstzīmēm</entry>
 <entry key="rule|text|R-H28-5VO">'Pārskatīšana – ID' (BT-784-Review) nedrīkst būt garāka par 100 rakstzīmēm</entry>
@@ -1808,6 +1853,7 @@
 <entry key="rule|text|R-I74-V9N">'Pamatojums tam, kāpēc nav iespējama elektroniska iesniegšana' (BT-19-Lot) jānorāda vērtība no kodu saraksta (no-esubmission-justification)</entry>
 <entry key="rule|text|R-I7G-1DZ">'Rezultāti – daļas ID' (BT-13713-LotResult) jābūt saistītai ar esošo 'Daļa' (BT-137-Tender)</entry>
 <entry key="rule|text|R-I7I-20Q">'Izpilde ir rezervēta noteiktai profesijai. Atsauce uz tiesisko pamatu' (OPT-070-Lot) jābūt iekļautai visās paziņojuma oficiālajās valodās</entry>
+<entry key="rule|text|R-I7U-HEX"></entry>
 <entry key="rule|text|R-I7U-TJA">'Valodas, kurās neoficiāli pieejami iepirkuma dokumenti (vai to daļas)' (BT-737-Lot) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-I82-B1Z">Jānorāda valoda attiecībā uz 'Apraksts' (BT-67(b)-Procedure)</entry>
 <entry key="rule|text|R-I8A-14Q">'ES fondu finansējuma identifikators' (BT-5010-Lot) nevar atkārtot</entry>
@@ -1819,6 +1865,7 @@
 <entry key="rule|text|R-I9A-UIE">'Organizācija, kas apstrādā piedāvājumus' (OPT-301-Part-TenderEval) jāatbilst šādam modelim: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-I9F-1WR">'ES fondu detalizētāka informācija' (BT-6140-Lot-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-I9N-17I">'Ir vajadzīga drošības pielaide' (BT-578-Lot) nedrīkst būt sākuma vai beigu atstarpes</entry>
+<entry key="rule|text|R-IA8-2MI">Viens vai vairāki 'Īpašnieka valstspiederība' (BT-706-UBO) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-IAB-TIB">'Valsts apakšiedalījums (NUTS)' (BT-507-Business) nav atļauts</entry>
 <entry key="rule|text|R-IAO-UZA">'Adrese, kur pieejami iepirkuma dokumenti' (BT-15-Lot) jāatbilst šādam modelim: URL</entry>
 <entry key="rule|text|R-IAP-K2Y">Ja 'Līguma veids' (BT-23) ir 'Pakalpojumi' un 'Klasifikācijas veids' (BT-26) ir CPV, tad 'Galvenā klasifikācija' (BT-262) ir jāsāk ar 49 līdz 98</entry>
@@ -1836,6 +1883,7 @@
 <entry key="rule|text|R-IDO-DNT">Organizācija, kas darbojas kā galvenais līgumslēdzējs, nevar būt 'Citi kontaktpunkti'</entry>
 <entry key="rule|text|R-IDP-M6E">'Pakalpojumu līgums pēc konkursa tiks piešķirts vienam no konkursa uzvarētājiem' (BT-41-Lot) ir obligāts</entry>
 <entry key="rule|text|R-IE4-78B">'Šī iepirkuma daļa tiks izsludināta atkārtoti' (BT-634-Lot) jānorāda vērtība no kodu saraksta (indicator)</entry>
+<entry key="rule|text|R-IE5-RYC">Viens vai vairāki 'TTD juridiskais pamats, lai noteiktu, kāds ir piemērojamais iepirkuma procedūras veids' (BT-735-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-IEQ-Y52">'Izņēmums no IPI pasākuma piemērošanas' (BT-687-LotResult) nevar atkārtot</entry>
 <entry key="rule|text|R-IEU-4Q4">'Organizācija vai konkrēts kontaktpunkts' (OPT-301-Lot-ReviewInfo-Scheme) jānorāda vērtība no kodu saraksta (player-type)</entry>
 <entry key="rule|text|R-IF7-MO3">'Galvenā klasifikācija' (BT-262-Part) ir obligāts</entry>
@@ -1865,6 +1913,7 @@
 <entry key="rule|text|R-IO8-427">'Pircējs patur tiesības piešķirt līguma slēgšanas tiesības, pamatojoties uz sākotnējiem piedāvājumiem, bez turpmākām sarunām' (BT-120-Lot) nevar atkārtot</entry>
 <entry key="rule|text|R-IOH-BFA">'Cits pamatojums' (BT-135-Procedure) katrai valodai var izmantot tikai vienu reizi</entry>
 <entry key="rule|text|R-IOS-9NX">'Sankciju un līgumsoda apraksts' (OPP-034-Tender) jābūt iekļautai visās paziņojuma oficiālajās valodās</entry>
+<entry key="rule|text|R-IOZ-EX2">Viens vai vairāki 'ES fondu finansējuma identifikators' (BT-5010-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-IP8-TT8">'Pamatojums' (BT-755-Lot) ir obligāts, kad: Pieejamības kritēriji nav iekļauti ar pamatojumu.</entry>
 <entry key="rule|text|R-IQ0-79Q">'Valsts apakšiedalījums (NUTS)' (BT-5071-Procedure) ir jāatbilst vienam no norādītajiem NUTS kodiem 'Valsts' (BT-5141-Procedure)</entry>
 <entry key="rule|text|R-IQ6-ORT">'Vides likumdošanas tīmekļa adrese' (OPT-120-Part-EnvironLegis) nevar atkārtot</entry>
@@ -1918,6 +1967,7 @@
 <entry key="rule|text|R-J61-TQ6">Jānorāda valoda attiecībā uz 'Papildu pircēju aptvērums' (BT-111-Lot)</entry>
 <entry key="rule|text|R-J67-ID9">'Procedūras veids' (BT-105-Procedure) jānorāda vērtība no kodu saraksta (procedure-type-22)</entry>
 <entry key="rule|text|R-J6A-ZY4">'Apraksts' (BT-122-Lot) nav atļauts</entry>
+<entry key="rule|text|R-J7E-Z3K">Viens vai vairāki 'Izslēgšanas iemeslu avots' (BT-806-Procedure) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-J7T-D1R">'Neizpaušanas pamatojuma kods' (BT-197-notice) nav atļauts, kad: 'Lauks publicēšanai vēlāk' (BT-195-notice) ir tukša</entry>
 <entry key="rule|text|R-J7W-X4X">'Darba likumdošanas dokumenta ID' (OPT-113-Part-EmployLegis) nevar atkārtot</entry>
 <entry key="rule|text|R-J81-2RF">'Nosaukums' (BT-632-Part) nedrīkst būt garāka par 400 rakstzīmēm</entry>
@@ -1950,6 +2000,7 @@
 <entry key="rule|text|R-JHH-8H4">'Pasta adrese' (BT-510(c)-Organization-TouchPoint) nav atļauts</entry>
 <entry key="rule|text|R-JHH-W2J">'Līguma veids' (BT-23-Lot) ir obligāts</entry>
 <entry key="rule|text|R-JHP-6IR">'Pircējs' (OPT-300-Procedure-Buyer) nevar atkārtot</entry>
+<entry key="rule|text|R-JI0-FGD">Viens vai vairāki 'Organizācija, kas izpilda maksājumu' (OPT-301-LotResult-Paying) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-JJ6-NWN">'Reģistrācijas datums' (OPP-113-Business-European) nav atļauts, kad: Tas attiecas uz ES uzņēmumu reģistrāciju</entry>
 <entry key="rule|text|R-JJ9-LJU">'Saņemto piedāvājumu un pieteikumu veids' (BT-760-LotResult) ir obligāts, kad: Vērtība, kas izvēlēta 'Uzvarētāja atlases statuss' (BT-142-LotResult), nav vienāda ar 'Uzvarētājs vēl nav izraudzīts, taču konkurss joprojām turpinās.', un (vērtība, kas izvēlēta 'Uzvarētāja atlases statuss' (BT-142-LotResult), nav vienāda ar 'Uzvarētājs netika izraudzīts, un konkurss ir slēgts.' vai 'Iemesls, kāpēc netika izraudzīts uzvarētājs' (BT-144-LotResult) nav vienāda ar 'Netika saņemts neviens piedāvājums, dalības pieprasījums vai projekts'), un (tas nav līgums, kas ietilpst 'Pamatnolīgums bez konkursa atsākšanas').</entry>
 <entry key="rule|text|R-JJO-Y8P">Ir jābūt atribūtam 'schemeName' attiecībā uz 'Reģistrācijas numurs' (BT-501-Business-National-Scheme)</entry>
@@ -1976,6 +2027,7 @@
 <entry key="rule|text|R-JQM-K79">'Pasta adrese' (BT-5101(a)-Part) nevar atkārtot</entry>
 <entry key="rule|text|R-JRA-L3U">'Aplēstie ieņēmumi no pircēja, kas piešķīris koncesiju' (BT-160-Tender-Currency) jānorāda vērtība no kodu saraksta (currency)</entry>
 <entry key="rule|text|R-JS1-NVO">'Klasifikācijas veids' (BT-26(m)-Part) jānorāda vērtība no kodu saraksta (classification-type)</entry>
+<entry key="rule|text|R-JS4-9RM">Viens vai vairāki 'Iepirkuma pakalpojumu sniedzējs' (OPT-300-Procedure-SProvider) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-JS4-MVI">Saņemto piedāvājumu statistika: 'Saņemtie piedāvājumi vai dalības pieprasījumi' (BT-146) nedrīkst būt mazāka par saņemto piedāvājumu, kas nav pieņemami, (BT-741) un saņemto, bet nepārbaudāmo piedāvājumu summu (BT-742)</entry>
 <entry key="rule|text|R-JSY-DPU">'Procedūra notiks secīgos posmos. Pēc otrā posma daži dalībnieki katrā nākamajā posmā var tikt izslēgti.' (BT-52-Lot) nevar atkārtot</entry>
 <entry key="rule|text|R-JT4-6G1">'Pasta adrese' (BT-510(c)-Business) nav atļauts, kad: 'Pasta adrese' (BT-510(b)-Business) nav aizpildīta</entry>
@@ -1983,6 +2035,7 @@
 <entry key="rule|text|R-JU1-PZN">'Minimālais kandidātu skaits, ko paredzēts uzaicināt uz procedūras otro posmu' (BT-50-Lot) ir obligāts, kad: 'Procedūras veids' (BT-105) nav 'Atklāta', 'Cita vienpakāpes procedūra' vai 'Sarunu procedūra bez iepirkuma iepriekšējas izsludināšanas'.</entry>
 <entry key="rule|text|R-JU4-93S">'Laiks, kurā piedāvājumam jāsaglabājas derīgam' (BT-98-Lot) ir obligāts, kad: 'Procedūras veids' (BT-105-Procedure) ir 'Atklāta'</entry>
 <entry key="rule|text|R-JUK-VQC">'Fakss' (BT-739-Business) jāatbilst šādam modelim: PhoneNumber</entry>
+<entry key="rule|text|R-JV0-5SU">Viens vai vairāki 'TTD juridiskais pamats, lai noteiktu, kāds ir piemērojamais iepirkuma procedūras veids' (BT-735-LotResult) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-JVA-772">'Rezervēta dalība' (BT-71-Part) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-JVP-HA1">'Apraksts' (BT-24-Procedure-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-JVS-OT0">'Centralizēto iepirkumu struktūra, kas piešķir publiskā iepirkuma līgumus vai slēdz pamatnolīgumus par citiem pircējiem paredzētiem būvdarbiem, piegādēm vai pakalpojumiem' (OPP-051-Organization) jānorāda vērtība no kodu saraksta (indicator)</entry>
@@ -1995,6 +2048,7 @@
 <entry key="rule|text|R-JY1-HQZ">'Sūdzību skaits' (BT-712(a)-LotResult) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-JY3-XUO">'Valodas, kurās neoficiāli pieejami iepirkuma dokumenti (vai to daļas)' (BT-737-Part) nevar atkārtot</entry>
 <entry key="rule|text|R-JY6-ZCA">'Ir paredzēta dinamiskā iepirkumu sistēma' (BT-766-Lot) nav atļauts</entry>
+<entry key="rule|text|R-JZ8-LHZ"></entry>
 <entry key="rule|text|R-JZT-ARM">Jānorāda valoda attiecībā uz 'Pamatojums tam, kāpēc nav norādīts piešķiršanas kritēriju svērums' (BT-733-LotsGroup)</entry>
 <entry key="rule|text|R-K2B-HVV">'Papildu informācija' (BT-772-Lot) katrai valodai var izmantot tikai vienu reizi</entry>
 <entry key="rule|text|R-K2D-YUJ">Ja 'Paziņojuma veids' (BT-02) ir 'Paziņojums par līguma grozījumiem', tad 'Paziņojuma apakšveids' (OPP-070) jābūt 38, 39 vai 40</entry>
@@ -2018,6 +2072,7 @@
 <entry key="rule|text|R-K82-PDC">Ir jābūt atribūtam 'currencyID' attiecībā uz 'Pamatnolīguma maksimālā vērtība' (BT-271-LotsGroup-Currency)</entry>
 <entry key="rule|text|R-K83-E0W">'Pārskatīšana – pārkāpumu raksturs' (BT-791-Review) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-K8J-Z02">'Līguma identifikators' (BT-150-Contract) nedrīkst būt garāka par 100 rakstzīmēm</entry>
+<entry key="rule|text|R-K9C-3NQ">Viens vai vairāki 'Pārskatīšanas tiesiskās aizsardzības līdzekļa veids' (BT-792-Review) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-K9C-M9T">'Pakalpojumu līgums pēc konkursa tiks piešķirts vienam no konkursa uzvarētājiem' (BT-41-Lot) jānorāda vērtība no kodu saraksta (indicator)</entry>
 <entry key="rule|text|R-K9F-94S">'Atlases kritērija apraksts' (BT-750-Lot) nav atļauts</entry>
 <entry key="rule|text|R-K9N-G9A">'Pamatnolīguma darbības ilguma pamatojums' (BT-109-Lot) nav atļauts, kad: Daļas ilgumam ir jābūt lielākam par 4 gadiem</entry>
@@ -2035,6 +2090,7 @@
 <entry key="rule|text|R-KCK-FII">'Izmaiņu apraksts' (BT-141(a)-notice) nav atļauts, kad: 'Iedaļas identifikators' (BT-13716-notice) nav aizpildīta</entry>
 <entry key="rule|text|R-KCP-BOB">Ir jābūt atribūtam 'schemeName' attiecībā uz 'Organizācija, kas pilda šo lomu' (OPT-300-Contract-Signatory-Scheme)</entry>
 <entry key="rule|text|R-KDE-3U3">Ir jābūt atribūtam 'schemeName' attiecībā uz 'Pārskata ķermeņa identifikators' (BT-807-Review-Scheme)</entry>
+<entry key="rule|text|R-KDN-YQK"></entry>
 <entry key="rule|text|R-KDS-XM8">'Pārskatīšanas organizācija' (OPT-301-Lot-ReviewOrg) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-KDT-87Z">Ir jābūt atribūtam 'listName' attiecībā uz 'Procedūra ir paātrināta' (BT-106-Procedure-List)</entry>
 <entry key="rule|text|R-KDY-JH5">'Ekonomikas dalībnieka lielums' (BT-165-Organization-Company) nevar atkārtot</entry>
@@ -2154,6 +2210,7 @@
 <entry key="rule|text|R-LRO-7N2">Ja 'Paziņojuma veids' (BT-02) ir 'Paziņojums par metu konkursa rezultātiem', tad 'Paziņojuma apakšveids' (OPP-070) jābūt 36 vai 37</entry>
 <entry key="rule|text|R-LRR-EKP">'Finansēšanas kārtība' (BT-77-Lot) katrai valodai var izmantot tikai vienu reizi</entry>
 <entry key="rule|text|R-LS1-XHT">'Apraksts' (BT-24-Procedure) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
+<entry key="rule|text|R-LSI-MIJ">Viens vai vairāki 'Grozīšanas iemesls' (BT-200-Contract) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-LSL-GT5">'Tālrunis' (BT-503-UBO) nevar atkārtot</entry>
 <entry key="rule|text|R-LSQ-KB2">'Piešķiršanas kritērija skaitlis' (BT-541) nozīmības secības vērtībām jābūt veseliem skaitļiem</entry>
 <entry key="rule|text|R-LSR-W0O">'Varianti' (BT-63-Lot) jānorāda vērtība no kodu saraksta (permission)</entry>
@@ -2175,6 +2232,7 @@
 <entry key="rule|text|R-LWO-QQO">Ja 'Rezervēta dalība' (BT-71) ir 'Dalība ir paredzēta organizācijām, kuras īsteno valsts pārvaldes uzdevumu un atbilst citiem attiecīgiem tiesību aktu nosacījumiem.', tad 'Darbības termiņš' (BT-36) jābūt mazākai vai vienādai ar 3 gadiem, vai arī 'Sākuma datums' (BT-536) jābūt agrākam par 'Ilguma beigu datums' (BT-537) par ne vairāk kā 3 gadiem</entry>
 <entry key="rule|text|R-LX4-GC8">'Procedūra notiks secīgos posmos. Pēc otrā posma daži dalībnieki katrā nākamajā posmā var tikt izslēgti.' (BT-52-Lot) nav atļauts, kad: 'Procedūras veids' (BT-105) ir 'Atklāta' vai 'Cita vienpakāpes procedūra' vai 'Sarunu procedūra bez iepirkuma iepriekšējas izsludināšanas'</entry>
 <entry key="rule|text|R-LY5-Y08">'Kontaktpunkts' (BT-502-Organization-Company) nevar atkārtot</entry>
+<entry key="rule|text|R-LYL-6W2"></entry>
 <entry key="rule|text|R-LYN-FA4">'Organizācija, kas saņem piedāvājumus' (OPT-301-Part-TenderReceipt) nav atļauts</entry>
 <entry key="rule|text|R-LYW-6GA">'Papildu informācija' (BT-728-Part) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
 <entry key="rule|text|R-LZZ-5XE">'Fakss' (BT-739-UBO) nav atļauts, kad: 'Oficiālais nosaukums' (BT-500-UBO) nav aizpildīta</entry>
@@ -2182,6 +2240,7 @@
 <entry key="rule|text|R-M0D-1YQ">Ir jābūt atribūtam 'listName' attiecībā uz 'Pamatojums tam, kāpēc nav iespējama elektroniska iesniegšana' (BT-19-Lot-List)</entry>
 <entry key="rule|text|R-M0R-60V">'Pasta indekss' (BT-5121-Lot) nav atļauts, kad: 'Pilsēta' (BT-5131) nav aizpildīta</entry>
 <entry key="rule|text|R-M0S-4UQ">'Pārskatīšanas pieprasījuma atsaukšanas datums' (BT-797-Review) nav atļauts, kad: 'Pārskatīšanas pieprasījums atsaukts' (BT-796-Review) nav iestatīts uz 'jā'</entry>
+<entry key="rule|text|R-M0W-ZDV">Viens vai vairāki 'Valodas, kurās ir oficiāli pieejami iepirkuma dokumenti' (BT-708-Part) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-M0Y-T7P">'Datums, kad tika izraudzīts uzvarētājs' (BT-1451-Contract) nav atļauts, kad: 'Līguma tehniskais ID' (OPT-316-Contract) nav aizpildīta</entry>
 <entry key="rule|text|R-M1R-PVG">'Valsts apakšiedalījums (NUTS)' (BT-507-Organization-TouchPoint) ir obligāts, kad: 'Valsts' (BT-514-Organization-TouchPoint) ir NUTS kodi.</entry>
 <entry key="rule|text|R-M1W-HGJ">'Apraksts' (BT-554-Tender) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
@@ -2233,6 +2292,7 @@
 <entry key="rule|text|R-MJ6-YA8">'Maksimālais dalībnieku skaits' (BT-113-Lot) jābūt lielākam vai vienādam ar 0. 'Maksimālais dalībnieku skaits' (BT-113-Lot) jābūt mazākam vai vienādam ar 9999</entry>
 <entry key="rule|text|R-MJS-M95">'Izmantojamās metodes apraksts, ja svērumu nevar izteikt ar kritērijiem' (BT-543-LotsGroup) nav atļauts, kad: 'Piešķiršanas kritērija skaitlis' (BT-541-LotsGroup) nav tukša</entry>
 <entry key="rule|text|R-MKN-TDC">'Līgumslēdzējas iestādes darbības joma' (BT-10-Procedure-Buyer) jānorāda vērtība no kodu saraksta (authority-activity)</entry>
+<entry key="rule|text|R-MKU-QPQ">Viens vai vairāki 'Pārskatīšana – pārkāpumu raksturs' (BT-791-Review) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-MKU-T6V">'Pasta indekss' (OPP-111-Business) ir obligāts, kad: 'Reģistrācijas numurs' (BT-501-Business-European) ir aizpildīts.</entry>
 <entry key="rule|text|R-MKV-GB2">'Klasifikācijas veids' (BT-26(m)-Lot) nav atļauts, kad: 'Galvenā klasifikācija' (BT-262-Lot) nav aizpildīta</entry>
 <entry key="rule|text|R-MLA-LYX">'Informācijas apmaiņas beigupunkts (URL)' (BT-509-Organization-TouchPoint) nevar atkārtot</entry>
@@ -2274,6 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Iesniegšanas adrese' (BT-18-Lot) jāatbilst šādam modelim: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Transporta pakalpojumu raksturs' (OPP-040-Procedure) nevar atkārtot</entry>
 <entry key="rule|text|R-MY2-0SB">'Līguma tehniskais ID' (OPT-316-Contract) jāatbilst šādam modelim: ContractID</entry>
+<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot' (BT-262-Lot) un 'field|name|BT-263-Lot' (BT-263-Lot) jābūt atšķirīgiem</entry>
 <entry key="rule|text|R-MYZ-6HR">'Ir piemērojami starptautiskā iepirkuma instrumenta pasākumi' (BT-684-Lot) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-MZJ-ZZT">Ir jābūt atribūtam 'listName' attiecībā uz 'Transporta pakalpojumu raksturs' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Pamatnolīguma maksimālā vērtība' (BT-709-LotResult) nav atļauts, kad: Nav iesaistīts neviens ietvarlīgums</entry>
@@ -2302,6 +2363,7 @@
 <entry key="rule|text|R-N84-P14">'Pamatnolīguma maksimālā vērtība' (BT-271-Procedure) nevar atkārtot</entry>
 <entry key="rule|text|R-N8K-ETT">'Šajā paziņojumā piešķiramo pamatnolīgumu maksimālā vērtība' (BT-118-NoticeResult) nav atļauts</entry>
 <entry key="rule|text|R-N8L-J6D">'Apraksts' (BT-95-Lot) nav atļauts, kad: 'Šis ir kārtējs iepirkums' (BT-94-Lot) nav 'jā'</entry>
+<entry key="rule|text|R-N8O-ZTD">Viens vai vairāki 'Rezervēta dalība' (BT-71-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-N8R-LJM">'Piekļūstamības kritēriju izmantošana tehniskajās specifikācijās, lai gādātu par personām ar invaliditāti' (BT-754-Lot) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-N8Z-537">'Uzvarētājs ir kotēts regulētā tirgū' (BT-746-Organization) nevar atkārtot</entry>
 <entry key="rule|text|R-N98-U8D">'Neizpaužamās informācijas grupa' (BT-195-notice) nevar atkārtot</entry>
@@ -2321,6 +2383,7 @@
 <entry key="rule|text|R-NC5-EDU">'Procedūras juridiskais pamats' (BT-01-notice) jānorāda vērtība no kodu saraksta (legal-basis-4)</entry>
 <entry key="rule|text|R-NCJ-HEI">'Atsauce uz līgumu' (OPT-315-LotResult) nav atļauts, kad: 'Uzvarētāja atlases statuss' (BT-142-LotResult) nav 'Ir izraudzīts vismaz viens uzvarētājs.'; 'Partijas rezultāta tehniskais ID (RES-XXX)' (OPT-322) nav aizpildīta</entry>
 <entry key="rule|text|R-ND0-BYD">'Interneta adrese' (BT-505-Organization-Company) nevar atkārtot</entry>
+<entry key="rule|text|R-NDT-RX2"></entry>
 <entry key="rule|text|R-NDZ-7WH">'Pārskata iesniedzēja identifikators' (BT-808-Review) nav atļauts, kad: 'Pārskatīšanas pieprasījums vai lēmums' (BT-783-Review) nav klāt</entry>
 <entry key="rule|text|R-NE3-BFZ">'Līguma papildveids' (BT-531-Procedure) nav atļauts, kad: 'Līguma veids' (BT-23-Procedure) nav aizpildīta</entry>
 <entry key="rule|text|R-NEB-QC8">'Pasta adrese' (BT-510(b)-Organization-TouchPoint) nav atļauts</entry>
@@ -2335,18 +2398,17 @@
 <entry key="rule|text|R-NGI-VCO">'Sniegtā pakalpojuma veids' (OPT-030-Procedure-SProvider) nevar atkārtot</entry>
 <entry key="rule|text|R-NGV-GYI">'Elektroniskā izsole tiek rīkota šādā adresē' (BT-123-Lot) nav atļauts, kad: 'Tiek izmantota elektroniska izsole' (BT-767-Lot) nav 'jā'</entry>
 <entry key="rule|text|R-NGY-CKS">Jānorāda valoda attiecībā uz 'Pārskatīšanas nosaukums' (BT-788-Review)</entry>
-<entry key="rule|text|R-NHJ-EEF">Ja 'Juridiskais pamats' (BT-01) ir 'Direktīva 2014/24/ES' vai 'Regula (ES, Euratom) 2018/1046' un 'Paziņojuma veids' (BT-02) ir 'Paziņojums par līgumu vai paziņojums par koncesiju — standarta režīms' un 'Procedūras veids' (BT-105) ir 'Slēgta', tad 'Minimālais kandidātu skaits, ko paredzēts uzaicināt uz procedūras otro posmu' (BT-50) jābūt lielākai par 4</entry>
 <entry key="rule|text|R-NHL-J8N">'Pamatnolīguma maksimālā vērtība' (BT-271-Lot) nav atļauts, kad: Daļā nav pamatnolīguma</entry>
 <entry key="rule|text|R-NHM-QS9">'Nosaukums' (BT-21-Procedure) nav atļauts</entry>
 <entry key="rule|text|R-NHR-1G9">'Ir piemērojami starptautiskā iepirkuma instrumenta pasākumi' (BT-684-Lot) nevar atkārtot</entry>
 <entry key="rule|text|R-NHX-M6G">Jānorāda valoda attiecībā uz 'Apraksts' (BT-762-notice)</entry>
+<entry key="rule|text|R-NI6-766">Viens vai vairāki 'Papildu klasifikācija' (BT-263-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-NIF-YFB">'E-pasts' (BT-506-Organization-TouchPoint) nevar atkārtot</entry>
 <entry key="rule|text|R-NII-VGS">'Pamatnolīgumu maksimālā vērtība šajā daļu grupā' (BT-156-NoticeResult) nevar atkārtot</entry>
 <entry key="rule|text|R-NIK-TDL">'Līguma papildveids' (BT-531-Lot) nav atļauts</entry>
 <entry key="rule|text|R-NJ3-HMC">'Publikācijas nosaukums' (OPP-120-Business) ir obligāts</entry>
 <entry key="rule|text|R-NJF-SY5">'Kods biļešu pārdošanas ieņēmumu sadalei' (OPP-035-Tender) nav atļauts</entry>
 <entry key="rule|text|R-NJK-AW2">'Opciju apraksts' (BT-54-Lot) katrai valodai var izmantot tikai vienu reizi</entry>
-<entry key="rule|text|R-NK0-YUT">Ja 'Juridiskais pamats' (BT-01) ir 'Direktīva 2014/24/ES' un 'Paziņojuma veids' (BT-02) ir 'Paziņojums par līgumu vai paziņojums par koncesiju — standarta režīms' un 'Procedūras veids' (BT-105) ir 'Inovācijas partnerība', tad 'Minimālais kandidātu skaits, ko paredzēts uzaicināt uz procedūras otro posmu' (BT-50) jābūt lielākai par 2</entry>
 <entry key="rule|text|R-NKJ-0QQ">'Līgumslēdzēja darbības joma' (BT-610-Procedure-Buyer) ir obligāts</entry>
 <entry key="rule|text|R-NLB-1WP">'Laiks, kurā piedāvājumam jāsaglabājas derīgam' (OPA-98-Lot-Number) nav atļauts, kad: 'Procedūras veids' (BT-105) vērtība nav vienāda ar 'Atklāta' vai 'Cita vienpakāpes procedūra'</entry>
 <entry key="rule|text|R-NM6-ZNV">'Inovācijas iepirkums' (BT-776-Lot) nevar atkārtot</entry>
@@ -2356,11 +2418,13 @@
 <entry key="rule|text|R-NO4-JU5">'Ārvalstu subsīdiju pasākumi' (BT-682-Tender) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-NO5-2UV">'EED saraksts (pamats)' (BT-811(a)-Lot) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-NPA-RR6">'Apraksts' (BT-732-Lot-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
+<entry key="rule|text|R-NPB-DVC"></entry>
 <entry key="rule|text|R-NQR-1YP">'Procedūras identifikators' (BT-04-notice) ir obligāts</entry>
 <entry key="rule|text|R-NQS-0BU">'Centralizēto iepirkumu struktūra, kas iegādājas citiem pircējiem paredzētas preces un/vai pakalpojumus' (OPP-052-Organization) jānorāda vērtība no kodu saraksta (indicator)</entry>
 <entry key="rule|text|R-NR2-XSY">'Joma, uz kuru attiecas šajā paziņojumā iekļautā informācija' (OPP-100-Business) nevar atkārtot</entry>
 <entry key="rule|text|R-NRA-9OD">'Organizācijas tehniskais ID (ORG-XXX)' (OPT-200-Organization-Company) jāatbilst šādam modelim: OrganizationID</entry>
 <entry key="rule|text|R-NRM-M6T">'Apraksts' (BT-24-Lot) jābūt iekļautai visās paziņojuma oficiālajās valodās</entry>
+<entry key="rule|text|R-NRO-EET"></entry>
 <entry key="rule|text|R-NRP-9LX">'Papildu informācija' (BT-300-Procedure) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
 <entry key="rule|text|R-NS6-OYF">'Izpildes vieta – Ģeogrāfiskais tvērums' (BT-727-Part) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-NSE-K67">'ES fondu detalizētāka informācija' (BT-6140-Lot) nav atļauts</entry>
@@ -2406,7 +2470,9 @@
 <entry key="rule|text|R-O6D-MVO">'Nosaukums' (BT-21-Procedure-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-O6I-37D">'Izpilde ir rezervēta noteiktai profesijai. Atsauce uz tiesisko pamatu' (OPT-070-Lot) ir obligāts, kad: 'Līguma izpilde jāveic saskaņā ar aizsargātas nodarbinātības programmām' (BT-736-Lot) ir 'jā'.</entry>
 <entry key="rule|text|R-O7H-UC3">'Izmantojamās metodes apraksts, ja svērumu nevar izteikt ar kritērijiem' (BT-543-LotsGroup) jābūt iekļautai visās paziņojuma oficiālajās valodās</entry>
+<entry key="rule|text|R-O7M-33I">Viens vai vairāki 'Iepriekšējā līguma piešķiršanas paziņojuma identifikators' (BT-1501(n)-Contract) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-O7T-C62">Saņemto piedāvājumu statistika: Kopējais saņemto 'Piedāvājumi' (BT-759-LotResult[BT-760-LotResult = tenders]) skaits ir jābūt vismaz 1, ja partija ir piešķirta un vismaz 1 līgums ir parakstīts</entry>
+<entry key="rule|text|R-O7Z-LMR"></entry>
 <entry key="rule|text|R-O8D-DU9">'Darbības termiņš' (BT-36-Part-Unit) jānorāda vērtība no kodu saraksta (duration-unit)</entry>
 <entry key="rule|text|R-O8T-P6S">'Nosaukums' (BT-734-LotsGroup) katrai valodai var izmantot tikai vienu reizi</entry>
 <entry key="rule|text|R-O9X-JA8">'Apraksts' (BT-540-Lot) nav atļauts</entry>
@@ -2452,6 +2518,7 @@
 <entry key="rule|text|R-OO2-8CS">'Pasta indekss' (BT-512-Organization-Company) ir obligāts, kad: Organizācijas valsts (BT-514-Organization-Company) izmanto pasta kodus</entry>
 <entry key="rule|text|R-OO4-S8S">'Pārskatīšanas pieprasījuma atsaukšanas pamatojums' (BT-798-Review-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-OOP-5JO">'Paredzamā vērtība bez PVN' (BT-27-LotsGroup) nevar atkārtot</entry>
+<entry key="rule|text|R-OOW-K37">Viens vai vairāki 'Iedaļas identifikators' (BT-13716-notice) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-OP5-SFT">'Izslēgšanas iemeslu apraksts' (BT-67(b)-Procedure-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-OPB-4YL">'Opciju apraksts' (BT-54-Lot) nav atļauts</entry>
 <entry key="rule|text|R-OPL-XZL">'Reģistrācijas datums' (OPP-113-Business-European) jāatbilst šādam modelim: Date</entry>
@@ -2467,12 +2534,14 @@
 <entry key="rule|text|R-OTN-KIC">'Cits pamatojums' (BT-135-Procedure) nav atļauts</entry>
 <entry key="rule|text|R-OTT-AB2">'Termiņš atbilžu saņemšanai' (BT-800(t)-Lot) nav atļauts</entry>
 <entry key="rule|text|R-OUJ-1QW">'Termiņš, līdz kuram jāsaņem drošības pielaide' (BT-78-Lot) nevar atkārtot</entry>
+<entry key="rule|text|R-OUU-3K9">Viens vai vairāki 'Saņemto piedāvājumu un pieteikumu veids' (BT-760-LotResult) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-OVA-H2C">Ja 'Paziņojuma apakšveids' (OPP-070) ir 'T02', tad 'Uzvarētāja atlases statuss' (BT-142-LotResult) jābūt 'Ir izraudzīts vismaz viens uzvarētājs.'</entry>
 <entry key="rule|text|R-OVA-HI2">'Pretendentam, kam ir piešķirtas līgumslēgšanas tiesības, ir vajadzīga noteikta juridiskā forma' (BT-761-Lot) nav atļauts</entry>
 <entry key="rule|text|R-OVA-Z75">'ES fondu programma' (BT-7220-Lot) jānorāda vērtība no kodu saraksta (eu-programme)</entry>
 <entry key="rule|text|R-OVZ-GEM">'Apraksts' (BT-09(b)-Procedure) ir obligāts, kad: 'Pārrobežu situācijās piemērojamie tiesību akti' (BT-09(a)-Procedure) ir aizpildīts.</entry>
 <entry key="rule|text|R-OW7-8QY">'Procedūras juridiskais pamats' (BT-01-notice) jānorāda vērtība no kodu saraksta (legal-basis-26)</entry>
 <entry key="rule|text|R-OWD-66B">Ir jābūt atribūtam 'listName' attiecībā uz 'Pircēja juridiskais statuss' (BT-11-Procedure-Buyer-List)</entry>
+<entry key="rule|text|R-OWU-D67">Viens vai vairāki 'Darbības nozare' (OPP-105-Business) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-OWX-IL9">'Saņemtā piedāvājuma tehniskais ID' (OPT-320-LotResult) nav atļauts</entry>
 <entry key="rule|text|R-OXE-TG2">Apakšpretendents nevar darboties kā 'Organizācija, kas sniedz sīkāku informāciju par pārskatīšanas procedūru'</entry>
 <entry key="rule|text|R-OXK-VNA">'Pasta adrese' (BT-510(c)-UBO) nevar atkārtot</entry>
@@ -2557,6 +2626,8 @@
 <entry key="rule|text|R-PJD-QD1">'Klasifikācijas veids' (BT-26(a)-Procedure) jānorāda vērtība no kodu saraksta (classification-type)</entry>
 <entry key="rule|text|R-PJF-HTA">'Ilguma beigu datums' (BT-537-Lot) nav atļauts, kad: 'Sākuma datums' (BT-536-Lot) un 'Ilgums – cits' (BT-538-Lot) ir klāt, vai 'Sākuma datums' (BT-536-Lot) un 'Darbības termiņš' (BT-36-Lot) ir klāt, vai 'Ilgums – cits' (BT-538-Lot) ir klāt un vienāds ar 'Neierobežots'</entry>
 <entry key="rule|text|R-PJU-PM5">Ir jābūt atribūtam 'listName' attiecībā uz 'Izpildei piemērojamo prasību kods' (OPT-060-Lot-List)</entry>
+<entry key="rule|text|R-PJV-Y9S"></entry>
+<entry key="rule|text|R-PJW-Z6O">Viens vai vairāki 'Organizācija, kas pilda šo lomu' (OPT-302-Organization) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-PJX-WS0">'Piešķiršanas kritērija skaitlis' (BT-541) nozīmības secības vērtībām jābūt veseliem skaitļiem</entry>
 <entry key="rule|text|R-PK3-69D">Ir jābūt atribūtam 'listName' attiecībā uz 'Ilgums – cits' (BT-538-Lot-List)</entry>
 <entry key="rule|text|R-PL0-I58">'Sniegtā pakalpojuma veids' (OPT-030-Procedure-SProvider) ir obligāts, kad: Pakalpojumu sniedzējs ir identificēts.</entry>
@@ -2571,6 +2642,7 @@
 <entry key="rule|text|R-PPJ-5TI">'Pasta adrese' (BT-5101(c)-Procedure) nevar atkārtot</entry>
 <entry key="rule|text|R-PPJ-YHZ">'Procedūras juridiskais pamats' (BT-01-notice) jānorāda vērtība no kodu saraksta (legal-basis-x02)</entry>
 <entry key="rule|text|R-PQ5-GN0">'Valodas, kurās var iesniegt piedāvājumus vai dalības pieprasījumus' (BT-97-Lot) nedrīkst būt sākuma vai beigu atstarpes</entry>
+<entry key="rule|text|R-PQC-1EJ">'ES fondu programma' (BT-7220-Lot) nav atļauts, kad: expression|name|933</entry>
 <entry key="rule|text|R-PQX-OB8">'Dalības pieprasījumu saņemšanas termiņš' (BT-1311) attiecībā uz dinamisko iepirkumu sistēmu jābūt tādai pašai kā 'Ilguma beigu datums' (BT-537)</entry>
 <entry key="rule|text|R-PR7-YHL">'Apakšuzņēmuma līguma vērtība' (BT-553-Tender-Currency) jānorāda vērtība no kodu saraksta (currency)</entry>
 <entry key="rule|text|R-PRU-G8G">'Organizācija, kas saņem piedāvājumus' (OPT-301-Lot-TenderReceipt) nav atļauts</entry>
@@ -2690,6 +2762,7 @@
 <entry key="rule|text|R-QTW-KPY">'Reģistrācijas numurs' (BT-501-Business-European) nav atļauts</entry>
 <entry key="rule|text|R-QU2-JJ2">Apakšpretendents nevar darboties kā 'Organizācija, kas paraksta līgumu'</entry>
 <entry key="rule|text|R-QUR-467">'Nosaukums' (BT-21-Procedure) ir obligāts</entry>
+<entry key="rule|text|R-QUV-5GN">Viens vai vairāki 'Iekļautās daļas' (BT-1375-Procedure) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-QV7-V0B">'Pamatnolīguma darbības ilguma pamatojums' (BT-109-Lot) ir obligāts, kad: Lotes ilgums nav ilgāks par 7 gadiem.</entry>
 <entry key="rule|text|R-QVH-SKK">Katram piedāvājuma saņēmējam (OPT-301-Lot-TenderReceipt) vai (OPT-301-Part-TenderReceipt) jāatbilst vienai no noteiktajām organizācijām (OPT-200-Organization-Company) citi kontaktpunkti (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-QVU-VYH">'Sūdzību skaits' (BT-712(a)-LotResult) nav atļauts</entry>
@@ -2704,6 +2777,7 @@
 <entry key="rule|text|R-QZ8-IC0">'Paziņojuma publicēšanas datums' (OPP-123-Business) jāatbilst šādam modelim: Date</entry>
 <entry key="rule|text|R-QZB-ETK">'Piekļuve konkrētiem iepirkuma procedūras dokumentiem ir ierobežota' (BT-14-Part) nevar atkārtot</entry>
 <entry key="rule|text|R-QZO-2Q1">'Iepirkuma dokumentu ID' (OPT-140-Part) nav atļauts</entry>
+<entry key="rule|text|R-QZV-MQW">Viens vai vairāki 'Apakšuzņēmējs' (OPT-301-Tenderer-SubCont) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-R0C-TRC">'TTD juridiskais pamats, lai noteiktu, kāds ir piemērojamais iepirkuma procedūras veids' (BT-735-Lot) nevar atkārtot</entry>
 <entry key="rule|text|R-R0J-MWK">'Līguma darbības termiņš ir pagarināts, jo pakalpojuma sniegšanai ir nepieciešami būtiski aktīvi' (OPP-020-Contract) jānorāda vērtība no kodu saraksta (indicator)</entry>
 <entry key="rule|text|R-R15-KUU">'Papildu informācija' (BT-45-Lot-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
@@ -2869,8 +2943,10 @@
 <entry key="rule|text|R-SRL-CUE">Ir jābūt atribūtam 'currencyID' attiecībā uz 'Piedāvājuma līgumsods' (BT-782-Tender-Currency)</entry>
 <entry key="rule|text|R-SRM-SIE">'Piedāvājums ticis sarindots' (BT-1711-Tender) jānorāda vērtība no kodu saraksta (indicator)</entry>
 <entry key="rule|text|R-SRT-IVR">'Cits pamatojums' (BT-135-Procedure) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
+<entry key="rule|text|R-SRW-OX5"></entry>
 <entry key="rule|text|R-SRY-PPE">'Ir noteikts uz procedūras otro posmu aicināmo kandidātu maksimālais skaits' (BT-661-Lot) nevar atkārtot</entry>
 <entry key="rule|text|R-SS6-YEM">'Izmaiņas iepirkuma dokumentos – datums' (BT-719-notice) jāatbilst šādam modelim: Date</entry>
+<entry key="rule|text|R-SS8-TXS"></entry>
 <entry key="rule|text|R-SSR-MQA">Visām 'Piešķiršanas kritērija skaitlis' (BT-541) nozīmības secības vērtībām jābūt mazākām vai vienādām ar kopējo notikumu skaitu</entry>
 <entry key="rule|text|R-ST8-ZKH">'Ilgums – cits' (BT-538-Lot) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-STU-Y0J">'Nosaukums' (BT-21-LotsGroup) nav atļauts</entry>
@@ -2945,7 +3021,6 @@
 <entry key="rule|text|R-THI-6J9">'Piekļuve konkrētiem iepirkuma procedūras dokumentiem ir ierobežota' (BT-14-Part) nav atļauts</entry>
 <entry key="rule|text|R-THN-2EH">'Organizācija, kas sniedz sīkāku informāciju par pārskatīšanas procedūru' (OPT-301-Lot-ReviewInfo) ir obligāts, kad: 'Informācija par pārskatīšanas termiņiem' (BT-99-Lot) nav aizpildīts</entry>
 <entry key="rule|text|R-TI7-MI3">'Valsts' (BT-5141-Lot) jānorāda vērtība no kodu saraksta (country)</entry>
-<entry key="rule|text|R-TIF-EJ9">Ja 'Juridiskais pamats' (BT-01) atšķiras no 'Cits', tad 'Tiks izmantoti elektroniskie maksājumi' (BT-93) jābūt 'Jā'</entry>
 <entry key="rule|text|R-TIJ-YEM">'Papildu informācija' (BT-45-Lot) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
 <entry key="rule|text|R-TIM-FW1">'Cits pamatojums' (BT-135-Procedure) ir obligāts, kad: 'Tiešas piešķiršanas pamatojums' (BT-136-Result) nav aizpildīts.</entry>
 <entry key="rule|text|R-TIX-LG5">'Apraksts' (BT-732-Lot) nedrīkst būt garāka par 6 000 rakstzīmēm</entry>
@@ -3008,6 +3083,7 @@
 <entry key="rule|text|R-U42-PTX">'Juridiskā forma, kas vajadzīga pretendentu grupai, kurai piešķirtas līgumslēgšanas tiesības' (BT-76-Lot) jābūt iekļautai visās paziņojuma oficiālajās valodās</entry>
 <entry key="rule|text|R-U4G-HRO">'Tālrunis' (BT-503-Organization-TouchPoint) nav atļauts</entry>
 <entry key="rule|text|R-U4U-H53">'Kods' (BT-67(a)-Procedure) jānorāda vērtība no kodu saraksta (exclusion-ground)</entry>
+<entry key="rule|text|R-U5C-1IG">Viens vai vairāki 'Norādīto pārkāpumu raksturs' (BT-636-LotResult) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-U67-LR2">'Sankciju un līgumsoda kods' (OPP-033-Tender) nevar atkārtot</entry>
 <entry key="rule|text|R-U6R-3XA">'Pamatnolīguma maksimālā vērtība' (BT-271-Procedure) nav atļauts, kad: Nevienā no daļām nav pamatnolīguma</entry>
 <entry key="rule|text|R-U7F-U45">'Publiskās atvēršanas laiks' (BT-132(t)-Lot) jāatbilst šādam modelim: Time</entry>
@@ -3075,6 +3151,7 @@
 <entry key="rule|text|R-UW7-5K0">'Pārskatīšanas pieprasījuma nodeva' (BT-795-Review) jāatbilst šādam modelim: AmountValue</entry>
 <entry key="rule|text|R-UX0-FK9">Ir jābūt atribūtam 'listName' attiecībā uz 'Vajadzīgs uzlabots vai kvalificēts elektroniskais paraksts vai zīmogs (kā definēts Regulā (ES) Nr. 910/2014)' (BT-744-Lot-List)</entry>
 <entry key="rule|text|R-UX9-G3Z">'Piedāvājums ir variants' (BT-193-Tender) nav atļauts, kad: Procedūra attiecībā uz daļu ir pabeigta, un nav piešķirtas līguma slēgšanas tiesības</entry>
+<entry key="rule|text|R-UXA-3RW"></entry>
 <entry key="rule|text|R-UZN-BY6">'Norādīto pārkāpumu raksturs' (BT-636-LotResult) nevar atkārtot</entry>
 <entry key="rule|text|R-UZN-OE3">'Atlases kritēriju avots' (BT-821-Lot) nevar atkārtot</entry>
 <entry key="rule|text|R-V00-H0E">'Ekonomikas dalībnieka lielums' (BT-165-Organization-Company) nedrīkst būt sākuma vai beigu atstarpes</entry>
@@ -3207,6 +3284,7 @@
 <entry key="rule|text|R-W4X-DYE">Saņemto piedāvājumu statistika: 'Piedāvājumi no pretendentiem, kas reģistrēti valstīs ārpus Eiropas Ekonomikas zonas' (BT-760-LotResult = t-no-eea) ir jānorāda precīzi vienu reizi</entry>
 <entry key="rule|text|R-W50-182">'Papildu informācija' (OPP-130-Business-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
 <entry key="rule|text|R-W5D-ELV">Ir jābūt atribūtam 'listName' attiecībā uz 'EED piemērojama' (BT-810-Lot-List)</entry>
+<entry key="rule|text|R-W5K-4JH"></entry>
 <entry key="rule|text|R-W5K-89C">'Termiņš, līdz kuram jāsaņem drošības pielaide' (BT-78-Lot) nav atļauts, kad: 'Ir vajadzīga drošības pielaide' (BT-578) ir 'nē'</entry>
 <entry key="rule|text|R-W5U-HTX">'Procedūra notiks secīgos posmos. Pēc otrā posma daži dalībnieki katrā nākamajā posmā var tikt izslēgti.' (BT-52-Lot) ir obligāts, kad: 'Procedūras veids' (BT-105) nedrīkst būt 'Konkursa dialogs', 'Inovācijas partnerība'; 'Sarunu procedūra ar iepirkuma iepriekšēju izsludināšanu/konkursa procedūra ar sarunām'</entry>
 <entry key="rule|text|R-W5Y-YUF">'Izpildes vieta – Ģeogrāfiskais tvērums' (BT-727-Part) jānorāda vērtība no kodu saraksta (other-place-service)</entry>
@@ -3214,6 +3292,7 @@
 <entry key="rule|text|R-W67-ZZ1">'Kritērijus izmantos, lai atlasītu kandidātus, kurus uzaicinās uz procedūras otro posmu' (BT-40-Lot) ir obligāts, kad: 'Ir noteikts uz procedūras otro posmu aicināmo kandidātu maksimālais skaits' (BT-661-Lots) ir 'jā' un paziņojums ir identificēts kā 'Atlases kritēriju avots'.</entry>
 <entry key="rule|text|R-W6N-0Q2">Jānorāda valoda attiecībā uz 'Papildu informācija' (BT-300-Procedure)</entry>
 <entry key="rule|text|R-W70-F9B">'Piedāvājuma tehniskais ID' (OPT-321-Tender) nav atļauts</entry>
+<entry key="rule|text|R-W77-VOF">Viens vai vairāki 'Iepriekšējā paziņojuma identifikators' (BT-125(i)-Part) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-W79-U40">Apakšpretendents nevar darboties kā 'Organizācija, kas nodrošina bezsaistes piekļuvi iepirkuma procedūras dokumentiem'</entry>
 <entry key="rule|text|R-W7R-5S9">Ir jābūt atribūtam 'listName' attiecībā uz 'Pretendentam, kam ir piešķirtas līgumslēgšanas tiesības, ir vajadzīga noteikta juridiskā forma' (BT-761-Lot-List)</entry>
 <entry key="rule|text|R-W8E-8OB">Galvenais pretendents nevar darboties kā 'Organizācija, kas sniedz informāciju par vispārējo tiesisko regulējumu attiecībā uz nodokļiem, kas piemērojami līguma izpildes vietā'</entry>
@@ -3277,7 +3356,9 @@
 <entry key="rule|text|R-WTY-2GL">'URL' (BT-124-Part) nav atļauts</entry>
 <entry key="rule|text|R-WU0-SUR">'Pamatnolīguma grupas vērtība – daļas ID' (BT-556-NoticeResult) nav atļauts</entry>
 <entry key="rule|text|R-WUC-CEM">'Aplēstie ieņēmumi no pircēja, kas piešķīris koncesiju' (BT-160-Tender) ir obligāts, kad: 'Piedāvājuma tehniskais ID' (OPT-321-Tender) ir aizpildīts.</entry>
+<entry key="rule|text|R-WUG-3YV"></entry>
 <entry key="rule|text|R-WUI-CVI">'Elektroniskā iesniegšana' (BT-17-Lot) jānorāda vērtība no kodu saraksta (esubmission)</entry>
+<entry key="rule|text|R-WV1-9BB">Viens vai vairāki 'Obligāti jānorāda, vai tiks piesaistīti apakšuzņēmēji' (BT-651-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-WVK-2NX">'Informācijas apmaiņas beigupunkts (URL)' (BT-509-Organization-TouchPoint) nav atļauts, kad: 'Kontaktpunkta tehniskais ID (TPO-XXX)' (OPT-201-Organization-TouchPoint) nav aizpildīta</entry>
 <entry key="rule|text|R-WVW-6J2">'Pamatnolīgumu aptuvenā vērtība' (BT-1118-NoticeResult) nevar atkārtot</entry>
 <entry key="rule|text|R-WW2-LM3">'Pamatojums tam, kāpēc nav iespējama elektroniska iesniegšana' (BT-19-Lot) nav atļauts</entry>
@@ -3303,6 +3384,7 @@
 <entry key="rule|text|R-X5E-5CA">'Pircēja juridiskais statuss' (BT-11-Procedure-Buyer) nav atļauts</entry>
 <entry key="rule|text|R-X5I-W0F">'Interneta adrese' (BT-505-Organization-Company) nedrīkst būt garāka par 400 rakstzīmēm</entry>
 <entry key="rule|text|R-X5K-F36">'Apraksts' (BT-745-Lot) nav atļauts</entry>
+<entry key="rule|text|R-X5L-7IK">Viens vai vairāki 'Transporta pakalpojumu raksturs' (OPP-040-Procedure) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-X5U-WHH">'Pasta adrese' (BT-5101(c)-Part) nedrīkst būt garāka par 400 rakstzīmēm</entry>
 <entry key="rule|text|R-X5Z-YE6">'Valsts' (BT-514-Organization-Company) jānorāda vērtība no kodu saraksta (country)</entry>
 <entry key="rule|text|R-X64-71L">'Ar līguma izpildi saistītie nosacījumi' (BT-70-Lot) nedrīkst būt garāka par 6 000 rakstzīmēm</entry>
@@ -3324,6 +3406,7 @@
 <entry key="rule|text|R-XCI-08U">'Koncesijas paredzamās vērtības aprēķināšanai izmantotā metode' (BT-163-Tender) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
 <entry key="rule|text|R-XCS-EPU">'Skaitlis ir svēruma veids' (BT-7531-Lot) nav atļauts</entry>
 <entry key="rule|text|R-XCV-Q2O">'Apraksts' (BT-24-Lot) nav atļauts</entry>
+<entry key="rule|text|R-XCZ-W1A"></entry>
 <entry key="rule|text|R-XDN-62E">Katrai atsaucei uz piedāvājumu no (OPT-320-LotResult) jāatbilst vienam no noteiktajiem piedāvājumiem (OPT-321-Tender)</entry>
 <entry key="rule|text|R-XDW-0OS">'Līguma veids' (BT-23-Part) nav atļauts</entry>
 <entry key="rule|text|R-XE6-BDE">'Piedāvājumu saņemšanas termiņš' (BT-131(d)-Lot) nevar atkārtot</entry>
@@ -3340,6 +3423,7 @@
 <entry key="rule|text|R-XIN-QAK">Rezultātu paziņojumā jebkuram paziņojuma lotam bez DPS un Pamatnolīguma jābūt tieši vienam saistītam lota rezultātam.</entry>
 <entry key="rule|text|R-XJ1-9AH">'Energoefektivitātes etiķete' (BT-812-LotResult) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-XJ1-LLY">'Darbības termiņš' (OPA-36-Lot-Number) nevar atkārtot</entry>
+<entry key="rule|text|R-XK4-A7C">Viens vai vairāki 'Zaļā iepirkuma kritēriji' (BT-805-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-XKG-C3J">'Neizpaužamās informācijas grupa' (BT-195-notice) jānorāda vērtība no kodu saraksta (undisclosed-data-group)</entry>
 <entry key="rule|text|R-XL0-N2Q">'Paziņojuma versija' (BT-757-notice) jāatbilst šādam modelim: NoticeVersionID</entry>
 <entry key="rule|text|R-XL4-LC5">'Papildu pircēju aptvērums' (BT-111-Lot-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
@@ -3367,6 +3451,7 @@
 <entry key="rule|text|R-XRY-8CI">'Iepriekšējā paziņojuma daļas identifikators' (BT-1251-Part) nav atļauts</entry>
 <entry key="rule|text|R-XSJ-HJS">'Klasifikācijas veids' (BT-26(a)-Lot) nav atļauts</entry>
 <entry key="rule|text|R-XSU-3GA">'Darbības nozare' (OPP-105-Business) nedrīkst būt sākuma vai beigu atstarpes</entry>
+<entry key="rule|text|R-XT2-D3M"></entry>
 <entry key="rule|text|R-XTC-324">'Procedūras juridiskais pamats' (BT-01-notice) jānorāda vērtība no kodu saraksta (legal-basis-12)</entry>
 <entry key="rule|text|R-XTO-IX7">Ir jābūt atribūtam 'listName' attiecībā uz 'EED ietaupījuma metriks' (OPT-081-LotResult-List)</entry>
 <entry key="rule|text|R-XVA-DRD">'Tiek prasīts nodrošinājums' (BT-751-Lot) jānorāda vērtība no kodu saraksta (tender-guarantee-required)</entry>
@@ -3391,6 +3476,7 @@
 <entry key="rule|text|R-Y03-TW0">'Vieta, par kuru tiek piešķirta balva' (BT-44-Lot) nevar atkārtot</entry>
 <entry key="rule|text|R-Y08-4SY">'Pretendents' (OPT-300-Tenderer) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-Y18-QDF">'Ar līguma izpildi saistītie nosacījumi' (BT-70-Lot-Language) jānorāda vērtība no kodu saraksta (eu-official-language)</entry>
+<entry key="rule|text|R-Y1J-EJJ">'ES fondu finansējuma identifikators' (BT-5010-Lot) nav atļauts, kad: expression|name|933</entry>
 <entry key="rule|text|R-Y1S-RV1">'Piešķiršanas kritērija skaitlis' (BT-541-LotsGroup-ThresholdNumber) ir obligāts, kad: 'Apraksts' - 'Piešķiršanas kritērijs' (BT-540-LotsGroup) ir klāt un 'Piešķiršanas kritērija skaitlis' – 'Skaitlis ir svēruma veids' (BT-541-LotsGroup-WeightNumber), 'Piešķiršanas kritērija skaitlis' – 'Skaitlis ir sliekšņa veids' (BT-541-LotsGroup-ThresholdNumber) &amp; 'Izmantojamās metodes apraksts, ja svērumu nevar izteikt ar kritērijiem' (BT-543-LotsGroup) nav klāt</entry>
 <entry key="rule|text|R-Y1T-IX7">Ir jābūt atribūtam 'listName' attiecībā uz 'Līgumslēdzēja darbības joma' (BT-610-Procedure-Buyer-List)</entry>
 <entry key="rule|text|R-Y2N-9QI">'Procedūras veids' (BT-105-Procedure) jānorāda vērtība no kodu saraksta (procedure-type-16)</entry>
@@ -3474,6 +3560,7 @@
 <entry key="rule|text|R-YWS-I8K">'Organizācija, kas sniedz informāciju par nodokļu tiesību aktiem' (OPT-301-Part-FiscalLegis) nevar atkārtot</entry>
 <entry key="rule|text|R-YY1-6NF">Ir jābūt atribūtam 'listName' attiecībā uz 'Līguma veids' (BT-23-Part-List)</entry>
 <entry key="rule|text|R-Z0J-AVA">'Pasta adrese' (BT-5101(b)-Procedure) nedrīkst būt garāka par 400 rakstzīmēm</entry>
+<entry key="rule|text|R-Z0L-43E">Viens vai vairāki 'Valodas, kurās var iesniegt piedāvājumus vai dalības pieprasījumus' (BT-97-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-Z0X-7DD">Ja 'Paziņojuma veids' (BT-02) ir 'Paziņojums par līguma slēgšanas tiesību vai koncesijas piešķiršanu — atvieglotais režīms', tad 'Paziņojuma apakšveids' (OPP-070) jābūt 33, 34 vai 35</entry>
 <entry key="rule|text|R-Z10-F9I">'Ilguma beigu datums' (BT-537-Part) nav atļauts, kad: 'Sākuma datums' (BT-536-Part) un 'Ilgums – cits' (BT-538-Part) ir klāt, vai 'Sākuma datums' (BT-536-Part) un 'Darbības termiņš' (BT-36-Part) ir klāt, vai 'Ilgums – cits' (BT-538-Part) ir klāt un vienāds ar 'Neierobežots'</entry>
 <entry key="rule|text|R-Z16-FZ0">'Iepriekšējā paziņojuma identifikators' (BT-125(i)-Lot) nav atļauts</entry>
@@ -3499,6 +3586,7 @@
 <entry key="rule|text|R-Z6L-4OI">'Pamatojums tam, kāpēc nav norādīts piešķiršanas kritēriju svērums' (BT-733-LotsGroup) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
 <entry key="rule|text|R-Z6N-98M">'Pārskatīšanas nosaukums' (BT-788-Review) nedrīkst būt garāka par 400 rakstzīmēm</entry>
 <entry key="rule|text|R-Z76-WVJ">'Apraksts' (BT-24-LotsGroup) nav atļauts</entry>
+<entry key="rule|text|R-Z78-71V">Viens vai vairāki 'ES fondu programma' (BT-7220-Lot) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-Z7F-8J9">'Organizācija vai konkrēts kontaktpunkts' (OPT-301-Lot-TenderEval-Scheme) jānorāda vērtība no kodu saraksta (player-type)</entry>
 <entry key="rule|text|R-Z7I-C3B">'Organizācija vai konkrēts kontaktpunkts' (OPT-301-Part-AddInfo-Scheme) jānorāda vērtība no kodu saraksta (player-type)</entry>
 <entry key="rule|text|R-Z81-MNC">'Veids' (BT-539-LotsGroup) nav atļauts, kad: Daļas ID nav aizpildīts</entry>
@@ -3563,6 +3651,7 @@
 <entry key="rule|text|R-ZRC-29B">'Starpniecības jeb mediācijas organizācija' (OPT-301-Lot-Mediator) jāatbilst šādam modelim: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-ZRL-17B">'Vieta' (BT-133-Lot) nav atļauts, kad: 'Procedūras veids' (BT-105-Procedure) nav 'Atklāta'</entry>
 <entry key="rule|text|R-ZSL-9LA">'Finanšu garantijas apraksts' (BT-75-Lot) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
+<entry key="rule|text|R-ZSN-03P">Viens vai vairāki 'Pārskata iesniedzēja identifikators' (BT-808-Review) kodi tiek izmantoti vairākas reizes.</entry>
 <entry key="rule|text|R-ZSO-7ZC">'Līguma vērtības minimālā procentuālā daļa, kas darbuzņēmējam jānodod izpildei apakšuzņēmumam' (BT-64-Lot) nevar atkārtot</entry>
 <entry key="rule|text|R-ZTB-9VZ">'Papildu informācija' (BT-300-Part) katrai valodai var izmantot tikai vienu reizi</entry>
 <entry key="rule|text|R-ZTO-4LO">'Procedūra ir paātrināta' (BT-106-Procedure) nedrīkst būt sākuma vai beigu atstarpes</entry>

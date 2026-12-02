@@ -127,7 +127,6 @@
 <entry key="expression|name|353">'Type of procedure' (BT-105) is not 'Open', 'Restricted' or 'Negotiated with prior publication of a call for competition / competitive with negotiation'</entry>
 <entry key="expression|name|354">'Type of procedure' (BT-105) is not 'Restricted' or 'Negotiated with prior publication of a call for competition / competitive with negotiation'</entry>
 <entry key="expression|name|355">Organisation is not a buyer or there is only one buyer</entry>
-<entry key="expression|name|357">'Legal basis' (BT-01) is 'Directive 2014/23/EU', and 'Type of procedure' (BT-105) is 'Negotiated without prior call for competition' or 'Other single stage procedure' or 'Other multiple stage procedure'</entry>
 <entry key="expression|name|358">'Type of alleged irregularity' (BT-636-LotResult) is not filled in</entry>
 <entry key="expression|name|359">'Number of complainants' (BT-712(a)-LotResult) is not filled in</entry>
 <entry key="expression|name|361">Duration of the lot must be greater than 4 years</entry>
@@ -248,9 +247,7 @@
 <entry key="expression|name|615">The selection criterion (BT-809) code does not exist</entry>
 <entry key="expression|name|616">The organisation is a buyer, and the dynamic purchasing system is also usable by buyers not listed in this notice, and 'Central purchasing body acquiring supplies and/or services intended for other buyers' (OPP-052) is not filled in</entry>
 <entry key="expression|name|617">The organisation is a buyer, and the dynamic purchasing system is also usable by buyers not listed in this notice, and 'Central purchasing body acquiring supplies and/or services intended for other buyers' (OPP-052) is not filled in</entry>
-<entry key="expression|name|619">'The procedure is accelerated' (BT-106-Procedure) is 'yes'</entry>
 <entry key="expression|name|62">'Winner selection status' (BT-142-LotResult) is not 'No winner was chosen and the competition is closed.'</entry>
-<entry key="expression|name|620">'The procedure is accelerated' (BT-106-Procedure) is 'yes'</entry>
 <entry key="expression|name|621">The notice has not been identified as a 'Source of grounds for exclusion'</entry>
 <entry key="expression|name|622">The country of business (BT-514-Business) uses postcodes</entry>
 <entry key="expression|name|623">The country of the organisation (BT-514-Organization-Company) uses postcodes</entry>
@@ -493,6 +490,7 @@
 <entry key="expression|name|928">'Justification code' (BT-197-notice) is empty</entry>
 <entry key="expression|name|929">Not all lots belonging to the group of lots have been awarded, or there is only one lot in the group of lots in which a framework agreement is involved</entry>
 <entry key="expression|name|93">'Place of performance – Geographical scope' (BT-727-Lot) is 'Anywhere' or 'Anywhere in the European Economic Area'</entry>
+<entry key="expression|name|933">No EU Funds involved</entry>
 <entry key="expression|name|94">'Place of performance – Geographical scope' (BT-727-Part) must not be 'Anywhere' or 'Anywhere in the European Economic Area'</entry>
 <entry key="expression|name|95">'Place of performance – Geographical scope' (BT-727-Procedure) is 'Anywhere' or 'Anywhere in the European Economic Area'</entry>
 <entry key="expression|name|96">'Description' - 'Award criterion' (BT-540-Lot) is present and 'Award criterion number' – 'Number is a fixed value' (BT-541-Lot-FixedNumber), 'Award criterion number' – 'Number is a type of threshold' (BT-541-Lot-ThresholdNumber) &amp; 'Description of the method to be used if weighting cannot be expressed by criteria' (BT-543-Lot) are not present</entry>

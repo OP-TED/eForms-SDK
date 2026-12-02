@@ -20,6 +20,17 @@ WHEN $org-tpo-id in OPT-200-Organization-Company DISPLAY #{${$label-id}}: ${BT-5
 LET text:$label-id, text*:$org-ids;
 DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organization-Company[OPT-200-Organization-Company == $org-id]:preferredLanguageText};
 
+--- TEMPLATE tenderer-and-subcontractors ---
+LET text:$label-id, text*:$org-ids;
+DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organization-Company[OPT-200-Organization-Company == $org-id]:preferredLanguageText};
+// Draft lines (TEDEMD-790, TEDEMD-957), kept as comments until they are ready: the subcontractors of the tenderer.
+// To activate them: remove the "// " of the lines for the leader or for the non-leader, and give this template two more
+// parameters, because they use $tenderer_id and $tpaid of the calling line, which a template does not see.
+// WITH OPT-300-Tenderer[OPT-300-Tenderer[OPT-210-Tenderer in $tpaid] == $tenderer_id] WHEN count(OPT-301-Tenderer-SubCont[OPT-210-Tenderer[$tenderer_id in OPT-301-Tenderer-MainCont] in $tpaid]) > 0 DISPLAY #{auxiliary|text|tenderer-subcontractor}; // TEDEMD-957 Subcontractors of this leader $tenderer_id
+// WITH OPT-301-Tenderer-SubCont[$tenderer_id in OPT-301-Tenderer-MainCont] INVOKE roles-and-org-names('field|name|BT-500-Organization-Company', OPT-301-Tenderer-SubCont); // Subcontractor of this leader $tenderer_id
+// WITH OPT-300-Tenderer[OPT-300-Tenderer[OPT-210-Tenderer in $tpaid] == $tenderer_id] WHEN count(OPT-301-Tenderer-SubCont[OPT-210-Tenderer[$tenderer_id in OPT-301-Tenderer-MainCont] in $tpaid]) > 0 DISPLAY #{auxiliary|text|tenderer-subcontractor}; // Subcontractors of this non-leader
+// WITH OPT-301-Tenderer-SubCont[$tenderer_id in OPT-301-Tenderer-MainCont] INVOKE roles-and-org-names('field|name|BT-500-Organization-Company', OPT-301-Tenderer-SubCont); // Subcontractor of this non-leader
+
 --- MAIN ---
 1 WITH ND-Root DISPLAY #{auxiliary|text|buyer-competent}; // 1 Competent authority (T01, T02)
 	? WITH OPT-300-Procedure-Buyer DISPLAY #{auxiliary|text|buyer-competent}; // 1.1 Buyer (T01, T02)

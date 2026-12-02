@@ -127,7 +127,6 @@
 <entry key="expression|name|353">'Az eljárás típusa' (BT-105) nem 'Nyitott', 'Zárt' vagy 'Eljárást megindító felhívás előzetes közzétételével járó tárgyalásos / tárgyalásos'</entry>
 <entry key="expression|name|354">'Az eljárás típusa' (BT-105) nem 'Zárt' vagy 'Eljárást megindító felhívás előzetes közzétételével járó tárgyalásos / tárgyalásos'</entry>
 <entry key="expression|name|355">A szervezet nem vevő, vagy csak egy vevő van</entry>
-<entry key="expression|name|357">'Jogalap' (BT-01) = '2014/23/EU irányelv', és 'Az eljárás típusa' (BT-105) = 'Felhívás nélküli tárgyalásos eljárás' vagy 'Egyéb egyszakaszos eljárás' vagy 'Egyéb többszakaszos eljárás'</entry>
 <entry key="expression|name|358">'Az állítólagos szabálytalanság típusa' (BT-636-LotResult) nincs kitöltve</entry>
 <entry key="expression|name|359">'A panaszosok száma' (BT-712(a)-LotResult) nincs kitöltve</entry>
 <entry key="expression|name|361">A tétel időtartamának meg kell haladnia a 4 évet</entry>
@@ -248,9 +247,7 @@
 <entry key="expression|name|615">A választási kritérium (BT-809) kódja nem létezik</entry>
 <entry key="expression|name|616">A szervezet vevő, és a dinamikus beszerzési rendszer is használható azok által a vevők által, akik nem szerepelnek ebben az értesítésben, és a 'Más vevőknek szánt árukat és/vagy szolgáltatásokat beszerző központi beszerző szerv' (OPP-052) nincs kitöltve</entry>
 <entry key="expression|name|617">A szervezet vevő, és a dinamikus beszerzési rendszer is használható azok által a vevők által, akik nem szerepelnek ebben az értesítésben, és a 'Más vevőknek szánt árukat és/vagy szolgáltatásokat beszerző központi beszerző szerv' (OPP-052) nincs kitöltve</entry>
-<entry key="expression|name|619">'Az eljárás gyorsított' (BT-106-Procedure) 'igen'</entry>
 <entry key="expression|name|62">'Van-e nyertes kiválasztva?' (BT-142-LotResult) nem 'A győztes nem került kiválasztásra, a verseny lezárult.'</entry>
-<entry key="expression|name|620">'Az eljárás gyorsított' (BT-106-Procedure) 'igen'</entry>
 <entry key="expression|name|621">Az értesítést nem azonosították mint 'Indokok kizárásra'</entry>
 <entry key="expression|name|622">Az üzleti tevékenység helye (BT-514-Business) postai irányítószámokat használ</entry>
 <entry key="expression|name|623">Szervezet országa (BT-514-Organization-Company) postai irányítószámokat használ</entry>

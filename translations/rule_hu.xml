@@ -87,6 +87,7 @@
 <entry key="rule|text|R-0G3-D6Y">'A legalacsonyabb érvényes ajánlat értéke' (BT-710-LotResult) nem engedélyezett</entry>
 <entry key="rule|text|R-0GM-5FO">'Indoklás' (BT-755-Lot) nem hiányozhat a hirdetmény egyetlen hivatalos nyelvű változatából sem</entry>
 <entry key="rule|text|R-0GM-R5N">'Irányítószám' (OPP-111-Business) nem engedélyezett</entry>
+<entry key="rule|text|R-0H4-QFU"></entry>
 <entry key="rule|text|R-0HL-B80">'Az egyes közbeszerzési dokumentumokhoz való hozzáférés korlátozásának indoklása' (BT-707-Part) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-0HZ-AFS">'Internetcím' (BT-505-Organization-Company) mindenképpen feleljen meg következő mintának: URL</entry>
 <entry key="rule|text|R-0IU-8M5">'A módosítások leírása' (BT-202-Contract) nem engedélyezett</entry>
@@ -146,6 +147,7 @@
 <entry key="rule|text|R-0Y6-N76">Mindenképpen meg kell adni egy nyelvet ehhez: 'Az alkalmazandó módszer ismertetése, ha a súlyozás kritériumokkal nem fejezhető ki' (BT-543-Lot)</entry>
 <entry key="rule|text|R-0YR-FA4">'Jogorvoslat azonosítója' (BT-784-Review) kötelező, amikor: 'Jogorvoslati kérelem vagy jogorvoslati döntés' (BT-783-Review) jelen van és 'Döntés' és a kérelmet nem vonták vissza.</entry>
 <entry key="rule|text|R-0Z2-68K">'Postacím' (BT-510(c)-Business) nem ismételhető</entry>
+<entry key="rule|text|R-0Z4-8N4">Jedan ili više kodova za 'Azok a nyelvek, amelyeken a közbeszerzési dokumentumok hivatalosan elérhetők' (BT-708-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-0ZY-V9H">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'A szám valamilyen küszöbérték' (BT-5423-Lot-List)</entry>
 <entry key="rule|text|R-104-8VP">'Uniós alapok további adatai' (BT-6110-Contract) nem lehet hosszabb, mint 6 000 karakter</entry>
 <entry key="rule|text|R-10E-FFV">'A rendelkezésre bocsátott alapvető eszközök jelentősége a közszolgáltatások nyújtásához szükséges összes eszközhöz viszonyítva' (OPP-022-Contract) nem engedélyezett</entry>
@@ -161,6 +163,7 @@
 <entry key="rule|text|R-14R-QXL">'A közbeszerzési dokumentumokat ebben az időpontban módosították' (BT-718-notice) nem engedélyezett</entry>
 <entry key="rule|text|R-14S-7S9">'Megnevezés' (BT-632-Part) nem engedélyezett</entry>
 <entry key="rule|text|R-14S-N55">'Közvetítő szervezet' (OPT-301-Part-Mediator) nem lehet vezető vagy záró szóköz</entry>
+<entry key="rule|text|R-153-S0E">Jedan ili više kodova za 'A környezeti hatások csökkentését célzó módszer' (BT-774-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-158-J5V">'Ajánlat kifizetési értéke – kiegészítő információk' (BT-780-Tender) nem engedélyezett</entry>
 <entry key="rule|text|R-15A-IUM">'EED lista (jogcím)' (BT-811(b)-Lot) nem engedélyezett, amikor: 'EED alkalmazható' (BT-810) nem 'igen'</entry>
 <entry key="rule|text|R-15W-Y6A">'Szervezet vagy specifikus kapcsolattartó pont' (OPT-301-Part-FiscalLegis-Scheme) mindenképpen tartalmazzon egy értéket a(z) (player-type) kódlistából</entry>
@@ -233,8 +236,8 @@
 <entry key="rule|text|R-1T6-VI9">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Titoktartási megállapodásra van szükség' (BT-801-Lot-List)</entry>
 <entry key="rule|text|R-1U4-4EB">Mindenképpen meg kell adni egy nyelvet ehhez: 'Hivatalos név' (BT-500-Organization-Company)</entry>
 <entry key="rule|text|R-1V9-T0T">'Leírás' (BT-122-Lot) csak egyszer szerepelhet minden nyelven</entry>
-<entry key="rule|text|R-1VD-2C8">Ha 'Jogalap' (BT-01) = '2014/24/EU irányelv' és 'A hirdetmény típusa' (BT-02) = 'Eljárást megindító vagy koncessziós hirdetmény – klasszikus ajánlatkérőkre vonatkozó szabályok' és 'Az eljárás típusa' (BT-105) = 'Versenypárbeszéd', akkor 'Az eljárás második szakaszára min. ennyi jelentkezőt kell meghívni' (BT-50) mindenképpen több mint 2</entry>
 <entry key="rule|text|R-1W7-XBJ">'Postacím' (BT-5101(c)-Procedure) nem engedélyezett</entry>
+<entry key="rule|text|R-1XE-15L">Jedan ili više kodova za 'Az uniós finanszírozású projekt vagy program neve' (BT-722-Contract) többször is használatban van.</entry>
 <entry key="rule|text|R-1XJ-7IU">'Változatok' (BT-63-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-1Y2-6KV">Mindenképpen meg kell adni egy nyelvet ehhez: 'A közérdekkel összefüggő kényszerítő okok' (BT-688-LotResult)</entry>
 <entry key="rule|text|R-1Y2-7ZG">'Indoklás' (BT-755-Lot) csak egyszer szerepelhet minden nyelven</entry>
@@ -258,6 +261,7 @@
 <entry key="rule|text|R-285-4TL">Mindenképpen meg kell adni egy nyelvet ehhez: 'Leírás' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Postacím' (BT-5101(b)-Lot) nem lehet hosszabb, mint 400 karakter</entry>
 <entry key="rule|text|R-28H-LGE">'Részcsoport' (BT-137-LotsGroup) nem engedélyezett</entry>
+<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part' (BT-262-Part) és 'field|name|BT-263-Part' (BT-263-Part) nem lehet egyforma</entry>
 <entry key="rule|text|R-29H-VTU">'Az ajánlatot rangsorolták' (BT-1711-Tender) nem ismételhető</entry>
 <entry key="rule|text|R-29Q-MU1">'A szám valamilyen küszöbérték' (BT-7532-Lot) nem engedélyezett, amikor: 'A követelmények az eljárás második szakaszába meghívandó jelentkezők kiválasztására vonatkoznak' (BT-40) nem 'igen', vagy 'A szám valamilyen súlyozás' (BT-7531) ki van töltve</entry>
 <entry key="rule|text|R-29Q-XK8">'Energiafogyasztás kWh/évben' (BT-813-LotResult) nem engedélyezett</entry>
@@ -276,9 +280,11 @@
 <entry key="rule|text|R-2DL-YLF">'Bekapott ajánlat technikai azonosítója' (OPT-320-LotResult) kötelező, amikor: 'A részek eredményei' ki van töltve és a 'Eljárás részére vonatkozó eredmény' által lefedett tételre vonatkozó ajánlat ki van töltve és egy ajánlat ki van töltve és egy tétel meg van határozva a 'Eljárás részére vonatkozó eredmény' számára és a verseny nem folyamatban van.</entry>
 <entry key="rule|text|R-2E3-963">'Bekapott ajánlat technikai azonosítója' (OPT-320-LotResult) nem engedélyezett, amikor: Nincs LotResult, vagy nincs ajánlat a LotResult által lefedett tételre, és nincs ajánlat egyetlen tételcsoportra sem, amely tartalmazná a LotResult tételt, vagy nincs ajánlat és nincs tétel meghatározva a LotResult számára</entry>
 <entry key="rule|text|R-2EH-UCI">'A közbeszerzés a 2009/33/EK európai parlamenti és tanácsi irányelv (a tiszta járművekről szóló irányelv – CVD) hatálya alá tartozik.' (BT-717-Lot) nem ismételhető</entry>
+<entry key="rule|text|R-2EK-PWS">Jedan ili više kodova za 'A szerződési feltételek – kód' (OPP-030-Tender) többször is használatban van.</entry>
 <entry key="rule|text|R-2EZ-KXZ">'A közszolgáltatások nyújtására használt eszközök jegyzéke' (OPP-021-Contract-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-2F3-U3P">'Szervezet technikai azonosítója (ORG-XXX)' (OPT-200-Organization-Company) kötelező</entry>
 <entry key="rule|text|R-2FQ-K21">'A hirdetmény webcíme' (OPP-122-Business) mindenképpen feleljen meg következő mintának: URL</entry>
+<entry key="rule|text|R-2G2-JZV"></entry>
 <entry key="rule|text|R-2GG-ETL">'A dinamikus beszerzési rendszer megszűnt' (BT-119-LotResult) nem ismételhető</entry>
 <entry key="rule|text|R-2GJ-U0Q">'Megnevezés' (BT-734-LotsGroup) nem engedélyezett, amikor: 'Leírás' (BT-540-LotsGroup) nincs kitöltve</entry>
 <entry key="rule|text|R-2GK-01L">'Értékelési szempont száma' (BT-541-Lot-FixedNumber) nem ismételhető</entry>
@@ -311,6 +317,7 @@
 <entry key="rule|text|R-2MU-56X">'Innovációs közbeszerzés' (BT-776-Lot) mindenképpen tartalmazzon egy értéket a(z) (innovative-acquisition) kódlistából</entry>
 <entry key="rule|text|R-2NO-W3R">'A határokon átnyúlóan alkalmazandó jog' (BT-09(a)-Procedure) nem engedélyezett</entry>
 <entry key="rule|text|R-2O2-GZ5">'A legalacsonyabb érvényes ajánlat értéke' (BT-710-LotResult) pozitívnak kell lennie.</entry>
+<entry key="rule|text|R-2O7-OSL">Jedan ili više kodova za 'Szerződés ajánlati azonosítója' (BT-3202-Contract) többször is használatban van.</entry>
 <entry key="rule|text|R-2O9-U3M">'Postacím' (BT-5101(a)-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-2OT-STD">'A bírálóbizottság tagjai' (BT-46-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-2OX-PDZ">'Város' (BT-513-Organization-TouchPoint) nem engedélyezett, amikor: 'Ország' (BT-514-Organization-TouchPoint) nincs kitöltve</entry>
@@ -360,6 +367,7 @@
 <entry key="rule|text|R-34C-A09">'A nyertes kiválasztásának időpontja' (BT-1451-Contract) kötelező, amikor: 'A szerződés technikai azonosítója' (OPT-316-Contract) kitöltve.</entry>
 <entry key="rule|text|R-34M-B6S">'Időtartam' (OPA-36-Lot-Number) nem engedélyezett, amikor: 'Kezdő időpont' és 'Időtartam befejezésének dátuma' (BT-536-Lot, BT-537-Lot) jelen vannak, vagy 'Egyéb időtartam' (BT-538-Lot) jelen van</entry>
 <entry key="rule|text|R-34S-B3C">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Osztályozás típusa' (BT-26(a)-Part)</entry>
+<entry key="rule|text|R-350-LF0">Jedan ili više kodova za 'A követett szociális cél' (BT-775-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-35B-HO0">'A nyertes szabályozott piacon jegyzett' (BT-746-Organization) nem engedélyezett, amikor: A szervezet nem ajánlattevő vagy alvállalkozó</entry>
 <entry key="rule|text|R-35C-UQS">'Az értesítésben odaítélt összes szerződés értéke' (BT-161-NoticeResult) nem engedélyezett, amikor: Ez egy keretszerződés</entry>
 <entry key="rule|text|R-35J-TJD">'A szerződés időtartama meghosszabbodik, mert a szolgáltatás nyújtásához alapvető eszközök szükségesek' (OPP-020-Contract) nem ismételhető</entry>
@@ -398,6 +406,7 @@
 <entry key="rule|text|R-3GR-OJ4">'A regisztráció időpontja' (OPP-113-Business-European) kötelező, amikor: 'Regisztrációs szám' (BT-501-Business-European) kitöltve.</entry>
 <entry key="rule|text|R-3GY-WF2">'Csoportos keretmegállapodáson belüli érték – részazonosító' (BT-556-NoticeResult) mindenképpen feleljen meg következő mintának: GroupID</entry>
 <entry key="rule|text|R-3I3-VGQ">'Belső azonosító' (BT-22-Part) nem lehet vezető vagy záró szóköz</entry>
+<entry key="rule|text|R-3I6-C4A"></entry>
 <entry key="rule|text|R-3I9-81L">'A bírálóbizottság döntése az ajánlatkérő szervezetre nézve kötelező' (BT-42-Lot) kötelező</entry>
 <entry key="rule|text|R-3IA-EGN">'Minőségi cél – ismertetés' (OPT-072-Lot) kötelező</entry>
 <entry key="rule|text|R-3IO-5VP">'Az eljárás jogalapja' (BT-01-notice) mindenképpen tartalmazzon egy értéket a(z) (legal-basis-24) kódlistából</entry>
@@ -408,6 +417,7 @@
 <entry key="rule|text|R-3K4-290">'Részcsoporton belüli keretmegállapodások újrabecsült értéke' (BT-1561-NoticeResult) mindenképpen feleljen meg következő mintának: AmountValue</entry>
 <entry key="rule|text|R-3KK-ZDO">'Postacím' (BT-5101(a)-Part) nem engedélyezett, amikor: 'Város' (BT-5131) nincs kitöltve</entry>
 <entry key="rule|text|R-3L8-M5E">'EED lista (jogcím)' (BT-811(b)-LotResult) mindenképpen tartalmazzon egy értéket a(z) (energy-efficiency-item) kódlistából</entry>
+<entry key="rule|text|R-3LC-YYC">Jedan ili više kodova za 'Jármű típusa' (OPT-155-LotResult) többször is használatban van.</entry>
 <entry key="rule|text|R-3LL-3UB"></entry>
 <entry key="rule|text|R-3M1-VOG">'A közzététel mellőzésének indokolási kódja' (BT-197-notice) nem ismételhető</entry>
 <entry key="rule|text|R-3M4-NKV">'Postacím' (BT-510(b)-Business) nem ismételhető</entry>
@@ -440,13 +450,13 @@
 <entry key="rule|text|R-3VW-WVH">'Fax' (BT-739-Business) nem engedélyezett</entry>
 <entry key="rule|text|R-3W3-QW6">'E-mail-cím' (BT-506-Organization-Company) nem ismételhető</entry>
 <entry key="rule|text|R-3W4-5AQ">'A foglalkoztatási jogszabályokról tájékoztatást nyújtó szervezet' (OPT-301-Lot-EmployLegis) nem lehet vezető vagy záró szóköz</entry>
-<entry key="rule|text|R-3W6-9F2">Ha a 'Jogalap' (BT-01) '2009/81/EK irányelv', akkor a 'Az eljárás gyorsított' (BT-106) csak akkor lehet 'Igen', ha a 'Az eljárás típusa' (BT-105) 'Zárt' vagy 'Eljárást megindító felhívás előzetes közzétételével járó tárgyalásos / tárgyalásos'</entry>
 <entry key="rule|text|R-3WI-XVA">'Leírás' (BT-24-LotsGroup) nem lehet hosszabb, mint 6 000 karakter</entry>
 <entry key="rule|text|R-3X8-HHT">'A környezeti hatások csökkentését célzó módszer' (BT-774-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-3XL-C0F">'A közszolgáltatások nyújtására használt eszközök jegyzéke' (OPP-021-Contract) kötelező, amikor: 'A szerződés időtartama meghosszabbodik, mert a szolgáltatás nyújtásához alapvető eszközök szükségesek' (OPP-020-Contract) 'igen'.</entry>
 <entry key="rule|text|R-3Y1-TWR">'Az ajánlat rangsora' (BT-171-Tender) nem ismételhető</entry>
 <entry key="rule|text|R-3Y4-YQD">'A szám valamilyen küszöbérték' (BT-7532-Lot) mindenképpen tartalmazzon egy értéket a(z) (number-threshold) kódlistából</entry>
 <entry key="rule|text|R-3Y4-ZYH">'Egyéb vevőknek szánt építési beruházásra, árubeszerzésre vagy szolgáltatásra irányuló szerződéseket odaítélő vagy ilyen keretmegállapodásokat kötő központi beszerző szerv' (OPP-051-Organization) nem engedélyezett, amikor: A szervezet nem egy 'Vevő'</entry>
+<entry key="rule|text|R-3Y9-519">Jedan ili više kodova za 'Beszerzési dokumentumok azonosítója' (OPT-140-Part) többször is használatban van.</entry>
 <entry key="rule|text|R-3YH-YR3">'Fenntartott részvétel' (BT-71-Part) nem ismételhető</entry>
 <entry key="rule|text|R-3YP-47W">A(z) (OPT-301-Lot-EmployLegis) tételre vagy (OPT-301-Part-EmployLegis) részre vonatkozó minden munkajogi információszolgáltatónak meg kell felelnie az egyik meghatározott szervezet (OPT-200-Organization-Company) más kapcsolattartási pontjának (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-3YY-P60">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'A szerződést védett foglalkoztatási programok keretében kell teljesíteni' (BT-736-Part-List)</entry>
@@ -496,6 +506,7 @@
 <entry key="rule|text|R-4ER-YWA">'A korlátozott hozzáférésű dokumentumokra vonatkozó információk elérhetők itt' (BT-615-Lot) nem ismételhető</entry>
 <entry key="rule|text|R-4FB-BWG">A(z) 'A keretmegállapodások megközelítő értéke' (BT-1118) értéknek meg kell egyeznie a(z) 'A keretmegállapodás újrabecsült értéke' (BT-660) összegével</entry>
 <entry key="rule|text|R-4FO-VSV">'Város' (BT-513-Business) nem engedélyezett</entry>
+<entry key="rule|text|R-4HG-Z5F">Jedan ili više kodova za 'Az áru vagy a szolgáltatás származási országa' (BT-191-Tender) többször is használatban van.</entry>
 <entry key="rule|text|R-4HS-L2D">'További információk' (BT-728-Procedure-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-4HU-JGJ">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Az alvállalkozásba adás kötelező feltüntetése' (BT-651-Lot-List)</entry>
 <entry key="rule|text|R-4HZ-RTR">'További információk' (OPP-130-Business) nem engedélyezett</entry>
@@ -544,6 +555,7 @@
 <entry key="rule|text|R-4Z3-VLE">'A közbeszerzési dokumentumokhoz offline hozzáférést biztosító szervezet' (OPT-301-Lot-DocProvider) nem engedélyezett</entry>
 <entry key="rule|text|R-4ZM-110">'A keretmegállapodás időtartamának indoklása' (BT-109-Lot-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-4ZO-KIE">'További információk' (OPP-130-Business) nem hiányozhat a hirdetmény egyetlen hivatalos nyelvű változatából sem</entry>
+<entry key="rule|text|R-4ZT-6BK">Jedan ili više kodova za 'A stratégiai közbeszerzés célja' (BT-06-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-4ZU-5UE">(OPT-300) szerződés minden aláírójának meg kell felelnie az egyik meghatározott szervezetnek (OPT-200)</entry>
 <entry key="rule|text|R-500-PG2">'Jogorvoslatra vonatkozó hirdetményszakasz azonosítója' (BT-786-Review) mindenképpen feleljen meg következő mintának: AnySectionIdentifier</entry>
 <entry key="rule|text|R-506-DAW">'A változtatás fő oka' (BT-140-notice) nem ismételhető</entry>
@@ -579,6 +591,7 @@
 <entry key="rule|text|R-5CF-VJC">'Postacím' (BT-5101(c)-Part) nem ismételhető</entry>
 <entry key="rule|text|R-5CL-CSZ">Mindenképpen meg kell adni egy nyelvet ehhez: 'Uniós alapok további adatai' (BT-6110-Contract)</entry>
 <entry key="rule|text|R-5DD-4SZ">'A gazdasági szereplő mérete' (BT-165-Organization-Company) nem engedélyezett, amikor: A szervezet nem ajánlattevő vagy alvállalkozó</entry>
+<entry key="rule|text|R-5DY-WRA">Jedan ili više kodova za 'Beszerzési dokumentumok azonosítója' (OPT-140-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-5EF-TOW">'A szerződés technikai azonosítója' (OPT-316-Contract) kötelező, amikor: 'Van-e nyertes kiválasztva?' (BT-142-LotResult) 'Legalább egy nyertes kiválasztására sor került.'.</entry>
 <entry key="rule|text|R-5ES-NF4">'Ajánlat – szankciók' (BT-782-Tender) nem ismételhető</entry>
 <entry key="rule|text|R-5EZ-3OO">'A közbeszerzési dokumentumok megváltoztatásának dátuma' (BT-719-notice) nem engedélyezett, amikor: A 'Beszerzési dokumentumok megváltoztak' (BT-718-notice) jelző nem 'igen'</entry>
@@ -643,6 +656,7 @@
 <entry key="rule|text|R-62V-ADZ">'További információk' (BT-728-Lot) nem engedélyezett, amikor: 'A teljesítés helye – Földrajzi hatókör' (BT-727) és 'Ország' (BT-5141) nincs kitöltve</entry>
 <entry key="rule|text|R-63K-USI">Mindenképpen meg kell adni egy nyelvet ehhez: 'A módosítások leírása' (BT-202-Contract)</entry>
 <entry key="rule|text|R-640-0AA">'Energiahatékonyság mennyisége' (BT-815-LotResult) nem engedélyezett</entry>
+<entry key="rule|text|R-641-FPR">Jedan ili više kodova za 'Szerződést aláíró szervezet' (OPT-300-Contract-Signatory) többször is használatban van.</entry>
 <entry key="rule|text|R-647-E7M">'A szándéknyilatkozatok beérkezésének határideje' (BT-630(t)-Lot) kötelező</entry>
 <entry key="rule|text|R-64H-NE2">'A határokon átnyúlóan alkalmazandó jog' (BT-09(a)-Procedure) nem ismételhető</entry>
 <entry key="rule|text|R-658-4VI">'Az eljárás típusa' (BT-105-Procedure) mindenképpen tartalmazzon egy értéket a(z) (procedure-type-30) kódlistából</entry>
@@ -724,6 +738,7 @@
 <entry key="rule|text|R-6UU-FG6">'A szerződés odaítélésére keretmegállapodáson belül kerül sor' (BT-768-Contract) nem ismételhető</entry>
 <entry key="rule|text|R-6VL-8OH">'Az a szervezet, amelynek költségvetését a szerződés kifizetésére használják' (OPT-301-LotResult-Financing) nem ismételhető</entry>
 <entry key="rule|text|R-6VL-B10">'Hely' (BT-133-Lot) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
+<entry key="rule|text|R-6VN-7BL">Jedan ili više kodova za 'Jogorvoslatidöntés típusa' (BT-790-Review) többször is használatban van.</entry>
 <entry key="rule|text|R-6W0-3H4">'Egyéb vevőknek szánt építési beruházásra, árubeszerzésre vagy szolgáltatásra irányuló szerződéseket odaítélő vagy ilyen keretmegállapodásokat kötő központi beszerző szerv' (OPP-051-Organization) nem ismételhető</entry>
 <entry key="rule|text|R-6X2-5OH">'Kapcsolattartó pont' (BT-502-Organization-TouchPoint) nem ismételhető</entry>
 <entry key="rule|text|R-6X3-JH6">'Egyes közbeszerzési dokumentumok esetében a hozzáférés korlátozva van' (BT-14-Part) nem lehet vezető vagy záró szóköz</entry>
@@ -744,6 +759,7 @@
 <entry key="rule|text|R-738-QV9">'Az eljárás jogalapja' (BT-01-notice) mindenképpen tartalmazzon egy értéket a(z) (legal-basis-25) kódlistából</entry>
 <entry key="rule|text|R-73S-7UE">'Időtartam befejezésének dátuma' (BT-537-Part) nem engedélyezett</entry>
 <entry key="rule|text|R-745-0Q8">'A titoktartási megállapodással kapcsolatos kiegészítő információk' (BT-802-Lot-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
+<entry key="rule|text|R-74D-21G"></entry>
 <entry key="rule|text|R-74M-HPF">'További információk' (BT-45-Lot) csak egyszer szerepelhet minden nyelven</entry>
 <entry key="rule|text|R-74W-QKQ">'Az egyes közbeszerzési dokumentumokhoz való hozzáférés korlátozásának indoklása' (BT-707-Lot) kötelező, amikor: 'Egyes közbeszerzési dokumentumok esetében a hozzáférés korlátozva van' (BT-14-Lot) korlátozott.</entry>
 <entry key="rule|text|R-759-611">'Az eljárás típusa' (BT-105-Procedure) mindenképpen tartalmazzon egy értéket a(z) (procedure-type-e3) kódlistából</entry>
@@ -759,12 +775,12 @@
 <entry key="rule|text|R-78U-RA4">Mindenképpen meg kell adni egy nyelvet ehhez: 'Hivatalos név' (BT-500-Organization-TouchPoint)</entry>
 <entry key="rule|text|R-78W-5KF">'Jogorvoslatidöntés típusa' (BT-790-Review) mindenképpen tartalmazzon egy értéket a(z) (review-decision-type) kódlistából</entry>
 <entry key="rule|text|R-799-RVG">'A közbeszerzési dokumentumokhoz offline hozzáférést biztosító szervezet' (OPT-301-Part-DocProvider) nem ismételhető</entry>
-<entry key="rule|text|R-79L-GAQ">Ha 'Jogalap' (BT-01) = '2014/24/EU irányelv' és 'A hirdetmény típusa' (BT-02) = 'Eljárást megindító vagy koncessziós hirdetmény – klasszikus ajánlatkérőkre vonatkozó szabályok' és 'Az eljárás típusa' (BT-105) = 'Eljárást megindító felhívás előzetes közzétételével járó tárgyalásos / tárgyalásos', akkor 'Az eljárás második szakaszára min. ennyi jelentkezőt kell meghívni' (BT-50) mindenképpen több mint 2</entry>
 <entry key="rule|text|R-79N-L1C">'Módosított szerződés azonosítója' (BT-1501(c)-Contract) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-7A3-68C">'Az eljárás típusa' (BT-105-Procedure) mindenképpen tartalmazzon egy értéket a(z) (procedure-type-e5) kódlistából</entry>
 <entry key="rule|text|R-7A6-0LY">'A keretmegállapodás maximális értéke' (BT-709-LotResult) pozitívnak kell lennie.</entry>
 <entry key="rule|text|R-7AA-KT0">'A részcsoporton belüli keretmegállapodás maximális értéke' (BT-157-LotsGroup-Currency) mindenképpen tartalmazzon egy értéket a(z) (currency) kódlistából</entry>
 <entry key="rule|text|R-7AV-ICK">'A közvetlen odaítélés indoklása' (BT-136-Procedure) nem lehet vezető vagy záró szóköz</entry>
+<entry key="rule|text|R-7BG-GRQ"></entry>
 <entry key="rule|text|R-7BI-C5C">'Határidő kiegészítő információk bekéréséhez' (BT-13(d)-Part) nem ismételhető</entry>
 <entry key="rule|text|R-7BN-OH2">'A pályázatot követően a szolgáltatásnyújtásra irányuló szerződést a pályázat egyik nyertesének ítélik oda' (BT-41-Lot) nem ismételhető</entry>
 <entry key="rule|text|R-7C4-XPJ">'Jármű típusa' (OPT-155-LotResult) nem engedélyezett</entry>
@@ -849,24 +865,27 @@
 <entry key="rule|text|R-82H-T1S">'A hirdetmény azonosítója' (BT-701-notice) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-83Q-579">'Az eljárás típusa' (BT-105-Procedure) mindenképpen tartalmazzon egy értéket a(z) (procedure-type-13) kódlistából</entry>
 <entry key="rule|text|R-83S-MQM">'Irányítószám' (BT-5121-Lot) nem engedélyezett</entry>
+<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) és 'field|name|BT-263-Procedure' (BT-263-Procedure) nem lehet egyforma</entry>
 <entry key="rule|text|R-84B-NYP">'Az eljárás típusa' (BT-105-Procedure) nem ismételhető</entry>
 <entry key="rule|text|R-84F-J20">'További információk' (BT-728-Part) csak egyszer szerepelhet minden nyelven</entry>
+<entry key="rule|text|R-84J-H6Z">Jedan ili više kodova za 'Azok a nyelvek, amelyeken a közbeszerzési dokumentumok (vagy azok részei) nem hivatalosan elérhetők' (BT-737-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-84K-WUG">Bármely meglévő 'Egyéb kapcsolattartó pontok' elemhez társítva kell, hogy legyen legalább egy a következő szerepkörökből vagy alszerepkörökből: 'A közbeszerzési eljárással kapcsolatban további információt nyújtó szervezet'; 'A közbeszerzési dokumentumokhoz offline hozzáférést biztosító szervezet'; 'A szerződés teljesítésének helye szerinti országban alkalmazandó általános munkavédelmi és foglalkoztatási feltételekkel kapcsolatos szabályozási kerettel kapcsolatban tájékoztatást nyújtó szervezet'; 'A szerződés teljesítésének helye szerinti országban alkalmazandó általános környezetvédelmi szabályozási kerettel kapcsolatban tájékoztatást nyújtó szervezet'; 'A szerződés teljesítésének helye szerinti országban alkalmazandó adók általános szabályozási keretével kapcsolatban tájékoztatást nyújtó szervezet'; 'Közvetítő szervezet'; 'A felülvizsgálati eljárásokról további információkat nyújtó szervezet'; 'Felülvizsgálati szervezet', 'Ajánlatokat feldolgozó szervezet', 'Részvételi jelentkezéseket feldolgozó szervezet'; 'Jogorvoslatiszerv'; Igénylő ellenőrzése</entry>
 <entry key="rule|text|R-84P-BQY">'Az e részcsoporton belüli keretmegállapodások maximális értéke' (BT-156-NoticeResult) nem engedélyezett, amikor: 'Csoportos keretmegállapodáson belüli érték – részazonosító' (BT-557) nincs kitöltve</entry>
 <entry key="rule|text|R-84V-U4G">'További információk' (BT-728-Procedure) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
 <entry key="rule|text|R-853-P13">'Szervezet vagy specifikus kapcsolattartó pont' (OPT-301-Lot-AddInfo-Scheme) mindenképpen tartalmazzon egy értéket a(z) (player-type) kódlistából</entry>
 <entry key="rule|text|R-85F-07E">A 'Értékelési szempont száma' (BT-541) fontossági sorrendjének összes értékének különbözőnek kell lenniük egymástól</entry>
 <entry key="rule|text|R-85G-XN1">'EED fogyasztási metrika' (OPT-080-LotResult) kötelező, amikor: 'EED lista' (Alap) (BT-811(a)-LotResult) létezik, és nincs beállítva a 'Energiacímkézés' értékre.</entry>
+<entry key="rule|text|R-85H-DNU">Jedan ili više kodova za 'A szerződés kiegészítő jellege' (BT-531-Procedure) többször is használatban van.</entry>
 <entry key="rule|text|R-85N-D68">'További információk' (BT-45-Lot) nem engedélyezett, amikor: 'Az eljárás típusa' (BT-105) nem 'Innovációs partnerség' vagy 'Versenypárbeszéd'</entry>
 <entry key="rule|text|R-860-JT7">'Kód a jegyértékesítésből származó bevételek elosztásához' (OPP-035-Tender) kötelező</entry>
 <entry key="rule|text|R-862-4Q8">'Értesítés, amely létrehozta a keretszerződést' (OPT-100-Contract) nem ismételhető</entry>
 <entry key="rule|text|R-869-ZE9">'Jogorvoslat– URL' (BT-794-Review) mindenképpen feleljen meg következő mintának: URL</entry>
 <entry key="rule|text|R-86R-H9G">'Postacím' (BT-5101(b)-Procedure) nem engedélyezett</entry>
-<entry key="rule|text|R-875-79B">Ha a 'Jogalap' (BT-01) '2014/25/EU irányelv', akkor a 'Az eljárás gyorsított' (BT-106) csak akkor lehet 'Igen', ha a 'Az eljárás típusa' (BT-105) 'Nyitott', 'Zárt', 'Eljárást megindító felhívás előzetes közzétételével járó tárgyalásos / tárgyalásos' vagy 'Versenypárbeszéd'</entry>
 <entry key="rule|text|R-87J-1YY">'A szerződés technikai azonosítója' (OPT-316-Contract) kötelező, amikor: 'A szerződés azonosítója' (BT-150-Contract) létezik.</entry>
 <entry key="rule|text|R-87T-C2A">A pályázatok minden fogadó felének, (OPT-301-Lot-TenderReceipt) vagy (OPT-301-Part-TenderReceipt), meg kell felelnie a meghatározott szervezetek (OPT-200-Organization-Company) más kapcsolattartó pontjainak (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-88C-ZK4">'Az adójogszabályokról tájékoztatást nyújtó szervezet' (OPT-301-Part-FiscalLegis) mindenképpen feleljen meg következő mintának: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-88T-RD6">'Jogorvoslatiintézkedés típusa' (BT-792-Review) nem engedélyezett, amikor: 'Jogorvoslati kérelem vagy jogorvoslati döntés' (BT-783-Review) nincs jelen vagy 'Döntés' és 'Jogorvoslatidöntés típusa' (BT-790-Review) sem 'Elfogadva' sem 'Egyéb'</entry>
+<entry key="rule|text|R-896-2QY"></entry>
 <entry key="rule|text|R-89L-YUS">'Eljárásazonosító' (BT-04-notice) nem ismételhető</entry>
 <entry key="rule|text|R-8AH-0G7">'Jogorvoslatikérelem díja' (BT-795-Review) nem ismételhető</entry>
 <entry key="rule|text|R-8AP-SSJ">'Határidő kiegészítő információk bekéréséhez' (BT-13(d)-Lot) nem ismételhető</entry>
@@ -896,7 +915,9 @@
 <entry key="rule|text|R-8JD-5LS">'Bekapott ajánlat technikai azonosítója' (OPT-320-LotResult) nem ismételhető</entry>
 <entry key="rule|text|R-8JJ-Q1A">'Jogorvoslatidöntés típusa' (BT-790-Review) nem engedélyezett, amikor: 'Jogorvoslati kérelem vagy jogorvoslati döntés' (BT-783-Review) nincs jelen vagy nem 'Döntés' vagy a kérelem visszavonták</entry>
 <entry key="rule|text|R-8JW-OE9">'A követelmények az eljárás második szakaszába meghívandó jelentkezők kiválasztására vonatkoznak' (BT-40-Lot) mindenképpen tartalmazzon egy értéket a(z) (indicator) kódlistából</entry>
+<entry key="rule|text|R-8KH-1QO">Jedan ili više kodova za 'Az a szervezet, amelynek költségvetését a szerződés kifizetésére használják' (OPT-301-LotResult-Financing) többször is használatban van.</entry>
 <entry key="rule|text|R-8KH-I9M">'Leírás' (BT-95-Lot-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
+<entry key="rule|text|R-8KP-ERJ"></entry>
 <entry key="rule|text|R-8KU-E0U">'Az eszközök elsődleges felhasználása' (OPP-023-Contract) nem engedélyezett</entry>
 <entry key="rule|text|R-8KZ-KRB">'Az ajánlatok beérkezésének határideje' (BT-131(d)-Lot) mindenképpen feleljen meg következő mintának: Date</entry>
 <entry key="rule|text|R-8LF-NTW">'Ország' (BT-514-Organization-TouchPoint) nem engedélyezett</entry>
@@ -974,6 +995,7 @@
 <entry key="rule|text|R-9E1-MVH">'Rész' (BT-137-Part) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-9E5-1EA">'Energia megtakarítás kWh/évben' (BT-814-LotResult) nem engedélyezett</entry>
 <entry key="rule|text|R-9F0-Z1E">'A nyertes kiválasztásának időpontja' (BT-1451-Contract) nem ismételhető</entry>
+<entry key="rule|text|R-9FQ-A49">Jedan ili više kodova za 'A korábbi hirdetmény azonosítója' (BT-125(i)-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-9GQ-TQS">'A szerződés jellege' (BT-23-Lot) mindenképpen tartalmazzon egy értéket a(z) (contract-nature) kódlistából</entry>
 <entry key="rule|text|R-9HD-DIN">'Postacím' (BT-5101(a)-Procedure) nem engedélyezett, amikor: 'Város' (BT-5131) nincs kitöltve</entry>
 <entry key="rule|text|R-9HT-GF5">'A benyújtott beadványok típusa' (BT-760-LotResult) nem engedélyezett, amikor: A 'Van-e nyertes kiválasztva?' (BT-142-LotResult) esetében választott érték egyenlő a 'A nyertes kiválasztására még nem került sor, azonban a verseny még tart.'-val, vagy a 'Van-e nyertes kiválasztva?' (BT-142-LotResult) esetében választott érték egyenlő a 'A győztes nem került kiválasztásra, a verseny lezárult.'-val és a 'Annak oka, hogy miért nem választották ki a nyertest' (BT-144-LotResult) esetében választott érték egyenlő a 'Nem érkeztek be ajánlatok, részvételi jelentkezések vagy projektek'-val</entry>
@@ -985,6 +1007,7 @@
 <entry key="rule|text|R-9KB-RN0">'Egyéb indoklás' (BT-135-Procedure) nem engedélyezett, amikor: 'A közvetlen odaítélés indoklása' (BT-136-Result) ki van töltve</entry>
 <entry key="rule|text|R-9KO-YP7">'Az ajánlat technikai azonosítója' (OPT-321-Tender) kötelező, amikor: Legalább egy tételt odaítéltek</entry>
 <entry key="rule|text|R-9KT-03L">'Közbeszerzési szolgáltató' (OPT-300-Procedure-SProvider) nem ismételhető</entry>
+<entry key="rule|text|R-9KT-CGL"></entry>
 <entry key="rule|text|R-9LD-OGW">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Külföldi támogatási intézkedések' (BT-682-Tender-List)</entry>
 <entry key="rule|text|R-9LK-RQL">Mindenképpen meg kell adni egy nyelvet ehhez: 'Leírás' (BT-122-Lot)</entry>
 <entry key="rule|text|R-9LR-D20">'Annak oka, hogy miért nem választották ki a nyertest' (BT-144-LotResult) nem engedélyezett, amikor: 'Van-e nyertes kiválasztva?' (BT-142-LotResult) nem 'A győztes nem került kiválasztásra, a verseny lezárult.'</entry>
@@ -1047,6 +1070,7 @@
 <entry key="rule|text|R-A6U-WF5">'Az ajánlat rangsora' (BT-171-Tender) mindenképpen feleljen meg következő mintának: Integer</entry>
 <entry key="rule|text|R-A7Z-PII">'A hirdetmény címe' (OPP-121-Business) nem engedélyezett</entry>
 <entry key="rule|text|R-A80-JR5">'Azok a nyelvek, amelyeken a közbeszerzési dokumentumok hivatalosan elérhetők' (BT-708-Part) nem engedélyezett</entry>
+<entry key="rule|text|R-A81-0D9">Jedan ili više kodova za 'További osztályozás' (BT-263-Procedure) többször is használatban van.</entry>
 <entry key="rule|text|R-A87-VLI">'A szerződés időtartama meghosszabbodik, mert a szolgáltatás nyújtásához alapvető eszközök szükségesek' (OPP-020-Contract) kötelező, amikor: 'A szerződés technikai azonosítója' (OPT-316-Contract) kitöltve.</entry>
 <entry key="rule|text|R-A8E-QZT">'A koncesszió becsült értékének kiszámításához használt módszer' (BT-163-Tender) nem lehet hosszabb, mint 6 000 karakter</entry>
 <entry key="rule|text|R-A8Q-VDB">'Eljárásazonosító' (BT-04-notice) mindenképpen feleljen meg következő mintának: ProcedureOrNoticeID</entry>
@@ -1103,13 +1127,16 @@
 <entry key="rule|text|R-AR0-ASS">'Ország' (BT-5141-Part) kötelező, amikor: 'A teljesítés helye – Földrajzi hatókör' (BT-727-Part) 'Bárhol' vagy 'Bárhol az Európai Gazdasági Térségen belül'.</entry>
 <entry key="rule|text|R-AR0-OPR">A szervezet nem rendelkezik műszaki azonosítóval (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-ARR-F5W">A fő pályázó nem járhat el mint 'A közbeszerzési dokumentumokhoz offline hozzáférést biztosító szervezet'</entry>
+<entry key="rule|text|R-ARX-ZQK">Jedan ili više kodova za 'Hivatkozás a szerződésre' (OPT-315-LotResult) többször is használatban van.</entry>
 <entry key="rule|text|R-ARZ-PVM">'A beérkezett ajánlatok vagy részvételi jelentkezések száma' (BT-759-LotResult) nem lehet kisebb, mint: 0. 'A beérkezett ajánlatok vagy részvételi jelentkezések száma' (BT-759-LotResult) nem lehet nagyobb, mint: 9999</entry>
 <entry key="rule|text|R-ASY-HWA">'A közbeszerzési dokumentumok címe' (BT-15-Part) nem engedélyezett, amikor: 'Egyes közbeszerzési dokumentumok esetében a hozzáférés korlátozva van' (BT-14-Part) korlátozott</entry>
 <entry key="rule|text|R-ATK-LE9">'Egyetlen ajánlattevőnek max. ennyi rész ítélhető oda' (BT-33-Procedure) alacsonyabbnak vagy ugyanannyinak kell lennie, mint 'Egyetlen ajánlattevő max. ennyi részre nyújthat be ajánlatot' (BT-31-Procedure)</entry>
 <entry key="rule|text|R-ATN-2JG">'Az eljárás típusa' (BT-105-Procedure) mindenképpen tartalmazzon egy értéket a(z) (procedure-type-28) kódlistából</entry>
 <entry key="rule|text|R-ATO-Z02">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Ország' (BT-514-UBO-List)</entry>
+<entry key="rule|text|R-ATR-N27"></entry>
 <entry key="rule|text|R-AU5-1Q3">'Alkalmassági követelmények második szakaszhoz – meghívási szám' (BT-752-Lot-ThresholdNumber) nem ismételhető</entry>
 <entry key="rule|text|R-AU7-NKG">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Az ajánlattevő által az alvállalkozásba adás tekintetében betartandó kötelezettség' (BT-65-Lot-List)</entry>
+<entry key="rule|text|R-AUB-20A"></entry>
 <entry key="rule|text|R-AUI-7B0">'Annak oka, hogy miért nem választották ki a nyertest' (BT-144-LotResult) nem engedélyezett</entry>
 <entry key="rule|text|R-AUW-11O">'Az alvállalkozásba adott szerződésrész százalékos aránya ismert' (BT-731-Tender) nem engedélyezett</entry>
 <entry key="rule|text|R-AV1-UHQ">'A kiválasztási szempontok forrása' (BT-821-Lot) nem lehet vezető vagy záró szóköz</entry>
@@ -1121,6 +1148,7 @@
 <entry key="rule|text|R-AWY-5XJ">a 'A díj átvételének helye' (BT-44-Lot) automatikus helyőrző-értékkel lett töltve. Kérjük, szükség szerint adjon meg helyes értéket.</entry>
 <entry key="rule|text|R-AY8-F36">'A Jogorvoslatikérelem visszavonásának okai' (BT-798-Review) nem lehet hosszabb, mint 6 000 karakter</entry>
 <entry key="rule|text|R-AY8-GW5">'A résztvevők maximális száma' (BT-113-Lot) nem ismételhető</entry>
+<entry key="rule|text|R-AYD-85H">Jedan ili više kodova za 'A kiválasztási szempontok forrása' (BT-821-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-AYM-VBT">'Hivatalos név' (BT-500-UBO) nem engedélyezett, amikor: 'A tulajdonos állampolgársága' (BT-706) nincs kitöltve</entry>
 <entry key="rule|text|R-AYU-A97">'Leírás' (BT-67(b)-Procedure) nem lehet hosszabb, mint 6 000 karakter</entry>
 <entry key="rule|text|R-AZE-TWJ">'A közbeszerzési dokumentumokhoz offline hozzáférést biztosító szervezet' (OPT-301-Part-DocProvider) mindenképpen feleljen meg következő mintának: OrgOrTouchPointID</entry>
@@ -1142,6 +1170,7 @@
 <entry key="rule|text|R-B5U-DBG">'A közvetlen odaítélés indoklása' (BT-136-Procedure) kötelező, amikor: 'Az eljárás típusa' (BT-105) van 'Felhívás nélküli tárgyalásos eljárás'.</entry>
 <entry key="rule|text|R-B5X-9UN">A(z) 'schemeName' attribútumnak jelen kell lennie ehhez: 'Rész' (BT-137-LotsGroup-Scheme)</entry>
 <entry key="rule|text|R-B68-CVW">'A feltüntetett részek' (BT-1375-Procedure) nem ismételhető</entry>
+<entry key="rule|text|R-B6F-SLQ">Jedan ili više kodova za 'A szerződés kiegészítő jellege' (BT-531-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-B6S-SAS">'A szerződési feltételek (a bevételallokáció kivételével) – ismertetés' (OPP-031-Tender-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-B79-7QD">'Ország' (OPP-112-Business) mindenképpen tartalmazzon egy értéket a(z) (country) kódlistából</entry>
 <entry key="rule|text|R-B7P-M8J">'Adójogszabályok webcíme' (OPT-110-Lot-FiscalLegis) nem ismételhető</entry>
@@ -1217,13 +1246,16 @@
 <entry key="rule|text|R-BV9-5FL">A fő pályázó nem járhat el mint 'Ajánlatokat feldolgozó szervezet'</entry>
 <entry key="rule|text|R-BVU-0OO">'A módosítás oka' (BT-200-Contract) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-BWE-0QK">'A pénzügyi biztosíték ismertetése' (BT-75-Lot) nem lehet hosszabb, mint 6 000 karakter</entry>
+<entry key="rule|text|R-BXJ-MMD"></entry>
 <entry key="rule|text|R-BXT-YTN">Meg kell adnia az összes vagy egyetlen számot sem a teljes számából 'Olyan ajánlatok, amelyekkel kapcsolatban még nem ellenőrizték, hogy elfogadhatók-e vagy nem' (BT-760-LotResult = t-no-verif), 'Ellenőrzött és nem elfogadható ajánlatok' (BT-760-LotResult = t-verif-inad) és 'Ellenőrzött és nem elfogadható ajánlatok az abnormálisan alacsony ár vagy költség miatt' (BT-760-LotResult = t-verif-inad-low)</entry>
 <entry key="rule|text|R-BY9-C49">'A közbeszerzésre a kormányzati közbeszerzés megállapodás alkalmazandó' (BT-115-Lot) mindenképpen tartalmazzon egy értéket a(z) (indicator) kódlistából</entry>
 <entry key="rule|text|R-BYS-RWD">Mindenképpen meg kell adni egy nyelvet ehhez: 'Hely' (BT-133-Lot)</entry>
 <entry key="rule|text|R-BYY-BZS">'Osztályozás típusa' (BT-26(m)-Procedure) mindenképpen tartalmazzon egy értéket a(z) (classification-type) kódlistából</entry>
 <entry key="rule|text|R-BZC-RE0">'A benyújtásra használható cím' (BT-18-Lot) nem lehet hosszabb, mint 400 karakter</entry>
+<entry key="rule|text|R-BZI-D8T"></entry>
 <entry key="rule|text|R-BZX-QUG">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Az állítólagos szabálytalanság típusa' (BT-636-LotResult-List)</entry>
 <entry key="rule|text|R-C0I-53A">'A követelmények az eljárás második szakaszába meghívandó jelentkezők kiválasztására vonatkoznak' (BT-40-Lot) nem engedélyezett, amikor: 'Kiválasztási szempont' (BT-809-Lot) nem létezik vagy 'Ez az eljárás több szakaszból áll. Minden szakaszban kiesik néhány résztvevő' (BT-52-Lot) nem 'igen' vagy 'Az eljárás típusa' (BT-105) nem 'Versenypárbeszéd', 'Innovációs partnerség', 'Eljárást megindító felhívás előzetes közzétételével járó tárgyalásos / tárgyalásos', 'Egyéb többszakaszos eljárás' vagy 'Zárt'</entry>
+<entry key="rule|text|R-C19-KO9">Jedan ili više kodova za 'Jármű kategória' (BT-723-LotResult) többször is használatban van.</entry>
 <entry key="rule|text|R-C1A-QH0">'Elektronikus benyújtás' (BT-17-Lot) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-C2N-R12">'Az eljárás jogalapja' (BT-01-notice) mindenképpen tartalmazzon egy értéket a(z) (legal-basis-33) kódlistából</entry>
 <entry key="rule|text|R-C2T-N1D">'Irányítószám' (BT-512-Business) nem ismételhető</entry>
@@ -1239,6 +1271,7 @@
 <entry key="rule|text|R-C80-A4I">'A díj értéke' (BT-644-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-C87-8GT">'A felülvizsgáló szerv azonosítója' (BT-807-Review) nem engedélyezett, amikor: 'Jogorvoslati kérelem vagy jogorvoslati döntés' (BT-783-Review) nincs jelen</entry>
 <entry key="rule|text|R-C9F-E2I">'A változtatások ismertetése' (BT-141(a)-notice) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
+<entry key="rule|text|R-C9R-N3P">Jedan ili više kodova za 'Innovációs közbeszerzés' (BT-776-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-C9R-U66">'További információk' (BT-300-LotsGroup-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-CA0-1WZ">'Annak oka, hogy miért nem választották ki a nyertest' (BT-144-LotResult) kötelező, amikor: 'Van-e nyertes kiválasztva?' (BT-142-LotResult) 'A győztes nem került kiválasztásra, a verseny lezárult.'.</entry>
 <entry key="rule|text|R-CA6-XCV">'Jogorvoslati szerv típusa' (BT-799-ReviewBody) kötelező, amikor: 'Jogorvoslati kérelem vagy jogorvoslati döntés' (BT-783-Review) jelen van és 'Döntés' és a kérelmet nem vonták vissza.</entry>
@@ -1262,6 +1295,7 @@
 <entry key="rule|text|R-CGH-LX2">Ha 'Fenntartott részvétel' (BT-71) = 'A részvétel olyan szervezetek számára van fenntartva, amelyek közszolgálati tevékenységet végeznek vagy megfelelnek a jogszabályokban foglalt egyéb vonatkozó feltételeknek.', akkor 'Időtartam' (BT-36) mindenképpen alacsonyabb vagy 3 év, vagy 'Kezdő időpont' (BT-536) legfeljebb 3 évvel korábbi, mint 'Időtartam befejezésének dátuma' (BT-537)</entry>
 <entry key="rule|text|R-CGK-ZAT">'Érintési pont technikai azonosítója (TPO-XXX)' (OPT-201-Organization-TouchPoint) nem ismételhető</entry>
 <entry key="rule|text|R-CGP-QUH">'Az ajánlatkérő szervezet fenntartja a jogot arra, hogy a szerződést a kezdeti ajánlatok alapján, további tárgyalások nélkül ítélje oda' (BT-120-Lot) nem engedélyezett</entry>
+<entry key="rule|text|R-CH5-Q78">Jedan ili više kodova za 'Fővállalkozó az alvállalkozónak' (OPT-301-Tenderer-MainCont) többször is használatban van.</entry>
 <entry key="rule|text|R-CHP-9T7">'Postacím' (BT-5101(b)-Procedure) nem engedélyezett, amikor: 'Postacím' (BT-5101(a)-Procedure) nincs kitöltve</entry>
 <entry key="rule|text|R-CHQ-XEL">'A szerződés megkötésének időpontja' (BT-145-Contract) mindenképpen feleljen meg következő mintának: Date</entry>
 <entry key="rule|text|R-CHV-UFF">'Az eljárás jogalapja (leírás)' (BT-01(d)-Procedure) nem hiányozhat a hirdetmény egyetlen hivatalos nyelvű változatából sem</entry>
@@ -1326,15 +1360,18 @@
 <entry key="rule|text|R-D6N-X3H">'A változtatások ismertetése' (BT-141(a)-notice) nem hiányozhat a hirdetmény egyetlen hivatalos nyelvű változatából sem</entry>
 <entry key="rule|text|R-D75-CZO">'A hirdetmény megküldésének dátuma' (BT-05(a)-notice) kötelező</entry>
 <entry key="rule|text|R-D7C-U42">'Külföldi támogatási intézkedések' (BT-682-Tender) nem engedélyezett, amikor: A tender nem lett benyújtva sem olyan tételre, amelyhez a 'Külföldi támogatási rendelet' (BT-681-Lot) 'igen'-ra van beállítva, sem olyan tételcsoportra, amely tartalmaz egy olyan tételt, amelyhez a 'Külföldi támogatási rendelet' (BT-681-Lot) 'igen'-ra van beállítva</entry>
+<entry key="rule|text|R-D7Z-16P">Jedan ili više kodova za 'Bekapott ajánlat technikai azonosítója' (OPT-320-LotResult) többször is használatban van.</entry>
 <entry key="rule|text|R-D80-EP9">'Minőségi cél – ismertetés' (OPT-072-Lot-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-D8A-77K">'Az eljárás gyorsított' (BT-106-Procedure) kötelező, amikor: 'Az eljárás típusa' (BT-105) van 'Nyitott', 'Zárt' vagy 'Eljárást megindító felhívás előzetes közzétételével járó tárgyalásos / tárgyalásos'.</entry>
 <entry key="rule|text|R-D8A-8PA">'Ajánlatokat fogadó szervezet' (OPT-301-Part-TenderReceipt) mindenképpen feleljen meg következő mintának: OrgOrTouchPointID</entry>
+<entry key="rule|text|R-D8N-S1D"></entry>
 <entry key="rule|text|R-D92-E3B">'Cím' (BT-21-LotsGroup-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-D9C-MQY">'Az eljárás jogalapja' (BT-01-notice) mindenképpen tartalmazzon egy értéket a(z) (legal-basis-1) kódlistából</entry>
 <entry key="rule|text|R-D9W-2Q2">'A követelmények az eljárás második szakaszába meghívandó jelentkezők kiválasztására vonatkoznak' (BT-40-Lot) nem ismételhető</entry>
 <entry key="rule|text|R-D9Z-AZY">'Ország alegysége (NUTS)' (BT-5071-Part) nem engedélyezett</entry>
 <entry key="rule|text|R-DAA-F9E">'A tulajdonos állampolgársága' (BT-706-UBO) mindenképpen tartalmazzon egy értéket a(z) (country) kódlistából</entry>
 <entry key="rule|text|R-DAK-GU1">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Típus' (BT-539-LotsGroup-List)</entry>
+<entry key="rule|text|R-DBF-8XX">Jedan ili više kodova za 'Fenntartott részvétel' (BT-71-Part) többször is használatban van.</entry>
 <entry key="rule|text|R-DCI-JBD">'A keretmegállapodások megközelítő értéke' (BT-1118-NoticeResult) pozitívnak kell lennie.</entry>
 <entry key="rule|text|R-DCS-FM2">'A felülvizsgálati határidőkre vonatkozó információk' (BT-99-Lot) nem hiányozhat a hirdetmény egyetlen hivatalos nyelvű változatából sem</entry>
 <entry key="rule|text|R-DCV-QWD">'Jogorvoslati kérelem vagy jogorvoslati döntés' (BT-783-Review) nem lehet vezető vagy záró szóköz</entry>
@@ -1348,6 +1385,7 @@
 <entry key="rule|text|R-DFE-SV4">'A stratégiai közbeszerzés célja' (BT-06-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-DFX-8SA">'A felülvizsgálati eljárásokról további információkat nyújtó szervezet' (OPT-301-Lot-ReviewInfo) nem ismételhető</entry>
 <entry key="rule|text|R-DFY-0OU">'A szerződést elnyerő ajánlattevők csoportjának valamilyen jogi formát kell öltenie' (BT-761-Lot) nem ismételhető</entry>
+<entry key="rule|text|R-DGA-09F">Jedan ili više kodova za 'Az uniós alapok azonosítója' (BT-5011-Contract) többször is használatban van.</entry>
 <entry key="rule|text|R-DGG-B2D">'Nyilvános felbontás dátuma' (BT-132(d)-Lot) mindenképpen feleljen meg következő mintának: Date</entry>
 <entry key="rule|text|R-DH7-Q55">'Osztályozás típusa' (BT-26(a)-Lot) mindenképpen tartalmazzon egy értéket a(z) (classification-type) kódlistából</entry>
 <entry key="rule|text|R-DHB-GD6">'Az alvállalkozásba adás kötelező feltüntetése' (BT-651-Lot) nem engedélyezett, amikor: 'Az ajánlattevő által az alvállalkozásba adás tekintetében betartandó kötelezettség' (BT-66) nincs kitöltve</entry>
@@ -1501,6 +1539,7 @@
 <entry key="rule|text|R-EY9-TNA">'A legalacsonyabb érvényes ajánlat értéke' (BT-710-LotResult) nem engedélyezett, amikor: 'A legmagasabb érvényes ajánlat értéke' (BT-711-LotResult) nincs kitöltve</entry>
 <entry key="rule|text|R-EYL-YTM">'A szerződés kiegészítő jellege' (BT-531-Part) mindenképpen tartalmazzon egy értéket a(z) (contract-nature) kódlistából</entry>
 <entry key="rule|text|R-EYM-XDV">'Elektronikus számlázás' (BT-743-Lot) mindenképpen tartalmazzon egy értéket a(z) (einvoicing) kódlistából</entry>
+<entry key="rule|text|R-EZ4-9BN">Jedan ili više kodova za 'Minőségi cél – kód' (OPT-071-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-EZE-W7Q">'Postacím' (BT-510(b)-UBO) nem ismételhető</entry>
 <entry key="rule|text|R-EZS-9MF">'A személyszállítási közszolgáltatások km-ben' (OPP-080-Tender) nem ismételhető</entry>
 <entry key="rule|text|R-F0F-IJI">'A közvetlen odaítélést indokló korábbi eljárás azonosítója' (BT-1252-Procedure) nem engedélyezett</entry>
@@ -1556,6 +1595,7 @@
 <entry key="rule|text|R-FIG-XB6">Ha a 'Jogalap' (BT-01) '2014/25/EU irányelv', akkor a 'Az eljárás gyorsított' (BT-106) csak akkor lehet 'Igen', ha a 'Az eljárás típusa' (BT-105) 'Nyitott', 'Zárt', 'Eljárást megindító felhívás előzetes közzétételével járó tárgyalásos / tárgyalásos' vagy 'Versenypárbeszéd'</entry>
 <entry key="rule|text|R-FII-O9O">'Leírás' (BT-762-notice) nem lehet hosszabb, mint 6 000 karakter</entry>
 <entry key="rule|text|R-FIS-JDP">'Végleges haszonélvező tulajdonos' (OPT-160-UBO) nem engedélyezett</entry>
+<entry key="rule|text|R-FJC-YA8">Jedan ili više kodova za 'A szerződés kiegészítő jellege' (BT-531-Part) többször is használatban van.</entry>
 <entry key="rule|text|R-FJL-G72">'Postacím' (BT-5101(b)-Part) nem lehet hosszabb, mint 400 karakter</entry>
 <entry key="rule|text|R-FJN-SJW">Ha 'A hirdetmény típusa' (BT-02) = 'Előminősítési rendszer meglétéről szóló hirdetmény', akkor 'A hirdetmény altípusa' (OPP-070) mindenképp 15</entry>
 <entry key="rule|text|R-FKQ-L9Q">Mindenképpen meg kell adni egy nyelvet ehhez: 'Leírás' (BT-777-Lot)</entry>
@@ -1571,6 +1611,7 @@
 <entry key="rule|text|R-FN7-Y5E">'A közbeszerzési dokumentumok címe' (BT-15-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-FO2-OOM">'Bevételallokáció' (OPP-032-Tender) nem ismételhető</entry>
 <entry key="rule|text|R-FO6-V3G">'E-mail-cím' (BT-506-Organization-Company) mindenképpen feleljen meg következő mintának: Email</entry>
+<entry key="rule|text|R-FOG-SJL"></entry>
 <entry key="rule|text|R-FOQ-UWA">Mindenképpen meg kell adni egy nyelvet ehhez: 'További információk' (BT-45-Lot)</entry>
 <entry key="rule|text|R-FPA-DWD">Ha 'A hirdetmény típusa' (BT-02) = 'Eljárást megindító vagy koncessziós hirdetmény – klasszikus ajánlatkérőkre vonatkozó szabályok', akkor 'A hirdetmény altípusa' (OPP-070) mindenképpen 16, 17, 18, 19 vagy E3</entry>
 <entry key="rule|text|R-FQ2-UTZ">'Az ajánlat technikai azonosítója' (OPT-321-Tender) mindenképpen feleljen meg következő mintának: TenderID</entry>
@@ -1591,6 +1632,7 @@
 <entry key="rule|text|R-FX1-3BK">'A közbeszerzési eljárással kapcsolatban további információt nyújtó szervezet' (OPT-301-Part-AddInfo) nem ismételhető</entry>
 <entry key="rule|text|R-FXF-GC1">'Ország' (BT-5141-Lot) nem engedélyezett, amikor: 'A teljesítés helye – Földrajzi hatókör' (BT-727-Lot) = 'Bárhol' vagy 'Bárhol az Európai Gazdasági Térségen belül'</entry>
 <entry key="rule|text|R-FXL-HEO">'Értékelési szempont száma' (BT-541-LotsGroup-ThresholdNumber) nem ismételhető</entry>
+<entry key="rule|text|R-FXS-FBD">Jedan ili više kodova za 'Jogorvoslatra vonatkozó hirdetményszakasz azonosítója' (BT-786-Review) többször is használatban van.</entry>
 <entry key="rule|text|R-FXT-O0Z">'Leírás' (BT-777-Lot-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-FYY-0NE">'Az ajánlattevőnek valamennyi részre be kell nyújtania ajánlatot' (BT-763-Procedure) nem ismételhető</entry>
 <entry key="rule|text|R-FZ8-OB8">'A közzététel időpontja' (OPP-123-Business) kötelező</entry>
@@ -1614,6 +1656,7 @@
 <entry key="rule|text|R-G4L-Y99">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'EED lista' (BT-811(a)-LotResult-List)</entry>
 <entry key="rule|text|R-G4U-DH2">'Postacím' (BT-5101(b)-Procedure) nem ismételhető</entry>
 <entry key="rule|text|R-G51-FB4">'A teljesítés helye – Földrajzi hatókör' (BT-727-Procedure) nem engedélyezett</entry>
+<entry key="rule|text|R-G5B-4D6">Jedan ili više kodova za 'További osztályozás' (BT-263-Part) többször is használatban van.</entry>
 <entry key="rule|text|R-G6N-V7J">'Szakaszazonosító' (BT-13716-notice) nem engedélyezett</entry>
 <entry key="rule|text|R-G6R-MLP">'Adójogszabályok dokumentumazonosítója' (OPT-111-Lot-FiscalLegis) nem ismételhető</entry>
 <entry key="rule|text|R-G6W-L0L">'Indokok kizárásra' (BT-806-Procedure) mindenképpen tartalmazzon egy értéket a(z) (exclusion-grounds-source) kódlistából</entry>
@@ -1641,6 +1684,7 @@
 <entry key="rule|text|R-GC6-X8V">'A módosítások leírása' (BT-202-Contract) nem hiányozhat a hirdetmény egyetlen hivatalos nyelvű változatából sem</entry>
 <entry key="rule|text|R-GCQ-AYE">'Ajánlattevő' (OPT-310-Tender) mindenképpen feleljen meg következő mintának: TenderPartyID</entry>
 <entry key="rule|text|R-GCU-EMY">'Ajánlat kifizetési értéke' (BT-779-Tender) nem engedélyezett</entry>
+<entry key="rule|text|R-GCW-JSQ">Jedan ili više kodova za 'Specifikus IPI intézkedés' (BT-685-LotResult) többször is használatban van.</entry>
 <entry key="rule|text|R-GDR-P7A">'Megnevezés' (BT-632-Lot) nem lehet hosszabb, mint 400 karakter</entry>
 <entry key="rule|text|R-GE6-KC0">'Leírás' (BT-745-Lot-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-GFD-SH3">'Leírás' (BT-540-Lot) nem lehet hosszabb, mint 6 000 karakter</entry>
@@ -1696,6 +1740,7 @@
 <entry key="rule|text|R-GYM-04B">Mindenképpen meg kell adni egy nyelvet ehhez: 'A szerződést elnyerő ajánlattevők csoportjának kötelező jogi formája' (BT-76-Lot)</entry>
 <entry key="rule|text|R-GYS-QL9">'Az ezen eljáráson belüli, eljárást megindító hirdetmény közzétételének becsült dátuma' (BT-127-notice) nem engedélyezett</entry>
 <entry key="rule|text|R-H1B-C4O">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Kód a jegyértékesítésből származó bevételek elosztásához' (OPP-035-Tender-List)</entry>
+<entry key="rule|text|R-H1O-WM9">Jedan ili više kodova za 'Azok a nyelvek, amelyeken a közbeszerzési dokumentumok (vagy azok részei) nem hivatalosan elérhetők' (BT-737-Part) többször is használatban van.</entry>
 <entry key="rule|text|R-H1W-J6T">'Pénzügyi megállapodás' (BT-77-Lot) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
 <entry key="rule|text|R-H1X-510">'További ajánlatkérő-típusok' (BT-111-Lot) nem lehet hosszabb, mint 6 000 karakter</entry>
 <entry key="rule|text|R-H28-5VO">'Jogorvoslat azonosítója' (BT-784-Review) nem lehet hosszabb, mint 100 karakter</entry>
@@ -1808,6 +1853,7 @@
 <entry key="rule|text|R-I74-V9N">'Annak indoklása, hogy miért nem lehetséges az elektronikus benyújtás' (BT-19-Lot) mindenképpen tartalmazzon egy értéket a(z) (no-esubmission-justification) kódlistából</entry>
 <entry key="rule|text|R-I7G-1DZ">'Eredmény – részazonosító' (BT-13713-LotResult) társítva kell, hogy legyen egy meglévő 'Rész' (BT-137-Tender) elemmel</entry>
 <entry key="rule|text|R-I7I-20Q">'A végrehajtás egy adott szakmára van fenntartva. Hivatkozás a jogi alapra' (OPT-070-Lot) nem hiányozhat a hirdetmény egyetlen hivatalos nyelvű változatából sem</entry>
+<entry key="rule|text|R-I7U-HEX"></entry>
 <entry key="rule|text|R-I7U-TJA">'Azok a nyelvek, amelyeken a közbeszerzési dokumentumok (vagy azok részei) nem hivatalosan elérhetők' (BT-737-Lot) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-I82-B1Z">Mindenképpen meg kell adni egy nyelvet ehhez: 'Leírás' (BT-67(b)-Procedure)</entry>
 <entry key="rule|text|R-I8A-14Q">'Az uniós alapok azonosítója' (BT-5010-Lot) nem ismételhető</entry>
@@ -1819,6 +1865,7 @@
 <entry key="rule|text|R-I9A-UIE">'Ajánlatokat feldolgozó szervezet' (OPT-301-Part-TenderEval) mindenképpen feleljen meg következő mintának: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-I9F-1WR">'Uniós alapok további adatai' (BT-6140-Lot-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-I9N-17I">'Biztonsági átvilágítást kell végezni' (BT-578-Lot) nem lehet vezető vagy záró szóköz</entry>
+<entry key="rule|text|R-IA8-2MI">Jedan ili više kodova za 'A tulajdonos állampolgársága' (BT-706-UBO) többször is használatban van.</entry>
 <entry key="rule|text|R-IAB-TIB">'Ország alegysége (NUTS)' (BT-507-Business) nem engedélyezett</entry>
 <entry key="rule|text|R-IAO-UZA">'A közbeszerzési dokumentumok címe' (BT-15-Lot) mindenképpen feleljen meg következő mintának: URL</entry>
 <entry key="rule|text|R-IAP-K2Y">Ha 'A szerződés jellege' (BT-23) 'Szolgáltatások' és 'Osztályozás típusa' (BT-26) CPV, akkor 'Fő osztályozás' (BT-262) 49-től 98-ig kell kezdődnie</entry>
@@ -1836,6 +1883,7 @@
 <entry key="rule|text|R-IDO-DNT">Egy fővállalkozóként működő szervezet nem rendelkezhet 'Egyéb kapcsolattartó pontok'-vel</entry>
 <entry key="rule|text|R-IDP-M6E">'A pályázatot követően a szolgáltatásnyújtásra irányuló szerződést a pályázat egyik nyertesének ítélik oda' (BT-41-Lot) kötelező</entry>
 <entry key="rule|text|R-IE4-78B">'Ezt a részt újra fogják indítani' (BT-634-Lot) mindenképpen tartalmazzon egy értéket a(z) (indicator) kódlistából</entry>
+<entry key="rule|text|R-IE5-RYC">Jedan ili više kodova za 'A tiszta járművekről szóló irányelv szerinti jogalap annak megállapítására, hogy a szerződéstípusok mely kategóriái alkalmazandók' (BT-735-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-IEQ-Y52">'Kivétel az IPI intézkedés alkalmazásából' (BT-687-LotResult) nem ismételhető</entry>
 <entry key="rule|text|R-IEU-4Q4">'Szervezet vagy specifikus kapcsolattartó pont' (OPT-301-Lot-ReviewInfo-Scheme) mindenképpen tartalmazzon egy értéket a(z) (player-type) kódlistából</entry>
 <entry key="rule|text|R-IF7-MO3">'Fő osztályozás' (BT-262-Part) kötelező</entry>
@@ -1865,6 +1913,7 @@
 <entry key="rule|text|R-IO8-427">'Az ajánlatkérő szervezet fenntartja a jogot arra, hogy a szerződést a kezdeti ajánlatok alapján, további tárgyalások nélkül ítélje oda' (BT-120-Lot) nem ismételhető</entry>
 <entry key="rule|text|R-IOH-BFA">'Egyéb indoklás' (BT-135-Procedure) csak egyszer szerepelhet minden nyelven</entry>
 <entry key="rule|text|R-IOS-9NX">'Szankciók és díjak – ismertetés' (OPP-034-Tender) nem hiányozhat a hirdetmény egyetlen hivatalos nyelvű változatából sem</entry>
+<entry key="rule|text|R-IOZ-EX2">Jedan ili više kodova za 'Az uniós alapok azonosítója' (BT-5010-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-IP8-TT8">'Indoklás' (BT-755-Lot) kötelező, amikor: A hozzáférhetőségi kritériumok nincsenek indoklással együtt.</entry>
 <entry key="rule|text|R-IQ0-79Q">'Ország alegysége (NUTS)' (BT-5071-Procedure) meg kell felelnie a megadott 'Ország' (BT-5141-Procedure) egyik NUTS kódjának</entry>
 <entry key="rule|text|R-IQ6-ORT">'Környezetvédelmi jogszabályok webcíme' (OPT-120-Part-EnvironLegis) nem ismételhető</entry>
@@ -1918,6 +1967,7 @@
 <entry key="rule|text|R-J61-TQ6">Mindenképpen meg kell adni egy nyelvet ehhez: 'További ajánlatkérő-típusok' (BT-111-Lot)</entry>
 <entry key="rule|text|R-J67-ID9">'Az eljárás típusa' (BT-105-Procedure) mindenképpen tartalmazzon egy értéket a(z) (procedure-type-22) kódlistából</entry>
 <entry key="rule|text|R-J6A-ZY4">'Leírás' (BT-122-Lot) nem engedélyezett</entry>
+<entry key="rule|text|R-J7E-Z3K">Jedan ili više kodova za 'Indokok kizárásra' (BT-806-Procedure) többször is használatban van.</entry>
 <entry key="rule|text|R-J7T-D1R">'A közzététel mellőzésének indokolási kódja' (BT-197-notice) nem engedélyezett, amikor: 'Később közzéteendő mező' (BT-195-notice) üres</entry>
 <entry key="rule|text|R-J7W-X4X">'Munkajogi jogszabályok dokumentumazonosítója' (OPT-113-Part-EmployLegis) nem ismételhető</entry>
 <entry key="rule|text|R-J81-2RF">'Megnevezés' (BT-632-Part) nem lehet hosszabb, mint 400 karakter</entry>
@@ -1950,6 +2000,7 @@
 <entry key="rule|text|R-JHH-8H4">'Postacím' (BT-510(c)-Organization-TouchPoint) nem engedélyezett</entry>
 <entry key="rule|text|R-JHH-W2J">'A szerződés jellege' (BT-23-Lot) kötelező</entry>
 <entry key="rule|text|R-JHP-6IR">'Vevő' (OPT-300-Procedure-Buyer) nem ismételhető</entry>
+<entry key="rule|text|R-JI0-FGD">Jedan ili više kodova za 'Fizetést végző szervezet' (OPT-301-LotResult-Paying) többször is használatban van.</entry>
 <entry key="rule|text|R-JJ6-NWN">'A regisztráció időpontja' (OPP-113-Business-European) nem engedélyezett, amikor: Az uniós cégbejegyzésre vonatkozik</entry>
 <entry key="rule|text|R-JJ9-LJU">'A benyújtott beadványok típusa' (BT-760-LotResult) kötelező, amikor: A 'Van-e nyertes kiválasztva?' (BT-142-LotResult) kiválasztott értéke nem egyenlő a 'A nyertes kiválasztására még nem került sor, azonban a verseny még tart.', és (a 'Van-e nyertes kiválasztva?' (BT-142-LotResult) kiválasztott értéke nem egyenlő a 'A győztes nem került kiválasztásra, a verseny lezárult.' vagy a 'Annak oka, hogy miért nem választották ki a nyertest' (BT-144-LotResult) nem egyenlő a 'Nem érkeztek be ajánlatok, részvételi jelentkezések vagy projektek'), és (nem egy 'Keretmegállapodás a verseny újbóli megnyitása nélkül' keretében kötött szerződésről van szó).</entry>
 <entry key="rule|text|R-JJO-Y8P">A(z) 'schemeName' attribútumnak jelen kell lennie ehhez: 'Regisztrációs szám' (BT-501-Business-National-Scheme)</entry>
@@ -1976,6 +2027,7 @@
 <entry key="rule|text|R-JQM-K79">'Postacím' (BT-5101(a)-Part) nem ismételhető</entry>
 <entry key="rule|text|R-JRA-L3U">'A koncessziót megadó ajánlatkérő szervezettől származó becsült bevétel' (BT-160-Tender-Currency) mindenképpen tartalmazzon egy értéket a(z) (currency) kódlistából</entry>
 <entry key="rule|text|R-JS1-NVO">'Osztályozás típusa' (BT-26(m)-Part) mindenképpen tartalmazzon egy értéket a(z) (classification-type) kódlistából</entry>
+<entry key="rule|text|R-JS4-9RM">Jedan ili više kodova za 'Közbeszerzési szolgáltató' (OPT-300-Procedure-SProvider) többször is használatban van.</entry>
 <entry key="rule|text|R-JS4-MVI">Beérkezett ajánlatok statisztikája: 'Beérkezett ajánlatok vagy részvételi jelentkezések' (BT-146) nem lehet alacsonyabb, mint a beérkezett, elfogadhatatlan pályázatok (BT-741) és a beérkezett, nem ellenőrzött pályázatok összege (BT-742)</entry>
 <entry key="rule|text|R-JSY-DPU">'Az eljárás egymást követő szakaszokban zajlik. A második szakasz után a résztvevők egy része minden további szakaszban kieshet.' (BT-52-Lot) nem ismételhető</entry>
 <entry key="rule|text|R-JT4-6G1">'Postacím' (BT-510(c)-Business) nem engedélyezett, amikor: 'Postacím' (BT-510(b)-Business) nincs kitöltve</entry>
@@ -1983,6 +2035,7 @@
 <entry key="rule|text|R-JU1-PZN">'Az eljárás második szakaszára min. ennyi jelentkezőt kell meghívni' (BT-50-Lot) kötelező, amikor: 'Az eljárás típusa' (BT-105) nem 'Nyitott', 'Egyéb egyszakaszos eljárás' vagy 'Felhívás nélküli tárgyalásos eljárás'.</entry>
 <entry key="rule|text|R-JU4-93S">'Az az időtartam, amíg az ajánlatnak érvényesnek kell maradnia' (BT-98-Lot) kötelező, amikor: 'Az eljárás típusa' (BT-105-Procedure) = 'Nyitott'</entry>
 <entry key="rule|text|R-JUK-VQC">'Fax' (BT-739-Business) mindenképpen feleljen meg következő mintának: PhoneNumber</entry>
+<entry key="rule|text|R-JV0-5SU">Jedan ili više kodova za 'A tiszta járművekről szóló irányelv szerinti jogalap annak megállapítására, hogy a szerződéstípusok mely kategóriái alkalmazandók' (BT-735-LotResult) többször is használatban van.</entry>
 <entry key="rule|text|R-JVA-772">'Fenntartott részvétel' (BT-71-Part) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-JVP-HA1">'Leírás' (BT-24-Procedure-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-JVS-OT0">'Egyéb vevőknek szánt építési beruházásra, árubeszerzésre vagy szolgáltatásra irányuló szerződéseket odaítélő vagy ilyen keretmegállapodásokat kötő központi beszerző szerv' (OPP-051-Organization) mindenképpen tartalmazzon egy értéket a(z) (indicator) kódlistából</entry>
@@ -1995,6 +2048,7 @@
 <entry key="rule|text|R-JY1-HQZ">'A panaszosok száma' (BT-712(a)-LotResult) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-JY3-XUO">'Azok a nyelvek, amelyeken a közbeszerzési dokumentumok (vagy azok részei) nem hivatalosan elérhetők' (BT-737-Part) nem ismételhető</entry>
 <entry key="rule|text|R-JY6-ZCA">'Dinamikus beszerzési rendszer' (BT-766-Lot) nem engedélyezett</entry>
+<entry key="rule|text|R-JZ8-LHZ"></entry>
 <entry key="rule|text|R-JZT-ARM">Mindenképpen meg kell adni egy nyelvet ehhez: 'Annak indoklása, hogy az odaítélési szempontok súlyozását miért nem tüntették fel' (BT-733-LotsGroup)</entry>
 <entry key="rule|text|R-K2B-HVV">'További információk' (BT-772-Lot) csak egyszer szerepelhet minden nyelven</entry>
 <entry key="rule|text|R-K2D-YUJ">Ha 'A hirdetmény típusa' (BT-02) = 'Szerződésmódosításról szóló hirdetmény', akkor 'A hirdetmény altípusa' (OPP-070) mindenképpen 38, 39 vagy 40</entry>
@@ -2018,6 +2072,7 @@
 <entry key="rule|text|R-K82-PDC">A(z) 'currencyID' attribútumnak jelen kell lennie ehhez: 'A keretmegállapodás maximális értéke' (BT-271-LotsGroup-Currency)</entry>
 <entry key="rule|text|R-K83-E0W">'Jogorvoslat– szabálytalanság típusa' (BT-791-Review) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-K8J-Z02">'A szerződés azonosítója' (BT-150-Contract) nem lehet hosszabb, mint 100 karakter</entry>
+<entry key="rule|text|R-K9C-3NQ">Jedan ili više kodova za 'Jogorvoslatiintézkedés típusa' (BT-792-Review) többször is használatban van.</entry>
 <entry key="rule|text|R-K9C-M9T">'A pályázatot követően a szolgáltatásnyújtásra irányuló szerződést a pályázat egyik nyertesének ítélik oda' (BT-41-Lot) mindenképpen tartalmazzon egy értéket a(z) (indicator) kódlistából</entry>
 <entry key="rule|text|R-K9F-94S">'Kiválasztási kritérium leírása' (BT-750-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-K9N-G9A">'A keretmegállapodás időtartamának indoklása' (BT-109-Lot) nem engedélyezett, amikor: A tétel időtartamának meg kell haladnia a 4 évet</entry>
@@ -2035,6 +2090,7 @@
 <entry key="rule|text|R-KCK-FII">'A változtatások ismertetése' (BT-141(a)-notice) nem engedélyezett, amikor: 'Szakaszazonosító' (BT-13716-notice) nincs kitöltve</entry>
 <entry key="rule|text|R-KCP-BOB">A(z) 'schemeName' attribútumnak jelen kell lennie ehhez: 'Ezt a szerepet betöltő szervezet' (OPT-300-Contract-Signatory-Scheme)</entry>
 <entry key="rule|text|R-KDE-3U3">A(z) 'schemeName' attribútumnak jelen kell lennie ehhez: 'A felülvizsgáló szerv azonosítója' (BT-807-Review-Scheme)</entry>
+<entry key="rule|text|R-KDN-YQK"></entry>
 <entry key="rule|text|R-KDS-XM8">'Felülvizsgálati szervezet' (OPT-301-Lot-ReviewOrg) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-KDT-87Z">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Az eljárás gyorsított' (BT-106-Procedure-List)</entry>
 <entry key="rule|text|R-KDY-JH5">'A gazdasági szereplő mérete' (BT-165-Organization-Company) nem ismételhető</entry>
@@ -2154,6 +2210,7 @@
 <entry key="rule|text|R-LRO-7N2">Ha 'A hirdetmény típusa' (BT-02) = 'Tervpályázat eredményéről szóló hirdetmény', akkor 'A hirdetmény altípusa' (OPP-070) mindenképpen 36 vagy 37</entry>
 <entry key="rule|text|R-LRR-EKP">'Pénzügyi megállapodás' (BT-77-Lot) csak egyszer szerepelhet minden nyelven</entry>
 <entry key="rule|text|R-LS1-XHT">'Leírás' (BT-24-Procedure) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
+<entry key="rule|text|R-LSI-MIJ">Jedan ili više kodova za 'A módosítás oka' (BT-200-Contract) többször is használatban van.</entry>
 <entry key="rule|text|R-LSL-GT5">'Telefonszám' (BT-503-UBO) nem ismételhető</entry>
 <entry key="rule|text|R-LSQ-KB2">A 'Értékelési szempont száma' (BT-541) fontossági sorrendjének értékeinek egész számoknak kell lenniük</entry>
 <entry key="rule|text|R-LSR-W0O">'Változatok' (BT-63-Lot) mindenképpen tartalmazzon egy értéket a(z) (permission) kódlistából</entry>
@@ -2175,6 +2232,7 @@
 <entry key="rule|text|R-LWO-QQO">Ha 'Fenntartott részvétel' (BT-71) = 'A részvétel olyan szervezetek számára van fenntartva, amelyek közszolgálati tevékenységet végeznek vagy megfelelnek a jogszabályokban foglalt egyéb vonatkozó feltételeknek.', akkor 'Időtartam' (BT-36) mindenképpen alacsonyabb vagy 3 év, vagy 'Kezdő időpont' (BT-536) legfeljebb 3 évvel korábbi, mint 'Időtartam befejezésének dátuma' (BT-537)</entry>
 <entry key="rule|text|R-LX4-GC8">'Az eljárás egymást követő szakaszokban zajlik. A második szakasz után a résztvevők egy része minden további szakaszban kieshet.' (BT-52-Lot) nem engedélyezett, amikor: 'Az eljárás típusa' (BT-105) = 'Nyitott' vagy 'Egyéb egyszakaszos eljárás' vagy 'Felhívás nélküli tárgyalásos eljárás'</entry>
 <entry key="rule|text|R-LY5-Y08">'Kapcsolattartó pont' (BT-502-Organization-Company) nem ismételhető</entry>
+<entry key="rule|text|R-LYL-6W2"></entry>
 <entry key="rule|text|R-LYN-FA4">'Ajánlatokat fogadó szervezet' (OPT-301-Part-TenderReceipt) nem engedélyezett</entry>
 <entry key="rule|text|R-LYW-6GA">'További információk' (BT-728-Part) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
 <entry key="rule|text|R-LZZ-5XE">'Fax' (BT-739-UBO) nem engedélyezett, amikor: 'Hivatalos név' (BT-500-UBO) nincs kitöltve</entry>
@@ -2182,6 +2240,7 @@
 <entry key="rule|text|R-M0D-1YQ">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Annak indoklása, hogy miért nem lehetséges az elektronikus benyújtás' (BT-19-Lot-List)</entry>
 <entry key="rule|text|R-M0R-60V">'Irányítószám' (BT-5121-Lot) nem engedélyezett, amikor: 'Város' (BT-5131) nincs kitöltve</entry>
 <entry key="rule|text|R-M0S-4UQ">'A Jogorvoslatikérelem visszavonásának dátuma' (BT-797-Review) nem engedélyezett, amikor: 'Jogorvoslati kérelem visszavonva' (BT-796-Review) nincs beállítva 'igen'</entry>
+<entry key="rule|text|R-M0W-ZDV">Jedan ili više kodova za 'Azok a nyelvek, amelyeken a közbeszerzési dokumentumok hivatalosan elérhetők' (BT-708-Part) többször is használatban van.</entry>
 <entry key="rule|text|R-M0Y-T7P">'A nyertes kiválasztásának időpontja' (BT-1451-Contract) nem engedélyezett, amikor: 'A szerződés technikai azonosítója' (OPT-316-Contract) nincs kitöltve</entry>
 <entry key="rule|text|R-M1R-PVG">'Ország alegysége (NUTS)' (BT-507-Organization-TouchPoint) kötelező, amikor: 'Ország' (BT-514-Organization-TouchPoint) NUTS-kódokkal rendelkezik.</entry>
 <entry key="rule|text|R-M1W-HGJ">'Leírás' (BT-554-Tender) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
@@ -2233,6 +2292,7 @@
 <entry key="rule|text|R-MJ6-YA8">'A résztvevők maximális száma' (BT-113-Lot) nem lehet kisebb, mint: 0. 'A résztvevők maximális száma' (BT-113-Lot) nem lehet nagyobb, mint: 9999</entry>
 <entry key="rule|text|R-MJS-M95">'Az alkalmazandó módszer ismertetése, ha a súlyozás kritériumokkal nem fejezhető ki' (BT-543-LotsGroup) nem engedélyezett, amikor: 'Értékelési szempont száma' (BT-541-LotsGroup) nem üres</entry>
 <entry key="rule|text|R-MKN-TDC">'Az ajánlatkérő szerv tevékenysége' (BT-10-Procedure-Buyer) mindenképpen tartalmazzon egy értéket a(z) (authority-activity) kódlistából</entry>
+<entry key="rule|text|R-MKU-QPQ">Jedan ili više kodova za 'Jogorvoslat– szabálytalanság típusa' (BT-791-Review) többször is használatban van.</entry>
 <entry key="rule|text|R-MKU-T6V">'Irányítószám' (OPP-111-Business) kötelező, amikor: 'Regisztrációs szám' (BT-501-Business-European) kitöltve.</entry>
 <entry key="rule|text|R-MKV-GB2">'Osztályozás típusa' (BT-26(m)-Lot) nem engedélyezett, amikor: 'Fő osztályozás' (BT-262-Lot) nincs kitöltve</entry>
 <entry key="rule|text|R-MLA-LYX">'Információcsere végpontja (URL)' (BT-509-Organization-TouchPoint) nem ismételhető</entry>
@@ -2274,6 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'A benyújtásra használható cím' (BT-18-Lot) mindenképpen feleljen meg következő mintának: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'A szállítási szolgáltatások jellege' (OPP-040-Procedure) nem ismételhető</entry>
 <entry key="rule|text|R-MY2-0SB">'A szerződés technikai azonosítója' (OPT-316-Contract) mindenképpen feleljen meg következő mintának: ContractID</entry>
+<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot' (BT-262-Lot) és 'field|name|BT-263-Lot' (BT-263-Lot) nem lehet egyforma</entry>
 <entry key="rule|text|R-MYZ-6HR">'A nemzetközi közbeszerzési eszköz szerinti intézkedések alkalmazandók' (BT-684-Lot) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-MZJ-ZZT">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'A szállítási szolgáltatások jellege' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'A keretmegállapodás maximális értéke' (BT-709-LotResult) nem engedélyezett, amikor: Nincs keretszerződés érintve</entry>
@@ -2302,6 +2363,7 @@
 <entry key="rule|text|R-N84-P14">'A keretmegállapodás maximális értéke' (BT-271-Procedure) nem ismételhető</entry>
 <entry key="rule|text|R-N8K-ETT">'A keretmegállapodások maximális értéke ebben a hirdetményben' (BT-118-NoticeResult) nem engedélyezett</entry>
 <entry key="rule|text|R-N8L-J6D">'Leírás' (BT-95-Lot) nem engedélyezett, amikor: 'Ez egy ismétlődő közbeszerzés' (BT-94-Lot) nem 'igen'</entry>
+<entry key="rule|text|R-N8O-ZTD">Jedan ili više kodova za 'Fenntartott részvétel' (BT-71-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-N8R-LJM">'A fogyatékossággal élő személyek javát szolgáló akadálymentesítési kritériumok alkalmazása a műszaki leírásokban' (BT-754-Lot) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-N8Z-537">'A nyertes szabályozott piacon jegyzett' (BT-746-Organization) nem ismételhető</entry>
 <entry key="rule|text|R-N98-U8D">'Nem közzétett információk csoportja' (BT-195-notice) nem ismételhető</entry>
@@ -2321,6 +2383,7 @@
 <entry key="rule|text|R-NC5-EDU">'Az eljárás jogalapja' (BT-01-notice) mindenképpen tartalmazzon egy értéket a(z) (legal-basis-4) kódlistából</entry>
 <entry key="rule|text|R-NCJ-HEI">'Hivatkozás a szerződésre' (OPT-315-LotResult) nem engedélyezett, amikor: 'Van-e nyertes kiválasztva?' (BT-142-LotResult) nem 'Legalább egy nyertes kiválasztására sor került.'; 'A tétel eredményének technikai azonosítója (RES-XXX)' (OPT-322) nincs kitöltve</entry>
 <entry key="rule|text|R-ND0-BYD">'Internetcím' (BT-505-Organization-Company) nem ismételhető</entry>
+<entry key="rule|text|R-NDT-RX2"></entry>
 <entry key="rule|text|R-NDZ-7WH">'A felülvizsgálatot kérelmező azonosítója' (BT-808-Review) nem engedélyezett, amikor: 'Jogorvoslati kérelem vagy jogorvoslati döntés' (BT-783-Review) nincs jelen</entry>
 <entry key="rule|text|R-NE3-BFZ">'A szerződés kiegészítő jellege' (BT-531-Procedure) nem engedélyezett, amikor: 'A szerződés jellege' (BT-23-Procedure) nincs kitöltve</entry>
 <entry key="rule|text|R-NEB-QC8">'Postacím' (BT-510(b)-Organization-TouchPoint) nem engedélyezett</entry>
@@ -2335,18 +2398,17 @@
 <entry key="rule|text|R-NGI-VCO">'A nyújtott szolgáltatás típusa' (OPT-030-Procedure-SProvider) nem ismételhető</entry>
 <entry key="rule|text|R-NGV-GYI">'Az elektronikus árverést az alábbi címen rendezik' (BT-123-Lot) nem engedélyezett, amikor: 'Elektronikus árlejtés alkalmazására kerül sor' (BT-767-Lot) nem 'igen'</entry>
 <entry key="rule|text|R-NGY-CKS">Mindenképpen meg kell adni egy nyelvet ehhez: 'Jogorvoslatcíme' (BT-788-Review)</entry>
-<entry key="rule|text|R-NHJ-EEF">Ha 'Jogalap' (BT-01) = '2014/24/EU irányelv' vagy '(EU, Euratom) 2018/1046 rendelet', és 'A hirdetmény típusa' (BT-02) = 'Eljárást megindító vagy koncessziós hirdetmény – klasszikus ajánlatkérőkre vonatkozó szabályok', és 'Az eljárás típusa' (BT-105) = 'Zárt', akkor 'Az eljárás második szakaszára min. ennyi jelentkezőt kell meghívni' (BT-50) mindenképpen több mint 4</entry>
 <entry key="rule|text|R-NHL-J8N">'A keretmegállapodás maximális értéke' (BT-271-Lot) nem engedélyezett, amikor: A tételben nincs keretmegállapodás</entry>
 <entry key="rule|text|R-NHM-QS9">'Cím' (BT-21-Procedure) nem engedélyezett</entry>
 <entry key="rule|text|R-NHR-1G9">'A nemzetközi közbeszerzési eszköz szerinti intézkedések alkalmazandók' (BT-684-Lot) nem ismételhető</entry>
 <entry key="rule|text|R-NHX-M6G">Mindenképpen meg kell adni egy nyelvet ehhez: 'Leírás' (BT-762-notice)</entry>
+<entry key="rule|text|R-NI6-766">Jedan ili više kodova za 'További osztályozás' (BT-263-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-NIF-YFB">'E-mail-cím' (BT-506-Organization-TouchPoint) nem ismételhető</entry>
 <entry key="rule|text|R-NII-VGS">'Az e részcsoporton belüli keretmegállapodások maximális értéke' (BT-156-NoticeResult) nem ismételhető</entry>
 <entry key="rule|text|R-NIK-TDL">'A szerződés kiegészítő jellege' (BT-531-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-NJ3-HMC">'A közzététel neve' (OPP-120-Business) kötelező</entry>
 <entry key="rule|text|R-NJF-SY5">'Kód a jegyértékesítésből származó bevételek elosztásához' (OPP-035-Tender) nem engedélyezett</entry>
 <entry key="rule|text|R-NJK-AW2">'A lehetőségek leírása' (BT-54-Lot) csak egyszer szerepelhet minden nyelven</entry>
-<entry key="rule|text|R-NK0-YUT">Ha 'Jogalap' (BT-01) = '2014/24/EU irányelv' és 'A hirdetmény típusa' (BT-02) = 'Eljárást megindító vagy koncessziós hirdetmény – klasszikus ajánlatkérőkre vonatkozó szabályok' és 'Az eljárás típusa' (BT-105) = 'Innovációs partnerség', akkor 'Az eljárás második szakaszára min. ennyi jelentkezőt kell meghívni' (BT-50) mindenképpen több mint 2</entry>
 <entry key="rule|text|R-NKJ-0QQ">'A közszolgáltató ajánlatkérő tevékenysége' (BT-610-Procedure-Buyer) kötelező</entry>
 <entry key="rule|text|R-NLB-1WP">'Az az időtartam, amíg az ajánlatnak érvényesnek kell maradnia' (OPA-98-Lot-Number) nem engedélyezett, amikor: 'Az eljárás típusa' (BT-105) értéke nem egyenlő a 'Nyitott' vagy a 'Egyéb egyszakaszos eljárás' értékkel</entry>
 <entry key="rule|text|R-NM6-ZNV">'Innovációs közbeszerzés' (BT-776-Lot) nem ismételhető</entry>
@@ -2356,11 +2418,13 @@
 <entry key="rule|text|R-NO4-JU5">'Külföldi támogatási intézkedések' (BT-682-Tender) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-NO5-2UV">'EED lista (alapjegyzék)' (BT-811(a)-Lot) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-NPA-RR6">'Leírás' (BT-732-Lot-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
+<entry key="rule|text|R-NPB-DVC"></entry>
 <entry key="rule|text|R-NQR-1YP">'Eljárásazonosító' (BT-04-notice) kötelező</entry>
 <entry key="rule|text|R-NQS-0BU">'Más vevőknek szánt árukat és/vagy szolgáltatásokat beszerző központi beszerző szerv' (OPP-052-Organization) mindenképpen tartalmazzon egy értéket a(z) (indicator) kódlistából</entry>
 <entry key="rule|text|R-NR2-XSY">'Ez a hirdetmény a következőkre vonatkozó információkat tartalmazza' (OPP-100-Business) nem ismételhető</entry>
 <entry key="rule|text|R-NRA-9OD">'Szervezet technikai azonosítója (ORG-XXX)' (OPT-200-Organization-Company) mindenképpen feleljen meg következő mintának: OrganizationID</entry>
 <entry key="rule|text|R-NRM-M6T">'Leírás' (BT-24-Lot) nem hiányozhat a hirdetmény egyetlen hivatalos nyelvű változatából sem</entry>
+<entry key="rule|text|R-NRO-EET"></entry>
 <entry key="rule|text|R-NRP-9LX">'További információk' (BT-300-Procedure) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
 <entry key="rule|text|R-NS6-OYF">'A teljesítés helye – Földrajzi hatókör' (BT-727-Part) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-NSE-K67">'Uniós alapok további adatai' (BT-6140-Lot) nem engedélyezett</entry>
@@ -2406,7 +2470,9 @@
 <entry key="rule|text|R-O6D-MVO">'Cím' (BT-21-Procedure-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-O6I-37D">'A végrehajtás egy adott szakmára van fenntartva. Hivatkozás a jogi alapra' (OPT-070-Lot) kötelező, amikor: 'A szerződést védett foglalkoztatási programok keretében kell teljesíteni' (BT-736-Lot) 'igen'.</entry>
 <entry key="rule|text|R-O7H-UC3">'Az alkalmazandó módszer ismertetése, ha a súlyozás kritériumokkal nem fejezhető ki' (BT-543-LotsGroup) nem hiányozhat a hirdetmény egyetlen hivatalos nyelvű változatából sem</entry>
+<entry key="rule|text|R-O7M-33I">Jedan ili više kodova za 'Az előző szerződéskötési értesítő azonosítója' (BT-1501(n)-Contract) többször is használatban van.</entry>
 <entry key="rule|text|R-O7T-C62">Beérkezett ajánlatok statisztikája: A beérkezett 'Ajánlatok' (BT-759-LotResult[BT-760-LotResult = tenders]) teljes számának legalább 1-nek kell lennie, ha a tételt odaítélték és legalább 1 szerződést aláírtak</entry>
+<entry key="rule|text|R-O7Z-LMR"></entry>
 <entry key="rule|text|R-O8D-DU9">'Időtartam' (BT-36-Part-Unit) mindenképpen tartalmazzon egy értéket a(z) (duration-unit) kódlistából</entry>
 <entry key="rule|text|R-O8T-P6S">'Megnevezés' (BT-734-LotsGroup) csak egyszer szerepelhet minden nyelven</entry>
 <entry key="rule|text|R-O9X-JA8">'Leírás' (BT-540-Lot) nem engedélyezett</entry>
@@ -2452,6 +2518,7 @@
 <entry key="rule|text|R-OO2-8CS">'Irányítószám' (BT-512-Organization-Company) kötelező, amikor: Szervezet országa (BT-514-Organization-Company) postai irányítószámokat használ</entry>
 <entry key="rule|text|R-OO4-S8S">'A Jogorvoslatikérelem visszavonásának okai' (BT-798-Review-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-OOP-5JO">'A becsült érték héa (áfa) nélkül' (BT-27-LotsGroup) nem ismételhető</entry>
+<entry key="rule|text|R-OOW-K37">Jedan ili više kodova za 'Szakaszazonosító' (BT-13716-notice) többször is használatban van.</entry>
 <entry key="rule|text|R-OP5-SFT">'Kizárási okok leírása' (BT-67(b)-Procedure-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-OPB-4YL">'A lehetőségek leírása' (BT-54-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-OPL-XZL">'A regisztráció időpontja' (OPP-113-Business-European) mindenképpen feleljen meg következő mintának: Date</entry>
@@ -2467,12 +2534,14 @@
 <entry key="rule|text|R-OTN-KIC">'Egyéb indoklás' (BT-135-Procedure) nem engedélyezett</entry>
 <entry key="rule|text|R-OTT-AB2">'Határidő – válaszok beérkezése' (BT-800(t)-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-OUJ-1QW">'Az átvilágítás elvégzésére megadott határidő' (BT-78-Lot) nem ismételhető</entry>
+<entry key="rule|text|R-OUU-3K9">Jedan ili više kodova za 'A benyújtott beadványok típusa' (BT-760-LotResult) többször is használatban van.</entry>
 <entry key="rule|text|R-OVA-H2C">Ha 'A hirdetmény altípusa' (OPP-070) 'T02', akkor 'Van-e nyertes kiválasztva?' (BT-142-LotResult) legyen 'Legalább egy nyertes kiválasztására sor került.'</entry>
 <entry key="rule|text|R-OVA-HI2">'A szerződést elnyerő ajánlattevők csoportjának valamilyen jogi formát kell öltenie' (BT-761-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-OVA-Z75">'Uniós alapok programja' (BT-7220-Lot) mindenképpen tartalmazzon egy értéket a(z) (eu-programme) kódlistából</entry>
 <entry key="rule|text|R-OVZ-GEM">'Leírás' (BT-09(b)-Procedure) kötelező, amikor: 'A határokon átnyúlóan alkalmazandó jog' (BT-09(a)-Procedure) ki van töltve.</entry>
 <entry key="rule|text|R-OW7-8QY">'Az eljárás jogalapja' (BT-01-notice) mindenképpen tartalmazzon egy értéket a(z) (legal-basis-26) kódlistából</entry>
 <entry key="rule|text|R-OWD-66B">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Az ajánlatkérő szervezet jogi típusa' (BT-11-Procedure-Buyer-List)</entry>
+<entry key="rule|text|R-OWU-D67">Jedan ili više kodova za 'Tevékenységi ágazat' (OPP-105-Business) többször is használatban van.</entry>
 <entry key="rule|text|R-OWX-IL9">'Bekapott ajánlat technikai azonosítója' (OPT-320-LotResult) nem engedélyezett</entry>
 <entry key="rule|text|R-OXE-TG2">Alpályázó nem járhat el mint 'A felülvizsgálati eljárásokról további információkat nyújtó szervezet'</entry>
 <entry key="rule|text|R-OXK-VNA">'Postacím' (BT-510(c)-UBO) nem ismételhető</entry>
@@ -2557,6 +2626,8 @@
 <entry key="rule|text|R-PJD-QD1">'Osztályozás típusa' (BT-26(a)-Procedure) mindenképpen tartalmazzon egy értéket a(z) (classification-type) kódlistából</entry>
 <entry key="rule|text|R-PJF-HTA">'Időtartam befejezésének dátuma' (BT-537-Lot) nem engedélyezett, amikor: 'Kezdő időpont' (BT-536-Lot) és 'Egyéb időtartam' (BT-538-Lot) jelen vannak, vagy 'Kezdő időpont' (BT-536-Lot) és 'Időtartam' (BT-36-Lot) jelen vannak, vagy 'Egyéb időtartam' (BT-538-Lot) jelen van és egyenlő 'Korlátlan'-del</entry>
 <entry key="rule|text|R-PJU-PM5">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Teljesítési követelmény – kód' (OPT-060-Lot-List)</entry>
+<entry key="rule|text|R-PJV-Y9S"></entry>
+<entry key="rule|text|R-PJW-Z6O">Jedan ili više kodova za 'Ezt a szerepet betöltő szervezet' (OPT-302-Organization) többször is használatban van.</entry>
 <entry key="rule|text|R-PJX-WS0">A 'Értékelési szempont száma' (BT-541) fontossági sorrendjének értékeinek egész számoknak kell lenniük</entry>
 <entry key="rule|text|R-PK3-69D">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Egyéb időtartam' (BT-538-Lot-List)</entry>
 <entry key="rule|text|R-PL0-I58">'A nyújtott szolgáltatás típusa' (OPT-030-Procedure-SProvider) kötelező, amikor: A szolgáltató azonosítva lett.</entry>
@@ -2571,6 +2642,7 @@
 <entry key="rule|text|R-PPJ-5TI">'Postacím' (BT-5101(c)-Procedure) nem ismételhető</entry>
 <entry key="rule|text|R-PPJ-YHZ">'Az eljárás jogalapja' (BT-01-notice) mindenképpen tartalmazzon egy értéket a(z) (legal-basis-x02) kódlistából</entry>
 <entry key="rule|text|R-PQ5-GN0">'Az ajánlatokat vagy részvételi jelentkezéseket ezeken a nyelveken lehet benyújtani' (BT-97-Lot) nem lehet vezető vagy záró szóköz</entry>
+<entry key="rule|text|R-PQC-1EJ">'Uniós alapok programja' (BT-7220-Lot) nem engedélyezett, amikor: expression|name|933</entry>
 <entry key="rule|text|R-PQX-OB8">'A részvételi jelentkezések beérkezésének határideje' (BT-1311) ugyanannyi kell, hogy legyen mint 'Időtartam befejezésének dátuma' (BT-537), dinamikus beszerzési rendszerekhez</entry>
 <entry key="rule|text|R-PR7-YHL">'Az alvállalkozás értéke' (BT-553-Tender-Currency) mindenképpen tartalmazzon egy értéket a(z) (currency) kódlistából</entry>
 <entry key="rule|text|R-PRU-G8G">'Ajánlatokat fogadó szervezet' (OPT-301-Lot-TenderReceipt) nem engedélyezett</entry>
@@ -2690,6 +2762,7 @@
 <entry key="rule|text|R-QTW-KPY">'Regisztrációs szám' (BT-501-Business-European) nem engedélyezett</entry>
 <entry key="rule|text|R-QU2-JJ2">Alpályázó nem járhat el mint 'Szerződést aláíró szervezet'</entry>
 <entry key="rule|text|R-QUR-467">'Cím' (BT-21-Procedure) kötelező</entry>
+<entry key="rule|text|R-QUV-5GN">Jedan ili više kodova za 'A feltüntetett részek' (BT-1375-Procedure) többször is használatban van.</entry>
 <entry key="rule|text|R-QV7-V0B">'A keretmegállapodás időtartamának indoklása' (BT-109-Lot) kötelező, amikor: A tétel időtartama nem haladja meg a 7 évet.</entry>
 <entry key="rule|text|R-QVH-SKK">A pályázatok minden fogadó felének, (OPT-301-Lot-TenderReceipt) vagy (OPT-301-Part-TenderReceipt), meg kell felelnie a meghatározott szervezetek (OPT-200-Organization-Company) más kapcsolattartó pontjainak (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-QVU-VYH">'A panaszosok száma' (BT-712(a)-LotResult) nem engedélyezett</entry>
@@ -2704,6 +2777,7 @@
 <entry key="rule|text|R-QZ8-IC0">'A közzététel időpontja' (OPP-123-Business) mindenképpen feleljen meg következő mintának: Date</entry>
 <entry key="rule|text|R-QZB-ETK">'Egyes közbeszerzési dokumentumok esetében a hozzáférés korlátozva van' (BT-14-Part) nem ismételhető</entry>
 <entry key="rule|text|R-QZO-2Q1">'Beszerzési dokumentumok azonosítója' (OPT-140-Part) nem engedélyezett</entry>
+<entry key="rule|text|R-QZV-MQW">Jedan ili više kodova za 'Alvállalkozó' (OPT-301-Tenderer-SubCont) többször is használatban van.</entry>
 <entry key="rule|text|R-R0C-TRC">'A tiszta járművekről szóló irányelv szerinti jogalap annak megállapítására, hogy a szerződéstípusok mely kategóriái alkalmazandók' (BT-735-Lot) nem ismételhető</entry>
 <entry key="rule|text|R-R0J-MWK">'A szerződés időtartama meghosszabbodik, mert a szolgáltatás nyújtásához alapvető eszközök szükségesek' (OPP-020-Contract) mindenképpen tartalmazzon egy értéket a(z) (indicator) kódlistából</entry>
 <entry key="rule|text|R-R15-KUU">'További információk' (BT-45-Lot-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
@@ -2869,8 +2943,10 @@
 <entry key="rule|text|R-SRL-CUE">A(z) 'currencyID' attribútumnak jelen kell lennie ehhez: 'Ajánlat – szankciók' (BT-782-Tender-Currency)</entry>
 <entry key="rule|text|R-SRM-SIE">'Az ajánlatot rangsorolták' (BT-1711-Tender) mindenképpen tartalmazzon egy értéket a(z) (indicator) kódlistából</entry>
 <entry key="rule|text|R-SRT-IVR">'Egyéb indoklás' (BT-135-Procedure) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
+<entry key="rule|text|R-SRW-OX5"></entry>
 <entry key="rule|text|R-SRY-PPE">'Meg van határozva az eljárás második szakaszára meghívandó jelentkezők maximális száma.' (BT-661-Lot) nem ismételhető</entry>
 <entry key="rule|text|R-SS6-YEM">'A közbeszerzési dokumentumok megváltoztatásának dátuma' (BT-719-notice) mindenképpen feleljen meg következő mintának: Date</entry>
+<entry key="rule|text|R-SS8-TXS"></entry>
 <entry key="rule|text|R-SSR-MQA">A 'Értékelési szempont száma' (BT-541) fontossági sorrendjének összes értékének kisebbnek vagy egyenlőnek kell lennie a teljes előfordulások számával</entry>
 <entry key="rule|text|R-ST8-ZKH">'Egyéb időtartam' (BT-538-Lot) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-STU-Y0J">'Cím' (BT-21-LotsGroup) nem engedélyezett</entry>
@@ -2945,7 +3021,6 @@
 <entry key="rule|text|R-THI-6J9">'Egyes közbeszerzési dokumentumok esetében a hozzáférés korlátozva van' (BT-14-Part) nem engedélyezett</entry>
 <entry key="rule|text|R-THN-2EH">'A felülvizsgálati eljárásokról további információkat nyújtó szervezet' (OPT-301-Lot-ReviewInfo) kötelező, amikor: 'A felülvizsgálati határidőkre vonatkozó információk' (BT-99-Lot) nincs kitöltve</entry>
 <entry key="rule|text|R-TI7-MI3">'Ország' (BT-5141-Lot) mindenképpen tartalmazzon egy értéket a(z) (country) kódlistából</entry>
-<entry key="rule|text|R-TIF-EJ9">Ha 'Jogalap' (BT-01) nem 'Egyéb', akkor 'Elektronikus fizetésre fog sor kerülni' (BT-93) mindenképpen 'Igen'</entry>
 <entry key="rule|text|R-TIJ-YEM">'További információk' (BT-45-Lot) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
 <entry key="rule|text|R-TIM-FW1">'Egyéb indoklás' (BT-135-Procedure) kötelező, amikor: 'A közvetlen odaítélés indoklása' (BT-136-Result) nincs kitöltve.</entry>
 <entry key="rule|text|R-TIX-LG5">'Leírás' (BT-732-Lot) nem lehet hosszabb, mint 6 000 karakter</entry>
@@ -3008,6 +3083,7 @@
 <entry key="rule|text|R-U42-PTX">'A szerződést elnyerő ajánlattevők csoportjának kötelező jogi formája' (BT-76-Lot) nem hiányozhat a hirdetmény egyetlen hivatalos nyelvű változatából sem</entry>
 <entry key="rule|text|R-U4G-HRO">'Telefonszám' (BT-503-Organization-TouchPoint) nem engedélyezett</entry>
 <entry key="rule|text|R-U4U-H53">'Kód' (BT-67(a)-Procedure) mindenképpen tartalmazzon egy értéket a(z) (exclusion-ground) kódlistából</entry>
+<entry key="rule|text|R-U5C-1IG">Jedan ili više kodova za 'Az állítólagos szabálytalanság típusa' (BT-636-LotResult) többször is használatban van.</entry>
 <entry key="rule|text|R-U67-LR2">'Szankciók és díjak – kód' (OPP-033-Tender) nem ismételhető</entry>
 <entry key="rule|text|R-U6R-3XA">'A keretmegállapodás maximális értéke' (BT-271-Procedure) nem engedélyezett, amikor: A tételek egyikében sincs keretmegállapodás</entry>
 <entry key="rule|text|R-U7F-U45">'Nyilvános felbontás időpontja' (BT-132(t)-Lot) mindenképpen feleljen meg következő mintának: Time</entry>
@@ -3075,6 +3151,7 @@
 <entry key="rule|text|R-UW7-5K0">'Jogorvoslatikérelem díja' (BT-795-Review) mindenképpen feleljen meg következő mintának: AmountValue</entry>
 <entry key="rule|text|R-UX0-FK9">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'Fokozott biztonságú vagy minősített elektronikus aláírás vagy bélyegző kötelező (a 910/2014/EU rendeletben foglaltakkal összhangban)' (BT-744-Lot-List)</entry>
 <entry key="rule|text|R-UX9-G3Z">'Az ajánlat az egyik változat' (BT-193-Tender) nem engedélyezett, amikor: A tételre vonatkozó eljárás befejeződött, és nem került odaítélésre</entry>
+<entry key="rule|text|R-UXA-3RW"></entry>
 <entry key="rule|text|R-UZN-BY6">'Az állítólagos szabálytalanság típusa' (BT-636-LotResult) nem ismételhető</entry>
 <entry key="rule|text|R-UZN-OE3">'A kiválasztási szempontok forrása' (BT-821-Lot) nem ismételhető</entry>
 <entry key="rule|text|R-V00-H0E">'A gazdasági szereplő mérete' (BT-165-Organization-Company) nem lehet vezető vagy záró szóköz</entry>
@@ -3207,6 +3284,7 @@
 <entry key="rule|text|R-W4X-DYE">Beérkezett ajánlatok statisztikája: A 'Az EGT-n kívüli országokban bejegyzett ajánlattevők ajánlatai' (BT-760-LotResult = t-no-eea) teljes számát pontosan egyszer kell megadni</entry>
 <entry key="rule|text|R-W50-182">'További információk' (OPP-130-Business-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
 <entry key="rule|text|R-W5D-ELV">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'EED alkalmazható' (BT-810-Lot-List)</entry>
+<entry key="rule|text|R-W5K-4JH"></entry>
 <entry key="rule|text|R-W5K-89C">'Az átvilágítás elvégzésére megadott határidő' (BT-78-Lot) nem engedélyezett, amikor: 'Biztonsági átvilágítást kell végezni' (BT-578) = 'nem'</entry>
 <entry key="rule|text|R-W5U-HTX">'Az eljárás egymást követő szakaszokban zajlik. A második szakasz után a résztvevők egy része minden további szakaszban kieshet.' (BT-52-Lot) kötelező, amikor: 'Az eljárás típusa' (BT-105) nem lehet 'Versenypárbeszéd', 'Innovációs partnerség'; 'Eljárást megindító felhívás előzetes közzétételével járó tárgyalásos / tárgyalásos'</entry>
 <entry key="rule|text|R-W5Y-YUF">'A teljesítés helye – Földrajzi hatókör' (BT-727-Part) mindenképpen tartalmazzon egy értéket a(z) (other-place-service) kódlistából</entry>
@@ -3214,6 +3292,7 @@
 <entry key="rule|text|R-W67-ZZ1">'A követelmények az eljárás második szakaszába meghívandó jelentkezők kiválasztására vonatkoznak' (BT-40-Lot) kötelező, amikor: 'Meg van határozva az eljárás második szakaszára meghívandó jelentkezők maximális száma.' (BT-661-Lot) 'igen' és az értesítést 'A kiválasztási szempontok forrása'-ként azonosították.</entry>
 <entry key="rule|text|R-W6N-0Q2">Mindenképpen meg kell adni egy nyelvet ehhez: 'További információk' (BT-300-Procedure)</entry>
 <entry key="rule|text|R-W70-F9B">'Az ajánlat technikai azonosítója' (OPT-321-Tender) nem engedélyezett</entry>
+<entry key="rule|text|R-W77-VOF">Jedan ili više kodova za 'A korábbi hirdetmény azonosítója' (BT-125(i)-Part) többször is használatban van.</entry>
 <entry key="rule|text|R-W79-U40">Alpályázó nem járhat el mint 'A közbeszerzési dokumentumokhoz offline hozzáférést biztosító szervezet'</entry>
 <entry key="rule|text|R-W7R-5S9">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'A szerződést elnyerő ajánlattevők csoportjának valamilyen jogi formát kell öltenie' (BT-761-Lot-List)</entry>
 <entry key="rule|text|R-W8E-8OB">A fő pályázó nem járhat el mint 'A szerződés teljesítésének helye szerinti országban alkalmazandó adók általános szabályozási keretével kapcsolatban tájékoztatást nyújtó szervezet'</entry>
@@ -3277,7 +3356,9 @@
 <entry key="rule|text|R-WTY-2GL">'Webcím' (BT-124-Part) nem engedélyezett</entry>
 <entry key="rule|text|R-WU0-SUR">'Csoportos keretmegállapodáson belüli érték – részazonosító' (BT-556-NoticeResult) nem engedélyezett</entry>
 <entry key="rule|text|R-WUC-CEM">'A koncessziót megadó ajánlatkérő szervezettől származó becsült bevétel' (BT-160-Tender) kötelező, amikor: 'Az ajánlat technikai azonosítója' (OPT-321-Tender) ki van töltve.</entry>
+<entry key="rule|text|R-WUG-3YV"></entry>
 <entry key="rule|text|R-WUI-CVI">'Elektronikus benyújtás' (BT-17-Lot) mindenképpen tartalmazzon egy értéket a(z) (esubmission) kódlistából</entry>
+<entry key="rule|text|R-WV1-9BB">Jedan ili više kodova za 'Az alvállalkozásba adás kötelező feltüntetése' (BT-651-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-WVK-2NX">'Információcsere végpontja (URL)' (BT-509-Organization-TouchPoint) nem engedélyezett, amikor: 'Érintési pont technikai azonosítója (TPO-XXX)' (OPT-201-Organization-TouchPoint) nincs kitöltve</entry>
 <entry key="rule|text|R-WVW-6J2">'A keretmegállapodások megközelítő értéke' (BT-1118-NoticeResult) nem ismételhető</entry>
 <entry key="rule|text|R-WW2-LM3">'Annak indoklása, hogy miért nem lehetséges az elektronikus benyújtás' (BT-19-Lot) nem engedélyezett</entry>
@@ -3303,6 +3384,7 @@
 <entry key="rule|text|R-X5E-5CA">'Az ajánlatkérő szervezet jogi típusa' (BT-11-Procedure-Buyer) nem engedélyezett</entry>
 <entry key="rule|text|R-X5I-W0F">'Internetcím' (BT-505-Organization-Company) nem lehet hosszabb, mint 400 karakter</entry>
 <entry key="rule|text|R-X5K-F36">'Leírás' (BT-745-Lot) nem engedélyezett</entry>
+<entry key="rule|text|R-X5L-7IK">Jedan ili više kodova za 'A szállítási szolgáltatások jellege' (OPP-040-Procedure) többször is használatban van.</entry>
 <entry key="rule|text|R-X5U-WHH">'Postacím' (BT-5101(c)-Part) nem lehet hosszabb, mint 400 karakter</entry>
 <entry key="rule|text|R-X5Z-YE6">'Ország' (BT-514-Organization-Company) mindenképpen tartalmazzon egy értéket a(z) (country) kódlistából</entry>
 <entry key="rule|text|R-X64-71L">'A szerződés teljesítésére vonatkozó feltételek' (BT-70-Lot) nem lehet hosszabb, mint 6 000 karakter</entry>
@@ -3324,6 +3406,7 @@
 <entry key="rule|text|R-XCI-08U">'A koncesszió becsült értékének kiszámításához használt módszer' (BT-163-Tender) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
 <entry key="rule|text|R-XCS-EPU">'A szám valamilyen súlyozás' (BT-7531-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-XCV-Q2O">'Leírás' (BT-24-Lot) nem engedélyezett</entry>
+<entry key="rule|text|R-XCZ-W1A"></entry>
 <entry key="rule|text|R-XDN-62E">(OPT-320-LotResult) a pályázatra történő minden hivatkozásának meg kell felelnie az egyik meghatározott pályázatnak (OPT-321-Tender)</entry>
 <entry key="rule|text|R-XDW-0OS">'A szerződés jellege' (BT-23-Part) nem engedélyezett</entry>
 <entry key="rule|text|R-XE6-BDE">'Az ajánlatok beérkezésének határideje' (BT-131(d)-Lot) nem ismételhető</entry>
@@ -3340,6 +3423,7 @@
 <entry key="rule|text|R-XIN-QAK">Egy Eredményértesítő esetében bármely tétel az értesítésben, amely DPS nélkül van és keretmegállapodás nélkül van, pontosan egy kapcsolódó tételeredménnyel kell rendelkeznie.</entry>
 <entry key="rule|text|R-XJ1-9AH">'Energiahatékonysági címke' (BT-812-LotResult) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-XJ1-LLY">'Időtartam' (OPA-36-Lot-Number) nem ismételhető</entry>
+<entry key="rule|text|R-XK4-A7C">Jedan ili više kodova za 'Zöld közbeszerzési kritériumok' (BT-805-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-XKG-C3J">'Nem közzétett információk csoportja' (BT-195-notice) mindenképpen tartalmazzon egy értéket a(z) (undisclosed-data-group) kódlistából</entry>
 <entry key="rule|text|R-XL0-N2Q">'Hirdetményverzió' (BT-757-notice) mindenképpen feleljen meg következő mintának: NoticeVersionID</entry>
 <entry key="rule|text|R-XL4-LC5">'További ajánlatkérő-típusok' (BT-111-Lot-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
@@ -3367,6 +3451,7 @@
 <entry key="rule|text|R-XRY-8CI">'A korábbi hirdetmény egy részének azonosítója' (BT-1251-Part) nem engedélyezett</entry>
 <entry key="rule|text|R-XSJ-HJS">'Osztályozás típusa' (BT-26(a)-Lot) nem engedélyezett</entry>
 <entry key="rule|text|R-XSU-3GA">'Tevékenységi ágazat' (OPP-105-Business) nem lehet vezető vagy záró szóköz</entry>
+<entry key="rule|text|R-XT2-D3M"></entry>
 <entry key="rule|text|R-XTC-324">'Az eljárás jogalapja' (BT-01-notice) mindenképpen tartalmazzon egy értéket a(z) (legal-basis-12) kódlistából</entry>
 <entry key="rule|text|R-XTO-IX7">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'EED megtakarítási metrika' (OPT-081-LotResult-List)</entry>
 <entry key="rule|text|R-XVA-DRD">'Biztosítéknyújtási kötelezettség áll fenn' (BT-751-Lot) mindenképpen tartalmazzon egy értéket a(z) (tender-guarantee-required) kódlistából</entry>
@@ -3391,6 +3476,7 @@
 <entry key="rule|text|R-Y03-TW0">'A díj átvételének helye' (BT-44-Lot) nem ismételhető</entry>
 <entry key="rule|text|R-Y08-4SY">'Ajánlattevő' (OPT-300-Tenderer) nem lehet vezető vagy záró szóköz</entry>
 <entry key="rule|text|R-Y18-QDF">'A szerződés teljesítésére vonatkozó feltételek' (BT-70-Lot-Language) mindenképpen tartalmazzon egy értéket a(z) (eu-official-language) kódlistából</entry>
+<entry key="rule|text|R-Y1J-EJJ">'Az uniós alapok azonosítója' (BT-5010-Lot) nem engedélyezett, amikor: expression|name|933</entry>
 <entry key="rule|text|R-Y1S-RV1">'Értékelési szempont száma' (BT-541-LotsGroup-ThresholdNumber) kötelező, amikor: 'Leírás' - 'Értékelési szempont' (BT-540-LotsGroup) jelen van és 'Értékelési szempont száma' – 'A szám valamilyen súlyozás' (BT-541-LotsGroup-WeightNumber), 'Értékelési szempont száma' – 'A szám rögzített érték' (BT-541-LotsGroup-FixedNumber) &amp; 'Az alkalmazandó módszer ismertetése, ha a súlyozás kritériumokkal nem fejezhető ki' (BT-543-LotsGroup) nincsenek jelen</entry>
 <entry key="rule|text|R-Y1T-IX7">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'A közszolgáltató ajánlatkérő tevékenysége' (BT-610-Procedure-Buyer-List)</entry>
 <entry key="rule|text|R-Y2N-9QI">'Az eljárás típusa' (BT-105-Procedure) mindenképpen tartalmazzon egy értéket a(z) (procedure-type-16) kódlistából</entry>
@@ -3474,6 +3560,7 @@
 <entry key="rule|text|R-YWS-I8K">'Az adójogszabályokról tájékoztatást nyújtó szervezet' (OPT-301-Part-FiscalLegis) nem ismételhető</entry>
 <entry key="rule|text|R-YY1-6NF">A(z) 'listName' attribútumnak jelen kell lennie ehhez: 'A szerződés jellege' (BT-23-Part-List)</entry>
 <entry key="rule|text|R-Z0J-AVA">'Postacím' (BT-5101(b)-Procedure) nem lehet hosszabb, mint 400 karakter</entry>
+<entry key="rule|text|R-Z0L-43E">Jedan ili više kodova za 'Az ajánlatokat vagy részvételi jelentkezéseket ezeken a nyelveken lehet benyújtani' (BT-97-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-Z0X-7DD">Ha 'A hirdetmény típusa' (BT-02) = 'Tájékoztató az eljárás eredményéről vagy koncesszió odaítéléséről – enyhébb szabályozás', akkor 'A hirdetmény altípusa' (OPP-070) mindenképpen 33, 34 vagy 35</entry>
 <entry key="rule|text|R-Z10-F9I">'Időtartam befejezésének dátuma' (BT-537-Part) nem engedélyezett, amikor: 'Kezdő időpont' (BT-536-Part) és 'Egyéb időtartam' (BT-538-Part) jelen vannak, vagy 'Kezdő időpont' (BT-536-Part) és 'Időtartam' (BT-36-Part) jelen vannak, vagy 'Egyéb időtartam' (BT-538-Part) jelen van és egyenlő 'Korlátlan'-del</entry>
 <entry key="rule|text|R-Z16-FZ0">'A korábbi hirdetmény azonosítója' (BT-125(i)-Lot) nem engedélyezett</entry>
@@ -3499,6 +3586,7 @@
 <entry key="rule|text|R-Z6L-4OI">'Annak indoklása, hogy az odaítélési szempontok súlyozását miért nem tüntették fel' (BT-733-LotsGroup) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
 <entry key="rule|text|R-Z6N-98M">'Jogorvoslatcíme' (BT-788-Review) nem lehet hosszabb, mint 400 karakter</entry>
 <entry key="rule|text|R-Z76-WVJ">'Leírás' (BT-24-LotsGroup) nem engedélyezett</entry>
+<entry key="rule|text|R-Z78-71V">Jedan ili više kodova za 'Uniós alapok programja' (BT-7220-Lot) többször is használatban van.</entry>
 <entry key="rule|text|R-Z7F-8J9">'Szervezet vagy specifikus kapcsolattartó pont' (OPT-301-Lot-TenderEval-Scheme) mindenképpen tartalmazzon egy értéket a(z) (player-type) kódlistából</entry>
 <entry key="rule|text|R-Z7I-C3B">'Szervezet vagy specifikus kapcsolattartó pont' (OPT-301-Part-AddInfo-Scheme) mindenképpen tartalmazzon egy értéket a(z) (player-type) kódlistából</entry>
 <entry key="rule|text|R-Z81-MNC">'Típus' (BT-539-LotsGroup) nem engedélyezett, amikor: A tétel azonosítója nincs kitöltve</entry>
@@ -3563,6 +3651,7 @@
 <entry key="rule|text|R-ZRC-29B">'Közvetítő szervezet' (OPT-301-Lot-Mediator) mindenképpen feleljen meg következő mintának: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-ZRL-17B">'Hely' (BT-133-Lot) nem engedélyezett, amikor: 'Az eljárás típusa' (BT-105-Procedure) nem 'Nyitott'</entry>
 <entry key="rule|text|R-ZSL-9LA">'A pénzügyi biztosíték ismertetése' (BT-75-Lot) csak a hirdetmény egyik hivatalos nyelvén szerepelhet</entry>
+<entry key="rule|text|R-ZSN-03P">Jedan ili više kodova za 'A felülvizsgálatot kérelmező azonosítója' (BT-808-Review) többször is használatban van.</entry>
 <entry key="rule|text|R-ZSO-7ZC">'A vállalakozónak a szerződés értékének min. ennyi százalékát alvállalkozásba kell adnia' (BT-64-Lot) nem ismételhető</entry>
 <entry key="rule|text|R-ZTB-9VZ">'További információk' (BT-300-Part) csak egyszer szerepelhet minden nyelven</entry>
 <entry key="rule|text|R-ZTO-4LO">'Az eljárás gyorsított' (BT-106-Procedure) nem lehet vezető vagy záró szóköz</entry>

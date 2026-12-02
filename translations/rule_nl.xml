@@ -87,6 +87,7 @@
 <entry key="rule|text|R-0G3-D6Y">'Waarde van de laagste ontvankelijke inschrijving' (BT-710-LotResult) is niet toegestaan</entry>
 <entry key="rule|text|R-0GM-5FO">'Rechtvaardiging' (BT-755-Lot) moet in alle officiële talen van de aankondiging aanwezig zijn</entry>
 <entry key="rule|text|R-0GM-R5N">'Postcode' (OPP-111-Business) is niet toegestaan</entry>
+<entry key="rule|text|R-0H4-QFU"></entry>
 <entry key="rule|text|R-0HL-B80">'Rechtvaardiging voor het beperken van de toegang tot bepaalde aanbestedingsstukken' (BT-707-Part) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-0HZ-AFS">'Internetadres' (BT-505-Organization-Company) moet overeenkomen met het volgende patroon: URL</entry>
 <entry key="rule|text|R-0IU-8M5">'Beschrijving van de wijzigingen' (BT-202-Contract) is niet toegestaan</entry>
@@ -146,6 +147,7 @@
 <entry key="rule|text|R-0Y6-N76">Er moet een taal worden gespecificeerd voor 'Beschrijving van de methode die moet worden gebruikt als de weging niet aan de hand van criteria kan worden uitgedrukt' (BT-543-Lot)</entry>
 <entry key="rule|text|R-0YR-FA4">'ID beroep' (BT-784-Review) is verplicht, wanneer: 'Beroep of besluit' (BT-783-Review) is aanwezig en het is 'Besluit' en het verzoek is niet ingetrokken.</entry>
 <entry key="rule|text|R-0Z2-68K">'Postadres' (BT-510(c)-Business) kan niet worden herhaald</entry>
+<entry key="rule|text|R-0Z4-8N4">Een of meer codes voor 'Talen waarin de aanbestedingsstukken officieel beschikbaar zijn' (BT-708-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-0ZY-V9H">Attribuut 'listName' moet aanwezig zijn voor 'Numerieke waarde is van het type drempel' (BT-5423-Lot-List)</entry>
 <entry key="rule|text|R-104-8VP">'Nadere bijzonderheden over EU-fondsen' (BT-6110-Contract) mag niet langer zijn dan 6.000 tekens</entry>
 <entry key="rule|text|R-10E-FFV">'Gewicht van de geleverde essentiële activa in verhouding tot de totale voor het verlenen van de openbare diensten benodigde activa' (OPP-022-Contract) is niet toegestaan</entry>
@@ -161,6 +163,7 @@
 <entry key="rule|text|R-14R-QXL">'De aanbestedingsstukken zijn gewijzigd op' (BT-718-notice) is niet toegestaan</entry>
 <entry key="rule|text|R-14S-7S9">'Naam' (BT-632-Part) is niet toegestaan</entry>
 <entry key="rule|text|R-14S-N55">'Bemiddelingsorganisatie' (OPT-301-Part-Mediator) mag geen voorafgaande of volgende spaties hebben</entry>
+<entry key="rule|text|R-153-S0E">Een of meer codes voor 'Aanpak voor het beperken van milieueffecten' (BT-774-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-158-J5V">'Inschrijving betaling waarde aanvullende informatie' (BT-780-Tender) is niet toegestaan</entry>
 <entry key="rule|text|R-15A-IUM">'EED lijst (artikel)' (BT-811(b)-Lot) is niet toegestaan, wanneer: 'EED toepasbaar' (BT-810) is niet 'ja'</entry>
 <entry key="rule|text|R-15W-Y6A">'Organisatie of specifiek contactpunt' (OPT-301-Part-FiscalLegis-Scheme) moet een waarde uit de codelijst (player-type) bevatten</entry>
@@ -233,8 +236,8 @@
 <entry key="rule|text|R-1T6-VI9">Attribuut 'listName' moet aanwezig zijn voor 'Een geheimhoudingsovereenkomst is vereist' (BT-801-Lot-List)</entry>
 <entry key="rule|text|R-1U4-4EB">Er moet een taal worden gespecificeerd voor 'Officiële naam' (BT-500-Organization-Company)</entry>
 <entry key="rule|text|R-1V9-T0T">'Beschrijving' (BT-122-Lot) kan slechts eenmaal aanwezig zijn voor elke taal</entry>
-<entry key="rule|text|R-1VD-2C8">Als 'Rechtsgrondslag' (BT-01) 'Richtlijn 2014/24/EU' is en 'Type aankondiging' (BT-02) 'Aankondiging van een opdracht of concessie – standaardregeling' is en 'Type procedure' (BT-105) 'Concurrentiegerichte dialoog' is, dan moet 'Minimumaantal gegadigden dat voor de tweede fase van de procedure moet worden uitgenodigd' (BT-50) groter zijn dan twee</entry>
 <entry key="rule|text|R-1W7-XBJ">'Postadres' (BT-5101(c)-Procedure) is niet toegestaan</entry>
+<entry key="rule|text|R-1XE-15L">Een of meer codes voor 'Naam van door de EU gefinancierd project of programma' (BT-722-Contract) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-1XJ-7IU">'Varianten' (BT-63-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-1Y2-6KV">Er moet een taal worden gespecificeerd voor 'Doorslaggevende redenen met betrekking tot het openbaar belang' (BT-688-LotResult)</entry>
 <entry key="rule|text|R-1Y2-7ZG">'Rechtvaardiging' (BT-755-Lot) kan slechts eenmaal aanwezig zijn voor elke taal</entry>
@@ -258,6 +261,7 @@
 <entry key="rule|text|R-285-4TL">Er moet een taal worden gespecificeerd voor 'Beschrijving' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Postadres' (BT-5101(b)-Lot) mag niet langer zijn dan 400 tekens</entry>
 <entry key="rule|text|R-28H-LGE">'Groep percelen' (BT-137-LotsGroup) is niet toegestaan</entry>
+<entry key="rule|text|R-295-V9H">'field|name|BT-262-Part' (BT-262-Part) en 'field|name|BT-263-Part' (BT-263-Part) moeten anders zijn</entry>
 <entry key="rule|text|R-29H-VTU">'De inschrijving is gerangschikt' (BT-1711-Tender) kan niet worden herhaald</entry>
 <entry key="rule|text|R-29Q-MU1">'Numerieke waarde is van het type drempel' (BT-7532-Lot) is niet toegestaan, wanneer: 'De criteria zullen worden gebruikt om de gegadigden te selecteren die voor de tweede fase van de procedure zullen worden uitgenodigd' (BT-40) is niet 'ja' of 'Numerieke waarde is van het type gewicht' (BT-7531) is ingevuld</entry>
 <entry key="rule|text|R-29Q-XK8">'Energieverbruik in kWh/jaar' (BT-813-LotResult) is niet toegestaan</entry>
@@ -276,9 +280,11 @@
 <entry key="rule|text|R-2DL-YLF">'Technische ID van een ontvangen aanbieding' (OPT-320-LotResult) is verplicht, wanneer: 'Resultaten van percelen' is ingevuld en de offerte voor de partij die wordt gedekt door 'Procedure perceel resultaat' is ingevuld en een offerte is ingevuld en een partij is gespecificeerd voor 'Procedure perceel resultaat' en de competitie is niet gaande.</entry>
 <entry key="rule|text|R-2E3-963">'Technische ID van een ontvangen aanbieding' (OPT-320-LotResult) is niet toegestaan, wanneer: Er is geen LotResult, of er is geen aanbesteding voor het door LotResult gedekte perceel en er is geen aanbesteding voor een groep van percelen die het perceel van LotResult zou bevatten, of er is geen aanbesteding en er is geen perceel gespecificeerd voor LotResult</entry>
 <entry key="rule|text|R-2EH-UCI">'De aanbesteding valt binnen de werkingssfeer van Richtlijn 2009/33/EG van het Europees Parlement en de Raad (“richtlijn schone voertuigen”)' (BT-717-Lot) kan niet worden herhaald</entry>
+<entry key="rule|text|R-2EK-PWS">Een of meer codes voor 'Code contractvoorwaarden' (OPP-030-Tender) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-2EZ-KXZ">'Lijst van de voor het verlenen van de openbare diensten gebruikte activa' (OPP-021-Contract-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-2F3-U3P">'Technische ID van de organisatie (ORG-XXX)' (OPT-200-Organization-Company) is verplicht</entry>
 <entry key="rule|text|R-2FQ-K21">'URL van de aankondiging' (OPP-122-Business) moet overeenkomen met het volgende patroon: URL</entry>
+<entry key="rule|text|R-2G2-JZV"></entry>
 <entry key="rule|text|R-2GG-ETL">'Het dynamische aankoopsysteem is beëindigd' (BT-119-LotResult) kan niet worden herhaald</entry>
 <entry key="rule|text|R-2GJ-U0Q">'Naam' (BT-734-LotsGroup) is niet toegestaan, wanneer: 'Beschrijving' (BT-540-LotsGroup) is niet ingevuld</entry>
 <entry key="rule|text|R-2GK-01L">'Gunningscriterium numerieke waarde' (BT-541-Lot-FixedNumber) kan niet worden herhaald</entry>
@@ -311,6 +317,7 @@
 <entry key="rule|text|R-2MU-56X">'Innovatiegericht aanbesteden' (BT-776-Lot) moet een waarde uit de codelijst (innovative-acquisition) bevatten</entry>
 <entry key="rule|text|R-2NO-W3R">'Toepasselijk grensoverschrijdend recht' (BT-09(a)-Procedure) is niet toegestaan</entry>
 <entry key="rule|text|R-2O2-GZ5">'Waarde van de laagste ontvankelijke inschrijving' (BT-710-LotResult) moet positief zijn.</entry>
+<entry key="rule|text|R-2O7-OSL">Een of meer codes voor 'ID opdracht inschrijving' (BT-3202-Contract) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-2O9-U3M">'Postadres' (BT-5101(a)-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-2OT-STD">'Leden van de jury' (BT-46-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-2OX-PDZ">'Stad' (BT-513-Organization-TouchPoint) is niet toegestaan, wanneer: 'Land' (BT-514-Organization-TouchPoint) is niet ingevuld</entry>
@@ -360,6 +367,7 @@
 <entry key="rule|text|R-34C-A09">'Datum waarop de winnaar is gekozen' (BT-1451-Contract) is verplicht, wanneer: 'Technische ID van het contract' (OPT-316-Contract) is ingevuld.</entry>
 <entry key="rule|text|R-34M-B6S">'Looptijd' (OPA-36-Lot-Number) is niet toegestaan, wanneer: 'Begindatum' en 'Einddatum van de duur' (BT-536-Lot, BT-537-Lot) zijn aanwezig, of 'Andere looptijd' (BT-538-Lot) is aanwezig</entry>
 <entry key="rule|text|R-34S-B3C">Attribuut 'listName' moet aanwezig zijn voor 'Type classificator' (BT-26(a)-Part)</entry>
+<entry key="rule|text|R-350-LF0">Een of meer codes voor 'Bevorderde sociale doelstelling' (BT-775-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-35B-HO0">'De winnaar is genoteerd op een gereglementeerde markt' (BT-746-Organization) is niet toegestaan, wanneer: De organisatie is geen inschrijver of onderaannemer</entry>
 <entry key="rule|text|R-35C-UQS">'Waarde van alle contracten toegekend in deze kennisgeving' (BT-161-NoticeResult) is niet toegestaan, wanneer: Het is een raamovereenkomst</entry>
 <entry key="rule|text|R-35J-TJD">'De looptijd van het contract wordt verlengd vanwege essentiële activa die nodig zijn voor het verlenen van de dienst' (OPP-020-Contract) kan niet worden herhaald</entry>
@@ -398,6 +406,7 @@
 <entry key="rule|text|R-3GR-OJ4">'Datum van registratie' (OPP-113-Business-European) is verplicht, wanneer: 'Registratienummer' (BT-501-Business-European) is ingevuld.</entry>
 <entry key="rule|text|R-3GY-WF2">'ID groep raamovereenkomst waarde perceel' (BT-556-NoticeResult) moet overeenkomen met het volgende patroon: GroupID</entry>
 <entry key="rule|text|R-3I3-VGQ">'Interne identificatiecode' (BT-22-Part) mag geen voorafgaande of volgende spaties hebben</entry>
+<entry key="rule|text|R-3I6-C4A"></entry>
 <entry key="rule|text|R-3I9-81L">'De beslissing van de jury is bindend voor de koper' (BT-42-Lot) is verplicht</entry>
 <entry key="rule|text|R-3IA-EGN">'Beschrijving kwaliteitsdoelstelling' (OPT-072-Lot) is verplicht</entry>
 <entry key="rule|text|R-3IO-5VP">'Rechtsgrondslag van de procedure' (BT-01-notice) moet een waarde uit de codelijst (legal-basis-24) bevatten</entry>
@@ -408,6 +417,7 @@
 <entry key="rule|text|R-3K4-290">'Opnieuw geraamde waarde van de raamovereenkomsten binnen een groep percelen' (BT-1561-NoticeResult) moet overeenkomen met het volgende patroon: AmountValue</entry>
 <entry key="rule|text|R-3KK-ZDO">'Postadres' (BT-5101(a)-Part) is niet toegestaan, wanneer: 'Stad' (BT-5131) is niet ingevuld</entry>
 <entry key="rule|text|R-3L8-M5E">'EED lijst (artikel)' (BT-811(b)-LotResult) moet een waarde uit de codelijst (energy-efficiency-item) bevatten</entry>
+<entry key="rule|text|R-3LC-YYC">Een of meer codes voor 'Voertuigtype' (OPT-155-LotResult) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-3LL-3UB"></entry>
 <entry key="rule|text|R-3M1-VOG">'Code voor de motivering van niet-openbaarmaking' (BT-197-notice) kan niet worden herhaald</entry>
 <entry key="rule|text|R-3M4-NKV">'Postadres' (BT-510(b)-Business) kan niet worden herhaald</entry>
@@ -440,13 +450,13 @@
 <entry key="rule|text|R-3VW-WVH">'Fax' (BT-739-Business) is niet toegestaan</entry>
 <entry key="rule|text|R-3W3-QW6">'E-mail' (BT-506-Organization-Company) kan niet worden herhaald</entry>
 <entry key="rule|text|R-3W4-5AQ">'Organisatie die informatie verstrekt over arbeidswetgeving' (OPT-301-Lot-EmployLegis) mag geen voorafgaande of volgende spaties hebben</entry>
-<entry key="rule|text|R-3W6-9F2">Als 'Rechtsgrondslag' (BT-01) 'Richtlijn 2009/81/EG' is, kan 'De procedure wordt versneld' (BT-106) alleen 'Ja' zijn als 'Type procedure' (BT-105) 'Niet-openbaar' of 'Onderhandelingsprocedure met voorafgaande oproep tot mededinging / mededingingsprocedure met onderhandeling' is</entry>
 <entry key="rule|text|R-3WI-XVA">'Beschrijving' (BT-24-LotsGroup) mag niet langer zijn dan 6.000 tekens</entry>
 <entry key="rule|text|R-3X8-HHT">'Aanpak voor het beperken van milieueffecten' (BT-774-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-3XL-C0F">'Lijst van de voor het verlenen van de openbare diensten gebruikte activa' (OPP-021-Contract) is verplicht, wanneer: 'De looptijd van het contract wordt verlengd vanwege essentiële activa die nodig zijn voor het verlenen van de dienst' (OPP-020-Contract) is 'ja'.</entry>
 <entry key="rule|text|R-3Y1-TWR">'Rang van de inschrijving' (BT-171-Tender) kan niet worden herhaald</entry>
 <entry key="rule|text|R-3Y4-YQD">'Numerieke waarde is van het type drempel' (BT-7532-Lot) moet een waarde uit de codelijst (number-threshold) bevatten</entry>
 <entry key="rule|text|R-3Y4-ZYH">'Aankoopcentrale die overheidsopdrachten gunt of raamovereenkomsten sluit voor werken, leveringen of diensten die voor andere kopers bestemd zijn' (OPP-051-Organization) is niet toegestaan, wanneer: De organisatie is geen 'Koper'</entry>
+<entry key="rule|text|R-3Y9-519">Een of meer codes voor 'ID van de aanbestedingsdocumenten' (OPT-140-Part) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-3YH-YR3">'Voorbehouden deelname' (BT-71-Part) kan niet worden herhaald</entry>
 <entry key="rule|text|R-3YP-47W">Elke verstrekker van arbeidsrechtelijke informatie voor een perceel (OPT-301-Lot-EmployLegis) of deel (OPT-301-Part-EmployLegis) moet overeenkomen met een van de gedefinieerde organisaties (OPT-200-Organization-Company) andere contactpunten (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-3YY-P60">Attribuut 'listName' moet aanwezig zijn voor 'De uitvoering van de opdracht moet plaatsvinden binnen het kader van programma’s voor maatwerkbedrijven' (BT-736-Part-List)</entry>
@@ -496,6 +506,7 @@
 <entry key="rule|text|R-4ER-YWA">'Informatie over beperkt toegankelijke documenten is beschikbaar op' (BT-615-Lot) kan niet worden herhaald</entry>
 <entry key="rule|text|R-4FB-BWG">De waarde van 'Waarde bij benadering van de raamovereenkomsten' (BT-1118) moet gelijk zijn aan de som van 'Opnieuw geraamde waarde van de raamovereenkomst' (BT-660)</entry>
 <entry key="rule|text|R-4FO-VSV">'Stad' (BT-513-Business) is niet toegestaan</entry>
+<entry key="rule|text|R-4HG-Z5F">Een of meer codes voor 'Land van oorsprong van het product of de dienst' (BT-191-Tender) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-4HS-L2D">'Aanvullende informatie' (BT-728-Procedure-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-4HU-JGJ">Attribuut 'listName' moet aanwezig zijn voor 'Verplichte vermelding van onderaanneming' (BT-651-Lot-List)</entry>
 <entry key="rule|text|R-4HZ-RTR">'Aanvullende informatie' (OPP-130-Business) is niet toegestaan</entry>
@@ -544,6 +555,7 @@
 <entry key="rule|text|R-4Z3-VLE">'Organisatie die offlinetoegang verleent tot de aanbestedingsstukken' (OPT-301-Lot-DocProvider) is niet toegestaan</entry>
 <entry key="rule|text|R-4ZM-110">'Rechtvaardiging voor de looptijd van de raamovereenkomst' (BT-109-Lot-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-4ZO-KIE">'Aanvullende informatie' (OPP-130-Business) moet in alle officiële talen van de aankondiging aanwezig zijn</entry>
+<entry key="rule|text|R-4ZT-6BK">Een of meer codes voor 'Doel van strategische aanbestedingen' (BT-06-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-4ZU-5UE">Elke ondertekenaar van een overeenkomst (OPT-300) moet overeenkomen met een van de gedefinieerde organisaties (OPT-200)</entry>
 <entry key="rule|text|R-500-PG2">'ID beroep aankondiging afdeling' (BT-786-Review) moet overeenkomen met het volgende patroon: AnySectionIdentifier</entry>
 <entry key="rule|text|R-506-DAW">'Voornaamste reden voor de wijziging' (BT-140-notice) kan niet worden herhaald</entry>
@@ -579,6 +591,7 @@
 <entry key="rule|text|R-5CF-VJC">'Postadres' (BT-5101(c)-Part) kan niet worden herhaald</entry>
 <entry key="rule|text|R-5CL-CSZ">Er moet een taal worden gespecificeerd voor 'Nadere bijzonderheden over EU-fondsen' (BT-6110-Contract)</entry>
 <entry key="rule|text|R-5DD-4SZ">'Omvang van de ondernemer' (BT-165-Organization-Company) is niet toegestaan, wanneer: De organisatie is geen inschrijver of onderaannemer</entry>
+<entry key="rule|text|R-5DY-WRA">Een of meer codes voor 'ID van de aanbestedingsdocumenten' (OPT-140-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-5EF-TOW">'Technische ID van het contract' (OPT-316-Contract) is verplicht, wanneer: 'Selectiestatus winnaar' (BT-142-LotResult) is 'Er is ten minste één winnaar gekozen.'.</entry>
 <entry key="rule|text|R-5ES-NF4">'Inschrijving sancties' (BT-782-Tender) kan niet worden herhaald</entry>
 <entry key="rule|text|R-5EZ-3OO">'Datum van wijziging van de aanbestedingsstukken' (BT-719-notice) is niet toegestaan, wanneer: De indicator 'De aanbestedingsdocumenten zijn gewijzigd' (BT-718-notice) is niet 'ja'</entry>
@@ -643,6 +656,7 @@
 <entry key="rule|text|R-62V-ADZ">'Aanvullende informatie' (BT-728-Lot) is niet toegestaan, wanneer: 'Plaats van uitvoering – Geografisch bereik' (BT-727) en 'Land' (BT-5141) zijn niet ingevuld</entry>
 <entry key="rule|text|R-63K-USI">Er moet een taal worden gespecificeerd voor 'Beschrijving van de wijzigingen' (BT-202-Contract)</entry>
 <entry key="rule|text|R-640-0AA">'Hoeveelheid energie-efficiëntie' (BT-815-LotResult) is niet toegestaan</entry>
+<entry key="rule|text|R-641-FPR">Een of meer codes voor 'Organisatie die het contract ondertekent' (OPT-300-Contract-Signatory) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-647-E7M">'Uiterste datum voor de ontvangst van blijken van belangstelling' (BT-630(t)-Lot) is verplicht</entry>
 <entry key="rule|text|R-64H-NE2">'Toepasselijk grensoverschrijdend recht' (BT-09(a)-Procedure) kan niet worden herhaald</entry>
 <entry key="rule|text|R-658-4VI">'Type procedure' (BT-105-Procedure) moet een waarde uit de codelijst (procedure-type-30) bevatten</entry>
@@ -724,6 +738,7 @@
 <entry key="rule|text|R-6UU-FG6">'De opdracht wordt gegund in het kader van een raamovereenkomst' (BT-768-Contract) kan niet worden herhaald</entry>
 <entry key="rule|text|R-6VL-8OH">'Organisatie waarvan het budget wordt gebruikt om voor de opdracht te betalen' (OPT-301-LotResult-Financing) kan niet worden herhaald</entry>
 <entry key="rule|text|R-6VL-B10">'Plaats' (BT-133-Lot) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
+<entry key="rule|text|R-6VN-7BL">Een of meer codes voor 'Type beslissing beroep' (BT-790-Review) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-6W0-3H4">'Aankoopcentrale die overheidsopdrachten gunt of raamovereenkomsten sluit voor werken, leveringen of diensten die voor andere kopers bestemd zijn' (OPP-051-Organization) kan niet worden herhaald</entry>
 <entry key="rule|text|R-6X2-5OH">'Contactpunt' (BT-502-Organization-TouchPoint) kan niet worden herhaald</entry>
 <entry key="rule|text|R-6X3-JH6">'Toegang tot bepaalde aanbestedingsstukken is beperkt' (BT-14-Part) mag geen voorafgaande of volgende spaties hebben</entry>
@@ -744,6 +759,7 @@
 <entry key="rule|text|R-738-QV9">'Rechtsgrondslag van de procedure' (BT-01-notice) moet een waarde uit de codelijst (legal-basis-25) bevatten</entry>
 <entry key="rule|text|R-73S-7UE">'Einddatum van de duur' (BT-537-Part) is niet toegestaan</entry>
 <entry key="rule|text|R-745-0Q8">'Nadere inlichtingen over de geheimhoudingsovereenkomst' (BT-802-Lot-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
+<entry key="rule|text|R-74D-21G"></entry>
 <entry key="rule|text|R-74M-HPF">'Aanvullende informatie' (BT-45-Lot) kan slechts eenmaal aanwezig zijn voor elke taal</entry>
 <entry key="rule|text|R-74W-QKQ">'Rechtvaardiging voor het beperken van de toegang tot bepaalde aanbestedingsstukken' (BT-707-Lot) is verplicht, wanneer: 'Toegang tot bepaalde aanbestedingsstukken is beperkt' (BT-14-Lot) is beperkt.</entry>
 <entry key="rule|text|R-759-611">'Type procedure' (BT-105-Procedure) moet een waarde uit de codelijst (procedure-type-e3) bevatten</entry>
@@ -759,12 +775,12 @@
 <entry key="rule|text|R-78U-RA4">Er moet een taal worden gespecificeerd voor 'Officiële naam' (BT-500-Organization-TouchPoint)</entry>
 <entry key="rule|text|R-78W-5KF">'Type beslissing beroep' (BT-790-Review) moet een waarde uit de codelijst (review-decision-type) bevatten</entry>
 <entry key="rule|text|R-799-RVG">'Organisatie die offlinetoegang verleent tot de aanbestedingsstukken' (OPT-301-Part-DocProvider) kan niet worden herhaald</entry>
-<entry key="rule|text|R-79L-GAQ">Als 'Rechtsgrondslag' (BT-01) 'Richtlijn 2014/24/EU' is en 'Type aankondiging' (BT-02) 'Aankondiging van een opdracht of concessie – standaardregeling' is en 'Type procedure' (BT-105) 'Onderhandelingsprocedure met voorafgaande oproep tot mededinging / mededingingsprocedure met onderhandeling' is, dan moet 'Minimumaantal gegadigden dat voor de tweede fase van de procedure moet worden uitgenodigd' (BT-50) groter zijn dan twee</entry>
 <entry key="rule|text|R-79N-L1C">'Identifier van het gewijzigde contract' (BT-1501(c)-Contract) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-7A3-68C">'Type procedure' (BT-105-Procedure) moet een waarde uit de codelijst (procedure-type-e5) bevatten</entry>
 <entry key="rule|text|R-7A6-0LY">'Maximumwaarde van de raamovereenkomst' (BT-709-LotResult) moet positief zijn.</entry>
 <entry key="rule|text|R-7AA-KT0">'Maximumwaarde van de raamovereenkomst binnen de groep percelen' (BT-157-LotsGroup-Currency) moet een waarde uit de codelijst (currency) bevatten</entry>
 <entry key="rule|text|R-7AV-ICK">'Rechtvaardiging voor onderhandse gunning' (BT-136-Procedure) mag geen voorafgaande of volgende spaties hebben</entry>
+<entry key="rule|text|R-7BG-GRQ"></entry>
 <entry key="rule|text|R-7BI-C5C">'Termijn voor verzoeken om aanvullende informatie' (BT-13(d)-Part) kan niet worden herhaald</entry>
 <entry key="rule|text|R-7BN-OH2">'Alle eventuele opdrachten voor diensten na de prijsvraag worden aan een van de winnaars gegund' (BT-41-Lot) kan niet worden herhaald</entry>
 <entry key="rule|text|R-7C4-XPJ">'Voertuigtype' (OPT-155-LotResult) is niet toegestaan</entry>
@@ -849,24 +865,27 @@
 <entry key="rule|text|R-82H-T1S">'Identificatiecode van de aankondiging' (BT-701-notice) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-83Q-579">'Type procedure' (BT-105-Procedure) moet een waarde uit de codelijst (procedure-type-13) bevatten</entry>
 <entry key="rule|text|R-83S-MQM">'Postcode' (BT-5121-Lot) is niet toegestaan</entry>
+<entry key="rule|text|R-83T-R62">'field|name|BT-262-Procedure' (BT-262-Procedure) en 'field|name|BT-263-Procedure' (BT-263-Procedure) moeten anders zijn</entry>
 <entry key="rule|text|R-84B-NYP">'Type procedure' (BT-105-Procedure) kan niet worden herhaald</entry>
 <entry key="rule|text|R-84F-J20">'Aanvullende informatie' (BT-728-Part) kan slechts eenmaal aanwezig zijn voor elke taal</entry>
+<entry key="rule|text|R-84J-H6Z">Een of meer codes voor 'Talen waarin de aanbestedingsstukken (of delen ervan) niet-officieel beschikbaar zijn' (BT-737-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-84K-WUG">Elk bestaand 'Andere contactpunten' moet aan ten minste een van de volgende rollen of subrollen zijn gekoppeld: 'Organisatie die nadere inlichtingen over de aanbestedingsprocedure verstrekt'; 'Organisatie die offlinetoegang verleent tot de aanbestedingsstukken'; 'Organisatie die informatie verstrekt over de voorschriften die op de plaats van de verrichtingen gelden inzake de bescherming van de werknemers en inzake arbeidsvoorwaarden'; 'Organisatie die informatie verstrekt over de voorschriften die op de plaats van de verrichtingen gelden inzake milieubescherming'; 'Organisatie die informatie verstrekt over de voorschriften die op de plaats van de verrichtingen gelden inzake belasting'; 'Bemiddelingsorganisatie'; 'Organisatie die meer informatie geeft over beroepsprocedures'; 'Organisatie voor beroepsprocedures', 'Organisatie die inschrijvingen verwerkt', 'Organisatie die verzoeken tot deelname verwerkt'; 'Beroepsinstantie'; Verzoek om herziening</entry>
 <entry key="rule|text|R-84P-BQY">'Maximumwaarde van de raamovereenkomsten in deze groep percelen' (BT-156-NoticeResult) is niet toegestaan, wanneer: 'ID groep raamovereenkomst waarde perceel' (BT-557) is niet ingevuld</entry>
 <entry key="rule|text|R-84V-U4G">'Aanvullende informatie' (BT-728-Procedure) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
 <entry key="rule|text|R-853-P13">'Organisatie of specifiek contactpunt' (OPT-301-Lot-AddInfo-Scheme) moet een waarde uit de codelijst (player-type) bevatten</entry>
 <entry key="rule|text|R-85F-07E">Alle waarden voor de volgorde van belangrijkheid in 'Gunningscriterium numerieke waarde' (BT-541) moeten verschillend zijn</entry>
 <entry key="rule|text|R-85G-XN1">'Metric van EED-verbruik' (OPT-080-LotResult) is verplicht, wanneer: 'EED lijst' (Basis) (BT-811(a)-LotResult) bestaat en is niet ingesteld op 'Energie-etiket'.</entry>
+<entry key="rule|text|R-85H-DNU">Een of meer codes voor 'Aanvullende aard van het contract' (BT-531-Procedure) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-85N-D68">'Aanvullende informatie' (BT-45-Lot) is niet toegestaan, wanneer: 'Type procedure' (BT-105) is niet 'Innovatiepartnerschap' of 'Concurrentiegerichte dialoog'</entry>
 <entry key="rule|text|R-860-JT7">'Code voor de verdeling van de inkomsten uit kaartverkoop' (OPP-035-Tender) is verplicht</entry>
 <entry key="rule|text|R-862-4Q8">'Kennisgeving die de raamovereenkomst heeft gecreëerd' (OPT-100-Contract) kan niet worden herhaald</entry>
 <entry key="rule|text|R-869-ZE9">'URL beroep' (BT-794-Review) moet overeenkomen met het volgende patroon: URL</entry>
 <entry key="rule|text|R-86R-H9G">'Postadres' (BT-5101(b)-Procedure) is niet toegestaan</entry>
-<entry key="rule|text|R-875-79B">Als 'Rechtsgrondslag' (BT-01) 'Richtlijn 2014/25/EU' is, kan 'De procedure wordt versneld' (BT-106) alleen 'Ja' zijn als 'Type procedure' (BT-105) 'Openbaar', 'Niet-openbaar', 'Onderhandelingsprocedure met voorafgaande oproep tot mededinging / mededingingsprocedure met onderhandeling' of 'Concurrentiegerichte dialoog' is</entry>
 <entry key="rule|text|R-87J-1YY">'Technische ID van het contract' (OPT-316-Contract) is verplicht, wanneer: 'Identificatiecode van het contract' (BT-150-Contract) bestaat.</entry>
 <entry key="rule|text|R-87T-C2A">Elke ontvanger van een inschrijving (OPT-301-Lot-TenderReceipt) of (OPT-301-Part-TenderReceipt) moet overeenkomen met een van de gedefinieerde organisaties (OPT-200-Organization-Company) andere contactpunten (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-88C-ZK4">'Organisatie die informatie verstrekt over belastingwetgeving' (OPT-301-Part-FiscalLegis) moet overeenkomen met het volgende patroon: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-88T-RD6">'Type genoegdoening beroep' (BT-792-Review) is niet toegestaan, wanneer: 'Beroep of besluit' (BT-783-Review) is niet aanwezig of het is 'Besluit' en 'Type beslissing beroep' (BT-790-Review) is noch 'Gegrond' noch 'Andere'</entry>
+<entry key="rule|text|R-896-2QY"></entry>
 <entry key="rule|text|R-89L-YUS">'Identificatiecode van de procedure' (BT-04-notice) kan niet worden herhaald</entry>
 <entry key="rule|text|R-8AH-0G7">'Vergoeding beroep' (BT-795-Review) kan niet worden herhaald</entry>
 <entry key="rule|text|R-8AP-SSJ">'Termijn voor verzoeken om aanvullende informatie' (BT-13(d)-Lot) kan niet worden herhaald</entry>
@@ -896,7 +915,9 @@
 <entry key="rule|text|R-8JD-5LS">'Technische ID van een ontvangen aanbieding' (OPT-320-LotResult) kan niet worden herhaald</entry>
 <entry key="rule|text|R-8JJ-Q1A">'Type beslissing beroep' (BT-790-Review) is niet toegestaan, wanneer: 'Beroep of besluit' (BT-783-Review) is niet aanwezig of het is niet 'Besluit' of het verzoek is ingetrokken</entry>
 <entry key="rule|text|R-8JW-OE9">'De criteria zullen worden gebruikt om de gegadigden te selecteren die voor de tweede fase van de procedure zullen worden uitgenodigd' (BT-40-Lot) moet een waarde uit de codelijst (indicator) bevatten</entry>
+<entry key="rule|text|R-8KH-1QO">Een of meer codes voor 'Organisatie waarvan het budget wordt gebruikt om voor de opdracht te betalen' (OPT-301-LotResult-Financing) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-8KH-I9M">'Beschrijving' (BT-95-Lot-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
+<entry key="rule|text|R-8KP-ERJ"></entry>
 <entry key="rule|text|R-8KU-E0U">'Voornaamste gebruik van activa' (OPP-023-Contract) is niet toegestaan</entry>
 <entry key="rule|text|R-8KZ-KRB">'Uiterste datum voor de ontvangst van inschrijvingen' (BT-131(d)-Lot) moet overeenkomen met het volgende patroon: Date</entry>
 <entry key="rule|text|R-8LF-NTW">'Land' (BT-514-Organization-TouchPoint) is niet toegestaan</entry>
@@ -974,6 +995,7 @@
 <entry key="rule|text|R-9E1-MVH">'Deel' (BT-137-Part) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-9E5-1EA">'Energiebesparing in kWh/jaar' (BT-814-LotResult) is niet toegestaan</entry>
 <entry key="rule|text|R-9F0-Z1E">'Datum waarop de winnaar is gekozen' (BT-1451-Contract) kan niet worden herhaald</entry>
+<entry key="rule|text|R-9FQ-A49">Een of meer codes voor 'Identificatiecode van de eerdere aankondiging' (BT-125(i)-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-9GQ-TQS">'Aard van het contract' (BT-23-Lot) moet een waarde uit de codelijst (contract-nature) bevatten</entry>
 <entry key="rule|text|R-9HD-DIN">'Postadres' (BT-5101(a)-Procedure) is niet toegestaan, wanneer: 'Stad' (BT-5131) is niet ingevuld</entry>
 <entry key="rule|text|R-9HT-GF5">'Type van de ontvangen inschrijvingen' (BT-760-LotResult) is niet toegestaan, wanneer: De gekozen waarde voor 'Selectiestatus winnaar' (BT-142-LotResult) is gelijk aan 'Er is nog geen winnaar gekozen, maar de mededinging loopt nog.', of de gekozen waarde voor 'Selectiestatus winnaar' (BT-142-LotResult) is gelijk aan 'Er is geen winnaar gekozen en de mededinging is gesloten.' en 'De reden waarom geen winnaar is gekozen' (BT-144-LotResult) is gelijk aan 'Er zijn geen inschrijvingen, verzoeken tot deelname of projecten ontvangen'</entry>
@@ -985,6 +1007,7 @@
 <entry key="rule|text|R-9KB-RN0">'Andere rechtvaardiging' (BT-135-Procedure) is niet toegestaan, wanneer: 'Rechtvaardiging voor onderhandse gunning' (BT-136-Result) is ingevuld</entry>
 <entry key="rule|text|R-9KO-YP7">'Technische ID van de aanbieding' (OPT-321-Tender) is verplicht, wanneer: Ten minste één perceel is gegund</entry>
 <entry key="rule|text|R-9KT-03L">'Aanbieder van aanbestedingsdiensten' (OPT-300-Procedure-SProvider) kan niet worden herhaald</entry>
+<entry key="rule|text|R-9KT-CGL"></entry>
 <entry key="rule|text|R-9LD-OGW">Attribuut 'listName' moet aanwezig zijn voor 'Buitenlandse subsidies maatregelen' (BT-682-Tender-List)</entry>
 <entry key="rule|text|R-9LK-RQL">Er moet een taal worden gespecificeerd voor 'Beschrijving' (BT-122-Lot)</entry>
 <entry key="rule|text|R-9LR-D20">'De reden waarom geen winnaar is gekozen' (BT-144-LotResult) is niet toegestaan, wanneer: 'Selectiestatus winnaar' (BT-142-LotResult) is niet 'Er is geen winnaar gekozen en de mededinging is gesloten.'</entry>
@@ -1047,6 +1070,7 @@
 <entry key="rule|text|R-A6U-WF5">'Rang van de inschrijving' (BT-171-Tender) moet overeenkomen met het volgende patroon: Integer</entry>
 <entry key="rule|text|R-A7Z-PII">'Titel van de aankondiging' (OPP-121-Business) is niet toegestaan</entry>
 <entry key="rule|text|R-A80-JR5">'Talen waarin de aanbestedingsstukken officieel beschikbaar zijn' (BT-708-Part) is niet toegestaan</entry>
+<entry key="rule|text|R-A81-0D9">Een of meer codes voor 'Aanvullende classificatie' (BT-263-Procedure) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-A87-VLI">'De looptijd van het contract wordt verlengd vanwege essentiële activa die nodig zijn voor het verlenen van de dienst' (OPP-020-Contract) is verplicht, wanneer: 'Technische ID van het contract' (OPT-316-Contract) is ingevuld.</entry>
 <entry key="rule|text|R-A8E-QZT">'Voor de berekening van de geraamde waarde van de concessie gebruikte methode' (BT-163-Tender) mag niet langer zijn dan 6.000 tekens</entry>
 <entry key="rule|text|R-A8Q-VDB">'Identificatiecode van de procedure' (BT-04-notice) moet overeenkomen met het volgende patroon: ProcedureOrNoticeID</entry>
@@ -1103,13 +1127,16 @@
 <entry key="rule|text|R-AR0-ASS">'Land' (BT-5141-Part) is verplicht, wanneer: 'Plaats van uitvoering – Geografisch bereik' (BT-727-Part) is 'Waar dan ook' of 'Overal in de Europese Economische Ruimte'.</entry>
 <entry key="rule|text|R-AR0-OPR">Een organisatie mist haar technische identificatiecode (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-ARR-F5W">Hoofdinschrijver kan niet optreden als 'Organisatie die offlinetoegang verleent tot de aanbestedingsstukken'</entry>
+<entry key="rule|text|R-ARX-ZQK">Een of meer codes voor 'Verwijzing naar het contract' (OPT-315-LotResult) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-ARZ-PVM">'Aantal ontvangen inschrijvingen of verzoeken tot deelname' (BT-759-LotResult) moet minimaal gelijk zijn aan 0. 'Aantal ontvangen inschrijvingen of verzoeken tot deelname' (BT-759-LotResult) mag maximaal gelijk zijn aan 9999</entry>
 <entry key="rule|text|R-ASY-HWA">'Adres van de aanbestedingsstukken' (BT-15-Part) is niet toegestaan, wanneer: 'Toegang tot bepaalde aanbestedingsstukken is beperkt' (BT-14-Part) is niet-openbaar</entry>
 <entry key="rule|text|R-ATK-LE9">'Maximumaantal percelen dat aan één inschrijver kan worden gegund' (BT-33-Procedure) moeten lager of gelijk zijn aan 'Maximumaantal percelen waarop één inschrijver kan inschrijven' (BT-31-Procedure)</entry>
 <entry key="rule|text|R-ATN-2JG">'Type procedure' (BT-105-Procedure) moet een waarde uit de codelijst (procedure-type-28) bevatten</entry>
 <entry key="rule|text|R-ATO-Z02">Attribuut 'listName' moet aanwezig zijn voor 'Land' (BT-514-UBO-List)</entry>
+<entry key="rule|text|R-ATR-N27"></entry>
 <entry key="rule|text|R-AU5-1Q3">'Selectiecriteria tweede fase uitnodiging numerieke waarde' (BT-752-Lot-ThresholdNumber) kan niet worden herhaald</entry>
 <entry key="rule|text|R-AU7-NKG">Attribuut 'listName' moet aanwezig zijn voor 'Een verplichting waaraan de inschrijver moet voldoen met betrekking tot onderaanneming' (BT-65-Lot-List)</entry>
+<entry key="rule|text|R-AUB-20A"></entry>
 <entry key="rule|text|R-AUI-7B0">'De reden waarom geen winnaar is gekozen' (BT-144-LotResult) is niet toegestaan</entry>
 <entry key="rule|text|R-AUW-11O">'Percentage onderaanneming is bekend' (BT-731-Tender) is niet toegestaan</entry>
 <entry key="rule|text|R-AV1-UHQ">'Bron van selectiecriteria' (BT-821-Lot) mag geen voorafgaande of volgende spaties hebben</entry>
@@ -1121,6 +1148,7 @@
 <entry key="rule|text|R-AWY-5XJ">'Plaats die de prijs ontvangt' (BT-44-Lot) is ingevuld met een automatische placeholder waarde. Geef zo nodig een correcte waarde.</entry>
 <entry key="rule|text|R-AY8-F36">'Beroep ingetrokken redenen' (BT-798-Review) mag niet langer zijn dan 6.000 tekens</entry>
 <entry key="rule|text|R-AY8-GW5">'Maximumaantal deelnemers' (BT-113-Lot) kan niet worden herhaald</entry>
+<entry key="rule|text|R-AYD-85H">Een of meer codes voor 'Bron van selectiecriteria' (BT-821-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-AYM-VBT">'Officiële naam' (BT-500-UBO) is niet toegestaan, wanneer: 'Nationaliteit van de eigenaar' (BT-706) is niet ingevuld</entry>
 <entry key="rule|text|R-AYU-A97">'Beschrijving' (BT-67(b)-Procedure) mag niet langer zijn dan 6.000 tekens</entry>
 <entry key="rule|text|R-AZE-TWJ">'Organisatie die offlinetoegang verleent tot de aanbestedingsstukken' (OPT-301-Part-DocProvider) moet overeenkomen met het volgende patroon: OrgOrTouchPointID</entry>
@@ -1142,6 +1170,7 @@
 <entry key="rule|text|R-B5U-DBG">'Rechtvaardiging voor onderhandse gunning' (BT-136-Procedure) is verplicht, wanneer: 'Type procedure' (BT-105) is 'Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging'.</entry>
 <entry key="rule|text|R-B5X-9UN">Attribuut 'schemeName' moet aanwezig zijn voor 'Perceel' (BT-137-LotsGroup-Scheme)</entry>
 <entry key="rule|text|R-B68-CVW">'Inbegrepen percelen' (BT-1375-Procedure) kan niet worden herhaald</entry>
+<entry key="rule|text|R-B6F-SLQ">Een of meer codes voor 'Aanvullende aard van het contract' (BT-531-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-B6S-SAS">'Beschrijving contractvoorwaarden (andere dan toewijzing van inkomsten)' (OPP-031-Tender-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-B79-7QD">'Land' (OPP-112-Business) moet een waarde uit de codelijst (country) bevatten</entry>
 <entry key="rule|text|R-B7P-M8J">'Website-adres van de belastingwetgeving' (OPT-110-Lot-FiscalLegis) kan niet worden herhaald</entry>
@@ -1217,13 +1246,16 @@
 <entry key="rule|text|R-BV9-5FL">Hoofdinschrijver kan niet optreden als 'Organisatie die inschrijvingen verwerkt'</entry>
 <entry key="rule|text|R-BVU-0OO">'Reden voor wijziging' (BT-200-Contract) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-BWE-0QK">'Beschrijving van de financiële garantie' (BT-75-Lot) mag niet langer zijn dan 6.000 tekens</entry>
+<entry key="rule|text|R-BXJ-MMD"></entry>
 <entry key="rule|text|R-BXT-YTN">U moet alle of geen van de nummers van het totale aantal 'Inschrijvingen waarvan niet is gecontroleerd of zij ontvankelijk of niet-ontvankelijk zijn' (BT-760-LotResult = t-no-verif), 'Inschrijvingen die zijn gecontroleerd en niet-ontvankelijk zijn bevonden' (BT-760-LotResult = t-verif-inad) en 'Inschrijvingen die zijn gecontroleerd en niet-ontvankelijk zijn bevonden vanwege een abnormaal lage prijs of abnormaal lage kosten' (BT-760-LotResult = t-verif-inad-low) opgeven</entry>
 <entry key="rule|text|R-BY9-C49">'De aanbesteding valt onder de Overeenkomst inzake overheidsopdrachten (GPA)' (BT-115-Lot) moet een waarde uit de codelijst (indicator) bevatten</entry>
 <entry key="rule|text|R-BYS-RWD">Er moet een taal worden gespecificeerd voor 'Plaats' (BT-133-Lot)</entry>
 <entry key="rule|text|R-BYY-BZS">'Type classificator' (BT-26(m)-Procedure) moet een waarde uit de codelijst (classification-type) bevatten</entry>
 <entry key="rule|text|R-BZC-RE0">'Adres voor indiening' (BT-18-Lot) mag niet langer zijn dan 400 tekens</entry>
+<entry key="rule|text|R-BZI-D8T"></entry>
 <entry key="rule|text|R-BZX-QUG">Attribuut 'listName' moet aanwezig zijn voor 'Aard van de vermeende onregelmatigheid' (BT-636-LotResult-List)</entry>
 <entry key="rule|text|R-C0I-53A">'De criteria zullen worden gebruikt om de gegadigden te selecteren die voor de tweede fase van de procedure zullen worden uitgenodigd' (BT-40-Lot) is niet toegestaan, wanneer: 'Selectiecriterium' (BT-809-Lot) bestaat niet of 'De procedure verloopt in opeenvolgende fasen. In elke fase kunnen deelnemers afvallen' (BT-52-Lot) is niet 'ja' of 'Type procedure' (BT-105) is niet 'Concurrentiegerichte dialoog', 'Innovatiepartnerschap', 'Onderhandelingsprocedure met voorafgaande oproep tot mededinging / mededingingsprocedure met onderhandeling', 'Andere procedure in meerdere fasen' of 'Niet-openbaar'</entry>
+<entry key="rule|text|R-C19-KO9">Een of meer codes voor 'Voertuigcategorie' (BT-723-LotResult) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-C1A-QH0">'Elektronische indiening' (BT-17-Lot) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-C2N-R12">'Rechtsgrondslag van de procedure' (BT-01-notice) moet een waarde uit de codelijst (legal-basis-33) bevatten</entry>
 <entry key="rule|text|R-C2T-N1D">'Postcode' (BT-512-Business) kan niet worden herhaald</entry>
@@ -1239,6 +1271,7 @@
 <entry key="rule|text|R-C80-A4I">'Waarde van de prijs' (BT-644-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-C87-8GT">'Identificatie van de beoordelingsinstantie' (BT-807-Review) is niet toegestaan, wanneer: 'Beroep of besluit' (BT-783-Review) is niet aanwezig</entry>
 <entry key="rule|text|R-C9F-E2I">'Beschrijving van de wijzigingen' (BT-141(a)-notice) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
+<entry key="rule|text|R-C9R-N3P">Een of meer codes voor 'Innovatiegericht aanbesteden' (BT-776-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-C9R-U66">'Aanvullende informatie' (BT-300-LotsGroup-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-CA0-1WZ">'De reden waarom geen winnaar is gekozen' (BT-144-LotResult) is verplicht, wanneer: 'Selectiestatus winnaar' (BT-142-LotResult) is 'Er is geen winnaar gekozen en de mededinging is gesloten.'.</entry>
 <entry key="rule|text|R-CA6-XCV">'Type beroepsinstantie' (BT-799-ReviewBody) is verplicht, wanneer: 'Beroep of besluit' (BT-783-Review) is aanwezig en het is 'Besluit' en het verzoek is niet ingetrokken.</entry>
@@ -1262,6 +1295,7 @@
 <entry key="rule|text|R-CGH-LX2">Als 'Voorbehouden deelname' (BT-71) 'Deelname is voorbehouden aan organisaties die een openbaredienstverleningstaak vervullen en aan andere relevante voorwaarden in de wetgeving voldoen.' is, dan moet 'Looptijd' (BT-36) lager of gelijk zijn aan drie jaar, of moet 'Begindatum' (BT-536) eerder zijn dan 'Einddatum van de duur' (BT-537) met een maximum van drie jaar</entry>
 <entry key="rule|text|R-CGK-ZAT">'Technische ID van het contactpunt (TPO-XXX)' (OPT-201-Organization-TouchPoint) kan niet worden herhaald</entry>
 <entry key="rule|text|R-CGP-QUH">'De koper behoudt zich het recht voor de opdracht zonder verdere onderhandelingen te gunnen op basis van de oorspronkelijke inschrijvingen' (BT-120-Lot) is niet toegestaan</entry>
+<entry key="rule|text|R-CH5-Q78">Een of meer codes voor 'Hoofdaannemer aan onderaannemer' (OPT-301-Tenderer-MainCont) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-CHP-9T7">'Postadres' (BT-5101(b)-Procedure) is niet toegestaan, wanneer: 'Postadres' (BT-5101(a)-Procedure) is niet ingevuld</entry>
 <entry key="rule|text|R-CHQ-XEL">'Datum van sluiting van het contract' (BT-145-Contract) moet overeenkomen met het volgende patroon: Date</entry>
 <entry key="rule|text|R-CHV-UFF">'Rechtsgrondslag van de procedure (beschrijving)' (BT-01(d)-Procedure) moet in alle officiële talen van de aankondiging aanwezig zijn</entry>
@@ -1326,15 +1360,18 @@
 <entry key="rule|text|R-D6N-X3H">'Beschrijving van de wijzigingen' (BT-141(a)-notice) moet in alle officiële talen van de aankondiging aanwezig zijn</entry>
 <entry key="rule|text|R-D75-CZO">'Verzenddatum van de aankondiging' (BT-05(a)-notice) is verplicht</entry>
 <entry key="rule|text|R-D7C-U42">'Buitenlandse subsidies maatregelen' (BT-682-Tender) is niet toegestaan, wanneer: De aanbieding is niet ingediend voor een perceel waarvoor 'Verordening inzake buitenlandse subsidies' (BT-681-Lot) is ingesteld op 'ja', noch voor een groep percelen die een perceel bevat waarvoor 'Verordening inzake buitenlandse subsidies' (BT-681-Lot) is ingesteld op 'ja'</entry>
+<entry key="rule|text|R-D7Z-16P">Een of meer codes voor 'Technische ID van een ontvangen aanbieding' (OPT-320-LotResult) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-D80-EP9">'Beschrijving kwaliteitsdoelstelling' (OPT-072-Lot-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-D8A-77K">'De procedure wordt versneld' (BT-106-Procedure) is verplicht, wanneer: 'Type procedure' (BT-105) is 'Openbaar', 'Niet-openbaar' of 'Onderhandelingsprocedure met voorafgaande oproep tot mededinging / mededingingsprocedure met onderhandeling'.</entry>
 <entry key="rule|text|R-D8A-8PA">'Organisatie die inschrijvingen ontvangt' (OPT-301-Part-TenderReceipt) moet overeenkomen met het volgende patroon: OrgOrTouchPointID</entry>
+<entry key="rule|text|R-D8N-S1D"></entry>
 <entry key="rule|text|R-D92-E3B">'Titel' (BT-21-LotsGroup-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-D9C-MQY">'Rechtsgrondslag van de procedure' (BT-01-notice) moet een waarde uit de codelijst (legal-basis-1) bevatten</entry>
 <entry key="rule|text|R-D9W-2Q2">'De criteria zullen worden gebruikt om de gegadigden te selecteren die voor de tweede fase van de procedure zullen worden uitgenodigd' (BT-40-Lot) kan niet worden herhaald</entry>
 <entry key="rule|text|R-D9Z-AZY">'Onderverdeling land (NUTS)' (BT-5071-Part) is niet toegestaan</entry>
 <entry key="rule|text|R-DAA-F9E">'Nationaliteit van de eigenaar' (BT-706-UBO) moet een waarde uit de codelijst (country) bevatten</entry>
 <entry key="rule|text|R-DAK-GU1">Attribuut 'listName' moet aanwezig zijn voor 'Type' (BT-539-LotsGroup-List)</entry>
+<entry key="rule|text|R-DBF-8XX">Een of meer codes voor 'Voorbehouden deelname' (BT-71-Part) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-DCI-JBD">'Waarde bij benadering van de raamovereenkomsten' (BT-1118-NoticeResult) moet positief zijn.</entry>
 <entry key="rule|text|R-DCS-FM2">'Informatie over de termijnen voor beroep' (BT-99-Lot) moet in alle officiële talen van de aankondiging aanwezig zijn</entry>
 <entry key="rule|text|R-DCV-QWD">'Beroep of besluit' (BT-783-Review) mag geen voorafgaande of volgende spaties hebben</entry>
@@ -1348,6 +1385,7 @@
 <entry key="rule|text|R-DFE-SV4">'Doel van strategische aanbestedingen' (BT-06-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-DFX-8SA">'Organisatie die meer informatie geeft over beroepsprocedures' (OPT-301-Lot-ReviewInfo) kan niet worden herhaald</entry>
 <entry key="rule|text|R-DFY-0OU">'Een combinatie van inschrijvers aan wie een opdracht wordt gegund, moet een bepaalde rechtsvorm aannemen' (BT-761-Lot) kan niet worden herhaald</entry>
+<entry key="rule|text|R-DGA-09F">Een of meer codes voor 'Identificatiecode van EU-middelen' (BT-5011-Contract) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-DGG-B2D">'Datum van de openbare opening' (BT-132(d)-Lot) moet overeenkomen met het volgende patroon: Date</entry>
 <entry key="rule|text|R-DH7-Q55">'Type classificator' (BT-26(a)-Lot) moet een waarde uit de codelijst (classification-type) bevatten</entry>
 <entry key="rule|text|R-DHB-GD6">'Verplichte vermelding van onderaanneming' (BT-651-Lot) is niet toegestaan, wanneer: 'Een verplichting waaraan de inschrijver moet voldoen met betrekking tot onderaanneming' (BT-66) is niet ingevuld</entry>
@@ -1501,6 +1539,7 @@
 <entry key="rule|text|R-EY9-TNA">'Waarde van de laagste ontvankelijke inschrijving' (BT-710-LotResult) is niet toegestaan, wanneer: 'Waarde van de hoogste ontvankelijke inschrijving' (BT-711-LotResult) is niet ingevuld</entry>
 <entry key="rule|text|R-EYL-YTM">'Aanvullende aard van het contract' (BT-531-Part) moet een waarde uit de codelijst (contract-nature) bevatten</entry>
 <entry key="rule|text|R-EYM-XDV">'Elektronische facturering' (BT-743-Lot) moet een waarde uit de codelijst (einvoicing) bevatten</entry>
+<entry key="rule|text|R-EZ4-9BN">Een of meer codes voor 'Code kwaliteitsdoelstelling' (OPT-071-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-EZE-W7Q">'Postadres' (BT-510(b)-UBO) kan niet worden herhaald</entry>
 <entry key="rule|text|R-EZS-9MF">'Kilometers openbaar personenvervoer' (OPP-080-Tender) kan niet worden herhaald</entry>
 <entry key="rule|text|R-F0F-IJI">'Identificatiecode van de eerdere procedure die onderhandse gunning rechtvaardigt' (BT-1252-Procedure) is niet toegestaan</entry>
@@ -1556,6 +1595,7 @@
 <entry key="rule|text|R-FIG-XB6">Als 'Rechtsgrondslag' (BT-01) 'Richtlijn 2014/25/EU' is, kan 'De procedure wordt versneld' (BT-106) alleen 'Ja' zijn als 'Type procedure' (BT-105) 'Openbaar', 'Niet-openbaar', 'Onderhandelingsprocedure met voorafgaande oproep tot mededinging / mededingingsprocedure met onderhandeling' of 'Concurrentiegerichte dialoog' is</entry>
 <entry key="rule|text|R-FII-O9O">'Beschrijving' (BT-762-notice) mag niet langer zijn dan 6.000 tekens</entry>
 <entry key="rule|text|R-FIS-JDP">'Uiteindelijke begunstigde eigenaar' (OPT-160-UBO) is niet toegestaan</entry>
+<entry key="rule|text|R-FJC-YA8">Een of meer codes voor 'Aanvullende aard van het contract' (BT-531-Part) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-FJL-G72">'Postadres' (BT-5101(b)-Part) mag niet langer zijn dan 400 tekens</entry>
 <entry key="rule|text|R-FJN-SJW">Als 'Type aankondiging' (BT-02) 'Aankondiging inzake het bestaan van een erkenningsregeling' is, dan moet 'Subtype aankondiging' (OPP-070) 15 zijn</entry>
 <entry key="rule|text|R-FKQ-L9Q">Er moet een taal worden gespecificeerd voor 'Beschrijving' (BT-777-Lot)</entry>
@@ -1571,6 +1611,7 @@
 <entry key="rule|text|R-FN7-Y5E">'Adres van de aanbestedingsstukken' (BT-15-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-FO2-OOM">'Toewijzing van inkomsten' (OPP-032-Tender) kan niet worden herhaald</entry>
 <entry key="rule|text|R-FO6-V3G">'E-mail' (BT-506-Organization-Company) moet overeenkomen met het volgende patroon: Email</entry>
+<entry key="rule|text|R-FOG-SJL"></entry>
 <entry key="rule|text|R-FOQ-UWA">Er moet een taal worden gespecificeerd voor 'Aanvullende informatie' (BT-45-Lot)</entry>
 <entry key="rule|text|R-FPA-DWD">Als 'Type aankondiging' (BT-02) 'Aankondiging van een opdracht of concessie – standaardregeling' is, dan moet 'Subtype aankondiging' (OPP-070) 16, 17, 18, 19 of E3 zijn</entry>
 <entry key="rule|text|R-FQ2-UTZ">'Technische ID van de aanbieding' (OPT-321-Tender) moet overeenkomen met het volgende patroon: TenderID</entry>
@@ -1591,6 +1632,7 @@
 <entry key="rule|text|R-FX1-3BK">'Organisatie die nadere inlichtingen over de aanbestedingsprocedure verstrekt' (OPT-301-Part-AddInfo) kan niet worden herhaald</entry>
 <entry key="rule|text|R-FXF-GC1">'Land' (BT-5141-Lot) is niet toegestaan, wanneer: 'Plaats van uitvoering – Geografisch bereik' (BT-727-Lot) is 'Waar dan ook' of 'Overal in de Europese Economische Ruimte'</entry>
 <entry key="rule|text|R-FXL-HEO">'Gunningscriterium numerieke waarde' (BT-541-LotsGroup-ThresholdNumber) kan niet worden herhaald</entry>
+<entry key="rule|text|R-FXS-FBD">Een of meer codes voor 'ID beroep aankondiging afdeling' (BT-786-Review) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-FXT-O0Z">'Beschrijving' (BT-777-Lot-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-FYY-0NE">'De inschrijver moet op alle percelen inschrijven' (BT-763-Procedure) kan niet worden herhaald</entry>
 <entry key="rule|text|R-FZ8-OB8">'Datum van bekendmaking van de aankondiging' (OPP-123-Business) is verplicht</entry>
@@ -1614,6 +1656,7 @@
 <entry key="rule|text|R-G4L-Y99">Attribuut 'listName' moet aanwezig zijn voor 'EED lijst' (BT-811(a)-LotResult-List)</entry>
 <entry key="rule|text|R-G4U-DH2">'Postadres' (BT-5101(b)-Procedure) kan niet worden herhaald</entry>
 <entry key="rule|text|R-G51-FB4">'Plaats van uitvoering – Geografisch bereik' (BT-727-Procedure) is niet toegestaan</entry>
+<entry key="rule|text|R-G5B-4D6">Een of meer codes voor 'Aanvullende classificatie' (BT-263-Part) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-G6N-V7J">'Identificatiecode afdeling' (BT-13716-notice) is niet toegestaan</entry>
 <entry key="rule|text|R-G6R-MLP">'ID van het document van de belastingwetgeving' (OPT-111-Lot-FiscalLegis) kan niet worden herhaald</entry>
 <entry key="rule|text|R-G6W-L0L">'Grondslag voor uitsluiting' (BT-806-Procedure) moet een waarde uit de codelijst (exclusion-grounds-source) bevatten</entry>
@@ -1641,6 +1684,7 @@
 <entry key="rule|text|R-GC6-X8V">'Beschrijving van de wijzigingen' (BT-202-Contract) moet in alle officiële talen van de aankondiging aanwezig zijn</entry>
 <entry key="rule|text|R-GCQ-AYE">'Aanbiedende partij' (OPT-310-Tender) moet overeenkomen met het volgende patroon: TenderPartyID</entry>
 <entry key="rule|text|R-GCU-EMY">'Inschrijving betaling waarde' (BT-779-Tender) is niet toegestaan</entry>
+<entry key="rule|text|R-GCW-JSQ">Een of meer codes voor 'Specifieke IPI-maatregel' (BT-685-LotResult) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-GDR-P7A">'Naam' (BT-632-Lot) mag niet langer zijn dan 400 tekens</entry>
 <entry key="rule|text|R-GE6-KC0">'Beschrijving' (BT-745-Lot-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-GFD-SH3">'Beschrijving' (BT-540-Lot) mag niet langer zijn dan 6.000 tekens</entry>
@@ -1696,6 +1740,7 @@
 <entry key="rule|text|R-GYM-04B">Er moet een taal worden gespecificeerd voor 'Rechtsvorm die moet worden aangenomen door een combinatie van inschrijvers aan wie een opdracht wordt gegund' (BT-76-Lot)</entry>
 <entry key="rule|text|R-GYS-QL9">'Vermoedelijke datum waarop een aankondiging van een opdracht in het kader van deze procedure zal worden bekendgemaakt' (BT-127-notice) is niet toegestaan</entry>
 <entry key="rule|text|R-H1B-C4O">Attribuut 'listName' moet aanwezig zijn voor 'Code voor de verdeling van de inkomsten uit kaartverkoop' (OPP-035-Tender-List)</entry>
+<entry key="rule|text|R-H1O-WM9">Een of meer codes voor 'Talen waarin de aanbestedingsstukken (of delen ervan) niet-officieel beschikbaar zijn' (BT-737-Part) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-H1W-J6T">'Financiële regeling' (BT-77-Lot) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
 <entry key="rule|text|R-H1X-510">'Aanvullende categorieën kopers' (BT-111-Lot) mag niet langer zijn dan 6.000 tekens</entry>
 <entry key="rule|text|R-H28-5VO">'ID beroep' (BT-784-Review) mag niet langer zijn dan 100 tekens</entry>
@@ -1808,6 +1853,7 @@
 <entry key="rule|text|R-I74-V9N">'Rechtvaardiging waarom elektronische indiening niet mogelijk is' (BT-19-Lot) moet een waarde uit de codelijst (no-esubmission-justification) bevatten</entry>
 <entry key="rule|text|R-I7G-1DZ">'ID resultaat perceel' (BT-13713-LotResult) moet zijn gekoppeld aan een bestaande 'Perceel' (BT-137-Tender)</entry>
 <entry key="rule|text|R-I7I-20Q">'De uitvoering is voorbehouden aan een bepaald beroep. Verwijzing naar de wettelijke basis' (OPT-070-Lot) moet in alle officiële talen van de aankondiging aanwezig zijn</entry>
+<entry key="rule|text|R-I7U-HEX"></entry>
 <entry key="rule|text|R-I7U-TJA">'Talen waarin de aanbestedingsstukken (of delen ervan) niet-officieel beschikbaar zijn' (BT-737-Lot) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-I82-B1Z">Er moet een taal worden gespecificeerd voor 'Beschrijving' (BT-67(b)-Procedure)</entry>
 <entry key="rule|text|R-I8A-14Q">'Identificatiecode van EU-fondsen' (BT-5010-Lot) kan niet worden herhaald</entry>
@@ -1819,6 +1865,7 @@
 <entry key="rule|text|R-I9A-UIE">'Organisatie die inschrijvingen verwerkt' (OPT-301-Part-TenderEval) moet overeenkomen met het volgende patroon: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-I9F-1WR">'Nadere bijzonderheden over EU-fondsen' (BT-6140-Lot-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-I9N-17I">'Een veiligheidsmachtiging is vereist' (BT-578-Lot) mag geen voorafgaande of volgende spaties hebben</entry>
+<entry key="rule|text|R-IA8-2MI">Een of meer codes voor 'Nationaliteit van de eigenaar' (BT-706-UBO) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-IAB-TIB">'Onderverdeling land (NUTS)' (BT-507-Business) is niet toegestaan</entry>
 <entry key="rule|text|R-IAO-UZA">'Adres van de aanbestedingsstukken' (BT-15-Lot) moet overeenkomen met het volgende patroon: URL</entry>
 <entry key="rule|text|R-IAP-K2Y">Als 'Aard van het contract' (BT-23) 'Diensten' is en 'Type classificator' (BT-26) CPV is, dan moet 'Belangrijkste classificatie' (BT-262) beginnen met 49 tot 98</entry>
@@ -1836,6 +1883,7 @@
 <entry key="rule|text|R-IDO-DNT">Een organisatie die optreedt als hoofdaannemer kan geen 'Andere contactpunten' hebben</entry>
 <entry key="rule|text|R-IDP-M6E">'Alle eventuele opdrachten voor diensten na de prijsvraag worden aan een van de winnaars gegund' (BT-41-Lot) is verplicht</entry>
 <entry key="rule|text|R-IE4-78B">'Dit perceel zal opnieuw worden aanbesteed' (BT-634-Lot) moet een waarde uit de codelijst (indicator) bevatten</entry>
+<entry key="rule|text|R-IE5-RYC">Een of meer codes voor 'De rechtsgrondslag uit hoofde van de richtlijn schone voertuigen om vast te stellen welke categorie aanbestedingsprocedures van toepassing is' (BT-735-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-IEQ-Y52">'Uitzondering op de toepassing van de IPI-maatregel' (BT-687-LotResult) kan niet worden herhaald</entry>
 <entry key="rule|text|R-IEU-4Q4">'Organisatie of specifiek contactpunt' (OPT-301-Lot-ReviewInfo-Scheme) moet een waarde uit de codelijst (player-type) bevatten</entry>
 <entry key="rule|text|R-IF7-MO3">'Belangrijkste classificatie' (BT-262-Part) is verplicht</entry>
@@ -1865,6 +1913,7 @@
 <entry key="rule|text|R-IO8-427">'De koper behoudt zich het recht voor de opdracht zonder verdere onderhandelingen te gunnen op basis van de oorspronkelijke inschrijvingen' (BT-120-Lot) kan niet worden herhaald</entry>
 <entry key="rule|text|R-IOH-BFA">'Andere rechtvaardiging' (BT-135-Procedure) kan slechts eenmaal aanwezig zijn voor elke taal</entry>
 <entry key="rule|text|R-IOS-9NX">'Beschrijving sancties en beloningen' (OPP-034-Tender) moet in alle officiële talen van de aankondiging aanwezig zijn</entry>
+<entry key="rule|text|R-IOZ-EX2">Een of meer codes voor 'Identificatiecode van EU-fondsen' (BT-5010-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-IP8-TT8">'Rechtvaardiging' (BT-755-Lot) is verplicht, wanneer: Toegankelijkheidscriteria zijn niet inbegrepen met een rechtvaardiging.</entry>
 <entry key="rule|text|R-IQ0-79Q">'Onderverdeling land (NUTS)' (BT-5071-Procedure) moet overeenkomen met een van de NUTS-codes voor de opgegeven 'Land' (BT-5141-Procedure)</entry>
 <entry key="rule|text|R-IQ6-ORT">'Website-adres van de milieuwetgeving' (OPT-120-Part-EnvironLegis) kan niet worden herhaald</entry>
@@ -1918,6 +1967,7 @@
 <entry key="rule|text|R-J61-TQ6">Er moet een taal worden gespecificeerd voor 'Aanvullende categorieën kopers' (BT-111-Lot)</entry>
 <entry key="rule|text|R-J67-ID9">'Type procedure' (BT-105-Procedure) moet een waarde uit de codelijst (procedure-type-22) bevatten</entry>
 <entry key="rule|text|R-J6A-ZY4">'Beschrijving' (BT-122-Lot) is niet toegestaan</entry>
+<entry key="rule|text|R-J7E-Z3K">Een of meer codes voor 'Grondslag voor uitsluiting' (BT-806-Procedure) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-J7T-D1R">'Code voor de motivering van niet-openbaarmaking' (BT-197-notice) is niet toegestaan, wanneer: 'Veld om later te publiceren' (BT-195-notice) is leeg</entry>
 <entry key="rule|text|R-J7W-X4X">'ID van het document van de arbeidswetgeving' (OPT-113-Part-EmployLegis) kan niet worden herhaald</entry>
 <entry key="rule|text|R-J81-2RF">'Naam' (BT-632-Part) mag niet langer zijn dan 400 tekens</entry>
@@ -1950,6 +2000,7 @@
 <entry key="rule|text|R-JHH-8H4">'Postadres' (BT-510(c)-Organization-TouchPoint) is niet toegestaan</entry>
 <entry key="rule|text|R-JHH-W2J">'Aard van het contract' (BT-23-Lot) is verplicht</entry>
 <entry key="rule|text|R-JHP-6IR">'Koper' (OPT-300-Procedure-Buyer) kan niet worden herhaald</entry>
+<entry key="rule|text|R-JI0-FGD">Een of meer codes voor 'Organisatie die de betaling uitvoert' (OPT-301-LotResult-Paying) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-JJ6-NWN">'Datum van registratie' (OPP-113-Business-European) is niet toegestaan, wanneer: Is van toepassing op de EU-bedrijfsregistratie</entry>
 <entry key="rule|text|R-JJ9-LJU">'Type van de ontvangen inschrijvingen' (BT-760-LotResult) is verplicht, wanneer: De waarde gekozen voor 'Selectiestatus winnaar' (BT-142-LotResult) is niet gelijk aan 'Er is nog geen winnaar gekozen, maar de mededinging loopt nog.', en (de waarde gekozen voor 'Selectiestatus winnaar' (BT-142-LotResult) is niet gelijk aan 'Er is geen winnaar gekozen en de mededinging is gesloten.' of 'De reden waarom geen winnaar is gekozen' (BT-144-LotResult) is niet gelijk aan 'Er zijn geen inschrijvingen, verzoeken tot deelname of projecten ontvangen'), en (het gaat niet om een contract binnen een 'Raamovereenkomst, zonder hernieuwde oproep tot mededinging').</entry>
 <entry key="rule|text|R-JJO-Y8P">Attribuut 'schemeName' moet aanwezig zijn voor 'Registratienummer' (BT-501-Business-National-Scheme)</entry>
@@ -1976,6 +2027,7 @@
 <entry key="rule|text|R-JQM-K79">'Postadres' (BT-5101(a)-Part) kan niet worden herhaald</entry>
 <entry key="rule|text|R-JRA-L3U">'Geraamde inkomsten afkomstig van de koper die de concessie verleende' (BT-160-Tender-Currency) moet een waarde uit de codelijst (currency) bevatten</entry>
 <entry key="rule|text|R-JS1-NVO">'Type classificator' (BT-26(m)-Part) moet een waarde uit de codelijst (classification-type) bevatten</entry>
+<entry key="rule|text|R-JS4-9RM">Een of meer codes voor 'Aanbieder van aanbestedingsdiensten' (OPT-300-Procedure-SProvider) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-JS4-MVI">Statistieken van ontvangen inschrijvingen: 'Ontvangen inschrijvingen of verzoeken tot deelname' (BT-146) mag niet lager zijn dan de som van de ontvangen niet-ontvankelijke inschrijvingen (BT-741) en de ontvangen niet-gecontroleerde inschrijvingen (BT-742)</entry>
 <entry key="rule|text|R-JSY-DPU">'De procedure zal in opeenvolgende fasen plaatsvinden. Na de tweede fase kunnen in elke volgende fase enkele deelnemers worden geëlimineerd.' (BT-52-Lot) kan niet worden herhaald</entry>
 <entry key="rule|text|R-JT4-6G1">'Postadres' (BT-510(c)-Business) is niet toegestaan, wanneer: 'Postadres' (BT-510(b)-Business) is niet ingevuld</entry>
@@ -1983,6 +2035,7 @@
 <entry key="rule|text|R-JU1-PZN">'Minimumaantal gegadigden dat voor de tweede fase van de procedure moet worden uitgenodigd' (BT-50-Lot) is verplicht, wanneer: 'Type procedure' (BT-105) is niet 'Openbaar', 'Andere procedure in één fase' of 'Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging'.</entry>
 <entry key="rule|text|R-JU4-93S">'Duur waarin de aanbieding geldig moet blijven' (BT-98-Lot) is verplicht, wanneer: 'Type procedure' (BT-105-Procedure) is 'Openbaar'</entry>
 <entry key="rule|text|R-JUK-VQC">'Fax' (BT-739-Business) moet overeenkomen met het volgende patroon: PhoneNumber</entry>
+<entry key="rule|text|R-JV0-5SU">Een of meer codes voor 'De rechtsgrondslag uit hoofde van de richtlijn schone voertuigen om vast te stellen welke categorie aanbestedingsprocedures van toepassing is' (BT-735-LotResult) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-JVA-772">'Voorbehouden deelname' (BT-71-Part) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-JVP-HA1">'Beschrijving' (BT-24-Procedure-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-JVS-OT0">'Aankoopcentrale die overheidsopdrachten gunt of raamovereenkomsten sluit voor werken, leveringen of diensten die voor andere kopers bestemd zijn' (OPP-051-Organization) moet een waarde uit de codelijst (indicator) bevatten</entry>
@@ -1995,6 +2048,7 @@
 <entry key="rule|text|R-JY1-HQZ">'Aantal klagers' (BT-712(a)-LotResult) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-JY3-XUO">'Talen waarin de aanbestedingsstukken (of delen ervan) niet-officieel beschikbaar zijn' (BT-737-Part) kan niet worden herhaald</entry>
 <entry key="rule|text|R-JY6-ZCA">'Het gaat om een dynamisch aankoopsysteem' (BT-766-Lot) is niet toegestaan</entry>
+<entry key="rule|text|R-JZ8-LHZ"></entry>
 <entry key="rule|text|R-JZT-ARM">Er moet een taal worden gespecificeerd voor 'Rechtvaardiging voor het niet vermelden van de weging van de gunningscriteria' (BT-733-LotsGroup)</entry>
 <entry key="rule|text|R-K2B-HVV">'Aanvullende informatie' (BT-772-Lot) kan slechts eenmaal aanwezig zijn voor elke taal</entry>
 <entry key="rule|text|R-K2D-YUJ">Als 'Type aankondiging' (BT-02) 'Aankondiging van wijziging contract' is, dan moet 'Subtype aankondiging' (OPP-070) 38, 39 of 40 zijn</entry>
@@ -2018,6 +2072,7 @@
 <entry key="rule|text|R-K82-PDC">Attribuut 'currencyID' moet aanwezig zijn voor 'Maximumwaarde van de raamovereenkomst' (BT-271-LotsGroup-Currency)</entry>
 <entry key="rule|text|R-K83-E0W">'Type onregelmatigheid beroep' (BT-791-Review) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-K8J-Z02">'Identificatiecode van het contract' (BT-150-Contract) mag niet langer zijn dan 100 tekens</entry>
+<entry key="rule|text|R-K9C-3NQ">Een of meer codes voor 'Type genoegdoening beroep' (BT-792-Review) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-K9C-M9T">'Alle eventuele opdrachten voor diensten na de prijsvraag worden aan een van de winnaars gegund' (BT-41-Lot) moet een waarde uit de codelijst (indicator) bevatten</entry>
 <entry key="rule|text|R-K9F-94S">'Beschrijving van het selectiecriterium' (BT-750-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-K9N-G9A">'Rechtvaardiging voor de looptijd van de raamovereenkomst' (BT-109-Lot) is niet toegestaan, wanneer: De looptijd van het perceel moet langer zijn dan vier jaar</entry>
@@ -2035,6 +2090,7 @@
 <entry key="rule|text|R-KCK-FII">'Beschrijving van de wijzigingen' (BT-141(a)-notice) is niet toegestaan, wanneer: 'Identificatiecode afdeling' (BT-13716-notice) is niet ingevuld</entry>
 <entry key="rule|text|R-KCP-BOB">Attribuut 'schemeName' moet aanwezig zijn voor 'Organisatie die deze rol vervult' (OPT-300-Contract-Signatory-Scheme)</entry>
 <entry key="rule|text|R-KDE-3U3">Attribuut 'schemeName' moet aanwezig zijn voor 'Identificatie van de beoordelingsinstantie' (BT-807-Review-Scheme)</entry>
+<entry key="rule|text|R-KDN-YQK"></entry>
 <entry key="rule|text|R-KDS-XM8">'Organisatie voor beroepsprocedures' (OPT-301-Lot-ReviewOrg) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-KDT-87Z">Attribuut 'listName' moet aanwezig zijn voor 'De procedure wordt versneld' (BT-106-Procedure-List)</entry>
 <entry key="rule|text|R-KDY-JH5">'Omvang van de ondernemer' (BT-165-Organization-Company) kan niet worden herhaald</entry>
@@ -2154,6 +2210,7 @@
 <entry key="rule|text|R-LRO-7N2">Als 'Type aankondiging' (BT-02) 'Aankondiging van de uitslag van een prijsvraag voor ontwerpen' is, dan moet 'Subtype aankondiging' (OPP-070) 36 of 37 zijn</entry>
 <entry key="rule|text|R-LRR-EKP">'Financiële regeling' (BT-77-Lot) kan slechts eenmaal aanwezig zijn voor elke taal</entry>
 <entry key="rule|text|R-LS1-XHT">'Beschrijving' (BT-24-Procedure) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
+<entry key="rule|text|R-LSI-MIJ">Een of meer codes voor 'Reden voor wijziging' (BT-200-Contract) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-LSL-GT5">'Telefoon' (BT-503-UBO) kan niet worden herhaald</entry>
 <entry key="rule|text|R-LSQ-KB2">De waarden voor de volgorde van belangrijkheid in 'Gunningscriterium numerieke waarde' (BT-541) moeten gehele getallen zijn</entry>
 <entry key="rule|text|R-LSR-W0O">'Varianten' (BT-63-Lot) moet een waarde uit de codelijst (permission) bevatten</entry>
@@ -2175,6 +2232,7 @@
 <entry key="rule|text|R-LWO-QQO">Als 'Voorbehouden deelname' (BT-71) 'Deelname is voorbehouden aan organisaties die een openbaredienstverleningstaak vervullen en aan andere relevante voorwaarden in de wetgeving voldoen.' is, dan moet 'Looptijd' (BT-36) lager of gelijk zijn aan drie jaar, of moet 'Begindatum' (BT-536) eerder zijn dan 'Einddatum van de duur' (BT-537) met een maximum van drie jaar</entry>
 <entry key="rule|text|R-LX4-GC8">'De procedure zal in opeenvolgende fasen plaatsvinden. Na de tweede fase kunnen in elke volgende fase enkele deelnemers worden geëlimineerd.' (BT-52-Lot) is niet toegestaan, wanneer: 'Type procedure' (BT-105) is 'Openbaar' of 'Andere procedure in één fase' of 'Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging'</entry>
 <entry key="rule|text|R-LY5-Y08">'Contactpunt' (BT-502-Organization-Company) kan niet worden herhaald</entry>
+<entry key="rule|text|R-LYL-6W2"></entry>
 <entry key="rule|text|R-LYN-FA4">'Organisatie die inschrijvingen ontvangt' (OPT-301-Part-TenderReceipt) is niet toegestaan</entry>
 <entry key="rule|text|R-LYW-6GA">'Aanvullende informatie' (BT-728-Part) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
 <entry key="rule|text|R-LZZ-5XE">'Fax' (BT-739-UBO) is niet toegestaan, wanneer: 'Officiële naam' (BT-500-UBO) is niet ingevuld</entry>
@@ -2182,6 +2240,7 @@
 <entry key="rule|text|R-M0D-1YQ">Attribuut 'listName' moet aanwezig zijn voor 'Rechtvaardiging waarom elektronische indiening niet mogelijk is' (BT-19-Lot-List)</entry>
 <entry key="rule|text|R-M0R-60V">'Postcode' (BT-5121-Lot) is niet toegestaan, wanneer: 'Stad' (BT-5131) is niet ingevuld</entry>
 <entry key="rule|text|R-M0S-4UQ">'Beroep datum ingetrokken' (BT-797-Review) is niet toegestaan, wanneer: 'Beroep ingetrokken' (BT-796-Review) is niet ingesteld op 'ja'</entry>
+<entry key="rule|text|R-M0W-ZDV">Een of meer codes voor 'Talen waarin de aanbestedingsstukken officieel beschikbaar zijn' (BT-708-Part) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-M0Y-T7P">'Datum waarop de winnaar is gekozen' (BT-1451-Contract) is niet toegestaan, wanneer: 'Technische ID van het contract' (OPT-316-Contract) is niet ingevuld</entry>
 <entry key="rule|text|R-M1R-PVG">'Onderverdeling land (NUTS)' (BT-507-Organization-TouchPoint) is verplicht, wanneer: 'Land' (BT-514-Organization-TouchPoint) heeft NUTS-codes.</entry>
 <entry key="rule|text|R-M1W-HGJ">'Beschrijving' (BT-554-Tender) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
@@ -2233,6 +2292,7 @@
 <entry key="rule|text|R-MJ6-YA8">'Maximumaantal deelnemers' (BT-113-Lot) moet minimaal gelijk zijn aan 0. 'Maximumaantal deelnemers' (BT-113-Lot) mag maximaal gelijk zijn aan 9999</entry>
 <entry key="rule|text|R-MJS-M95">'Beschrijving van de methode die moet worden gebruikt als de weging niet aan de hand van criteria kan worden uitgedrukt' (BT-543-LotsGroup) is niet toegestaan, wanneer: 'Gunningscriterium numerieke waarde' (BT-541-LotsGroup) is niet leeg</entry>
 <entry key="rule|text|R-MKN-TDC">'Activiteit van de aanbestedende dienst' (BT-10-Procedure-Buyer) moet een waarde uit de codelijst (authority-activity) bevatten</entry>
+<entry key="rule|text|R-MKU-QPQ">Een of meer codes voor 'Type onregelmatigheid beroep' (BT-791-Review) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-MKU-T6V">'Postcode' (OPP-111-Business) is verplicht, wanneer: 'Registratienummer' (BT-501-Business-European) is ingevuld.</entry>
 <entry key="rule|text|R-MKV-GB2">'Type classificator' (BT-26(m)-Lot) is niet toegestaan, wanneer: 'Belangrijkste classificatie' (BT-262-Lot) is niet ingevuld</entry>
 <entry key="rule|text|R-MLA-LYX">'Eindpunt voor informatie-uitwisseling (URL)' (BT-509-Organization-TouchPoint) kan niet worden herhaald</entry>
@@ -2274,6 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Adres voor indiening' (BT-18-Lot) moet overeenkomen met het volgende patroon: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Aard van de vervoersdiensten' (OPP-040-Procedure) kan niet worden herhaald</entry>
 <entry key="rule|text|R-MY2-0SB">'Technische ID van het contract' (OPT-316-Contract) moet overeenkomen met het volgende patroon: ContractID</entry>
+<entry key="rule|text|R-MYC-2V3">'field|name|BT-262-Lot' (BT-262-Lot) en 'field|name|BT-263-Lot' (BT-263-Lot) moeten anders zijn</entry>
 <entry key="rule|text|R-MYZ-6HR">'Er zijn maatregelen inzake het instrument voor internationale overheidsopdrachten van toepassing' (BT-684-Lot) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-MZJ-ZZT">Attribuut 'listName' moet aanwezig zijn voor 'Aard van de vervoersdiensten' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Maximumwaarde van de raamovereenkomst' (BT-709-LotResult) is niet toegestaan, wanneer: Er is geen raamovereenkomst bij betrokken</entry>
@@ -2302,6 +2363,7 @@
 <entry key="rule|text|R-N84-P14">'Maximumwaarde van de raamovereenkomst' (BT-271-Procedure) kan niet worden herhaald</entry>
 <entry key="rule|text|R-N8K-ETT">'Maximumwaarde van de raamovereenkomsten in deze aankondiging' (BT-118-NoticeResult) is niet toegestaan</entry>
 <entry key="rule|text|R-N8L-J6D">'Beschrijving' (BT-95-Lot) is niet toegestaan, wanneer: 'Dit is een periodiek terugkerende aanbesteding' (BT-94-Lot) is niet 'ja'</entry>
+<entry key="rule|text|R-N8O-ZTD">Een of meer codes voor 'Voorbehouden deelname' (BT-71-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-N8R-LJM">'Het gebruik van criteria inzake de toegankelijkheid voor personen met een handicap in de technische specificaties' (BT-754-Lot) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-N8Z-537">'De winnaar is genoteerd op een gereglementeerde markt' (BT-746-Organization) kan niet worden herhaald</entry>
 <entry key="rule|text|R-N98-U8D">'Groep niet-openbaar gemaakte informatie' (BT-195-notice) kan niet worden herhaald</entry>
@@ -2321,6 +2383,7 @@
 <entry key="rule|text|R-NC5-EDU">'Rechtsgrondslag van de procedure' (BT-01-notice) moet een waarde uit de codelijst (legal-basis-4) bevatten</entry>
 <entry key="rule|text|R-NCJ-HEI">'Verwijzing naar het contract' (OPT-315-LotResult) is niet toegestaan, wanneer: 'Selectiestatus winnaar' (BT-142-LotResult) is niet 'Er is ten minste één winnaar gekozen.'; 'Technische ID van het perceelresultaat (RES-XXX)' (OPT-322) is niet ingevuld</entry>
 <entry key="rule|text|R-ND0-BYD">'Internetadres' (BT-505-Organization-Company) kan niet worden herhaald</entry>
+<entry key="rule|text|R-NDT-RX2"></entry>
 <entry key="rule|text|R-NDZ-7WH">'Identificatie van de aanvrager van de beoordeling' (BT-808-Review) is niet toegestaan, wanneer: 'Beroep of besluit' (BT-783-Review) is niet aanwezig</entry>
 <entry key="rule|text|R-NE3-BFZ">'Aanvullende aard van het contract' (BT-531-Procedure) is niet toegestaan, wanneer: 'Aard van het contract' (BT-23-Procedure) is niet ingevuld</entry>
 <entry key="rule|text|R-NEB-QC8">'Postadres' (BT-510(b)-Organization-TouchPoint) is niet toegestaan</entry>
@@ -2335,18 +2398,17 @@
 <entry key="rule|text|R-NGI-VCO">'Type verleende dienst' (OPT-030-Procedure-SProvider) kan niet worden herhaald</entry>
 <entry key="rule|text|R-NGV-GYI">'Er wordt een elektronische veiling gehouden op het volgende adres' (BT-123-Lot) is niet toegestaan, wanneer: 'Er wordt gebruikgemaakt van een elektronische veiling' (BT-767-Lot) is niet 'ja'</entry>
 <entry key="rule|text|R-NGY-CKS">Er moet een taal worden gespecificeerd voor 'Titel beroep' (BT-788-Review)</entry>
-<entry key="rule|text|R-NHJ-EEF">Als 'Rechtsgrondslag' (BT-01) 'Richtlijn 2014/24/EU' of 'Verordening (EU, Euratom) 2018/1046' is en 'Type aankondiging' (BT-02) 'Aankondiging van een opdracht of concessie – standaardregeling' is en 'Type procedure' (BT-105) 'Niet-openbaar' is, dan moet 'Minimumaantal gegadigden dat voor de tweede fase van de procedure moet worden uitgenodigd' (BT-50) groter zijn dan vier</entry>
 <entry key="rule|text|R-NHL-J8N">'Maximumwaarde van de raamovereenkomst' (BT-271-Lot) is niet toegestaan, wanneer: Er is geen raamovereenkomst in het perceel</entry>
 <entry key="rule|text|R-NHM-QS9">'Titel' (BT-21-Procedure) is niet toegestaan</entry>
 <entry key="rule|text|R-NHR-1G9">'Er zijn maatregelen inzake het instrument voor internationale overheidsopdrachten van toepassing' (BT-684-Lot) kan niet worden herhaald</entry>
 <entry key="rule|text|R-NHX-M6G">Er moet een taal worden gespecificeerd voor 'Beschrijving' (BT-762-notice)</entry>
+<entry key="rule|text|R-NI6-766">Een of meer codes voor 'Aanvullende classificatie' (BT-263-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-NIF-YFB">'E-mail' (BT-506-Organization-TouchPoint) kan niet worden herhaald</entry>
 <entry key="rule|text|R-NII-VGS">'Maximumwaarde van de raamovereenkomsten in deze groep percelen' (BT-156-NoticeResult) kan niet worden herhaald</entry>
 <entry key="rule|text|R-NIK-TDL">'Aanvullende aard van het contract' (BT-531-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-NJ3-HMC">'Naam van de publicatie' (OPP-120-Business) is verplicht</entry>
 <entry key="rule|text|R-NJF-SY5">'Code voor de verdeling van de inkomsten uit kaartverkoop' (OPP-035-Tender) is niet toegestaan</entry>
 <entry key="rule|text|R-NJK-AW2">'Beschrijving van de opties' (BT-54-Lot) kan slechts eenmaal aanwezig zijn voor elke taal</entry>
-<entry key="rule|text|R-NK0-YUT">Als 'Rechtsgrondslag' (BT-01) 'Richtlijn 2014/24/EU' is en 'Type aankondiging' (BT-02) 'Aankondiging van een opdracht of concessie – standaardregeling' is en 'Type procedure' (BT-105) 'Innovatiepartnerschap' is, dan moet 'Minimumaantal gegadigden dat voor de tweede fase van de procedure moet worden uitgenodigd' (BT-50) groter zijn dan twee</entry>
 <entry key="rule|text|R-NKJ-0QQ">'Activiteit van de aanbestedende instantie' (BT-610-Procedure-Buyer) is verplicht</entry>
 <entry key="rule|text|R-NLB-1WP">'Duur waarin de aanbieding geldig moet blijven' (OPA-98-Lot-Number) is niet toegestaan, wanneer: De waarde van 'Type procedure' (BT-105) is niet gelijk aan 'Openbaar' of 'Andere procedure in één fase'</entry>
 <entry key="rule|text|R-NM6-ZNV">'Innovatiegericht aanbesteden' (BT-776-Lot) kan niet worden herhaald</entry>
@@ -2356,11 +2418,13 @@
 <entry key="rule|text|R-NO4-JU5">'Buitenlandse subsidies maatregelen' (BT-682-Tender) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-NO5-2UV">'EED lijst (basis)' (BT-811(a)-Lot) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-NPA-RR6">'Beschrijving' (BT-732-Lot-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
+<entry key="rule|text|R-NPB-DVC"></entry>
 <entry key="rule|text|R-NQR-1YP">'Identificatiecode van de procedure' (BT-04-notice) is verplicht</entry>
 <entry key="rule|text|R-NQS-0BU">'Aankoopcentrale die voor andere kopers bestemde goederen en/of diensten koopt' (OPP-052-Organization) moet een waarde uit de codelijst (indicator) bevatten</entry>
 <entry key="rule|text|R-NR2-XSY">'Deze aankondiging bevat informatie die relevant is voor' (OPP-100-Business) kan niet worden herhaald</entry>
 <entry key="rule|text|R-NRA-9OD">'Technische ID van de organisatie (ORG-XXX)' (OPT-200-Organization-Company) moet overeenkomen met het volgende patroon: OrganizationID</entry>
 <entry key="rule|text|R-NRM-M6T">'Beschrijving' (BT-24-Lot) moet in alle officiële talen van de aankondiging aanwezig zijn</entry>
+<entry key="rule|text|R-NRO-EET"></entry>
 <entry key="rule|text|R-NRP-9LX">'Aanvullende informatie' (BT-300-Procedure) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
 <entry key="rule|text|R-NS6-OYF">'Plaats van uitvoering – Geografisch bereik' (BT-727-Part) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-NSE-K67">'Nadere bijzonderheden over EU-fondsen' (BT-6140-Lot) is niet toegestaan</entry>
@@ -2406,7 +2470,9 @@
 <entry key="rule|text|R-O6D-MVO">'Titel' (BT-21-Procedure-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-O6I-37D">'De uitvoering is voorbehouden aan een bepaald beroep. Verwijzing naar de wettelijke basis' (OPT-070-Lot) is verplicht, wanneer: 'De uitvoering van de opdracht moet plaatsvinden binnen het kader van programma’s voor maatwerkbedrijven' (BT-736-Lot) is 'ja'.</entry>
 <entry key="rule|text|R-O7H-UC3">'Beschrijving van de methode die moet worden gebruikt als de weging niet aan de hand van criteria kan worden uitgedrukt' (BT-543-LotsGroup) moet in alle officiële talen van de aankondiging aanwezig zijn</entry>
+<entry key="rule|text|R-O7M-33I">Een of meer codes voor 'Identificatie van de vorige aankondiging van een contracttoewijzing' (BT-1501(n)-Contract) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-O7T-C62">Statistieken van ontvangen inschrijvingen: Het totale aantal ontvangen 'Inschrijvingen' (BT-759-LotResult[BT-760-LotResult = tenders]) moet ten minste 1 zijn als het perceel is gegund en ten minste 1 contract is ondertekend</entry>
+<entry key="rule|text|R-O7Z-LMR"></entry>
 <entry key="rule|text|R-O8D-DU9">'Looptijd' (BT-36-Part-Unit) moet een waarde uit de codelijst (duration-unit) bevatten</entry>
 <entry key="rule|text|R-O8T-P6S">'Naam' (BT-734-LotsGroup) kan slechts eenmaal aanwezig zijn voor elke taal</entry>
 <entry key="rule|text|R-O9X-JA8">'Beschrijving' (BT-540-Lot) is niet toegestaan</entry>
@@ -2452,6 +2518,7 @@
 <entry key="rule|text|R-OO2-8CS">'Postcode' (BT-512-Organization-Company) is verplicht, wanneer: Het land van de organisatie (BT-514-Organization-Company) gebruikt postcodes</entry>
 <entry key="rule|text|R-OO4-S8S">'Beroep ingetrokken redenen' (BT-798-Review-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-OOP-5JO">'Geraamde waarde exclusief btw' (BT-27-LotsGroup) kan niet worden herhaald</entry>
+<entry key="rule|text|R-OOW-K37">Een of meer codes voor 'Identificatiecode afdeling' (BT-13716-notice) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-OP5-SFT">'Beschrijving van de uitsluitingsgronden' (BT-67(b)-Procedure-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-OPB-4YL">'Beschrijving van de opties' (BT-54-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-OPL-XZL">'Datum van registratie' (OPP-113-Business-European) moet overeenkomen met het volgende patroon: Date</entry>
@@ -2467,12 +2534,14 @@
 <entry key="rule|text|R-OTN-KIC">'Andere rechtvaardiging' (BT-135-Procedure) is niet toegestaan</entry>
 <entry key="rule|text|R-OTT-AB2">'Termijn ontvangst antwoorden' (BT-800(t)-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-OUJ-1QW">'Uiterste datum voor het verkrijgen van een veiligheidsmachtiging' (BT-78-Lot) kan niet worden herhaald</entry>
+<entry key="rule|text|R-OUU-3K9">Een of meer codes voor 'Type van de ontvangen inschrijvingen' (BT-760-LotResult) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-OVA-H2C">Als 'Subtype aankondiging' (OPP-070) 'T02' is, dan moet 'Selectiestatus winnaar' (BT-142-LotResult) 'Er is ten minste één winnaar gekozen.' zijn</entry>
 <entry key="rule|text|R-OVA-HI2">'Een combinatie van inschrijvers aan wie een opdracht wordt gegund, moet een bepaalde rechtsvorm aannemen' (BT-761-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-OVA-Z75">'Programma EU-fondsen' (BT-7220-Lot) moet een waarde uit de codelijst (eu-programme) bevatten</entry>
 <entry key="rule|text|R-OVZ-GEM">'Beschrijving' (BT-09(b)-Procedure) is verplicht, wanneer: 'Toepasselijk grensoverschrijdend recht' (BT-09(a)-Procedure) is ingevuld.</entry>
 <entry key="rule|text|R-OW7-8QY">'Rechtsgrondslag van de procedure' (BT-01-notice) moet een waarde uit de codelijst (legal-basis-26) bevatten</entry>
 <entry key="rule|text|R-OWD-66B">Attribuut 'listName' moet aanwezig zijn voor 'Rechtsvorm van de koper' (BT-11-Procedure-Buyer-List)</entry>
+<entry key="rule|text|R-OWU-D67">Een of meer codes voor 'Sector van activiteiten' (OPP-105-Business) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-OWX-IL9">'Technische ID van een ontvangen aanbieding' (OPT-320-LotResult) is niet toegestaan</entry>
 <entry key="rule|text|R-OXE-TG2">Subinschrijver kan niet optreden als 'Organisatie die meer informatie geeft over beroepsprocedures'</entry>
 <entry key="rule|text|R-OXK-VNA">'Postadres' (BT-510(c)-UBO) kan niet worden herhaald</entry>
@@ -2557,6 +2626,8 @@
 <entry key="rule|text|R-PJD-QD1">'Type classificator' (BT-26(a)-Procedure) moet een waarde uit de codelijst (classification-type) bevatten</entry>
 <entry key="rule|text|R-PJF-HTA">'Einddatum van de duur' (BT-537-Lot) is niet toegestaan, wanneer: 'Begindatum' (BT-536-Lot) en 'Andere looptijd' (BT-538-Lot) zijn aanwezig, of 'Begindatum' (BT-536-Lot) en 'Looptijd' (BT-36-Lot) zijn aanwezig, of 'Andere looptijd' (BT-538-Lot) is aanwezig en gelijk aan 'Onbeperkt'</entry>
 <entry key="rule|text|R-PJU-PM5">Attribuut 'listName' moet aanwezig zijn voor 'Code vereiste voor de uitvoering' (OPT-060-Lot-List)</entry>
+<entry key="rule|text|R-PJV-Y9S"></entry>
+<entry key="rule|text|R-PJW-Z6O">Een of meer codes voor 'Organisatie die deze rol vervult' (OPT-302-Organization) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-PJX-WS0">De waarden voor de volgorde van belangrijkheid in 'Gunningscriterium numerieke waarde' (BT-541) moeten gehele getallen zijn</entry>
 <entry key="rule|text|R-PK3-69D">Attribuut 'listName' moet aanwezig zijn voor 'Andere looptijd' (BT-538-Lot-List)</entry>
 <entry key="rule|text|R-PL0-I58">'Type verleende dienst' (OPT-030-Procedure-SProvider) is verplicht, wanneer: De dienstverlener is geïdentificeerd.</entry>
@@ -2571,6 +2642,7 @@
 <entry key="rule|text|R-PPJ-5TI">'Postadres' (BT-5101(c)-Procedure) kan niet worden herhaald</entry>
 <entry key="rule|text|R-PPJ-YHZ">'Rechtsgrondslag van de procedure' (BT-01-notice) moet een waarde uit de codelijst (legal-basis-x02) bevatten</entry>
 <entry key="rule|text|R-PQ5-GN0">'Talen waarin inschrijvingen of verzoeken tot deelname kunnen worden ingediend' (BT-97-Lot) mag geen voorafgaande of volgende spaties hebben</entry>
+<entry key="rule|text|R-PQC-1EJ">'Programma EU-fondsen' (BT-7220-Lot) is niet toegestaan, wanneer: expression|name|933</entry>
 <entry key="rule|text|R-PQX-OB8">'Uiterste datum voor de ontvangst van verzoeken tot deelname' (BT-1311) moet hetzelfde zijn als 'Einddatum van de duur' (BT-537), voor een dynamisch aankoopsysteem</entry>
 <entry key="rule|text|R-PR7-YHL">'Waarde van de onderaanneming' (BT-553-Tender-Currency) moet een waarde uit de codelijst (currency) bevatten</entry>
 <entry key="rule|text|R-PRU-G8G">'Organisatie die inschrijvingen ontvangt' (OPT-301-Lot-TenderReceipt) is niet toegestaan</entry>
@@ -2690,6 +2762,7 @@
 <entry key="rule|text|R-QTW-KPY">'Registratienummer' (BT-501-Business-European) is niet toegestaan</entry>
 <entry key="rule|text|R-QU2-JJ2">Subinschrijver kan niet optreden als 'Organisatie die het contract ondertekent'</entry>
 <entry key="rule|text|R-QUR-467">'Titel' (BT-21-Procedure) is verplicht</entry>
+<entry key="rule|text|R-QUV-5GN">Een of meer codes voor 'Inbegrepen percelen' (BT-1375-Procedure) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-QV7-V0B">'Rechtvaardiging voor de looptijd van de raamovereenkomst' (BT-109-Lot) is verplicht, wanneer: De duur van het perceel is niet langer dan 7 jaar.</entry>
 <entry key="rule|text|R-QVH-SKK">Elke ontvanger van een inschrijving (OPT-301-Lot-TenderReceipt) of (OPT-301-Part-TenderReceipt) moet overeenkomen met een van de gedefinieerde organisaties (OPT-200-Organization-Company) andere contactpunten (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-QVU-VYH">'Aantal klagers' (BT-712(a)-LotResult) is niet toegestaan</entry>
@@ -2704,6 +2777,7 @@
 <entry key="rule|text|R-QZ8-IC0">'Datum van bekendmaking van de aankondiging' (OPP-123-Business) moet overeenkomen met het volgende patroon: Date</entry>
 <entry key="rule|text|R-QZB-ETK">'Toegang tot bepaalde aanbestedingsstukken is beperkt' (BT-14-Part) kan niet worden herhaald</entry>
 <entry key="rule|text|R-QZO-2Q1">'ID van de aanbestedingsdocumenten' (OPT-140-Part) is niet toegestaan</entry>
+<entry key="rule|text|R-QZV-MQW">Een of meer codes voor 'Onderaannemer' (OPT-301-Tenderer-SubCont) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-R0C-TRC">'De rechtsgrondslag uit hoofde van de richtlijn schone voertuigen om vast te stellen welke categorie aanbestedingsprocedures van toepassing is' (BT-735-Lot) kan niet worden herhaald</entry>
 <entry key="rule|text|R-R0J-MWK">'De looptijd van het contract wordt verlengd vanwege essentiële activa die nodig zijn voor het verlenen van de dienst' (OPP-020-Contract) moet een waarde uit de codelijst (indicator) bevatten</entry>
 <entry key="rule|text|R-R15-KUU">'Aanvullende informatie' (BT-45-Lot-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
@@ -2869,8 +2943,10 @@
 <entry key="rule|text|R-SRL-CUE">Attribuut 'currencyID' moet aanwezig zijn voor 'Inschrijving sancties' (BT-782-Tender-Currency)</entry>
 <entry key="rule|text|R-SRM-SIE">'De inschrijving is gerangschikt' (BT-1711-Tender) moet een waarde uit de codelijst (indicator) bevatten</entry>
 <entry key="rule|text|R-SRT-IVR">'Andere rechtvaardiging' (BT-135-Procedure) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
+<entry key="rule|text|R-SRW-OX5"></entry>
 <entry key="rule|text|R-SRY-PPE">'Er is een maximumaantal gegadigden dat voor de tweede fase van de procedure kan worden uitgenodigd' (BT-661-Lot) kan niet worden herhaald</entry>
 <entry key="rule|text|R-SS6-YEM">'Datum van wijziging van de aanbestedingsstukken' (BT-719-notice) moet overeenkomen met het volgende patroon: Date</entry>
+<entry key="rule|text|R-SS8-TXS"></entry>
 <entry key="rule|text|R-SSR-MQA">Alle waarden voor de volgorde van belangrijkheid in 'Gunningscriterium numerieke waarde' (BT-541) moeten lager of gelijk zijn aan het totale aantal voorkomens</entry>
 <entry key="rule|text|R-ST8-ZKH">'Andere looptijd' (BT-538-Lot) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-STU-Y0J">'Titel' (BT-21-LotsGroup) is niet toegestaan</entry>
@@ -2945,7 +3021,6 @@
 <entry key="rule|text|R-THI-6J9">'Toegang tot bepaalde aanbestedingsstukken is beperkt' (BT-14-Part) is niet toegestaan</entry>
 <entry key="rule|text|R-THN-2EH">'Organisatie die meer informatie geeft over beroepsprocedures' (OPT-301-Lot-ReviewInfo) is verplicht, wanneer: 'Informatie over de termijnen voor beroep' (BT-99-Lot) is niet ingevuld</entry>
 <entry key="rule|text|R-TI7-MI3">'Land' (BT-5141-Lot) moet een waarde uit de codelijst (country) bevatten</entry>
-<entry key="rule|text|R-TIF-EJ9">Als 'Rechtsgrondslag' (BT-01) anders is dan 'Andere', dan moet 'Er zal worden gebruikgemaakt van elektronische betaling' (BT-93) 'Ja' zijn</entry>
 <entry key="rule|text|R-TIJ-YEM">'Aanvullende informatie' (BT-45-Lot) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
 <entry key="rule|text|R-TIM-FW1">'Andere rechtvaardiging' (BT-135-Procedure) is verplicht, wanneer: 'Rechtvaardiging voor onderhandse gunning' (BT-136-Result) is niet ingevuld.</entry>
 <entry key="rule|text|R-TIX-LG5">'Beschrijving' (BT-732-Lot) mag niet langer zijn dan 6.000 tekens</entry>
@@ -3008,6 +3083,7 @@
 <entry key="rule|text|R-U42-PTX">'Rechtsvorm die moet worden aangenomen door een combinatie van inschrijvers aan wie een opdracht wordt gegund' (BT-76-Lot) moet in alle officiële talen van de aankondiging aanwezig zijn</entry>
 <entry key="rule|text|R-U4G-HRO">'Telefoon' (BT-503-Organization-TouchPoint) is niet toegestaan</entry>
 <entry key="rule|text|R-U4U-H53">'Code' (BT-67(a)-Procedure) moet een waarde uit de codelijst (exclusion-ground) bevatten</entry>
+<entry key="rule|text|R-U5C-1IG">Een of meer codes voor 'Aard van de vermeende onregelmatigheid' (BT-636-LotResult) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-U67-LR2">'Code sancties en beloningen' (OPP-033-Tender) kan niet worden herhaald</entry>
 <entry key="rule|text|R-U6R-3XA">'Maximumwaarde van de raamovereenkomst' (BT-271-Procedure) is niet toegestaan, wanneer: In geen van de percelen is er een raamovereenkomst</entry>
 <entry key="rule|text|R-U7F-U45">'Tijdstip van de openbare opening' (BT-132(t)-Lot) moet overeenkomen met het volgende patroon: Time</entry>
@@ -3075,6 +3151,7 @@
 <entry key="rule|text|R-UW7-5K0">'Vergoeding beroep' (BT-795-Review) moet overeenkomen met het volgende patroon: AmountValue</entry>
 <entry key="rule|text|R-UX0-FK9">Attribuut 'listName' moet aanwezig zijn voor 'Een geavanceerd(e) of gekwalificeerd(e) elektronisch(e) handtekening of zegel (zoals omschreven in Verordening (EU) nr. 910/2014) is vereist' (BT-744-Lot-List)</entry>
 <entry key="rule|text|R-UX9-G3Z">'De inschrijving is een variant' (BT-193-Tender) is niet toegestaan, wanneer: De procedure voor het perceel is voltooid en is niet gegund</entry>
+<entry key="rule|text|R-UXA-3RW"></entry>
 <entry key="rule|text|R-UZN-BY6">'Aard van de vermeende onregelmatigheid' (BT-636-LotResult) kan niet worden herhaald</entry>
 <entry key="rule|text|R-UZN-OE3">'Bron van selectiecriteria' (BT-821-Lot) kan niet worden herhaald</entry>
 <entry key="rule|text|R-V00-H0E">'Omvang van de ondernemer' (BT-165-Organization-Company) mag geen voorafgaande of volgende spaties hebben</entry>
@@ -3207,6 +3284,7 @@
 <entry key="rule|text|R-W4X-DYE">Statistieken van ontvangen inschrijvingen: Het totale aantal 'Inschrijvingen van inschrijvers die in landen buiten de Europese Economische Ruimte geregistreerd zijn' (BT-760-LotResult = t-no-eea) moet precies één keer worden opgegeven</entry>
 <entry key="rule|text|R-W50-182">'Aanvullende informatie' (OPP-130-Business-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
 <entry key="rule|text|R-W5D-ELV">Attribuut 'listName' moet aanwezig zijn voor 'EED toepasbaar' (BT-810-Lot-List)</entry>
+<entry key="rule|text|R-W5K-4JH"></entry>
 <entry key="rule|text|R-W5K-89C">'Uiterste datum voor het verkrijgen van een veiligheidsmachtiging' (BT-78-Lot) is niet toegestaan, wanneer: 'Een veiligheidsmachtiging is vereist' (BT-578) is 'neen'</entry>
 <entry key="rule|text|R-W5U-HTX">'De procedure zal in opeenvolgende fasen plaatsvinden. Na de tweede fase kunnen in elke volgende fase enkele deelnemers worden geëlimineerd.' (BT-52-Lot) is verplicht, wanneer: 'Type procedure' (BT-105) mag niet 'Concurrentiegerichte dialoog', 'Innovatiepartnerschap' zijn; 'Onderhandelingsprocedure met voorafgaande oproep tot mededinging / mededingingsprocedure met onderhandeling'</entry>
 <entry key="rule|text|R-W5Y-YUF">'Plaats van uitvoering – Geografisch bereik' (BT-727-Part) moet een waarde uit de codelijst (other-place-service) bevatten</entry>
@@ -3214,6 +3292,7 @@
 <entry key="rule|text|R-W67-ZZ1">'De criteria zullen worden gebruikt om de gegadigden te selecteren die voor de tweede fase van de procedure zullen worden uitgenodigd' (BT-40-Lot) is verplicht, wanneer: 'Er is een maximumaantal gegadigden dat voor de tweede fase van de procedure kan worden uitgenodigd' (BT-661-Perceel) is 'ja' en de aankondiging is geïdentificeerd als 'Bron van selectiecriteria'.</entry>
 <entry key="rule|text|R-W6N-0Q2">Er moet een taal worden gespecificeerd voor 'Aanvullende informatie' (BT-300-Procedure)</entry>
 <entry key="rule|text|R-W70-F9B">'Technische ID van de aanbieding' (OPT-321-Tender) is niet toegestaan</entry>
+<entry key="rule|text|R-W77-VOF">Een of meer codes voor 'Identificatiecode van de eerdere aankondiging' (BT-125(i)-Part) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-W79-U40">Subinschrijver kan niet optreden als 'Organisatie die offlinetoegang verleent tot de aanbestedingsstukken'</entry>
 <entry key="rule|text|R-W7R-5S9">Attribuut 'listName' moet aanwezig zijn voor 'Een combinatie van inschrijvers aan wie een opdracht wordt gegund, moet een bepaalde rechtsvorm aannemen' (BT-761-Lot-List)</entry>
 <entry key="rule|text|R-W8E-8OB">Hoofdinschrijver kan niet optreden als 'Organisatie die informatie verstrekt over de voorschriften die op de plaats van de verrichtingen gelden inzake belasting'</entry>
@@ -3277,7 +3356,9 @@
 <entry key="rule|text|R-WTY-2GL">'URL' (BT-124-Part) is niet toegestaan</entry>
 <entry key="rule|text|R-WU0-SUR">'ID groep raamovereenkomst waarde perceel' (BT-556-NoticeResult) is niet toegestaan</entry>
 <entry key="rule|text|R-WUC-CEM">'Geraamde inkomsten afkomstig van de koper die de concessie verleende' (BT-160-Tender) is verplicht, wanneer: 'Technische ID van de aanbieding' (OPT-321-Tender) is ingevuld.</entry>
+<entry key="rule|text|R-WUG-3YV"></entry>
 <entry key="rule|text|R-WUI-CVI">'Elektronische indiening' (BT-17-Lot) moet een waarde uit de codelijst (esubmission) bevatten</entry>
+<entry key="rule|text|R-WV1-9BB">Een of meer codes voor 'Verplichte vermelding van onderaanneming' (BT-651-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-WVK-2NX">'Eindpunt voor informatie-uitwisseling (URL)' (BT-509-Organization-TouchPoint) is niet toegestaan, wanneer: 'Technische ID van het contactpunt (TPO-XXX)' (OPT-201-Organization-TouchPoint) is niet ingevuld</entry>
 <entry key="rule|text|R-WVW-6J2">'Waarde bij benadering van de raamovereenkomsten' (BT-1118-NoticeResult) kan niet worden herhaald</entry>
 <entry key="rule|text|R-WW2-LM3">'Rechtvaardiging waarom elektronische indiening niet mogelijk is' (BT-19-Lot) is niet toegestaan</entry>
@@ -3303,6 +3384,7 @@
 <entry key="rule|text|R-X5E-5CA">'Rechtsvorm van de koper' (BT-11-Procedure-Buyer) is niet toegestaan</entry>
 <entry key="rule|text|R-X5I-W0F">'Internetadres' (BT-505-Organization-Company) mag niet langer zijn dan 400 tekens</entry>
 <entry key="rule|text|R-X5K-F36">'Beschrijving' (BT-745-Lot) is niet toegestaan</entry>
+<entry key="rule|text|R-X5L-7IK">Een of meer codes voor 'Aard van de vervoersdiensten' (OPP-040-Procedure) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-X5U-WHH">'Postadres' (BT-5101(c)-Part) mag niet langer zijn dan 400 tekens</entry>
 <entry key="rule|text|R-X5Z-YE6">'Land' (BT-514-Organization-Company) moet een waarde uit de codelijst (country) bevatten</entry>
 <entry key="rule|text|R-X64-71L">'Voorwaarden met betrekking tot de uitvoering van de opdracht' (BT-70-Lot) mag niet langer zijn dan 6.000 tekens</entry>
@@ -3324,6 +3406,7 @@
 <entry key="rule|text|R-XCI-08U">'Voor de berekening van de geraamde waarde van de concessie gebruikte methode' (BT-163-Tender) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
 <entry key="rule|text|R-XCS-EPU">'Numerieke waarde is van het type gewicht' (BT-7531-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-XCV-Q2O">'Beschrijving' (BT-24-Lot) is niet toegestaan</entry>
+<entry key="rule|text|R-XCZ-W1A"></entry>
 <entry key="rule|text|R-XDN-62E">Elke verwijzing naar een inschrijver van (OPT-320-LotResult) moet overeenkomen met een van de gedefinieerde inschrijvers (OPT-321-Tender)</entry>
 <entry key="rule|text|R-XDW-0OS">'Aard van het contract' (BT-23-Part) is niet toegestaan</entry>
 <entry key="rule|text|R-XE6-BDE">'Uiterste datum voor de ontvangst van inschrijvingen' (BT-131(d)-Lot) kan niet worden herhaald</entry>
@@ -3340,6 +3423,7 @@
 <entry key="rule|text|R-XIN-QAK">Voor een Resultaatmelding moet elk Perceel in de melding zonder DPS en Raamovereenkomst precies één bijbehorend PerceelResultaat hebben.</entry>
 <entry key="rule|text|R-XJ1-9AH">'Energie-efficiëntie label' (BT-812-LotResult) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-XJ1-LLY">'Looptijd' (OPA-36-Lot-Number) kan niet worden herhaald</entry>
+<entry key="rule|text|R-XK4-A7C">Een of meer codes voor 'Criteria groene overheidsopdrachten' (BT-805-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-XKG-C3J">'Groep niet-openbaar gemaakte informatie' (BT-195-notice) moet een waarde uit de codelijst (undisclosed-data-group) bevatten</entry>
 <entry key="rule|text|R-XL0-N2Q">'Versie van de aankondiging' (BT-757-notice) moet overeenkomen met het volgende patroon: NoticeVersionID</entry>
 <entry key="rule|text|R-XL4-LC5">'Aanvullende categorieën kopers' (BT-111-Lot-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
@@ -3367,6 +3451,7 @@
 <entry key="rule|text|R-XRY-8CI">'Identificatiecode van het deel van de eerdere aankondiging' (BT-1251-Part) is niet toegestaan</entry>
 <entry key="rule|text|R-XSJ-HJS">'Type classificator' (BT-26(a)-Lot) is niet toegestaan</entry>
 <entry key="rule|text|R-XSU-3GA">'Sector van activiteiten' (OPP-105-Business) mag geen voorafgaande of volgende spaties hebben</entry>
+<entry key="rule|text|R-XT2-D3M"></entry>
 <entry key="rule|text|R-XTC-324">'Rechtsgrondslag van de procedure' (BT-01-notice) moet een waarde uit de codelijst (legal-basis-12) bevatten</entry>
 <entry key="rule|text|R-XTO-IX7">Attribuut 'listName' moet aanwezig zijn voor 'Metric van EED-besparingen' (OPT-081-LotResult-List)</entry>
 <entry key="rule|text|R-XVA-DRD">'Een waarborg is vereist' (BT-751-Lot) moet een waarde uit de codelijst (tender-guarantee-required) bevatten</entry>
@@ -3391,6 +3476,7 @@
 <entry key="rule|text|R-Y03-TW0">'Plaats die de prijs ontvangt' (BT-44-Lot) kan niet worden herhaald</entry>
 <entry key="rule|text|R-Y08-4SY">'Inschrijver' (OPT-300-Tenderer) mag geen voorafgaande of volgende spaties hebben</entry>
 <entry key="rule|text|R-Y18-QDF">'Voorwaarden met betrekking tot de uitvoering van de opdracht' (BT-70-Lot-Language) moet een waarde uit de codelijst (eu-official-language) bevatten</entry>
+<entry key="rule|text|R-Y1J-EJJ">'Identificatiecode van EU-fondsen' (BT-5010-Lot) is niet toegestaan, wanneer: expression|name|933</entry>
 <entry key="rule|text|R-Y1S-RV1">'Gunningscriterium numerieke waarde' (BT-541-LotsGroup-ThresholdNumber) is verplicht, wanneer: 'Beschrijving' - 'Gunningscriterium' (BT-540-LotsGroup) is aanwezig en 'Gunningscriterium numerieke waarde' – 'Numerieke waarde is van het type gewicht' (BT-541-LotsGroup-WeightNumber), 'Gunningscriterium numerieke waarde' – 'Numerieke waarde is van het type drempel' (BT-541-LotsGroup-ThresholdNumber) &amp; 'Beschrijving van de methode die moet worden gebruikt als de weging niet aan de hand van criteria kan worden uitgedrukt' (BT-543-LotsGroup) zijn niet aanwezig</entry>
 <entry key="rule|text|R-Y1T-IX7">Attribuut 'listName' moet aanwezig zijn voor 'Activiteit van de aanbestedende instantie' (BT-610-Procedure-Buyer-List)</entry>
 <entry key="rule|text|R-Y2N-9QI">'Type procedure' (BT-105-Procedure) moet een waarde uit de codelijst (procedure-type-16) bevatten</entry>
@@ -3474,6 +3560,7 @@
 <entry key="rule|text|R-YWS-I8K">'Organisatie die informatie verstrekt over belastingwetgeving' (OPT-301-Part-FiscalLegis) kan niet worden herhaald</entry>
 <entry key="rule|text|R-YY1-6NF">Attribuut 'listName' moet aanwezig zijn voor 'Aard van het contract' (BT-23-Part-List)</entry>
 <entry key="rule|text|R-Z0J-AVA">'Postadres' (BT-5101(b)-Procedure) mag niet langer zijn dan 400 tekens</entry>
+<entry key="rule|text|R-Z0L-43E">Een of meer codes voor 'Talen waarin inschrijvingen of verzoeken tot deelname kunnen worden ingediend' (BT-97-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-Z0X-7DD">Als 'Type aankondiging' (BT-02) 'Aankondiging van een gegunde opdracht of concessie – lichte regeling' is, dan moet 'Subtype aankondiging' (OPP-070) 33, 34 of 35 zijn</entry>
 <entry key="rule|text|R-Z10-F9I">'Einddatum van de duur' (BT-537-Part) is niet toegestaan, wanneer: 'Begindatum' (BT-536-Part) en 'Andere looptijd' (BT-538-Part) zijn aanwezig, of 'Begindatum' (BT-536-Part) en 'Looptijd' (BT-36-Part) zijn aanwezig, of 'Andere looptijd' (BT-538-Part) is aanwezig en gelijk aan 'Onbeperkt'</entry>
 <entry key="rule|text|R-Z16-FZ0">'Identificatiecode van de eerdere aankondiging' (BT-125(i)-Lot) is niet toegestaan</entry>
@@ -3499,6 +3586,7 @@
 <entry key="rule|text|R-Z6L-4OI">'Rechtvaardiging voor het niet vermelden van de weging van de gunningscriteria' (BT-733-LotsGroup) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
 <entry key="rule|text|R-Z6N-98M">'Titel beroep' (BT-788-Review) mag niet langer zijn dan 400 tekens</entry>
 <entry key="rule|text|R-Z76-WVJ">'Beschrijving' (BT-24-LotsGroup) is niet toegestaan</entry>
+<entry key="rule|text|R-Z78-71V">Een of meer codes voor 'Programma EU-fondsen' (BT-7220-Lot) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-Z7F-8J9">'Organisatie of specifiek contactpunt' (OPT-301-Lot-TenderEval-Scheme) moet een waarde uit de codelijst (player-type) bevatten</entry>
 <entry key="rule|text|R-Z7I-C3B">'Organisatie of specifiek contactpunt' (OPT-301-Part-AddInfo-Scheme) moet een waarde uit de codelijst (player-type) bevatten</entry>
 <entry key="rule|text|R-Z81-MNC">'Type' (BT-539-LotsGroup) is niet toegestaan, wanneer: Perceel-ID is niet ingevuld</entry>
@@ -3563,6 +3651,7 @@
 <entry key="rule|text|R-ZRC-29B">'Bemiddelingsorganisatie' (OPT-301-Lot-Mediator) moet overeenkomen met het volgende patroon: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-ZRL-17B">'Plaats' (BT-133-Lot) is niet toegestaan, wanneer: 'Type procedure' (BT-105-Procedure) is niet 'Openbaar'</entry>
 <entry key="rule|text|R-ZSL-9LA">'Beschrijving van de financiële garantie' (BT-75-Lot) kan alleen in een van de officiële talen van de aankondiging worden gesteld</entry>
+<entry key="rule|text|R-ZSN-03P">Een of meer codes voor 'Identificatie van de aanvrager van de beoordeling' (BT-808-Review) worden meerdere keren gebruikt.</entry>
 <entry key="rule|text|R-ZSO-7ZC">'Minimumpercentage van de waarde van de opdracht dat de contractant in onderaanneming moet geven' (BT-64-Lot) kan niet worden herhaald</entry>
 <entry key="rule|text|R-ZTB-9VZ">'Aanvullende informatie' (BT-300-Part) kan slechts eenmaal aanwezig zijn voor elke taal</entry>
 <entry key="rule|text|R-ZTO-4LO">'De procedure wordt versneld' (BT-106-Procedure) mag geen voorafgaande of volgende spaties hebben</entry>
