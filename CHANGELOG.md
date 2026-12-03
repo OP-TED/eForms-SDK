@@ -14,7 +14,7 @@ It does not contain any backwards incompatible changes: software that was able t
 	* Notice subtype 37: BR-BT-13713-0163 and BR-BT-13713-0173
 	* Notice subtype E4: BR-BT-13713-0164 and BR-BT-13713-0174
 	* Notice subtype E5: BR-BT-13713-0165 and BR-BT-13713-0175
-* Temporary deletion of rule BR-BT-00005-0151 whose expression was previously updated and led to more rejections of change notices than intended..
+* Temporary deletion of rule BR-BT-00005-0151 whose expression was previously updated and led to more rejections of change notices than intended.
 
 A comprehensive list of changes between SDK 1.16.0 and SDK 1.16.1 can be seen at https://github.com/OP-TED/eForms-SDK/compare/1.16.0...1.16.1 or through the SDK Explorer https://docs.ted.europa.eu/eforms-sdk-explorer/.
 <br>
