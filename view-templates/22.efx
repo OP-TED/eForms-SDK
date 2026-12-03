@@ -34,7 +34,7 @@ DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organizati
 --- MAIN ---
 1 WITH ND-Root[OPT-300-Procedure-Buyer is present] DISPLAY #{auxiliary|text|buyer;${count(OPT-300-Procedure-Buyer)}}; // 1 Buyer
 	1 WITH ND-ContractingParty DISPLAY #{auxiliary|text|buyer}; // 1.1 Buyer
-		WITH ND-ContractingParty, text:$orgid=OPT-300-Procedure-Buyer DISPLAY #{field|name|BT-500-Organization-Company}: ${BT-500-Organization-Company:preferredLanguageText}; // Official name
+		WITH ND-ContractingParty, text:$orgid=OPT-300-Procedure-Buyer DISPLAY #{field|name|BT-500-Organization-Company}: ${BT-500-Organization-Company[OPT-200-Organization-Company == $orgid]:preferredLanguageText}; // Official name
 		WITH BT-11-Procedure-Buyer DISPLAY #{name}: #value; // Legal type of the buyer
 2 DISPLAY #{auxiliary|text|procedure}; // 2 Procedure
 	1 WITH ND-ProcedureProcurementScope DISPLAY #{auxiliary|text|procedure}; // 2.1 Procedure
