@@ -237,7 +237,7 @@ WITH BT-105-Procedure DISPLAY #{name}: #value; // Type of procedure
 // Each buyer: "Competent authority" in T01 and T02, "Buyer" in the other subtypes.
 # WITH OPT-300-Procedure-Buyer, text:$org = OPT-300-Procedure-Buyer WHEN OPP-070-notice in ['T01', 'T02'] DISPLAY #{auxiliary|text|buyer-competent} OTHERWISE DISPLAY #{auxiliary|text|buyer}; // Buyer
 	WITH ND-Company[OPT-200-Organization-Company == $org] WHEN OPP-070-notice in ['T01', 'T02'] DISPLAY #{auxiliary|text|buyer-competent}: ${BT-500-Organization-Company:preferredLanguageText} OTHERWISE DISPLAY #{auxiliary|text|buyer}: ${BT-500-Organization-Company:preferredLanguageText}; // Buyer name
-	WITH BT-506-Organization-Company[OPT-200-Organization-Company == $org] DISPLAY #{name}: $value@{concat('mailto:', BT-506-Organization-Company)}; // Email
+	WITH BT-506-Organization-Company[OPT-200-Organization-Company == $org] DISPLAY #{name}: $value; // Email
 	WITH ND-CompanyAddress[OPT-200-Organization-Company == $org] WHEN BT-507-Organization-Company is present and BT-513-Organization-Company is present DISPLAY #{BT-514-Organization-Company}, #{BT-507-Organization-Company} (${BT-507-Organization-Company}), ${BT-513-Organization-Company} WHEN BT-507-Organization-Company is present DISPLAY #{BT-514-Organization-Company}, #{BT-507-Organization-Company} (${BT-507-Organization-Company}) WHEN BT-513-Organization-Company is present DISPLAY #{BT-514-Organization-Company}, ${BT-513-Organization-Company} OTHERWISE DISPLAY #{BT-514-Organization-Company}; // Address
 //
 // Each part (prior information notices): identifier and title, then its main classification with
