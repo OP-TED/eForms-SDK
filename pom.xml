@@ -3,7 +3,7 @@
 
   <groupId>eu.europa.ted.eforms</groupId>
   <artifactId>eforms-sdk</artifactId>
-  <version>1.16.0</version>
+  <version>1.16.1-rc.1</version>
   <packaging>jar</packaging>
 
   <name>eForms SDK</name>
@@ -37,7 +37,7 @@
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <project.build.outputTimestamp>2026-10-29T14:44:19Z</project.build.outputTimestamp>
+    <project.build.outputTimestamp>2026-12-02T11:59:24Z</project.build.outputTimestamp>
 
     <!-- Versions eForms -->
     <version.eforms-sdk-analyzer>1.16.1</version.eforms-sdk-analyzer>
@@ -80,6 +80,8 @@
         <directory>${basedir}</directory>
         <targetPath>eforms-sdk</targetPath>
         <excludes>
+          <!-- Copied above, with the version filled in: copying it here again would overwrite it. -->
+          <exclude>VERSION</exclude>
           <exclude>**/.antlr/</exclude>
           <exclude>.classpath</exclude>
           <exclude>.git*/**</exclude>

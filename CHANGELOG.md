@@ -1,3 +1,23 @@
+# SDK 1.16.1 Release Notes
+This is a patch release of the SDK.
+It does not contain any backwards incompatible changes: software that was able to use version 1.16.0 should also be able to use this version.
+### Updates on Business Rules
+* Correction of two rules on 'Received Submissions Statistics' (BT-13713-LotResult) which required statistics on received tenders even where statistics could not be given based on contradicting conditionally forbidden rules. The rules now apply only when 'Received Submissions Type' (BT-760-LotResult) is present. A notice where a lot's competition was closed without any tender received therefore no longer fails validation if no statistics are provided for that lot.  The correction applies to the following rules:
+	* Notice subtype 29: BR-BT-13713-0117 and BR-BT-13713-0118
+	* Notice subtype 30: BR-BT-13713-0156 and BR-BT-13713-0166
+	* Notice subtype 31: BR-BT-13713-0157 and BR-BT-13713-0167
+	* Notice subtype 32: BR-BT-13713-0158 and BR-BT-13713-0168
+	* Notice subtype 33: BR-BT-13713-0159 and BR-BT-13713-0169
+	* Notice subtype 34: BR-BT-13713-0160 and BR-BT-13713-0170
+	* Notice subtype 35: BR-BT-13713-0161 and BR-BT-13713-0171
+	* Notice subtype 36: BR-BT-13713-0162 and BR-BT-13713-0172
+	* Notice subtype 37: BR-BT-13713-0163 and BR-BT-13713-0173
+	* Notice subtype E4: BR-BT-13713-0164 and BR-BT-13713-0174
+	* Notice subtype E5: BR-BT-13713-0165 and BR-BT-13713-0175
+* Temporary deletion of rule BR-BT-00005-0151 whose expression was previously updated and led to more rejections of change notices than intended.
+
+A comprehensive list of changes between SDK 1.16.0 and SDK 1.16.1 can be seen at https://github.com/OP-TED/eForms-SDK/compare/1.16.0...1.16.1 or through the SDK Explorer https://docs.ted.europa.eu/eforms-sdk-explorer/.
+<br>
 # SDK 1.16.0 Release Notes
 
 This release of the SDK does not contain any backwards incompatible changes: software that was able to use version 1.15.1 should also be able to use this version.
