@@ -14,7 +14,7 @@ It does not contain any backwards incompatible changes: software that was able t
 	* Notice subtype 37: BR-BT-13713-0163 and BR-BT-13713-0173
 	* Notice subtype E4: BR-BT-13713-0164 and BR-BT-13713-0174
 	* Notice subtype E5: BR-BT-13713-0165 and BR-BT-13713-0175
-* Rule BR-BT-00005-0151 is set to draft and is no longer part of the SDK. The rule checked that a change notice cancelling a competition was not sent after the deadline of the notice it changes. Since SDK 1.16.0 it rejected the cancellation whenever the changed notice did not have all three kinds of deadline, which is the case for most procedures, whatever the dates involved.
+* Temporary deletion of rule BR-BT-00005-0151 whose expression was previously updated and led to more rejections of change notices than intended..
 
 A comprehensive list of changes between SDK 1.16.0 and SDK 1.16.1 can be seen at https://github.com/OP-TED/eForms-SDK/compare/1.16.0...1.16.1 or through the SDK Explorer https://docs.ted.europa.eu/eforms-sdk-explorer/.
 <br>
