@@ -248,15 +248,6 @@
    <svrl:active-pattern id="EFORMS-validation-stage-4m"/>
    <svrl:active-pattern id="EFORMS-validation-stage-5"/>
    <svrl:fired-rule context="/*"/>
-   <svrl:failed-assert id="BR-BT-00005-0151"
-                       location="/cn:ContractNotice"
-                       role="ERROR"
-                       test="((ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Changes/efbc:ChangedNoticeIdentifier) and ((every $expressionDeadline in cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:InterestExpressionReceptionPeriod/cbc:EndDate/xs:date(text()) satisfies cbc:IssueDate/xs:date(text()) &gt; $expressionDeadline) or (every $submissionDeadline in cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndDate/xs:date(text()) satisfies cbc:IssueDate/xs:date(text()) &gt; $submissionDeadline) or (every $participDeadline in cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:ParticipationRequestReceptionPeriod/cbc:EndDate/xs:date(text()) satisfies cbc:IssueDate/xs:date(text()) &gt; $participDeadline)) and not(ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Changes/efac:ChangeReason/cbc:ReasonCode/normalize-space(text()) = 'cancel')) or not((ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Changes/efbc:ChangedNoticeIdentifier) and ((every $expDeadline in cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:InterestExpressionReceptionPeriod/cbc:EndDate/xs:date(text()) satisfies cbc:IssueDate/xs:date(text()) &gt; $expDeadline) or (every $submDeadline in cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:TenderSubmissionDeadlinePeriod/cbc:EndDate/xs:date(text()) satisfies cbc:IssueDate/xs:date(text()) &gt; $submDeadline) or (every $partDeadline in cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:ParticipationRequestReceptionPeriod/cbc:EndDate/xs:date(text()) satisfies cbc:IssueDate/xs:date(text()) &gt; $partDeadline)))">
-      <svrl:text>rule|text|BR-BT-00005-0151</svrl:text>
-      <svrl:diagnostic-reference diagnostic="BT-05_a_-notice" see="field:BT-05(a)-notice">
-         <svrl:text>cbc:IssueDate</svrl:text>
-      </svrl:diagnostic-reference>
-   </svrl:failed-assert>
    <svrl:fired-rule context="/*/cac:ContractingParty/cac:Party"/>
    <svrl:fired-rule context="/*/cac:ContractingParty/cac:Party/cac:PartyIdentification/cbc:ID"/>
    <svrl:fired-rule context="/*/cac:ProcurementProject"/>
