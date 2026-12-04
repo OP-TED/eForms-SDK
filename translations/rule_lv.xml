@@ -593,7 +593,6 @@
 <entry key="rule|text|BR-BT-00005-0102">'Paziņojuma nosūtīšanas datums' (BT-05(b)-notice) ir obligāts ('E5 – Brīvprātīgs paziņojums par pabeigšanu')</entry>
 <entry key="rule|text|BR-BT-00005-0103">'Paziņojuma nosūtīšanas datums' (BT-05(b)-notice) ir obligāts ('E6 – Brīvprātīgs paziņojums par līguma grozījumiem')</entry>
 <entry key="rule|text|BR-BT-00005-0104">'Paziņojuma nosūtīšanas datums' (BT-05(b)-notice) jāatbilst šādam modelim: Time</entry>
-<entry key="rule|text|BR-BT-00005-0151">Attiecībā uz visiem paziņojumiem ar tādu pašu 'Procedūras identifikators' (BT-04), ja 'Veidlapas tips' (BT-03) ir 'Izmaiņas', 'Paziņojuma nosūtīšanas datums' (BT-05) ir vēlāks par: 'Ieinteresētības apstiprinājumu saņemšanas termiņš' (BT-630), 'Dalības pieprasījumu saņemšanas termiņš' (BT-1311) vai 'Piedāvājumu saņemšanas termiņš' (BT-131), un mainītā paziņojuma 'Veidlapas tips' (BT-03) ir 'Konkurss', tad 'Galvenais izmaiņu iemesls' (BT-140) jāatšķiras no “Sākotnējais paziņojums tiek atcelts” un “Pircējs plāno atcelt sākotnējo paziņojumu” vērtības</entry>
 <entry key="rule|text|BR-BT-00006-0001">'Stratēģiskā iepirkuma mērķis' (BT-06-Lot) nav atļauts ('X01 – Eiropas ekonomisko interešu grupa')</entry>
 <entry key="rule|text|BR-BT-00006-0002">'Stratēģiskā iepirkuma mērķis' (BT-06-Lot) nav atļauts ('X02 – Eiropas uzņēmējsabiedrība/Eiropas kooperatīvā sabiedrība')</entry>
 <entry key="rule|text|BR-BT-00006-0003">'Stratēģiskā iepirkuma mērķis' (BT-06-Lot) nav atļauts ('E1 – Brīvprātīga iepriekšējas tirgus izzināšanas paziņojums')</entry>

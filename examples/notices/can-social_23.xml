@@ -86,8 +86,7 @@
 									It is recognised that an indication of the volumes of business likely to be conducted is required. It is not however possible to predict the impact of the Councils requirements as a result of any future unforeseen circumstances, market changes or forthcoming initiatives. We cannot therefore give any guarantee of likely or potential business levels with this agreement.</efbc:ValueDescription>
 							</efac:ConcessionRevenue>
 							<efac:SubcontractingTerm>
-								<efbc:TermCode>not-known</efbc:TermCode>
-								<efbc:ValueKnownIndicator>false</efbc:ValueKnownIndicator>
+								<efbc:TermCode listName="applicability">not-known</efbc:TermCode>
 							</efac:SubcontractingTerm>
 							<efac:TenderingParty>
 								<cbc:ID schemeName="tendering-party">TPA-0001</cbc:ID>

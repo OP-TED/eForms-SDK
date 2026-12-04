@@ -593,7 +593,6 @@
 <entry key="rule|text|BR-BT-00005-0102">'Skelbimo išsiuntimo data' (BT-05(b)-notice) yra privalomas ('E5 – Savanoriškas skelbimas apie sutarties įvykdymą')</entry>
 <entry key="rule|text|BR-BT-00005-0103">'Skelbimo išsiuntimo data' (BT-05(b)-notice) yra privalomas ('E6 – Savanoriškas skelbimas apie sutarties keitimą')</entry>
 <entry key="rule|text|BR-BT-00005-0104">'Skelbimo išsiuntimo data' (BT-05(b)-notice) turi atitikti šį modelį: Time</entry>
-<entry key="rule|text|BR-BT-00005-0151">Visiems skelbimams su tuo pačiu 'Procedūros identifikatorius' (BT-04), jei 'Formos tipas' (BT-03) yra 'Pakeitimas', 'Skelbimo išsiuntimo data' (BT-05) yra vėliau nei: 'Pareikšto susidomėjimo priėmimo terminas' (BT-630), 'Dalyvavimo prašymų priėmimo terminas' (BT-1311) arba 'Pasiūlymų priėmimo terminas' (BT-131), o pakeisto skelbimo 'Formos tipas' (BT-03) yra 'Konkursas', tada 'Pagrindinė pakeitimo priežastis' (BT-140) turi skirtis nuo „Pradinis skelbimas anuliuotas“ ir „Pirkėjas ketina atšaukti pradinį skelbimą“</entry>
 <entry key="rule|text|BR-BT-00006-0001">'Strateginio viešojo pirkimo tikslas' (BT-06-Lot) nėra leidžiama ('X01 – Europos ekonominių interesų grupės')</entry>
 <entry key="rule|text|BR-BT-00006-0002">'Strateginio viešojo pirkimo tikslas' (BT-06-Lot) nėra leidžiama ('X02 – Europos bendrovė / Europos kooperatinė bendrovė')</entry>
 <entry key="rule|text|BR-BT-00006-0003">'Strateginio viešojo pirkimo tikslas' (BT-06-Lot) nėra leidžiama ('E1 – Savanoriškas skelbimas apie rinkos konsultacijas')</entry>

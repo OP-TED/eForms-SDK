@@ -42,6 +42,9 @@
     <!-- Versions eForms -->
     <version.eforms-sdk-analyzer>1.17.0-SNAPSHOT</version.eforms-sdk-analyzer>
 
+    <!-- SDK folder that the benchmark profile measures; set it to measure another SDK checkout -->
+    <benchmark.sdk.root>${project.basedir}</benchmark.sdk.root>
+
     <!-- Versions - Plugins -->
     <version.dependency.plugin>3.5.0</version.dependency.plugin>
     <version.exec.plugin>3.1.0</version.exec.plugin>
@@ -160,7 +163,7 @@
                     <argument>-classpath</argument>
                     <classpath/>
                     <argument>eu.europa.ted.eforms.sdk.analysis.Application</argument>
-                    <argument>${project.basedir}</argument>
+                    <argument>${benchmark.sdk.root}</argument>
                     <argument>benchmark</argument>
                   </arguments>
                 </configuration>
