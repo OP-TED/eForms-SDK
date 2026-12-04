@@ -127,7 +127,6 @@
 <entry key="expression|name|353">'Tipo di procedura' (BT-105) non è 'Aperta', 'Ristretta' o 'Negoziata con previa indizione di gara / competitiva con negoziazione'</entry>
 <entry key="expression|name|354">'Tipo di procedura' (BT-105) non è 'Ristretta' o 'Negoziata con previa indizione di gara / competitiva con negoziazione'</entry>
 <entry key="expression|name|355">L'organizzazione non è un acquirente o vi è un solo acquirente</entry>
-<entry key="expression|name|357">'Base giuridica' (BT-01) è 'Direttiva 2014/23/UE', e 'Tipo di procedura' (BT-105) è 'Negoziata senza previa indizione di gara' o 'Altra procedura a fase unica' o 'Altra procedura a più fasi'</entry>
 <entry key="expression|name|358">'Tipo di presunta irregolarità' (BT-636-LotResult) non è compilato</entry>
 <entry key="expression|name|359">'Numero di denuncianti' (BT-712(a)-LotResult) non è compilato</entry>
 <entry key="expression|name|361">La durata del lotto deve essere superiore a 4 anni</entry>
@@ -248,9 +247,7 @@
 <entry key="expression|name|615">Il codice del criterio di selezione (BT-809) non esiste</entry>
 <entry key="expression|name|616">L'organizzazione è un acquirente, e il sistema di acquisto dinamico può essere utilizzato anche da acquirenti non elencati in questo avviso, e 'Centrale di committenza per l'acquisizione di forniture e/o servizi destinati ad altri committenti' (OPP-052) non è compilato</entry>
 <entry key="expression|name|617">L'organizzazione è un acquirente, e il sistema di acquisto dinamico può essere utilizzato anche da acquirenti non elencati in questo avviso, e 'Centrale di committenza per l'acquisizione di forniture e/o servizi destinati ad altri committenti' (OPP-052) non è compilato</entry>
-<entry key="expression|name|619">'La procedura è accelerata' (BT-106-Procedure) è 'sì'</entry>
 <entry key="expression|name|62">'Status del processo di selezione' (BT-142-LotResult) non è 'Non è stato selezionato nessun vincitore e la gara è chiusa.'</entry>
-<entry key="expression|name|620">'La procedura è accelerata' (BT-106-Procedure) è 'sì'</entry>
 <entry key="expression|name|621">L'avviso non è stato identificato come un 'Fonte dei motivi di esclusione'</entry>
 <entry key="expression|name|622">Il paese di attività (BT-514-Business) utilizza i codici postali</entry>
 <entry key="expression|name|623">Il paese dell'organizzazione (BT-514-Organization-Company) utilizza i codici postali</entry>

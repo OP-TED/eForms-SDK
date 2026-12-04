@@ -127,7 +127,6 @@
 <entry key="expression|name|353">'Tipo de procedimiento' (BT-105) no es 'Abierto', 'Restringido' o 'Negociado con publicación previa de un anuncio de licitación / licitación con negociación'</entry>
 <entry key="expression|name|354">'Tipo de procedimiento' (BT-105) no es 'Restringido' o 'Negociado con publicación previa de un anuncio de licitación / licitación con negociación'</entry>
 <entry key="expression|name|355">La organización no es comprador o solo hay un comprador</entry>
-<entry key="expression|name|357">'Base jurídica' (BT-01) es 'Directiva 2014/23/UE' y 'Tipo de procedimiento' (BT-105) es 'Negociado sin convocatoria de licitación previa', 'Otro procedimiento de una sola etapa' o 'Otro procedimiento de múltiples etapas'</entry>
 <entry key="expression|name|358">'Tipo de presunta irregularidad' (BT-636-LotResult) no está cumplimentado</entry>
 <entry key="expression|name|359">'Número de reclamantes' (BT-712(a)-LotResult) no está cumplimentado</entry>
 <entry key="expression|name|361">La duración del lote debe ser superior a cuatro años</entry>
@@ -248,9 +247,7 @@
 <entry key="expression|name|615">El código del criterio de selección (BT-809) no existe</entry>
 <entry key="expression|name|616">La organización es un comprador, y el sistema de compra dinámico también puede ser utilizado por compradores no enumerados en este aviso, y 'Organismo comprador central que adquiere suministros o servicios destinados a otros compradores' (OPP-052) no está rellenado</entry>
 <entry key="expression|name|617">La organización es un comprador, y el sistema de compra dinámico también puede ser utilizado por compradores no enumerados en este aviso, y 'Organismo comprador central que adquiere suministros o servicios destinados a otros compradores' (OPP-052) no está rellenado</entry>
-<entry key="expression|name|619">'El procedimiento está acelerado' (BT-106-Procedure) es 'sí'</entry>
 <entry key="expression|name|62">'Estado de selección del ganador' (BT-142-LotResult) no es 'No se ha escogido a ningún ganador y la licitación está cerrada.'</entry>
-<entry key="expression|name|620">'El procedimiento está acelerado' (BT-106-Procedure) es 'sí'</entry>
 <entry key="expression|name|621">El aviso no ha sido identificado como un 'Fuente de los motivos de exclusión'</entry>
 <entry key="expression|name|622">El país de negocio (BT-514-Business) utiliza códigos postales</entry>
 <entry key="expression|name|623">El país de la organización (BT-514-Organization-Company) utiliza códigos postales</entry>
