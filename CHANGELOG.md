@@ -2,7 +2,7 @@
 This is a patch release of the SDK.
 It does not contain any backwards incompatible changes: software that was able to use version 1.16.0 should also be able to use this version.
 ### Updates on Business Rules
-* Correction of two rules on 'Received Submissions Statistics' (BT-13713-LotResult) which required statistics on received tenders even where statistics could not be given based on contradicting conditionally forbidden rules. The rules now apply only when 'Received Submissions Type' (BT-760-LotResult) is present. A notice where a lot's competition was closed without any tender received therefore no longer fails validation if no statistics are provided for that lot.  The correction applies to the following rules:
+* Correction of two rules on 'Received Submissions Statistics' (BT-13713-LotResult), which required statistics on received tenders even in cases where other rules forbid these statistics. The rules now apply only when 'Received Submissions Type' (BT-760-LotResult) is present. A notice where a lot's competition was closed without any tender received therefore no longer fails validation if no statistics are provided for that lot. The correction applies to the following rules:
 	* Notice subtype 29: BR-BT-13713-0117 and BR-BT-13713-0118
 	* Notice subtype 30: BR-BT-13713-0156 and BR-BT-13713-0166
 	* Notice subtype 31: BR-BT-13713-0157 and BR-BT-13713-0167
