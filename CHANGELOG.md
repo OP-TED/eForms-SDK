@@ -36,7 +36,10 @@ This pre-release contains the following changes since alpha.6. The EFX language 
 
 ### View templates
 
-- What the templates display does not change. The global declarations of each view template gain the template `tenderer-and-subcontractors`, which keeps draft lines about subcontractors as comments until they are ready.
+- **Undisclosed values are marked by the viewer.** The templates no longer test whether a value is withheld and no longer write "undisclosed" themselves: they display the field, and the application that renders the template marks a withheld value. With the EFX Toolkit, this needs version 2.0.0-alpha.11 or later; with an earlier version, a withheld value is no longer marked.
+- **Buyers:** the official name shown for each buyer is now that buyer's own name. Before, every buyer showed the name of the first organisation.
+- **E-mail addresses:** the templates display an e-mail address as its value and no longer build a `mailto:` link themselves. Viewers already show such a value as a link.
+- The global declarations of each view template gain the template `tenderer-and-subcontractors`, which keeps draft lines about subcontractors as comments until they are ready.
 
 ### Package
 
