@@ -593,7 +593,6 @@
 <entry key="rule|text|BR-BT-00005-0102">'Datum pošiljanja obvestila' (BT-05(b)-notice) je obvezno (v 'E5 – Dobrovoljno obvestilo o dokončanju')</entry>
 <entry key="rule|text|BR-BT-00005-0103">'Datum pošiljanja obvestila' (BT-05(b)-notice) je obvezno (v 'E6 – Dobrovoljno obvestilo o spremembi naročila')</entry>
 <entry key="rule|text|BR-BT-00005-0104">'Datum pošiljanja obvestila' (BT-05(b)-notice) se mora ujemati z naslednjim vzorcem: Time</entry>
-<entry key="rule|text|BR-BT-00005-0151">Za vsa obvestila z enakim 'Identifikator postopka' (BT-04): če je 'Vrsta obrazca' (BT-03) enako 'Sprememba obvestila', je 'Datum pošiljanja obvestila' (BT-05) pozneje kot: 'Rok za prejem prijav interesa' (BT-630), 'Rok za prejem prijav za sodelovanje' (BT-1311) ali 'Rok za prejem ponudb' (BT-131) in je 'Vrsta obrazca' (BT-03) spremenjenega obvestila 'Javni razpis', potem se mora 'Glavni razlog za spremembo' (BT-140) razlikovati od „Prvotno obvestilo je preklicano“ in „Kupec namerava preklicati prvotno obvestilo“</entry>
 <entry key="rule|text|BR-BT-00006-0001">'Namen strateškega javnega naročanja' (BT-06-Lot) ni dovoljeno (v 'X01 – Evropsko gospodarsko interesno združenje')</entry>
 <entry key="rule|text|BR-BT-00006-0002">'Namen strateškega javnega naročanja' (BT-06-Lot) ni dovoljeno (v 'X02 – Evropska družba/Evropska zadruga')</entry>
 <entry key="rule|text|BR-BT-00006-0003">'Namen strateškega javnega naročanja' (BT-06-Lot) ni dovoljeno (v 'E1 – Dobrovoljno obvestilo o predhodnem preverjanju trga')</entry>

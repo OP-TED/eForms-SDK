@@ -15,7 +15,6 @@
 							<efbc:NondisclosureJustificationCode listName="non-publication-justification">oth-int</efbc:NondisclosureJustificationCode>
 							<!-- BT-196-notice : "Non-disclosure Justification Description" -->
 							<efbc:NondisclosureJustificationDescription languageID="ENG">Additional information on the non-publication justification</efbc:NondisclosureJustificationDescription>
-							<efbc:NondisclosureJustificationDescription languageID="DEU">Geschäftliche Interessen eines Wirtschaftsteilnehmers</efbc:NondisclosureJustificationDescription>
 						</efac:NondisclosureJustification>
 						<efac:NondisclosureReference>
 							<efbc:NondisclosureID>cri-awrd</efbc:NondisclosureID>
@@ -307,14 +306,6 @@
 	</cac:ContractingParty>
 	<cac:TenderingTerms>
 		<cac:ProcurementLegislationDocumentReference>
-			<ext:UBLExtensions>
-				<ext:UBLExtension>
-					<ext:ExtensionContent>
-						<efext:EformsExtension>
-						</efext:EformsExtension>
-					</ext:ExtensionContent>
-				</ext:UBLExtension>
-			</ext:UBLExtensions>
 			<cbc:ID>CrossBorderLaw</cbc:ID>
 			<cbc:DocumentDescription languageID="ENG">Cross border law description ---</cbc:DocumentDescription>
 		</cac:ProcurementLegislationDocumentReference>
