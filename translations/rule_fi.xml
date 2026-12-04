@@ -87,6 +87,7 @@
 <entry key="rule|text|R-0G3-D6Y">'Alhaisin hyväksyttävän tarjouksen arvo' (BT-710-LotResult) ei ole sallittu</entry>
 <entry key="rule|text|R-0GM-5FO">'Perustelu' (BT-755-Lot) on oltava ilmoituksen kaikilla kielillä</entry>
 <entry key="rule|text|R-0GM-R5N">'Postinumero' (OPP-111-Business) ei ole sallittu</entry>
+<entry key="rule|text|R-0H4-QFU"></entry>
 <entry key="rule|text|R-0HL-B80">'Perustelut tiettyjen hankinta-asiakirjojen saatavuuden rajoittamiselle' (BT-707-Part) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-0HZ-AFS">'Internetosoite' (BT-505-Organization-Company) on vastattava seuraavaa mallia: URL</entry>
 <entry key="rule|text|R-0IU-8M5">'Sopimusmuutoksen kuvaus' (BT-202-Contract) ei ole sallittu</entry>
@@ -146,6 +147,7 @@
 <entry key="rule|text|R-0Y6-N76">Kieli on määritettävä kohdalle 'Kuvaus käytettävästä pisteytyksestä, jos pisteytystä ei voida määrittää käyttämällä kriteerikohtaisia valintakenttiä' (BT-543-Lot)</entry>
 <entry key="rule|text|R-0YR-FA4">'Muutoksenhaun tunniste' (BT-784-Review) on pakollinen, kun: 'Muutoksenhakupyyntö tai päätös' (BT-783-Review) on läsnä ja se on 'Päätös' ja pyyntöä ei ole peruutettu.</entry>
 <entry key="rule|text|R-0Z2-68K">'Postiosoite' (BT-510(c)-Business) ei voida toistaa</entry>
+<entry key="rule|text|R-0Z4-8N4">Yhtä tai useampaa kohteen 'Kielet, joilla hankinta-asiakirjat ovat virallisesti saatavilla' (BT-708-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-0ZY-V9H">Attribuutin 'listName' on oltava läsnä kohteelle 'Luku on tyypiltään kynnysarvo' (BT-5423-Lot-List)</entry>
 <entry key="rule|text|R-104-8VP">'Lisätietoa EU-rahoituksesta' (BT-6110-Contract) ei voi olla pidempi kuin 6 000 merkkiä</entry>
 <entry key="rule|text|R-10E-FFV">'Keskeisen omaisuuden merkittävyys suhteessa julkisten palvelujen tarjoamiseen tarvittaviin kokonaisvaroihin' (OPP-022-Contract) ei ole sallittu</entry>
@@ -161,6 +163,7 @@
 <entry key="rule|text|R-14R-QXL">'Hankinta-asiakirjoja on muutettu' (BT-718-notice) ei ole sallittu</entry>
 <entry key="rule|text|R-14S-7S9">'Nimi' (BT-632-Part) ei ole sallittu</entry>
 <entry key="rule|text|R-14S-N55">'Välityselin' (OPT-301-Part-Mediator) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
+<entry key="rule|text|R-153-S0E">Yhtä tai useampaa kohteen 'Lähestymistapa ympäristövaikutusten vähentämiseen' (BT-774-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-158-J5V">'Lisätiedot tarjoukseen liittyvistä maksuista' (BT-780-Tender) ei ole sallittu</entry>
 <entry key="rule|text|R-15A-IUM">'EED luettelo (Tavara)' (BT-811(b)-Lot) ei ole sallittu, kun: 'EED sovellettavissa' (BT-810) ei ole 'kyllä'</entry>
 <entry key="rule|text|R-15W-Y6A">'Organisaatio tai tietty yhteyshenkilö' (OPT-301-Part-FiscalLegis-Scheme) on sisällettävä arvo koodiluettelosta (player-type)</entry>
@@ -233,8 +236,8 @@
 <entry key="rule|text|R-1T6-VI9">Attribuutin 'listName' on oltava läsnä kohteelle 'Salassapitosopimus (NDA) vaaditaan' (BT-801-Lot-List)</entry>
 <entry key="rule|text|R-1U4-4EB">Kieli on määritettävä kohdalle 'Virallinen nimi' (BT-500-Organization-Company)</entry>
 <entry key="rule|text|R-1V9-T0T">'Kuvaus' (BT-122-Lot) voi esiintyä vain kerran jokaisella kielellä</entry>
-<entry key="rule|text|R-1VD-2C8">Jos 'Oikeusperusta' (BT-01) on 'Direktiivi 2014/24/EU' ja 'Ilmoituksen tyyppi' (BT-02) on 'Hankintailmoitus tai käyttöoikeussopimusta koskeva ilmoitus – vakiojärjestelmä' ja 'Menettelyn tyyppi' (BT-105) on 'Kilpailullinen neuvottelumenettely', siinä tapauksessa 'Menettelyn jälkimmäiseen vaiheeseen kutsuttavien ehdokkaiden vähimmäismäärä' (BT-50) on oltava suurempi kuin 2</entry>
 <entry key="rule|text|R-1W7-XBJ">'Postiosoite' (BT-5101(c)-Procedure) ei ole sallittu</entry>
+<entry key="rule|text|R-1XE-15L">Yhtä tai useampaa kohteen 'EU:n rahoittaman hankkeen tai ohjelman nimi' (BT-722-Contract) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-1XJ-7IU">'Vaihtoehtoiset tarjoukset' (BT-63-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-1Y2-6KV">Kieli on määritettävä kohdalle 'Julkisen edun kannalta pakottavat syyt' (BT-688-LotResult)</entry>
 <entry key="rule|text|R-1Y2-7ZG">'Perustelu' (BT-755-Lot) voi esiintyä vain kerran jokaisella kielellä</entry>
@@ -258,6 +261,7 @@
 <entry key="rule|text|R-285-4TL">Kieli on määritettävä kohdalle 'Kuvaus' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Postiosoite' (BT-5101(b)-Lot) ei voi olla pidempi kuin 400 merkkiä</entry>
 <entry key="rule|text|R-28H-LGE">'Osien ryhmä' (BT-137-LotsGroup) ei ole sallittu</entry>
+<entry key="rule|text|R-295-V9H">'Pääasiallinen luokitus' (BT-262-Part) ja 'Lisäluokitus' (BT-263-Part) on oltava erilaiset</entry>
 <entry key="rule|text|R-29H-VTU">'Tarjouksen sijoitus on tiedossa' (BT-1711-Tender) ei voida toistaa</entry>
 <entry key="rule|text|R-29Q-MU1">'Luku on tyypiltään kynnysarvo' (BT-7532-Lot) ei ole sallittu, kun: 'Soveltuvuusvaatimusta käytetään valittaessa menettelyn jälkimmäiseen vaiheeseen kutsuttavia ehdokkaita' (BT-40) ei ole 'kyllä' tai 'Luku on tyypiltään painotus' (BT-7531) on täytetty</entry>
 <entry key="rule|text|R-29Q-XK8">'Energiankulutus kWh/vuosi' (BT-813-LotResult) ei ole sallittu</entry>
@@ -276,9 +280,11 @@
 <entry key="rule|text|R-2DL-YLF">'Saadun tarjouksen tekninen ID' (OPT-320-LotResult) on pakollinen, kun: 'Osien tulokset' on täytetty ja tarjous 'Menettelyn osakohtaiset tulokset' sisältävälle erälle on täytetty ja tarjous on täytetty ja erä on määritelty 'Menettelyn osakohtaiset tulokset' varten ja kilpailu ei ole käynnissä.</entry>
 <entry key="rule|text|R-2E3-963">'Saadun tarjouksen tekninen ID' (OPT-320-LotResult) ei ole sallittu, kun: LotResultia ei ole, tai ei ole tarjousta LotResultin kattamalle erälle eikä tarjousta millekään eräryhmälle, joka sisältäisi LotResultin erän, tai ei ole tarjousta eikä LotResultille ole määritelty mitään erää</entry>
 <entry key="rule|text|R-2EH-UCI">'Hankinta kuuluu Euroopan parlamentin ja neuvoston direktiivin 2009/33/EY (puhtaita ajoneuvoja koskeva direktiivi) soveltamisalaan' (BT-717-Lot) ei voida toistaa</entry>
+<entry key="rule|text|R-2EK-PWS">Yhtä tai useampaa kohteen 'Sopimusehtojen koodi' (OPP-030-Tender) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-2EZ-KXZ">'Luettelo julkisten palvelujen tarjoamisessa käytettävästä omaisuudesta' (OPP-021-Contract-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-2F3-U3P">'Organisaation tekninen ID (ORG-XXX)' (OPT-200-Organization-Company) on pakollinen</entry>
 <entry key="rule|text|R-2FQ-K21">'Ilmoituksen URL' (OPP-122-Business) on vastattava seuraavaa mallia: URL</entry>
+<entry key="rule|text|R-2G2-JZV"></entry>
 <entry key="rule|text|R-2GG-ETL">'Dynaaminen hankintajärjestelmä ilmoitetaan päättyneeksi' (BT-119-LotResult) ei voida toistaa</entry>
 <entry key="rule|text|R-2GJ-U0Q">'Nimi' (BT-734-LotsGroup) ei ole sallittu, kun: 'Kuvaus' (BT-540-LotsGroup) ei ole täytetty</entry>
 <entry key="rule|text|R-2GK-01L">'Vertailuperusteen luku' (BT-541-Lot-FixedNumber) ei voida toistaa</entry>
@@ -311,6 +317,7 @@
 <entry key="rule|text|R-2MU-56X">'Innovaatiohankinnat' (BT-776-Lot) on sisällettävä arvo koodiluettelosta (innovative-acquisition)</entry>
 <entry key="rule|text|R-2NO-W3R">'Sovellettava lainsäädäntö rajat ylittävässä yhteishankinnassa' (BT-09(a)-Procedure) ei ole sallittu</entry>
 <entry key="rule|text|R-2O2-GZ5">'Alhaisin hyväksyttävän tarjouksen arvo' (BT-710-LotResult) on oltava positiivinen.</entry>
+<entry key="rule|text|R-2O7-OSL">Yhtä tai useampaa kohteen 'Sopimukseen johtaneen tarjouksen tunniste' (BT-3202-Contract) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-2O9-U3M">'Postiosoite' (BT-5101(a)-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-2OT-STD">'Valintalautakunnan jäsenet' (BT-46-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-2OX-PDZ">'Postitoimipaikka' (BT-513-Organization-TouchPoint) ei ole sallittu, kun: 'Maa' (BT-514-Organization-TouchPoint) ei ole täytetty</entry>
@@ -360,6 +367,7 @@
 <entry key="rule|text|R-34C-A09">'Voittajan valintapäivä' (BT-1451-Contract) on pakollinen, kun: 'Sopimuksen tekninen ID' (OPT-316-Contract) on täytetty.</entry>
 <entry key="rule|text|R-34M-B6S">'Kesto' (OPA-36-Lot-Number) ei ole sallittu, kun: 'Alkamispäivä' ja 'Päättymispäivä' (BT-536-Lot, BT-537-Lot) ovat läsnä, tai 'Muu kesto' (BT-538-Lot) on läsnä</entry>
 <entry key="rule|text|R-34S-B3C">Attribuutin 'listName' on oltava läsnä kohteelle 'Luokituksen tyyppi' (BT-26(a)-Part)</entry>
+<entry key="rule|text|R-350-LF0">Yhtä tai useampaa kohteen 'Edistettävä sosiaalinen tavoite' (BT-775-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-35B-HO0">'Voittaja on noteerattu säännellyillä markkinoilla' (BT-746-Organization) ei ole sallittu, kun: Organisaatio ei ole tarjoaja eikä alihankkija</entry>
 <entry key="rule|text|R-35C-UQS">'Kaikkien tällä ilmoituksella ilmoitettujen sopimusten arvo' (BT-161-NoticeResult) ei ole sallittu, kun: Kyseessä on puitesopimus</entry>
 <entry key="rule|text|R-35J-TJD">'Sopimuksen voimassaoloa pidennetään palvelun tarjoamiseen tarvittavan keskeisen omaisuuden perusteella' (OPP-020-Contract) ei voida toistaa</entry>
@@ -398,6 +406,7 @@
 <entry key="rule|text|R-3GR-OJ4">'Rekisteröintipäivä' (OPP-113-Business-European) on pakollinen, kun: 'Rekisterinumero' (BT-501-Business-European) on täytetty.</entry>
 <entry key="rule|text|R-3GY-WF2">'Osien ryhmän arvo puitejärjestelyssä – Osien tunniste' (BT-556-NoticeResult) on vastattava seuraavaa mallia: GroupID</entry>
 <entry key="rule|text|R-3I3-VGQ">'Sisäinen tunniste' (BT-22-Part) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
+<entry key="rule|text|R-3I6-C4A"></entry>
 <entry key="rule|text|R-3I9-81L">'Valintalautakunnan päätös sitoo ostajaa' (BT-42-Lot) on pakollinen</entry>
 <entry key="rule|text|R-3IA-EGN">'Laatutavoitteen kuvaus' (OPT-072-Lot) on pakollinen</entry>
 <entry key="rule|text|R-3IO-5VP">'Menettelyn oikeusperusta' (BT-01-notice) on sisällettävä arvo koodiluettelosta (legal-basis-24)</entry>
@@ -408,6 +417,7 @@
 <entry key="rule|text|R-3K4-290">'Puitejärjestelyjen uudelleenarvioitu arvo osien ryhmässä' (BT-1561-NoticeResult) on vastattava seuraavaa mallia: AmountValue</entry>
 <entry key="rule|text|R-3KK-ZDO">'Postiosoite' (BT-5101(a)-Part) ei ole sallittu, kun: 'Postitoimipaikka' (BT-5131) ei ole täytetty</entry>
 <entry key="rule|text|R-3L8-M5E">'EED luettelo (Tavara)' (BT-811(b)-LotResult) on sisällettävä arvo koodiluettelosta (energy-efficiency-item)</entry>
+<entry key="rule|text|R-3LC-YYC">Yhtä tai useampaa kohteen 'Ajoneuvotyyppi' (OPT-155-LotResult) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-3LL-3UB"></entry>
 <entry key="rule|text|R-3M1-VOG">'Julkistamatta jättämisen perustelukoodi' (BT-197-notice) ei voida toistaa</entry>
 <entry key="rule|text|R-3M4-NKV">'Postiosoite' (BT-510(b)-Business) ei voida toistaa</entry>
@@ -440,13 +450,13 @@
 <entry key="rule|text|R-3VW-WVH">'Faksi' (BT-739-Business) ei ole sallittu</entry>
 <entry key="rule|text|R-3W3-QW6">'Sähköposti' (BT-506-Organization-Company) ei voida toistaa</entry>
 <entry key="rule|text|R-3W4-5AQ">'Työlainsäädäntöä koskevia tietoja antava organisaatio' (OPT-301-Lot-EmployLegis) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
-<entry key="rule|text|R-3W6-9F2">Jos 'Oikeusperusta' (BT-01) on 'Direktiivi 2009/81/EY', 'Käytetään nopeutettua menettelyä' (BT-106) voi olla 'Kyllä' vain, jos 'Menettelyn tyyppi' (BT-105) on 'Rajoitettu' tai 'Tarjouskilpailukutsun julkaisemisen jälkeinen neuvottelumenettely / tarjousperusteinen neuvottelumenettely'</entry>
 <entry key="rule|text|R-3WI-XVA">'Kuvaus' (BT-24-LotsGroup) ei voi olla pidempi kuin 6 000 merkkiä</entry>
 <entry key="rule|text|R-3X8-HHT">'Lähestymistapa ympäristövaikutusten vähentämiseen' (BT-774-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-3XL-C0F">'Luettelo julkisten palvelujen tarjoamisessa käytettävästä omaisuudesta' (OPP-021-Contract) on pakollinen, kun: 'Sopimuksen voimassaoloa pidennetään palvelun tarjoamiseen tarvittavan keskeisen omaisuuden perusteella' (OPP-020-Contract) on 'kyllä'.</entry>
 <entry key="rule|text|R-3Y1-TWR">'Tarjouksen sijoitus' (BT-171-Tender) ei voida toistaa</entry>
 <entry key="rule|text|R-3Y4-YQD">'Luku on tyypiltään kynnysarvo' (BT-7532-Lot) on sisällettävä arvo koodiluettelosta (number-threshold)</entry>
 <entry key="rule|text|R-3Y4-ZYH">'Muille ostajille tarkoitettuja julkisia urakoita sekä tavara- ja palveluhankintoja koskevia sopimuksia tai puitejärjestelyjä tekevä yhteishankintayksikkö' (OPP-051-Organization) ei ole sallittu, kun: Organisaatio ei ole 'Ostaja'</entry>
+<entry key="rule|text|R-3Y9-519">Yhtä tai useampaa kohteen 'Hankinta-asiakirjojen ID' (OPT-140-Part) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-3YH-YR3">'Varattu osallistuminen' (BT-71-Part) ei voida toistaa</entry>
 <entry key="rule|text|R-3YP-47W">Jokaisen erää (OPT-301-Lot-EmployLegis) tai osaa (OPT-301-Part-EmployLegis) koskevan työlainsäädännön tietojen toimittajan on vastattava yhtä määriteltyjen organisaatioiden (OPT-200-Organization-Company) muista yhteyspisteistä (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-3YY-P60">Attribuutin 'listName' on oltava läsnä kohteelle 'Sopimuksen täytäntöönpano on rajattu tehtäväksi suojatyöohjelmien puitteissa' (BT-736-Part-List)</entry>
@@ -496,6 +506,7 @@
 <entry key="rule|text|R-4ER-YWA">'Tietoa rajoitetuista asiakirjoista on saatavilla osoitteessa' (BT-615-Lot) ei voida toistaa</entry>
 <entry key="rule|text|R-4FB-BWG">'Puitejärjestelyjen likimääräinen arvo' (BT-1118) arvon on oltava yhtä suuri kuin 'Puitejärjestelyn uudelleenarvioitu arvo' (BT-660) summa</entry>
 <entry key="rule|text|R-4FO-VSV">'Postitoimipaikka' (BT-513-Business) ei ole sallittu</entry>
+<entry key="rule|text|R-4HG-Z5F">Yhtä tai useampaa kohteen 'Tuotteen tai palvelun alkuperämaa' (BT-191-Tender) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-4HS-L2D">'Lisätiedot' (BT-728-Procedure-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-4HU-JGJ">Attribuutin 'listName' on oltava läsnä kohteelle 'Tarjouksessa ilmoitettavat alihankintaa koskevat tiedot' (BT-651-Lot-List)</entry>
 <entry key="rule|text|R-4HZ-RTR">'Lisätiedot' (OPP-130-Business) ei ole sallittu</entry>
@@ -544,6 +555,7 @@
 <entry key="rule|text|R-4Z3-VLE">'Hankinta-asiakirjoja offline-tilassa tarjoava organisaatio' (OPT-301-Lot-DocProvider) ei ole sallittu</entry>
 <entry key="rule|text|R-4ZM-110">'Puitejärjestelyn poikkeuksellisen pitkää kestoa koskevat perustelut' (BT-109-Lot-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-4ZO-KIE">'Lisätiedot' (OPP-130-Business) on oltava ilmoituksen kaikilla kielillä</entry>
+<entry key="rule|text|R-4ZT-6BK">Yhtä tai useampaa kohteen 'Strategisten hankintojen tavoite' (BT-06-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-4ZU-5UE">Kunkin sopimuksen allekirjoittajan (OPT-300) on vastattava yhtä määritellyistä organisaatioista (OPT-200)</entry>
 <entry key="rule|text|R-500-PG2">'Muutoksen haku – ilmoituksen kohdan tunniste' (BT-786-Review) on vastattava seuraavaa mallia: AnySectionIdentifier</entry>
 <entry key="rule|text|R-506-DAW">'Muutoksen pääasiallinen syy' (BT-140-notice) ei voida toistaa</entry>
@@ -579,6 +591,7 @@
 <entry key="rule|text|R-5CF-VJC">'Postiosoite' (BT-5101(c)-Part) ei voida toistaa</entry>
 <entry key="rule|text|R-5CL-CSZ">Kieli on määritettävä kohdalle 'Lisätietoa EU-rahoituksesta' (BT-6110-Contract)</entry>
 <entry key="rule|text|R-5DD-4SZ">'Organisaation koko' (BT-165-Organization-Company) ei ole sallittu, kun: Organisaatio ei ole tarjoaja eikä alihankkija</entry>
+<entry key="rule|text|R-5DY-WRA">Yhtä tai useampaa kohteen 'Hankinta-asiakirjojen ID' (OPT-140-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-5EF-TOW">'Sopimuksen tekninen ID' (OPT-316-Contract) on pakollinen, kun: 'Voittajan valinnan tila' (BT-142-LotResult) on 'Vähintään yksi voittaja valittu.'.</entry>
 <entry key="rule|text|R-5ES-NF4">'Tarjoukseen liittyvät seuraamukset' (BT-782-Tender) ei voida toistaa</entry>
 <entry key="rule|text|R-5EZ-3OO">'Hankinta-asiakirjojen muutoksen päivämäärä' (BT-719-notice) ei ole sallittu, kun: Indikaattori 'Hankinta-asiakirjat ovat muuttuneet' (BT-718-notice) ei ole 'kyllä'</entry>
@@ -643,6 +656,7 @@
 <entry key="rule|text|R-62V-ADZ">'Lisätiedot' (BT-728-Lot) ei ole sallittu, kun: 'Suorituspaikka – Maantieteellinen kattavuus' (BT-727) ja 'Maa' (BT-5141) ei ole täytetty</entry>
 <entry key="rule|text|R-63K-USI">Kieli on määritettävä kohdalle 'Sopimusmuutoksen kuvaus' (BT-202-Contract)</entry>
 <entry key="rule|text|R-640-0AA">'Energiatehokkuusmäärä' (BT-815-LotResult) ei ole sallittu</entry>
+<entry key="rule|text|R-641-FPR">Yhtä tai useampaa kohteen 'Sopimuksen allekirjoittava organisaatio' (OPT-300-Contract-Signatory) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-647-E7M">'Kiinnostuksenilmaisujen vastaanottamisen määräaika' (BT-630(t)-Lot) on pakollinen</entry>
 <entry key="rule|text|R-64H-NE2">'Sovellettava lainsäädäntö rajat ylittävässä yhteishankinnassa' (BT-09(a)-Procedure) ei voida toistaa</entry>
 <entry key="rule|text|R-658-4VI">'Menettelyn tyyppi' (BT-105-Procedure) on sisällettävä arvo koodiluettelosta (procedure-type-30)</entry>
@@ -724,6 +738,7 @@
 <entry key="rule|text|R-6UU-FG6">'Sopimus tehdään puitejärjestelyn puitteissa' (BT-768-Contract) ei voida toistaa</entry>
 <entry key="rule|text|R-6VL-8OH">'Organisaatio, jonka talousarviosta sopimus rahoitetaan' (OPT-301-LotResult-Financing) ei voida toistaa</entry>
 <entry key="rule|text|R-6VL-B10">'Paikka' (BT-133-Lot) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
+<entry key="rule|text|R-6VN-7BL">Yhtä tai useampaa kohteen 'Muutoksenhaun ratkaisun tyyppi' (BT-790-Review) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-6W0-3H4">'Muille ostajille tarkoitettuja julkisia urakoita sekä tavara- ja palveluhankintoja koskevia sopimuksia tai puitejärjestelyjä tekevä yhteishankintayksikkö' (OPP-051-Organization) ei voida toistaa</entry>
 <entry key="rule|text|R-6X2-5OH">'Yhteyspiste' (BT-502-Organization-TouchPoint) ei voida toistaa</entry>
 <entry key="rule|text|R-6X3-JH6">'Tiettyjen hankinta-asiakirjojen saatavuutta on rajoitettu' (BT-14-Part) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
@@ -744,6 +759,7 @@
 <entry key="rule|text|R-738-QV9">'Menettelyn oikeusperusta' (BT-01-notice) on sisällettävä arvo koodiluettelosta (legal-basis-25)</entry>
 <entry key="rule|text|R-73S-7UE">'Päättymispäivä' (BT-537-Part) ei ole sallittu</entry>
 <entry key="rule|text|R-745-0Q8">'Lisätietoja salassapitosopimuksesta' (BT-802-Lot-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
+<entry key="rule|text|R-74D-21G"></entry>
 <entry key="rule|text|R-74M-HPF">'Lisätiedot' (BT-45-Lot) voi esiintyä vain kerran jokaisella kielellä</entry>
 <entry key="rule|text|R-74W-QKQ">'Perustelut tiettyjen hankinta-asiakirjojen saatavuuden rajoittamiselle' (BT-707-Lot) on pakollinen, kun: 'Tiettyjen hankinta-asiakirjojen saatavuutta on rajoitettu' (BT-14-Lot) on rajoitettu.</entry>
 <entry key="rule|text|R-759-611">'Menettelyn tyyppi' (BT-105-Procedure) on sisällettävä arvo koodiluettelosta (procedure-type-e3)</entry>
@@ -759,12 +775,12 @@
 <entry key="rule|text|R-78U-RA4">Kieli on määritettävä kohdalle 'Virallinen nimi' (BT-500-Organization-TouchPoint)</entry>
 <entry key="rule|text|R-78W-5KF">'Muutoksenhaun ratkaisun tyyppi' (BT-790-Review) on sisällettävä arvo koodiluettelosta (review-decision-type)</entry>
 <entry key="rule|text|R-799-RVG">'Hankinta-asiakirjoja offline-tilassa tarjoava organisaatio' (OPT-301-Part-DocProvider) ei voida toistaa</entry>
-<entry key="rule|text|R-79L-GAQ">Jos 'Oikeusperusta' (BT-01) on 'Direktiivi 2014/24/EU' ja 'Ilmoituksen tyyppi' (BT-02) on 'Hankintailmoitus tai käyttöoikeussopimusta koskeva ilmoitus – vakiojärjestelmä' ja 'Menettelyn tyyppi' (BT-105) on 'Tarjouskilpailukutsun julkaisemisen jälkeinen neuvottelumenettely / tarjousperusteinen neuvottelumenettely', siinä tapauksessa 'Menettelyn jälkimmäiseen vaiheeseen kutsuttavien ehdokkaiden vähimmäismäärä' (BT-50) on oltava suurempi kuin 2</entry>
 <entry key="rule|text|R-79N-L1C">'Muutetun sopimuksen tunniste' (BT-1501(c)-Contract) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-7A3-68C">'Menettelyn tyyppi' (BT-105-Procedure) on sisällettävä arvo koodiluettelosta (procedure-type-e5)</entry>
 <entry key="rule|text|R-7A6-0LY">'Puitejärjestelyn enimmäisarvo' (BT-709-LotResult) on oltava positiivinen.</entry>
 <entry key="rule|text|R-7AA-KT0">'Puitejärjestelyn enimmäisarvo osien ryhmässä' (BT-157-LotsGroup-Currency) on sisällettävä arvo koodiluettelosta (currency)</entry>
 <entry key="rule|text|R-7AV-ICK">'Perustelu sopimuksen tekemiselle suorahankintana' (BT-136-Procedure) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
+<entry key="rule|text|R-7BG-GRQ"></entry>
 <entry key="rule|text|R-7BI-C5C">'Lisätietojen pyytämisen määräaika' (BT-13(d)-Part) ei voida toistaa</entry>
 <entry key="rule|text|R-7BN-OH2">'Kilpailun perusteella tehtävä palvelusopimus tehdään yhden voittajista kanssa' (BT-41-Lot) ei voida toistaa</entry>
 <entry key="rule|text|R-7C4-XPJ">'Ajoneuvotyyppi' (OPT-155-LotResult) ei ole sallittu</entry>
@@ -849,24 +865,27 @@
 <entry key="rule|text|R-82H-T1S">'Ilmoituksen tunniste' (BT-701-notice) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-83Q-579">'Menettelyn tyyppi' (BT-105-Procedure) on sisällettävä arvo koodiluettelosta (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Postinumero' (BT-5121-Lot) ei ole sallittu</entry>
+<entry key="rule|text|R-83T-R62">'Pääasiallinen luokitus' (BT-262-Procedure) ja 'Lisäluokitus' (BT-263-Procedure) on oltava erilaiset</entry>
 <entry key="rule|text|R-84B-NYP">'Menettelyn tyyppi' (BT-105-Procedure) ei voida toistaa</entry>
 <entry key="rule|text|R-84F-J20">'Lisätiedot' (BT-728-Part) voi esiintyä vain kerran jokaisella kielellä</entry>
+<entry key="rule|text|R-84J-H6Z">Yhtä tai useampaa kohteen 'Kielet, joilla hankinta-asiakirjat (tai niiden osat) ovat epävirallisesti saatavilla' (BT-737-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-84K-WUG">Olemassa olevan kohteen 'Muut yhteyspisteet' on liityttävä vähintään yhteen seuraavista rooleista tai alarooleista: 'Hankintamenettelystä lisätietoja antava organisaatio', 'Hankinta-asiakirjoja offline-tilassa tarjoava organisaatio', 'Sopimuksen suoritus- tai toteuttamispaikassa sovellettavista työsuojelua ja työehtoja koskevista yleisistä säännöksistä tietoja antava organisaatio', 'Sopimuksen suoritus- tai toteuttamispaikassa sovellettavista ympäristönsuojelua koskevista yleisistä säännöksistä tietoja antava organisaatio', 'Sopimuksen suoritus- tai toteuttamispaikassa sovellettavista verotusta koskevista yleisistä säännöksistä tietoja antava organisaatio', 'Välityselin', 'Muutoksenhakumenettelyjen määräajoista lisätietoja tarjoava organisaatio', 'Muutoksenhakuelin', 'Tarjouksia käsittelevä organisaatio', 'Osallistumishakemuksia käsittelevä organisaatio', 'Muutoksenhakuelin', tarkistuksen pyytäjä</entry>
 <entry key="rule|text|R-84P-BQY">'Puitejärjestelyjen enimmäisarvo tässä osien ryhmässä' (BT-156-NoticeResult) ei ole sallittu, kun: 'Osien ryhmän arvo puitejärjestelyssä – Osien tunniste' (BT-557) ei ole täytetty</entry>
 <entry key="rule|text|R-84V-U4G">'Lisätiedot' (BT-728-Procedure) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
 <entry key="rule|text|R-853-P13">'Organisaatio tai tietty yhteyshenkilö' (OPT-301-Lot-AddInfo-Scheme) on sisällettävä arvo koodiluettelosta (player-type)</entry>
 <entry key="rule|text|R-85F-07E">Kaikkien 'Vertailuperusteen luku' (BT-541) tärkeysjärjestyksen arvojen on oltava erilaisia</entry>
 <entry key="rule|text|R-85G-XN1">'EED kulutusmittari' (OPT-080-LotResult) on pakollinen, kun: 'EED luettelo' (Perusta) (BT-811(a)-LotResult) on olemassa eikä sitä ole asetettu 'Energiamerkki'.</entry>
+<entry key="rule|text|R-85H-DNU">Yhtä tai useampaa kohteen 'Täydentävä hankintalaji' (BT-531-Procedure) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-85N-D68">'Lisätiedot' (BT-45-Lot) ei ole sallittu, kun: 'Menettelyn tyyppi' (BT-105) ei ole 'Innovaatiokumppanuus' tai 'Kilpailullinen neuvottelumenettely'</entry>
 <entry key="rule|text|R-860-JT7">'Koodi lippujen myynnin tuottojen jakamiseen' (OPP-035-Tender) on pakollinen</entry>
 <entry key="rule|text|R-862-4Q8">'Ilmoitus, joka loi puitesopimuksen' (OPT-100-Contract) ei voida toistaa</entry>
 <entry key="rule|text|R-869-ZE9">'Muutoksenhaun URL' (BT-794-Review) on vastattava seuraavaa mallia: URL</entry>
 <entry key="rule|text|R-86R-H9G">'Postiosoite' (BT-5101(b)-Procedure) ei ole sallittu</entry>
-<entry key="rule|text|R-875-79B">Jos 'Oikeusperusta' (BT-01) on 'Direktiivi 2014/25/EU', 'Käytetään nopeutettua menettelyä' (BT-106) voi olla 'Kyllä' vain, jos 'Menettelyn tyyppi' (BT-105) on 'Avoin', 'Rajoitettu', 'Tarjouskilpailukutsun julkaisemisen jälkeinen neuvottelumenettely / tarjousperusteinen neuvottelumenettely' tai 'Kilpailullinen neuvottelumenettely'</entry>
 <entry key="rule|text|R-87J-1YY">'Sopimuksen tekninen ID' (OPT-316-Contract) on pakollinen, kun: 'Sopimuksen tunniste' (BT-150-Contract) on olemassa.</entry>
 <entry key="rule|text|R-87T-C2A">Jokaisen tarjouksen vastaanottajan (OPT-301-Lot-TenderReceipt) tai (OPT-301-Part-TenderReceipt) on vastattava yhtä määriteltyjen organisaatioiden (OPT-200-Organization-Company) muista yhteyspisteistä (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-88C-ZK4">'Verolainsäädäntöä koskevia tietoja antava organisaatio' (OPT-301-Part-FiscalLegis) on vastattava seuraavaa mallia: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-88T-RD6">'Muutoksenhaun korjaustoimenpiteen tyyppi' (BT-792-Review) ei ole sallittu, kun: 'Muutoksenhakupyyntö tai päätös' (BT-783-Review) ei ole läsnä tai se on 'Päätös' ja 'Muutoksenhaun ratkaisun tyyppi' (BT-790-Review) ei ole kumpikaan 'Hyväksytty' eikä 'Muu'</entry>
+<entry key="rule|text|R-896-2QY"></entry>
 <entry key="rule|text|R-89L-YUS">'Menettelyn tunniste' (BT-04-notice) ei voida toistaa</entry>
 <entry key="rule|text|R-8AH-0G7">'Muutoksenhakupyynnön maksu' (BT-795-Review) ei voida toistaa</entry>
 <entry key="rule|text|R-8AP-SSJ">'Lisätietojen pyytämisen määräaika' (BT-13(d)-Lot) ei voida toistaa</entry>
@@ -896,7 +915,9 @@
 <entry key="rule|text|R-8JD-5LS">'Saadun tarjouksen tekninen ID' (OPT-320-LotResult) ei voida toistaa</entry>
 <entry key="rule|text|R-8JJ-Q1A">'Muutoksenhaun ratkaisun tyyppi' (BT-790-Review) ei ole sallittu, kun: 'Muutoksenhakupyyntö tai päätös' (BT-783-Review) ei ole läsnä tai se ei ole 'Päätös' tai pyyntö on peruutettu</entry>
 <entry key="rule|text|R-8JW-OE9">'Soveltuvuusvaatimusta käytetään valittaessa menettelyn jälkimmäiseen vaiheeseen kutsuttavia ehdokkaita' (BT-40-Lot) on sisällettävä arvo koodiluettelosta (indicator)</entry>
+<entry key="rule|text|R-8KH-1QO">Yhtä tai useampaa kohteen 'Organisaatio, jonka talousarviosta sopimus rahoitetaan' (OPT-301-LotResult-Financing) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-8KH-I9M">'Kuvaus' (BT-95-Lot-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
+<entry key="rule|text|R-8KP-ERJ"></entry>
 <entry key="rule|text|R-8KU-E0U">'Varojen pääasiallinen käyttö' (OPP-023-Contract) ei ole sallittu</entry>
 <entry key="rule|text|R-8KZ-KRB">'Tarjousten vastaanottamisen määräaika' (BT-131(d)-Lot) on vastattava seuraavaa mallia: Date</entry>
 <entry key="rule|text|R-8LF-NTW">'Maa' (BT-514-Organization-TouchPoint) ei ole sallittu</entry>
@@ -974,6 +995,7 @@
 <entry key="rule|text|R-9E1-MVH">'Osa' (BT-137-Part) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-9E5-1EA">'Energiansäästöt kWh/vuodessa' (BT-814-LotResult) ei ole sallittu</entry>
 <entry key="rule|text|R-9F0-Z1E">'Voittajan valintapäivä' (BT-1451-Contract) ei voida toistaa</entry>
+<entry key="rule|text|R-9FQ-A49">Yhtä tai useampaa kohteen 'Edellisen ilmoituksen tunniste' (BT-125(i)-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-9GQ-TQS">'Pääasiallinen hankintalaji' (BT-23-Lot) on sisällettävä arvo koodiluettelosta (contract-nature)</entry>
 <entry key="rule|text|R-9HD-DIN">'Postiosoite' (BT-5101(a)-Procedure) ei ole sallittu, kun: 'Postitoimipaikka' (BT-5131) ei ole täytetty</entry>
 <entry key="rule|text|R-9HT-GF5">'Vastaanotettujen tarjousten/osallistumishakemusten tyyppi' (BT-760-LotResult) ei ole sallittu, kun: Valittu arvo 'Voittajan valinnan tila' (BT-142-LotResult) on yhtä suuri kuin 'Voittajaa ei ole vielä valittu, ja kilpailu on edelleen kesken.', tai valittu arvo 'Voittajan valinnan tila' (BT-142-LotResult) on yhtä suuri kuin 'Voittajaa ei valittu ja kilpailu on suljettu.' ja 'Syy, miksi voittajaa ei ole valittu' (BT-144-LotResult) on yhtä suuri kuin 'Tarjouksia, osallistumishakemuksia tai hankkeita ei saatu'</entry>
@@ -985,6 +1007,7 @@
 <entry key="rule|text|R-9KB-RN0">'Muu perustelu' (BT-135-Procedure) ei ole sallittu, kun: 'Perustelu sopimuksen tekemiselle suorahankintana' (BT-136-Result) on täytetty</entry>
 <entry key="rule|text|R-9KO-YP7">'Tarjouksen tekninen ID' (OPT-321-Tender) on pakollinen, kun: Vähintään yhdestä erästä on tehty sopimus</entry>
 <entry key="rule|text|R-9KT-03L">'Hankintapalvelujen tarjoaja' (OPT-300-Procedure-SProvider) ei voida toistaa</entry>
+<entry key="rule|text|R-9KT-CGL"></entry>
 <entry key="rule|text|R-9LD-OGW">Attribuutin 'listName' on oltava läsnä kohteelle 'Ulkomaisten tukien toimenpiteet' (BT-682-Tender-List)</entry>
 <entry key="rule|text|R-9LK-RQL">Kieli on määritettävä kohdalle 'Kuvaus' (BT-122-Lot)</entry>
 <entry key="rule|text|R-9LR-D20">'Syy, miksi voittajaa ei ole valittu' (BT-144-LotResult) ei ole sallittu, kun: 'Voittajan valinnan tila' (BT-142-LotResult) ei ole 'Voittajaa ei valittu ja kilpailu on suljettu.'</entry>
@@ -1047,6 +1070,7 @@
 <entry key="rule|text|R-A6U-WF5">'Tarjouksen sijoitus' (BT-171-Tender) on vastattava seuraavaa mallia: Integer</entry>
 <entry key="rule|text|R-A7Z-PII">'Ilmoituksen otsikko' (OPP-121-Business) ei ole sallittu</entry>
 <entry key="rule|text|R-A80-JR5">'Kielet, joilla hankinta-asiakirjat ovat virallisesti saatavilla' (BT-708-Part) ei ole sallittu</entry>
+<entry key="rule|text|R-A81-0D9">Yhtä tai useampaa kohteen 'Lisäluokitus' (BT-263-Procedure) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-A87-VLI">'Sopimuksen voimassaoloa pidennetään palvelun tarjoamiseen tarvittavan keskeisen omaisuuden perusteella' (OPP-020-Contract) on pakollinen, kun: 'Sopimuksen tekninen ID' (OPT-316-Contract) on täytetty.</entry>
 <entry key="rule|text|R-A8E-QZT">'Käyttöoikeuden ennakoidun arvon laskentamenetelmä' (BT-163-Tender) ei voi olla pidempi kuin 6 000 merkkiä</entry>
 <entry key="rule|text|R-A8Q-VDB">'Menettelyn tunniste' (BT-04-notice) on vastattava seuraavaa mallia: ProcedureOrNoticeID</entry>
@@ -1103,13 +1127,16 @@
 <entry key="rule|text|R-AR0-ASS">'Maa' (BT-5141-Part) on pakollinen, kun: 'Suorituspaikka – Maantieteellinen kattavuus' (BT-727-Part) on 'Missä tahansa' tai 'Missä tahansa Euroopan talousalueella'.</entry>
 <entry key="rule|text|R-AR0-OPR">Organisaatiolta puuttuu sen tekninen tunniste (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-ARR-F5W">Päätarjoaja ei voi toimia roolissa 'Hankinta-asiakirjoja offline-tilassa tarjoava organisaatio'</entry>
+<entry key="rule|text|R-ARX-ZQK">Yhtä tai useampaa kohteen 'Viittaus sopimukseen' (OPT-315-LotResult) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-ARZ-PVM">'Kentän Saatujen tarjousten/osallistumishakemusten määrä' (BT-759-LotResult) arvon on oltava vähintään 0. 'Kentän Saatujen tarjousten/osallistumishakemusten määrä' (BT-759-LotResult) arvon on oltava enintään 9999</entry>
 <entry key="rule|text|R-ASY-HWA">'Hankinta-asiakirjojen osoite' (BT-15-Part) ei ole sallittu, kun: 'Tiettyjen hankinta-asiakirjojen saatavuutta on rajoitettu' (BT-14-Part) on rajoitettu</entry>
 <entry key="rule|text|R-ATK-LE9">'Osien enimmäismäärä, joista voidaan tehdä sopimus yhden tarjoajan kanssa' (BT-33-Procedure) on oltava pienempi tai yhtä suuri kuin 'Osien enimmäismäärä, joiden osalta yksi tarjoaja voi jättää tarjouksia' (BT-31-Procedure)</entry>
 <entry key="rule|text|R-ATN-2JG">'Menettelyn tyyppi' (BT-105-Procedure) on sisällettävä arvo koodiluettelosta (procedure-type-28)</entry>
 <entry key="rule|text|R-ATO-Z02">Attribuutin 'listName' on oltava läsnä kohteelle 'Maa' (BT-514-UBO-List)</entry>
+<entry key="rule|text|R-ATR-N27"></entry>
 <entry key="rule|text|R-AU5-1Q3">'Valintaperusteen luku' (BT-752-Lot-ThresholdNumber) ei voida toistaa</entry>
 <entry key="rule|text|R-AU7-NKG">Attribuutin 'listName' on oltava läsnä kohteelle 'Alihankintaa koskeva velvoite, joka tarjoajan on täytettävä' (BT-65-Lot-List)</entry>
+<entry key="rule|text|R-AUB-20A"></entry>
 <entry key="rule|text|R-AUI-7B0">'Syy, miksi voittajaa ei ole valittu' (BT-144-LotResult) ei ole sallittu</entry>
 <entry key="rule|text|R-AUW-11O">'Alihankinnan prosenttiosuus tiedossa' (BT-731-Tender) ei ole sallittu</entry>
 <entry key="rule|text|R-AV1-UHQ">'Valintaperusteiden lähde' (BT-821-Lot) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
@@ -1121,6 +1148,7 @@
 <entry key="rule|text|R-AWY-5XJ">'Palkittavan sijoitus' (BT-44-Lot) on täytetty automaattisella paikkamerkillä. Anna tarvittaessa oikea arvo.</entry>
 <entry key="rule|text|R-AY8-F36">'Muutoksenhakupyynnön perumissyyt' (BT-798-Review) ei voi olla pidempi kuin 6 000 merkkiä</entry>
 <entry key="rule|text|R-AY8-GW5">'Osallistujien enimmäismäärä' (BT-113-Lot) ei voida toistaa</entry>
+<entry key="rule|text|R-AYD-85H">Yhtä tai useampaa kohteen 'Valintaperusteiden lähde' (BT-821-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-AYM-VBT">'Virallinen nimi' (BT-500-UBO) ei ole sallittu, kun: 'Omistajan kansalaisuus' (BT-706) ei ole täytetty</entry>
 <entry key="rule|text|R-AYU-A97">'Kuvaus' (BT-67(b)-Procedure) ei voi olla pidempi kuin 6 000 merkkiä</entry>
 <entry key="rule|text|R-AZE-TWJ">'Hankinta-asiakirjoja offline-tilassa tarjoava organisaatio' (OPT-301-Part-DocProvider) on vastattava seuraavaa mallia: OrgOrTouchPointID</entry>
@@ -1142,6 +1170,7 @@
 <entry key="rule|text|R-B5U-DBG">'Perustelu sopimuksen tekemiselle suorahankintana' (BT-136-Procedure) on pakollinen, kun: 'Menettelyn tyyppi' (BT-105) on 'Neuvottelumenettely ilman edeltävää tarjouskilpailukutsua'.</entry>
 <entry key="rule|text|R-B5X-9UN">Attribuutin 'schemeName' on oltava läsnä kohteelle 'Osa' (BT-137-LotsGroup-Scheme)</entry>
 <entry key="rule|text|R-B68-CVW">'Ryhmään sisältyvät osat' (BT-1375-Procedure) ei voida toistaa</entry>
+<entry key="rule|text|R-B6F-SLQ">Yhtä tai useampaa kohteen 'Täydentävä hankintalaji' (BT-531-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-B6S-SAS">'Sopimusehtojen kuvaus (muut kuin tulojen kohdentaminen)' (OPP-031-Tender-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-B79-7QD">'Maa' (OPP-112-Business) on sisällettävä arvo koodiluettelosta (country)</entry>
 <entry key="rule|text|R-B7P-M8J">'Verolainsäädännön verkkosivusto' (OPT-110-Lot-FiscalLegis) ei voida toistaa</entry>
@@ -1217,13 +1246,16 @@
 <entry key="rule|text|R-BV9-5FL">Päätarjoaja ei voi toimia roolissa 'Tarjouksia käsittelevä organisaatio'</entry>
 <entry key="rule|text|R-BVU-0OO">'Sopimusmuutoksen peruste' (BT-200-Contract) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-BWE-0QK">'Vakuuden kuvaus' (BT-75-Lot) ei voi olla pidempi kuin 6 000 merkkiä</entry>
+<entry key="rule|text|R-BXJ-MMD"></entry>
 <entry key="rule|text|R-BXT-YTN">Sinun on annettava kaikki tai ei yhtään numeroa kokonaismäärästä 'Tarjoukset, joiden osalta ei ole tarkistettu, voidaanko ne ottaa käsiteltäväksi' (BT-760-LotResult = t-no-verif), 'Tarjoukset, jotka on tarkistettu ja joita ei oteta käsiteltäväksi' (BT-760-LotResult = t-verif-inad), ja 'Tarjoukset, jotka on tarkistettu ja joita ei oteta käsiteltäväksi poikkeuksellisen alhaisten hintojen tai kustannusten vuoksi' (BT-760-LotResult = t-verif-inad-low)</entry>
 <entry key="rule|text|R-BY9-C49">'Hankintaan sovelletaan WTO:n julkisia hankintoja koskevaa sopimusta (GPA)' (BT-115-Lot) on sisällettävä arvo koodiluettelosta (indicator)</entry>
 <entry key="rule|text|R-BYS-RWD">Kieli on määritettävä kohdalle 'Paikka' (BT-133-Lot)</entry>
 <entry key="rule|text|R-BYY-BZS">'Luokituksen tyyppi' (BT-26(m)-Procedure) on sisällettävä arvo koodiluettelosta (classification-type)</entry>
 <entry key="rule|text|R-BZC-RE0">'Tarjouksen/hakemuksen toimitusosoite' (BT-18-Lot) ei voi olla pidempi kuin 400 merkkiä</entry>
+<entry key="rule|text|R-BZI-D8T"></entry>
 <entry key="rule|text|R-BZX-QUG">Attribuutin 'listName' on oltava läsnä kohteelle 'Muutoksenhauissa väitetyt sääntöjenvastaisuudet tyypiltään' (BT-636-LotResult-List)</entry>
 <entry key="rule|text|R-C0I-53A">'Soveltuvuusvaatimusta käytetään valittaessa menettelyn jälkimmäiseen vaiheeseen kutsuttavia ehdokkaita' (BT-40-Lot) ei ole sallittu, kun: 'Valintaperuste' (BT-809-Lot) ei ole olemassa tai 'Menettely etenee peräkkäisissä vaiheissa. Kussakin vaiheessa osa osallistujista voidaan karsia' (BT-52-Lot) ei ole 'kyllä' tai 'Menettelyn tyyppi' (BT-105) ei ole 'Kilpailullinen neuvottelumenettely', 'Innovaatiokumppanuus', 'Tarjouskilpailukutsun julkaisemisen jälkeinen neuvottelumenettely / tarjousperusteinen neuvottelumenettely', 'Muu monivaiheinen menettely' tai 'Rajoitettu'</entry>
+<entry key="rule|text|R-C19-KO9">Yhtä tai useampaa kohteen 'Ajoneuvoluokka' (BT-723-LotResult) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-C1A-QH0">'Tarjouksen/hakemuksen jättäminen sähköisesti' (BT-17-Lot) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-C2N-R12">'Menettelyn oikeusperusta' (BT-01-notice) on sisällettävä arvo koodiluettelosta (legal-basis-33)</entry>
 <entry key="rule|text|R-C2T-N1D">'Postinumero' (BT-512-Business) ei voida toistaa</entry>
@@ -1239,6 +1271,7 @@
 <entry key="rule|text|R-C80-A4I">'Palkinnon arvo' (BT-644-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-C87-8GT">'Tarkastuselimen tunniste' (BT-807-Review) ei ole sallittu, kun: 'Muutoksenhakupyyntö tai päätös' (BT-783-Review) ei ole läsnä</entry>
 <entry key="rule|text|R-C9F-E2I">'Muutosten kuvaus' (BT-141(a)-notice) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
+<entry key="rule|text|R-C9R-N3P">Yhtä tai useampaa kohteen 'Innovaatiohankinnat' (BT-776-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-C9R-U66">'Lisätiedot' (BT-300-LotsGroup-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-CA0-1WZ">'Syy, miksi voittajaa ei ole valittu' (BT-144-LotResult) on pakollinen, kun: 'Voittajan valinnan tila' (BT-142-LotResult) on 'Voittajaa ei valittu ja kilpailu on suljettu.'.</entry>
 <entry key="rule|text|R-CA6-XCV">'Muutoksenhakuelimen tyyppi' (BT-799-ReviewBody) on pakollinen, kun: 'Muutoksenhakupyyntö tai päätös' (BT-783-Review) on läsnä ja se on 'Päätös' ja pyyntöä ei ole peruutettu.</entry>
@@ -1262,6 +1295,7 @@
 <entry key="rule|text|R-CGH-LX2">Jos 'Varattu osallistuminen' (BT-71) on 'Osallistuminen on varattu julkisen palvelun tehtäviä suorittaville organisaatioille, jotka täyttävät lainsäädännön muut asiaan liittyvät edellytykset.', 'Kesto' (BT-36) on oltava pienempi tai yhtä suuri kuin 3 vuotta tai 'Alkamispäivä' (BT-536) on oltava on aikaisempi kuin 'Päättymispäivä' (BT-537) enintään 3 vuodella</entry>
 <entry key="rule|text|R-CGK-ZAT">'Yhteyspisteen tekninen ID (TPO-XXX)' (OPT-201-Organization-TouchPoint) ei voida toistaa</entry>
 <entry key="rule|text|R-CGP-QUH">'Ostaja varaa oikeuden tehdä sopimus alustavien tarjousten perusteella ilman neuvottelujen toteuttamista' (BT-120-Lot) ei ole sallittu</entry>
+<entry key="rule|text|R-CH5-Q78">Yhtä tai useampaa kohteen 'Päätoteuttaja alihankkijalle' (OPT-301-Tenderer-MainCont) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-CHP-9T7">'Postiosoite' (BT-5101(b)-Procedure) ei ole sallittu, kun: 'Postiosoite' (BT-5101(a)-Procedure) ei ole täytetty</entry>
 <entry key="rule|text|R-CHQ-XEL">'Sopimuksen tekopäivä' (BT-145-Contract) on vastattava seuraavaa mallia: Date</entry>
 <entry key="rule|text|R-CHV-UFF">'Menettelyn oikeusperusta (kuvaus)' (BT-01(d)-Procedure) on oltava ilmoituksen kaikilla kielillä</entry>
@@ -1326,15 +1360,18 @@
 <entry key="rule|text|R-D6N-X3H">'Muutosten kuvaus' (BT-141(a)-notice) on oltava ilmoituksen kaikilla kielillä</entry>
 <entry key="rule|text|R-D75-CZO">'Ilmoituksen lähetyspäivä' (BT-05(a)-notice) on pakollinen</entry>
 <entry key="rule|text|R-D7C-U42">'Ulkomaisten tukien toimenpiteet' (BT-682-Tender) ei ole sallittu, kun: Tarjousta ei ole jätetty erälle, jolle 'Ulkomaisten tukien asetus (FSR)' (BT-681-Lot) on asetettu 'kyllä', eikä eräryhmälle, joka sisältää erän, jolle 'Ulkomaisten tukien asetus (FSR)' (BT-681-Lot) on asetettu 'kyllä'</entry>
+<entry key="rule|text|R-D7Z-16P">Yhtä tai useampaa kohteen 'Saadun tarjouksen tekninen ID' (OPT-320-LotResult) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-D80-EP9">'Laatutavoitteen kuvaus' (OPT-072-Lot-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-D8A-77K">'Käytetään nopeutettua menettelyä' (BT-106-Procedure) on pakollinen, kun: 'Menettelyn tyyppi' (BT-105) on 'Avoin', 'Rajoitettu' tai 'Tarjouskilpailukutsun julkaisemisen jälkeinen neuvottelumenettely / tarjousperusteinen neuvottelumenettely'.</entry>
 <entry key="rule|text|R-D8A-8PA">'Tarjouksia vastaanottava organisaatio' (OPT-301-Part-TenderReceipt) on vastattava seuraavaa mallia: OrgOrTouchPointID</entry>
+<entry key="rule|text|R-D8N-S1D"></entry>
 <entry key="rule|text|R-D92-E3B">'Ilmoituksen nimi' (BT-21-LotsGroup-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-D9C-MQY">'Menettelyn oikeusperusta' (BT-01-notice) on sisällettävä arvo koodiluettelosta (legal-basis-1)</entry>
 <entry key="rule|text|R-D9W-2Q2">'Soveltuvuusvaatimusta käytetään valittaessa menettelyn jälkimmäiseen vaiheeseen kutsuttavia ehdokkaita' (BT-40-Lot) ei voida toistaa</entry>
 <entry key="rule|text|R-D9Z-AZY">'Maaryhmittely (NUTS)' (BT-5071-Part) ei ole sallittu</entry>
 <entry key="rule|text|R-DAA-F9E">'Omistajan kansalaisuus' (BT-706-UBO) on sisällettävä arvo koodiluettelosta (country)</entry>
 <entry key="rule|text|R-DAK-GU1">Attribuutin 'listName' on oltava läsnä kohteelle 'Tyyppi' (BT-539-LotsGroup-List)</entry>
+<entry key="rule|text|R-DBF-8XX">Yhtä tai useampaa kohteen 'Varattu osallistuminen' (BT-71-Part) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-DCI-JBD">'Puitejärjestelyjen likimääräinen arvo' (BT-1118-NoticeResult) on oltava positiivinen.</entry>
 <entry key="rule|text|R-DCS-FM2">'Tietoa muutoksenhaun määräajoista' (BT-99-Lot) on oltava ilmoituksen kaikilla kielillä</entry>
 <entry key="rule|text|R-DCV-QWD">'Muutoksenhakupyyntö tai päätös' (BT-783-Review) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
@@ -1348,6 +1385,7 @@
 <entry key="rule|text|R-DFE-SV4">'Strategisten hankintojen tavoite' (BT-06-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-DFX-8SA">'Muutoksenhakumenettelyjen määräajoista lisätietoja tarjoava organisaatio' (OPT-301-Lot-ReviewInfo) ei voida toistaa</entry>
 <entry key="rule|text|R-DFY-0OU">'Hankintasopimuksen saaneelta tarjoajien ryhmittymältä vaaditaan tietty oikeudellinen muoto' (BT-761-Lot) ei voida toistaa</entry>
+<entry key="rule|text|R-DGA-09F">Yhtä tai useampaa kohteen 'EU:n rahoituksen tunniste' (BT-5011-Contract) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-DGG-B2D">'Julkisen avaamisen päivämäärä' (BT-132(d)-Lot) on vastattava seuraavaa mallia: Date</entry>
 <entry key="rule|text|R-DH7-Q55">'Luokituksen tyyppi' (BT-26(a)-Lot) on sisällettävä arvo koodiluettelosta (classification-type)</entry>
 <entry key="rule|text|R-DHB-GD6">'Tarjouksessa ilmoitettavat alihankintaa koskevat tiedot' (BT-651-Lot) ei ole sallittu, kun: 'Alihankintaa koskeva velvoite, joka tarjoajan on täytettävä' (BT-66) ei ole täytetty</entry>
@@ -1501,6 +1539,7 @@
 <entry key="rule|text|R-EY9-TNA">'Alhaisin hyväksyttävän tarjouksen arvo' (BT-710-LotResult) ei ole sallittu, kun: 'Korkein hyväksyttävän tarjouksen arvo' (BT-711-LotResult) ei ole täytetty</entry>
 <entry key="rule|text|R-EYL-YTM">'Täydentävä hankintalaji' (BT-531-Part) on sisällettävä arvo koodiluettelosta (contract-nature)</entry>
 <entry key="rule|text|R-EYM-XDV">'Sähköinen laskutus' (BT-743-Lot) on sisällettävä arvo koodiluettelosta (einvoicing)</entry>
+<entry key="rule|text|R-EZ4-9BN">Yhtä tai useampaa kohteen 'Laatutavoitteen koodi' (OPT-071-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-EZE-W7Q">'Postiosoite' (BT-510(b)-UBO) ei voida toistaa</entry>
 <entry key="rule|text|R-EZS-9MF">'Julkisten henkilöliikennepalvelujen kilometrimäärä' (OPP-080-Tender) ei voida toistaa</entry>
 <entry key="rule|text|R-F0F-IJI">'Tunniste edelliselle menettelylle, jota käytetään suorahankinnan perusteena' (BT-1252-Procedure) ei ole sallittu</entry>
@@ -1556,6 +1595,7 @@
 <entry key="rule|text|R-FIG-XB6">Jos 'Oikeusperusta' (BT-01) on 'Direktiivi 2014/25/EU', 'Käytetään nopeutettua menettelyä' (BT-106) voi olla 'Kyllä' vain, jos 'Menettelyn tyyppi' (BT-105) on 'Avoin', 'Rajoitettu', 'Tarjouskilpailukutsun julkaisemisen jälkeinen neuvottelumenettely / tarjousperusteinen neuvottelumenettely' tai 'Kilpailullinen neuvottelumenettely'</entry>
 <entry key="rule|text|R-FII-O9O">'Kuvaus' (BT-762-notice) ei voi olla pidempi kuin 6 000 merkkiä</entry>
 <entry key="rule|text|R-FIS-JDP">'Varsinainen edunsaaja' (OPT-160-UBO) ei ole sallittu</entry>
+<entry key="rule|text|R-FJC-YA8">Yhtä tai useampaa kohteen 'Täydentävä hankintalaji' (BT-531-Part) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-FJL-G72">'Postiosoite' (BT-5101(b)-Part) ei voi olla pidempi kuin 400 merkkiä</entry>
 <entry key="rule|text|R-FJN-SJW">Jos 'Ilmoituksen tyyppi' (BT-02) on 'Kelpuuttamisjärjestelmää koskeva ilmoitus', 'Ilmoituksen alatyyppi' (OPP-070) on oltava 15</entry>
 <entry key="rule|text|R-FKQ-L9Q">Kieli on määritettävä kohdalle 'Kuvaus' (BT-777-Lot)</entry>
@@ -1571,6 +1611,7 @@
 <entry key="rule|text|R-FN7-Y5E">'Hankinta-asiakirjojen osoite' (BT-15-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-FO2-OOM">'Tulojen kohdentaminen' (OPP-032-Tender) ei voida toistaa</entry>
 <entry key="rule|text|R-FO6-V3G">'Sähköposti' (BT-506-Organization-Company) on vastattava seuraavaa mallia: Email</entry>
+<entry key="rule|text|R-FOG-SJL"></entry>
 <entry key="rule|text|R-FOQ-UWA">Kieli on määritettävä kohdalle 'Lisätiedot' (BT-45-Lot)</entry>
 <entry key="rule|text|R-FPA-DWD">Jos 'Ilmoituksen tyyppi' (BT-02) on 'Hankintailmoitus tai käyttöoikeussopimusta koskeva ilmoitus – vakiojärjestelmä', 'Ilmoituksen alatyyppi' (OPP-070) on oltava 16, 17, 18, 19 tai E3</entry>
 <entry key="rule|text|R-FQ2-UTZ">'Tarjouksen tekninen ID' (OPT-321-Tender) on vastattava seuraavaa mallia: TenderID</entry>
@@ -1591,6 +1632,7 @@
 <entry key="rule|text|R-FX1-3BK">'Hankintamenettelystä lisätietoja antava organisaatio' (OPT-301-Part-AddInfo) ei voida toistaa</entry>
 <entry key="rule|text|R-FXF-GC1">'Maa' (BT-5141-Lot) ei ole sallittu, kun: 'Suorituspaikka – Maantieteellinen kattavuus' (BT-727-Lot) on 'Missä tahansa' tai 'Missä tahansa Euroopan talousalueella'</entry>
 <entry key="rule|text|R-FXL-HEO">'Vertailuperusteen luku' (BT-541-LotsGroup-ThresholdNumber) ei voida toistaa</entry>
+<entry key="rule|text|R-FXS-FBD">Yhtä tai useampaa kohteen 'Muutoksen haku – ilmoituksen kohdan tunniste' (BT-786-Review) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-FXT-O0Z">'Kuvaus' (BT-777-Lot-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-FYY-0NE">'Tarjoajan on tarjottava kaikkiin osiin' (BT-763-Procedure) ei voida toistaa</entry>
 <entry key="rule|text|R-FZ8-OB8">'Ilmoituksen julkaisupäivä' (OPP-123-Business) on pakollinen</entry>
@@ -1614,6 +1656,7 @@
 <entry key="rule|text|R-G4L-Y99">Attribuutin 'listName' on oltava läsnä kohteelle 'EED luettelo' (BT-811(a)-LotResult-List)</entry>
 <entry key="rule|text|R-G4U-DH2">'Postiosoite' (BT-5101(b)-Procedure) ei voida toistaa</entry>
 <entry key="rule|text|R-G51-FB4">'Suorituspaikka – Maantieteellinen kattavuus' (BT-727-Procedure) ei ole sallittu</entry>
+<entry key="rule|text|R-G5B-4D6">Yhtä tai useampaa kohteen 'Lisäluokitus' (BT-263-Part) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-G6N-V7J">'Osion tunniste' (BT-13716-notice) ei ole sallittu</entry>
 <entry key="rule|text|R-G6R-MLP">'Verolainsäädännön asiakirjan ID' (OPT-111-Lot-FiscalLegis) ei voida toistaa</entry>
 <entry key="rule|text|R-G6W-L0L">'Poissulkemisperusteiden ilmoittamispaikka' (BT-806-Procedure) on sisällettävä arvo koodiluettelosta (exclusion-grounds-source)</entry>
@@ -1641,6 +1684,7 @@
 <entry key="rule|text|R-GC6-X8V">'Sopimusmuutoksen kuvaus' (BT-202-Contract) on oltava ilmoituksen kaikilla kielillä</entry>
 <entry key="rule|text|R-GCQ-AYE">'Tarjoava osapuoli' (OPT-310-Tender) on vastattava seuraavaa mallia: TenderPartyID</entry>
 <entry key="rule|text|R-GCU-EMY">'Tarjoukseen liittyvien maksujen arvo' (BT-779-Tender) ei ole sallittu</entry>
+<entry key="rule|text|R-GCW-JSQ">Yhtä tai useampaa kohteen 'Erityinen IPI-toimenpide' (BT-685-LotResult) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-GDR-P7A">'Nimi' (BT-632-Lot) ei voi olla pidempi kuin 400 merkkiä</entry>
 <entry key="rule|text|R-GE6-KC0">'Kuvaus' (BT-745-Lot-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-GFD-SH3">'Kuvaus' (BT-540-Lot) ei voi olla pidempi kuin 6 000 merkkiä</entry>
@@ -1696,6 +1740,7 @@
 <entry key="rule|text|R-GYM-04B">Kieli on määritettävä kohdalle 'Hankintasopimuksen saaneelta tarjoajien ryhmältä vaadittava oikeudellinen muoto' (BT-76-Lot)</entry>
 <entry key="rule|text|R-GYS-QL9">'Hankintailmoituksen arvioitu julkaisupäivä tässä menettelyssä' (BT-127-notice) ei ole sallittu</entry>
 <entry key="rule|text|R-H1B-C4O">Attribuutin 'listName' on oltava läsnä kohteelle 'Koodi lippujen myynnin tuottojen jakamiseen' (OPP-035-Tender-List)</entry>
+<entry key="rule|text|R-H1O-WM9">Yhtä tai useampaa kohteen 'Kielet, joilla hankinta-asiakirjat (tai niiden osat) ovat epävirallisesti saatavilla' (BT-737-Part) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-H1W-J6T">'Rahoitusjärjestelyn kuvaus' (BT-77-Lot) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
 <entry key="rule|text|R-H1X-510">'Muut ostajakategoriat' (BT-111-Lot) ei voi olla pidempi kuin 6 000 merkkiä</entry>
 <entry key="rule|text|R-H28-5VO">'Muutoksenhaun tunniste' (BT-784-Review) ei voi olla pidempi kuin 100 merkkiä</entry>
@@ -1808,6 +1853,7 @@
 <entry key="rule|text|R-I74-V9N">'Perustelu sähköisen toimittamismahdollisuuden puuttumiselle' (BT-19-Lot) on sisällettävä arvo koodiluettelosta (no-esubmission-justification)</entry>
 <entry key="rule|text|R-I7G-1DZ">'Tulokset – Osan tunniste' (BT-13713-LotResult) on liityttävä olemassa olevaan 'Osa' (BT-137-Tender)</entry>
 <entry key="rule|text|R-I7I-20Q">'Suoritus on varattu tiettyyn ammattiin. Viittaus oikeudelliseen perustaan' (OPT-070-Lot) on oltava ilmoituksen kaikilla kielillä</entry>
+<entry key="rule|text|R-I7U-HEX"></entry>
 <entry key="rule|text|R-I7U-TJA">'Kielet, joilla hankinta-asiakirjat (tai niiden osat) ovat epävirallisesti saatavilla' (BT-737-Lot) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-I82-B1Z">Kieli on määritettävä kohdalle 'Kuvaus' (BT-67(b)-Procedure)</entry>
 <entry key="rule|text|R-I8A-14Q">'EU:n rahoituksen tunniste' (BT-5010-Lot) ei voida toistaa</entry>
@@ -1819,6 +1865,7 @@
 <entry key="rule|text|R-I9A-UIE">'Tarjouksia käsittelevä organisaatio' (OPT-301-Part-TenderEval) on vastattava seuraavaa mallia: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-I9F-1WR">'Lisätietoa EU-rahoituksesta' (BT-6140-Lot-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-I9N-17I">'Turvallisuusselvitys vaaditaan' (BT-578-Lot) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
+<entry key="rule|text|R-IA8-2MI">Yhtä tai useampaa kohteen 'Omistajan kansalaisuus' (BT-706-UBO) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-IAB-TIB">'Maaryhmittely (NUTS)' (BT-507-Business) ei ole sallittu</entry>
 <entry key="rule|text|R-IAO-UZA">'Hankinta-asiakirjojen osoite' (BT-15-Lot) on vastattava seuraavaa mallia: URL</entry>
 <entry key="rule|text|R-IAP-K2Y">Jos 'Pääasiallinen hankintalaji' (BT-23) on 'Palvelut' ja 'Luokituksen tyyppi' (BT-26) on CPV, 'Pääasiallinen luokitus' (BT-262) tulee alkaa numerolla 49-98</entry>
@@ -1836,6 +1883,7 @@
 <entry key="rule|text|R-IDO-DNT">Pääurakoitsijana toimiva organisaatio ei voi olla 'Muut yhteyspisteet'</entry>
 <entry key="rule|text|R-IDP-M6E">'Kilpailun perusteella tehtävä palvelusopimus tehdään yhden voittajista kanssa' (BT-41-Lot) on pakollinen</entry>
 <entry key="rule|text|R-IE4-78B">'Tämä osa käynnistetään uudelleen' (BT-634-Lot) on sisällettävä arvo koodiluettelosta (indicator)</entry>
+<entry key="rule|text|R-IE5-RYC">Yhtä tai useampaa kohteen 'Puhtaita ajoneuvoja koskevan direktiivin mukainen sopimustyyppi' (BT-735-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-IEQ-Y52">'Poikkeus IPI-toimenpiteen soveltamisesta' (BT-687-LotResult) ei voida toistaa</entry>
 <entry key="rule|text|R-IEU-4Q4">'Organisaatio tai tietty yhteyshenkilö' (OPT-301-Lot-ReviewInfo-Scheme) on sisällettävä arvo koodiluettelosta (player-type)</entry>
 <entry key="rule|text|R-IF7-MO3">'Pääasiallinen luokitus' (BT-262-Part) on pakollinen</entry>
@@ -1865,6 +1913,7 @@
 <entry key="rule|text|R-IO8-427">'Ostaja varaa oikeuden tehdä sopimus alustavien tarjousten perusteella ilman neuvottelujen toteuttamista' (BT-120-Lot) ei voida toistaa</entry>
 <entry key="rule|text|R-IOH-BFA">'Muu perustelu' (BT-135-Procedure) voi esiintyä vain kerran jokaisella kielellä</entry>
 <entry key="rule|text|R-IOS-9NX">'Seuraamusten ja palkintojen kuvaus' (OPP-034-Tender) on oltava ilmoituksen kaikilla kielillä</entry>
+<entry key="rule|text|R-IOZ-EX2">Yhtä tai useampaa kohteen 'EU:n rahoituksen tunniste' (BT-5010-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-IP8-TT8">'Perustelu' (BT-755-Lot) on pakollinen, kun: Saatavuuskriteerit eivät sisälly perusteluun.</entry>
 <entry key="rule|text|R-IQ0-79Q">'Maaryhmittely (NUTS)' (BT-5071-Procedure) on vastattava yhtä määritellyistä NUTS-koodeista 'Maa' (BT-5141-Procedure) varten</entry>
 <entry key="rule|text|R-IQ6-ORT">'Ympäristölainsäädännön verkkosivusto' (OPT-120-Part-EnvironLegis) ei voida toistaa</entry>
@@ -1918,6 +1967,7 @@
 <entry key="rule|text|R-J61-TQ6">Kieli on määritettävä kohdalle 'Muut ostajakategoriat' (BT-111-Lot)</entry>
 <entry key="rule|text|R-J67-ID9">'Menettelyn tyyppi' (BT-105-Procedure) on sisällettävä arvo koodiluettelosta (procedure-type-22)</entry>
 <entry key="rule|text|R-J6A-ZY4">'Kuvaus' (BT-122-Lot) ei ole sallittu</entry>
+<entry key="rule|text|R-J7E-Z3K">Yhtä tai useampaa kohteen 'Poissulkemisperusteiden ilmoittamispaikka' (BT-806-Procedure) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-J7T-D1R">'Julkistamatta jättämisen perustelukoodi' (BT-197-notice) ei ole sallittu, kun: 'Myöhemmin julkaistavan kentän tunniste' (BT-195-notice) on tyhjä</entry>
 <entry key="rule|text|R-J7W-X4X">'Työlainsäädännön asiakirjan ID' (OPT-113-Part-EmployLegis) ei voida toistaa</entry>
 <entry key="rule|text|R-J81-2RF">'Nimi' (BT-632-Part) ei voi olla pidempi kuin 400 merkkiä</entry>
@@ -1950,6 +2000,7 @@
 <entry key="rule|text|R-JHH-8H4">'Postiosoite' (BT-510(c)-Organization-TouchPoint) ei ole sallittu</entry>
 <entry key="rule|text|R-JHH-W2J">'Pääasiallinen hankintalaji' (BT-23-Lot) on pakollinen</entry>
 <entry key="rule|text|R-JHP-6IR">'Ostaja' (OPT-300-Procedure-Buyer) ei voida toistaa</entry>
+<entry key="rule|text|R-JI0-FGD">Yhtä tai useampaa kohteen 'Maksun suorittava organisaatio' (OPT-301-LotResult-Paying) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-JJ6-NWN">'Rekisteröintipäivä' (OPP-113-Business-European) ei ole sallittu, kun: Se koskee EU-yritysten rekisteröintiä</entry>
 <entry key="rule|text|R-JJ9-LJU">'Vastaanotettujen tarjousten/osallistumishakemusten tyyppi' (BT-760-LotResult) on pakollinen, kun: Valittu arvo 'Voittajan valinnan tila' (BT-142-LotResult) ei ole yhtä kuin 'Voittajaa ei ole vielä valittu, ja kilpailu on edelleen kesken.', ja (valittu arvo 'Voittajan valinnan tila' (BT-142-LotResult) ei ole yhtä kuin 'Voittajaa ei valittu ja kilpailu on suljettu.' tai 'Syy, miksi voittajaa ei ole valittu' (BT-144-LotResult) ei ole yhtä kuin 'Tarjouksia, osallistumishakemuksia tai hankkeita ei saatu'), ja (se ei koske sopimusta, joka kuuluu 'Puitejärjestely, johon ei liity uudelleen kilpailuttamista' piiriin).</entry>
 <entry key="rule|text|R-JJO-Y8P">Attribuutin 'schemeName' on oltava läsnä kohteelle 'Rekisterinumero' (BT-501-Business-National-Scheme)</entry>
@@ -1976,6 +2027,7 @@
 <entry key="rule|text|R-JQM-K79">'Postiosoite' (BT-5101(a)-Part) ei voida toistaa</entry>
 <entry key="rule|text|R-JRA-L3U">'Arvioidut tulot käyttöoikeuden myöntäneeltä ostajalta' (BT-160-Tender-Currency) on sisällettävä arvo koodiluettelosta (currency)</entry>
 <entry key="rule|text|R-JS1-NVO">'Luokituksen tyyppi' (BT-26(m)-Part) on sisällettävä arvo koodiluettelosta (classification-type)</entry>
+<entry key="rule|text|R-JS4-9RM">Yhtä tai useampaa kohteen 'Hankintapalvelujen tarjoaja' (OPT-300-Procedure-SProvider) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-JS4-MVI">Vastaanotettujen tarjousten tilastot: 'Vastaanotetut tarjoukset tai osallistumishakemukset' (BT-146) ei saa olla pienempi kuin vastaanotettujen hylättyjen (BT-741) ja tarkastamattomien (BT-742) tarjousten summa</entry>
 <entry key="rule|text|R-JSY-DPU">'Menettely tapahtuu peräkkäisissä vaiheissa. Toisen vaiheen jälkeen joitakin osallistujia voidaan poistaa jokaisessa seuraavassa vaiheessa.' (BT-52-Lot) ei voida toistaa</entry>
 <entry key="rule|text|R-JT4-6G1">'Postiosoite' (BT-510(c)-Business) ei ole sallittu, kun: 'Postiosoite' (BT-510(b)-Business) ei ole täytetty</entry>
@@ -1983,6 +2035,7 @@
 <entry key="rule|text|R-JU1-PZN">'Menettelyn jälkimmäiseen vaiheeseen kutsuttavien ehdokkaiden vähimmäismäärä' (BT-50-Lot) on pakollinen, kun: 'Menettelyn tyyppi' (BT-105) ei ole 'Avoin', 'Muu yksivaiheinen menettely' eikä 'Neuvottelumenettely ilman edeltävää tarjouskilpailukutsua'.</entry>
 <entry key="rule|text|R-JU4-93S">'Ajanjakso, jonka tarjouksen on pysyttävä voimassa' (BT-98-Lot) on pakollinen, kun: 'Menettelyn tyyppi' (BT-105-Procedure) on 'Avoin'</entry>
 <entry key="rule|text|R-JUK-VQC">'Faksi' (BT-739-Business) on vastattava seuraavaa mallia: PhoneNumber</entry>
+<entry key="rule|text|R-JV0-5SU">Yhtä tai useampaa kohteen 'Puhtaita ajoneuvoja koskevan direktiivin mukainen sopimustyyppi' (BT-735-LotResult) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-JVA-772">'Varattu osallistuminen' (BT-71-Part) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-JVP-HA1">'Kuvaus' (BT-24-Procedure-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-JVS-OT0">'Muille ostajille tarkoitettuja julkisia urakoita sekä tavara- ja palveluhankintoja koskevia sopimuksia tai puitejärjestelyjä tekevä yhteishankintayksikkö' (OPP-051-Organization) on sisällettävä arvo koodiluettelosta (indicator)</entry>
@@ -1995,6 +2048,7 @@
 <entry key="rule|text|R-JY1-HQZ">'Valituksen tekijöiden lukumäärä' (BT-712(a)-LotResult) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-JY3-XUO">'Kielet, joilla hankinta-asiakirjat (tai niiden osat) ovat epävirallisesti saatavilla' (BT-737-Part) ei voida toistaa</entry>
 <entry key="rule|text|R-JY6-ZCA">'Käytetään dynaamista hankintajärjestelmää' (BT-766-Lot) ei ole sallittu</entry>
+<entry key="rule|text|R-JZ8-LHZ"></entry>
 <entry key="rule|text|R-JZT-ARM">Kieli on määritettävä kohdalle 'Perustelut vertailuperusteiden painotuksen ilmoittamatta jättämiselle' (BT-733-LotsGroup)</entry>
 <entry key="rule|text|R-K2B-HVV">'Lisätiedot' (BT-772-Lot) voi esiintyä vain kerran jokaisella kielellä</entry>
 <entry key="rule|text|R-K2D-YUJ">Jos 'Ilmoituksen tyyppi' (BT-02) on 'Hankintasopimuksen muuttamista koskeva ilmoitus', 'Ilmoituksen alatyyppi' (OPP-070) on oltava 38, 39 tai 40</entry>
@@ -2018,6 +2072,7 @@
 <entry key="rule|text|R-K82-PDC">Attribuutin 'currencyID' on oltava läsnä kohteelle 'Enimmäisarvo puitejärjestelyssä' (BT-271-LotsGroup-Currency)</entry>
 <entry key="rule|text|R-K83-E0W">'Muutoksenhaussa väitetyn sääntöjenvastaisuuden tyyppi' (BT-791-Review) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-K8J-Z02">'Sopimuksen tunniste' (BT-150-Contract) ei voi olla pidempi kuin 100 merkkiä</entry>
+<entry key="rule|text|R-K9C-3NQ">Yhtä tai useampaa kohteen 'Muutoksenhaun korjaustoimenpiteen tyyppi' (BT-792-Review) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-K9C-M9T">'Kilpailun perusteella tehtävä palvelusopimus tehdään yhden voittajista kanssa' (BT-41-Lot) on sisällettävä arvo koodiluettelosta (indicator)</entry>
 <entry key="rule|text|R-K9F-94S">'Valintaperusteen kuvaus' (BT-750-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-K9N-G9A">'Puitejärjestelyn poikkeuksellisen pitkää kestoa koskevat perustelut' (BT-109-Lot) ei ole sallittu, kun: Erän kestoajan on oltava yli 4 vuotta</entry>
@@ -2035,6 +2090,7 @@
 <entry key="rule|text|R-KCK-FII">'Muutosten kuvaus' (BT-141(a)-notice) ei ole sallittu, kun: 'Osion tunniste' (BT-13716-notice) ei ole täytetty</entry>
 <entry key="rule|text|R-KCP-BOB">Attribuutin 'schemeName' on oltava läsnä kohteelle 'Organisaatio, joka täyttää tämän roolin' (OPT-300-Contract-Signatory-Scheme)</entry>
 <entry key="rule|text|R-KDE-3U3">Attribuutin 'schemeName' on oltava läsnä kohteelle 'Tarkastuselimen tunniste' (BT-807-Review-Scheme)</entry>
+<entry key="rule|text|R-KDN-YQK"></entry>
 <entry key="rule|text|R-KDS-XM8">'Muutoksenhakuelin' (OPT-301-Lot-ReviewOrg) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-KDT-87Z">Attribuutin 'listName' on oltava läsnä kohteelle 'Käytetään nopeutettua menettelyä' (BT-106-Procedure-List)</entry>
 <entry key="rule|text|R-KDY-JH5">'Organisaation koko' (BT-165-Organization-Company) ei voida toistaa</entry>
@@ -2154,6 +2210,7 @@
 <entry key="rule|text|R-LRO-7N2">Jos 'Ilmoituksen tyyppi' (BT-02) on 'Ilmoitus suunnittelukilpailun tuloksista', 'Ilmoituksen alatyyppi' (OPP-070) on oltava 36 tai 37</entry>
 <entry key="rule|text|R-LRR-EKP">'Rahoitusjärjestelyn kuvaus' (BT-77-Lot) voi esiintyä vain kerran jokaisella kielellä</entry>
 <entry key="rule|text|R-LS1-XHT">'Kuvaus' (BT-24-Procedure) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
+<entry key="rule|text|R-LSI-MIJ">Yhtä tai useampaa kohteen 'Sopimusmuutoksen peruste' (BT-200-Contract) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-LSL-GT5">'Puhelin' (BT-503-UBO) ei voida toistaa</entry>
 <entry key="rule|text|R-LSQ-KB2">'Vertailuperusteen luku' (BT-541) tärkeysjärjestyksen arvojen on oltava kokonaislukuja</entry>
 <entry key="rule|text|R-LSR-W0O">'Vaihtoehtoiset tarjoukset' (BT-63-Lot) on sisällettävä arvo koodiluettelosta (permission)</entry>
@@ -2175,6 +2232,7 @@
 <entry key="rule|text|R-LWO-QQO">Jos 'Varattu osallistuminen' (BT-71) on 'Osallistuminen on varattu julkisen palvelun tehtäviä suorittaville organisaatioille, jotka täyttävät lainsäädännön muut asiaan liittyvät edellytykset.', 'Kesto' (BT-36) on oltava pienempi tai yhtä suuri kuin 3 vuotta tai 'Alkamispäivä' (BT-536) on oltava on aikaisempi kuin 'Päättymispäivä' (BT-537) enintään 3 vuodella</entry>
 <entry key="rule|text|R-LX4-GC8">'Menettely tapahtuu peräkkäisissä vaiheissa. Toisen vaiheen jälkeen joitakin osallistujia voidaan poistaa jokaisessa seuraavassa vaiheessa.' (BT-52-Lot) ei ole sallittu, kun: 'Menettelyn tyyppi' (BT-105) on 'Avoin' tai 'Muu yksivaiheinen menettely' tai 'Neuvottelumenettely ilman edeltävää tarjouskilpailukutsua'</entry>
 <entry key="rule|text|R-LY5-Y08">'Yhteyspiste' (BT-502-Organization-Company) ei voida toistaa</entry>
+<entry key="rule|text|R-LYL-6W2"></entry>
 <entry key="rule|text|R-LYN-FA4">'Tarjouksia vastaanottava organisaatio' (OPT-301-Part-TenderReceipt) ei ole sallittu</entry>
 <entry key="rule|text|R-LYW-6GA">'Lisätiedot' (BT-728-Part) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
 <entry key="rule|text|R-LZZ-5XE">'Faksi' (BT-739-UBO) ei ole sallittu, kun: 'Virallinen nimi' (BT-500-UBO) ei ole täytetty</entry>
@@ -2182,6 +2240,7 @@
 <entry key="rule|text|R-M0D-1YQ">Attribuutin 'listName' on oltava läsnä kohteelle 'Perustelu sähköisen toimittamismahdollisuuden puuttumiselle' (BT-19-Lot-List)</entry>
 <entry key="rule|text|R-M0R-60V">'Postinumero' (BT-5121-Lot) ei ole sallittu, kun: 'Postitoimipaikka' (BT-5131) ei ole täytetty</entry>
 <entry key="rule|text|R-M0S-4UQ">'Muutoksenhakupyynnön perumispäivä' (BT-797-Review) ei ole sallittu, kun: 'Muutoksenhakupyynnön peruminen' (BT-796-Review) ei ole asetettu 'kyllä'</entry>
+<entry key="rule|text|R-M0W-ZDV">Yhtä tai useampaa kohteen 'Kielet, joilla hankinta-asiakirjat ovat virallisesti saatavilla' (BT-708-Part) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-M0Y-T7P">'Voittajan valintapäivä' (BT-1451-Contract) ei ole sallittu, kun: 'Sopimuksen tekninen ID' (OPT-316-Contract) ei ole täytetty</entry>
 <entry key="rule|text|R-M1R-PVG">'Maaryhmittely (NUTS)' (BT-507-Organization-TouchPoint) on pakollinen, kun: 'Maa' (BT-514-Organization-TouchPoint) sisältää NUTS-koodit.</entry>
 <entry key="rule|text|R-M1W-HGJ">'Kuvaus' (BT-554-Tender) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
@@ -2233,6 +2292,7 @@
 <entry key="rule|text|R-MJ6-YA8">'Kentän Osallistujien enimmäismäärä' (BT-113-Lot) arvon on oltava vähintään 0. 'Kentän Osallistujien enimmäismäärä' (BT-113-Lot) arvon on oltava enintään 9999</entry>
 <entry key="rule|text|R-MJS-M95">'Kuvaus käytettävästä pisteytyksestä, jos pisteytystä ei voida määrittää käyttämällä kriteerikohtaisia valintakenttiä' (BT-543-LotsGroup) ei ole sallittu, kun: 'Vertailuperusteen luku' (BT-541-LotsGroup) ei ole tyhjä</entry>
 <entry key="rule|text|R-MKN-TDC">'Pääasiallinen toimiala' (BT-10-Procedure-Buyer) on sisällettävä arvo koodiluettelosta (authority-activity)</entry>
+<entry key="rule|text|R-MKU-QPQ">Yhtä tai useampaa kohteen 'Muutoksenhaussa väitetyn sääntöjenvastaisuuden tyyppi' (BT-791-Review) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-MKU-T6V">'Postinumero' (OPP-111-Business) on pakollinen, kun: 'Rekisterinumero' (BT-501-Business-European) on täytetty.</entry>
 <entry key="rule|text|R-MKV-GB2">'Luokituksen tyyppi' (BT-26(m)-Lot) ei ole sallittu, kun: 'Pääasiallinen luokitus' (BT-262-Lot) ei ole täytetty</entry>
 <entry key="rule|text|R-MLA-LYX">'Tietojenvaihdon päätepiste (URL)' (BT-509-Organization-TouchPoint) ei voida toistaa</entry>
@@ -2274,6 +2334,7 @@
 <entry key="rule|text|R-MXP-FJO">'Tarjouksen/hakemuksen toimitusosoite' (BT-18-Lot) on vastattava seuraavaa mallia: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Liikennepalvelujen luonne' (OPP-040-Procedure) ei voida toistaa</entry>
 <entry key="rule|text|R-MY2-0SB">'Sopimuksen tekninen ID' (OPT-316-Contract) on vastattava seuraavaa mallia: ContractID</entry>
+<entry key="rule|text|R-MYC-2V3">'Pääasiallinen luokitus' (BT-262-Lot) ja 'Lisäluokitus' (BT-263-Lot) on oltava erilaiset</entry>
 <entry key="rule|text|R-MYZ-6HR">'Sovelletaan kansainvälisten julkisten hankintojen välineen mukaisia toimenpiteitä' (BT-684-Lot) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-MZJ-ZZT">Attribuutin 'listName' on oltava läsnä kohteelle 'Liikennepalvelujen luonne' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Puitejärjestelyn enimmäisarvo' (BT-709-LotResult) ei ole sallittu, kun: Ei ole mukana puitesopimusta</entry>
@@ -2302,6 +2363,7 @@
 <entry key="rule|text|R-N84-P14">'Enimmäisarvo puitejärjestelyssä' (BT-271-Procedure) ei voida toistaa</entry>
 <entry key="rule|text|R-N8K-ETT">'Puitejärjestelyjen enimmäisarvo tässä ilmoituksessa' (BT-118-NoticeResult) ei ole sallittu</entry>
 <entry key="rule|text|R-N8L-J6D">'Kuvaus' (BT-95-Lot) ei ole sallittu, kun: 'Tämä on toistuva hankinta' (BT-94-Lot) ei ole 'kyllä'</entry>
+<entry key="rule|text|R-N8O-ZTD">Yhtä tai useampaa kohteen 'Varattu osallistuminen' (BT-71-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-N8R-LJM">'Esteettömyysvaatimusten käyttö teknisissä eritelmissä vammaisia henkilöitä varten' (BT-754-Lot) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-N8Z-537">'Voittaja on noteerattu säännellyillä markkinoilla' (BT-746-Organization) ei voida toistaa</entry>
 <entry key="rule|text|R-N98-U8D">'Julkistamattomien tietojen ryhmä' (BT-195-notice) ei voida toistaa</entry>
@@ -2321,6 +2383,7 @@
 <entry key="rule|text|R-NC5-EDU">'Menettelyn oikeusperusta' (BT-01-notice) on sisällettävä arvo koodiluettelosta (legal-basis-4)</entry>
 <entry key="rule|text|R-NCJ-HEI">'Viittaus sopimukseen' (OPT-315-LotResult) ei ole sallittu, kun: 'Voittajan valinnan tila' (BT-142-LotResult) ei ole 'Vähintään yksi voittaja valittu.'; 'Erän tuloksen tekninen tunnus (RES-XXX)' (OPT-322) ei ole täytetty</entry>
 <entry key="rule|text|R-ND0-BYD">'Internetosoite' (BT-505-Organization-Company) ei voida toistaa</entry>
+<entry key="rule|text|R-NDT-RX2"></entry>
 <entry key="rule|text|R-NDZ-7WH">'Tarkastushakemuksen tekijän tunniste' (BT-808-Review) ei ole sallittu, kun: 'Muutoksenhakupyyntö tai päätös' (BT-783-Review) ei ole läsnä</entry>
 <entry key="rule|text|R-NE3-BFZ">'Täydentävä hankintalaji' (BT-531-Procedure) ei ole sallittu, kun: 'Pääasiallinen hankintalaji' (BT-23-Procedure) ei ole täytetty</entry>
 <entry key="rule|text|R-NEB-QC8">'Postiosoite' (BT-510(b)-Organization-TouchPoint) ei ole sallittu</entry>
@@ -2335,18 +2398,17 @@
 <entry key="rule|text|R-NGI-VCO">'Annetun palvelun tyyppi' (OPT-030-Procedure-SProvider) ei voida toistaa</entry>
 <entry key="rule|text|R-NGV-GYI">'Sähköinen huutokauppa pidetään seuraavassa osoitteessa' (BT-123-Lot) ei ole sallittu, kun: 'Käytetään sähköistä huutokauppaa' (BT-767-Lot) ei ole 'kyllä'</entry>
 <entry key="rule|text|R-NGY-CKS">Kieli on määritettävä kohdalle 'Muutoksenhaun otsikko' (BT-788-Review)</entry>
-<entry key="rule|text|R-NHJ-EEF">Jos 'Oikeusperusta' (BT-01) on 'Direktiivi 2014/24/EU' tai 'Asetus (EU, Euratom) 2018/1046' ja 'Ilmoituksen tyyppi' (BT-02) on 'Hankintailmoitus tai käyttöoikeussopimusta koskeva ilmoitus – vakiojärjestelmä' ja 'Menettelyn tyyppi' (BT-105) on 'Rajoitettu', siinä tapauksessa 'Menettelyn jälkimmäiseen vaiheeseen kutsuttavien ehdokkaiden vähimmäismäärä' (BT-50) on oltava suurempi kuin 4</entry>
 <entry key="rule|text|R-NHL-J8N">'Enimmäisarvo puitejärjestelyssä' (BT-271-Lot) ei ole sallittu, kun: Erässä ei ole puitesopimusta</entry>
 <entry key="rule|text|R-NHM-QS9">'Ilmoituksen nimi' (BT-21-Procedure) ei ole sallittu</entry>
 <entry key="rule|text|R-NHR-1G9">'Sovelletaan kansainvälisten julkisten hankintojen välineen mukaisia toimenpiteitä' (BT-684-Lot) ei voida toistaa</entry>
 <entry key="rule|text|R-NHX-M6G">Kieli on määritettävä kohdalle 'Kuvaus' (BT-762-notice)</entry>
+<entry key="rule|text|R-NI6-766">Yhtä tai useampaa kohteen 'Lisäluokitus' (BT-263-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-NIF-YFB">'Sähköposti' (BT-506-Organization-TouchPoint) ei voida toistaa</entry>
 <entry key="rule|text|R-NII-VGS">'Puitejärjestelyjen enimmäisarvo tässä osien ryhmässä' (BT-156-NoticeResult) ei voida toistaa</entry>
 <entry key="rule|text|R-NIK-TDL">'Täydentävä hankintalaji' (BT-531-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-NJ3-HMC">'Julkaisun nimi' (OPP-120-Business) on pakollinen</entry>
 <entry key="rule|text|R-NJF-SY5">'Koodi lippujen myynnin tuottojen jakamiseen' (OPP-035-Tender) ei ole sallittu</entry>
 <entry key="rule|text|R-NJK-AW2">'Optioiden kuvaus' (BT-54-Lot) voi esiintyä vain kerran jokaisella kielellä</entry>
-<entry key="rule|text|R-NK0-YUT">Jos 'Oikeusperusta' (BT-01) on 'Direktiivi 2014/24/EU' ja 'Ilmoituksen tyyppi' (BT-02) on 'Hankintailmoitus tai käyttöoikeussopimusta koskeva ilmoitus – vakiojärjestelmä' ja 'Menettelyn tyyppi' (BT-105) on 'Innovaatiokumppanuus', siinä tapauksessa 'Menettelyn jälkimmäiseen vaiheeseen kutsuttavien ehdokkaiden vähimmäismäärä' (BT-50) on oltava suurempi kuin 2</entry>
 <entry key="rule|text|R-NKJ-0QQ">'Hankintayksikön toimiala' (BT-610-Procedure-Buyer) on pakollinen</entry>
 <entry key="rule|text|R-NLB-1WP">'Ajanjakso, jonka tarjouksen on pysyttävä voimassa' (OPA-98-Lot-Number) ei ole sallittu, kun: 'Menettelyn tyyppi' (BT-105) arvo ei ole yhtä suuri kuin 'Avoin' tai 'Muu yksivaiheinen menettely'</entry>
 <entry key="rule|text|R-NM6-ZNV">'Innovaatiohankinnat' (BT-776-Lot) ei voida toistaa</entry>
@@ -2356,11 +2418,13 @@
 <entry key="rule|text|R-NO4-JU5">'Ulkomaisten tukien toimenpiteet' (BT-682-Tender) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-NO5-2UV">'EED luettelo (perusta)' (BT-811(a)-Lot) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-NPA-RR6">'Kuvaus' (BT-732-Lot-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
+<entry key="rule|text|R-NPB-DVC"></entry>
 <entry key="rule|text|R-NQR-1YP">'Menettelyn tunniste' (BT-04-notice) on pakollinen</entry>
 <entry key="rule|text|R-NQS-0BU">'Muille ostajille tarkoitettuja tavaroita ja/tai palveluja hankkiva yhteishankintayksikkö' (OPP-052-Organization) on sisällettävä arvo koodiluettelosta (indicator)</entry>
 <entry key="rule|text|R-NR2-XSY">'Tämän ilmoituksen tiedot ovat relevantit seuraavalle' (OPP-100-Business) ei voida toistaa</entry>
 <entry key="rule|text|R-NRA-9OD">'Organisaation tekninen ID (ORG-XXX)' (OPT-200-Organization-Company) on vastattava seuraavaa mallia: OrganizationID</entry>
 <entry key="rule|text|R-NRM-M6T">'Kuvaus' (BT-24-Lot) on oltava ilmoituksen kaikilla kielillä</entry>
+<entry key="rule|text|R-NRO-EET"></entry>
 <entry key="rule|text|R-NRP-9LX">'Lisätiedot' (BT-300-Procedure) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
 <entry key="rule|text|R-NS6-OYF">'Suorituspaikka – Maantieteellinen kattavuus' (BT-727-Part) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-NSE-K67">'Lisätietoa EU-rahoituksesta' (BT-6140-Lot) ei ole sallittu</entry>
@@ -2406,7 +2470,9 @@
 <entry key="rule|text|R-O6D-MVO">'Ilmoituksen nimi' (BT-21-Procedure-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-O6I-37D">'Suoritus on varattu tiettyyn ammattiin. Viittaus oikeudelliseen perustaan' (OPT-070-Lot) on pakollinen, kun: 'Sopimuksen täytäntöönpano on rajattu tehtäväksi suojatyöohjelmien puitteissa' (BT-736-Lot) on 'kyllä'.</entry>
 <entry key="rule|text|R-O7H-UC3">'Kuvaus käytettävästä pisteytyksestä, jos pisteytystä ei voida määrittää käyttämällä kriteerikohtaisia valintakenttiä' (BT-543-LotsGroup) on oltava ilmoituksen kaikilla kielillä</entry>
+<entry key="rule|text|R-O7M-33I">Yhtä tai useampaa kohteen 'Tunniste edellisestä sopimuksen myöntämisilmoituksesta' (BT-1501(n)-Contract) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-O7T-C62">Vastaanotettujen tarjousten tilastot: Vastaanotettujen 'Tarjoukset' kokonaismäärän (BT-759-LotResult[BT-760-LotResult = tenders]) on oltava vähintään 1, jos erä on myönnetty ja vähintään yksi sopimus on allekirjoitettu</entry>
+<entry key="rule|text|R-O7Z-LMR"></entry>
 <entry key="rule|text|R-O8D-DU9">'Kesto' (BT-36-Part-Unit) on sisällettävä arvo koodiluettelosta (duration-unit)</entry>
 <entry key="rule|text|R-O8T-P6S">'Nimi' (BT-734-LotsGroup) voi esiintyä vain kerran jokaisella kielellä</entry>
 <entry key="rule|text|R-O9X-JA8">'Kuvaus' (BT-540-Lot) ei ole sallittu</entry>
@@ -2452,6 +2518,7 @@
 <entry key="rule|text|R-OO2-8CS">'Postinumero' (BT-512-Organization-Company) on pakollinen, kun: Maan organisaatio (BT-514-Organization-Company) käyttää postinumeroita</entry>
 <entry key="rule|text|R-OO4-S8S">'Muutoksenhakupyynnön perumissyyt' (BT-798-Review-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-OOP-5JO">'Ennakoitu arvo ilman arvonlisäveroa' (BT-27-LotsGroup) ei voida toistaa</entry>
+<entry key="rule|text|R-OOW-K37">Yhtä tai useampaa kohteen 'Osion tunniste' (BT-13716-notice) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-OP5-SFT">'Kuvaus poissulkemisperusteista' (BT-67(b)-Procedure-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-OPB-4YL">'Optioiden kuvaus' (BT-54-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-OPL-XZL">'Rekisteröintipäivä' (OPP-113-Business-European) on vastattava seuraavaa mallia: Date</entry>
@@ -2467,12 +2534,14 @@
 <entry key="rule|text|R-OTN-KIC">'Muu perustelu' (BT-135-Procedure) ei ole sallittu</entry>
 <entry key="rule|text|R-OTT-AB2">'Vastausten määräaika' (BT-800(t)-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-OUJ-1QW">'Turvallisuusselvityksen määräaika' (BT-78-Lot) ei voida toistaa</entry>
+<entry key="rule|text|R-OUU-3K9">Yhtä tai useampaa kohteen 'Vastaanotettujen tarjousten/osallistumishakemusten tyyppi' (BT-760-LotResult) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-OVA-H2C">Jos 'Ilmoituksen alatyyppi' (OPP-070) on 'T02', 'Voittajan valinnan tila' (BT-142-LotResult) on oltava 'Vähintään yksi voittaja valittu.'</entry>
 <entry key="rule|text|R-OVA-HI2">'Hankintasopimuksen saaneelta tarjoajien ryhmittymältä vaaditaan tietty oikeudellinen muoto' (BT-761-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-OVA-Z75">'EU:n rahoitusohjelma' (BT-7220-Lot) on sisällettävä arvo koodiluettelosta (eu-programme)</entry>
 <entry key="rule|text|R-OVZ-GEM">'Kuvaus' (BT-09(b)-Procedure) on pakollinen, kun: 'Sovellettava rajatylittävä lainsäädäntö' (BT-09(a)-Procedure) on täytetty.</entry>
 <entry key="rule|text|R-OW7-8QY">'Menettelyn oikeusperusta' (BT-01-notice) on sisällettävä arvo koodiluettelosta (legal-basis-26)</entry>
 <entry key="rule|text|R-OWD-66B">Attribuutin 'listName' on oltava läsnä kohteelle 'Ostajan oikeudellinen muoto' (BT-11-Procedure-Buyer-List)</entry>
+<entry key="rule|text|R-OWU-D67">Yhtä tai useampaa kohteen 'Toimiala' (OPP-105-Business) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-OWX-IL9">'Saadun tarjouksen tekninen ID' (OPT-320-LotResult) ei ole sallittu</entry>
 <entry key="rule|text|R-OXE-TG2">Alihankkija ei voi toimia roolissa 'Muutoksenhakumenettelyjen määräajoista lisätietoja tarjoava organisaatio'</entry>
 <entry key="rule|text|R-OXK-VNA">'Postiosoite' (BT-510(c)-UBO) ei voida toistaa</entry>
@@ -2557,6 +2626,8 @@
 <entry key="rule|text|R-PJD-QD1">'Luokituksen tyyppi' (BT-26(a)-Procedure) on sisällettävä arvo koodiluettelosta (classification-type)</entry>
 <entry key="rule|text|R-PJF-HTA">'Päättymispäivä' (BT-537-Lot) ei ole sallittu, kun: 'Alkamispäivä' (BT-536-Lot) ja 'Muu kesto' (BT-538-Lot) ovat läsnä, tai 'Alkamispäivä' (BT-536-Lot) ja 'Kesto' (BT-36-Lot) ovat läsnä, tai 'Muu kesto' (BT-538-Lot) on läsnä ja yhtä suuri kuin 'Rajoittamaton'</entry>
 <entry key="rule|text|R-PJU-PM5">Attribuutin 'listName' on oltava läsnä kohteelle 'Täytäntöönpanovaatimuksen koodi' (OPT-060-Lot-List)</entry>
+<entry key="rule|text|R-PJV-Y9S"></entry>
+<entry key="rule|text|R-PJW-Z6O">Yhtä tai useampaa kohteen 'Organisaatio, joka täyttää tämän roolin' (OPT-302-Organization) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-PJX-WS0">'Vertailuperusteen luku' (BT-541) tärkeysjärjestyksen arvojen on oltava kokonaislukuja</entry>
 <entry key="rule|text|R-PK3-69D">Attribuutin 'listName' on oltava läsnä kohteelle 'Muu kesto' (BT-538-Lot-List)</entry>
 <entry key="rule|text|R-PL0-I58">'Annetun palvelun tyyppi' (OPT-030-Procedure-SProvider) on pakollinen, kun: Palveluntarjoaja on tunnistettu.</entry>
@@ -2571,6 +2642,7 @@
 <entry key="rule|text|R-PPJ-5TI">'Postiosoite' (BT-5101(c)-Procedure) ei voida toistaa</entry>
 <entry key="rule|text|R-PPJ-YHZ">'Menettelyn oikeusperusta' (BT-01-notice) on sisällettävä arvo koodiluettelosta (legal-basis-x02)</entry>
 <entry key="rule|text|R-PQ5-GN0">'Kielet, joilla tarjoukset tai osallistumishakemukset voidaan toimittaa' (BT-97-Lot) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
+<entry key="rule|text|R-PQC-1EJ">'EU:n rahoitusohjelma' (BT-7220-Lot) ei ole sallittu, kun: expression|name|933</entry>
 <entry key="rule|text|R-PQX-OB8">'Osallistumishakemusten vastaanottamisen määräaika' (BT-1311) on oltava sama kuin 'Päättymispäivä' (BT-537) dynaamista hankintajärjestelmää varten</entry>
 <entry key="rule|text|R-PR7-YHL">'Alihankinnan arvo' (BT-553-Tender-Currency) on sisällettävä arvo koodiluettelosta (currency)</entry>
 <entry key="rule|text|R-PRU-G8G">'Tarjouksia vastaanottava organisaatio' (OPT-301-Lot-TenderReceipt) ei ole sallittu</entry>
@@ -2690,6 +2762,7 @@
 <entry key="rule|text|R-QTW-KPY">'Rekisterinumero' (BT-501-Business-European) ei ole sallittu</entry>
 <entry key="rule|text|R-QU2-JJ2">Alihankkija ei voi toimia roolissa 'Sopimuksen allekirjoittava organisaatio'</entry>
 <entry key="rule|text|R-QUR-467">'Ilmoituksen nimi' (BT-21-Procedure) on pakollinen</entry>
+<entry key="rule|text|R-QUV-5GN">Yhtä tai useampaa kohteen 'Ryhmään sisältyvät osat' (BT-1375-Procedure) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-QV7-V0B">'Puitejärjestelyn poikkeuksellisen pitkää kestoa koskevat perustelut' (BT-109-Lot) on pakollinen, kun: Erän kesto ei ole pidempi kuin 7 vuotta.</entry>
 <entry key="rule|text|R-QVH-SKK">Jokaisen tarjouksen vastaanottajan (OPT-301-Lot-TenderReceipt) tai (OPT-301-Part-TenderReceipt) on vastattava yhtä määriteltyjen organisaatioiden (OPT-200-Organization-Company) muista yhteyspisteistä (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-QVU-VYH">'Valituksen tekijöiden lukumäärä' (BT-712(a)-LotResult) ei ole sallittu</entry>
@@ -2704,6 +2777,7 @@
 <entry key="rule|text|R-QZ8-IC0">'Ilmoituksen julkaisupäivä' (OPP-123-Business) on vastattava seuraavaa mallia: Date</entry>
 <entry key="rule|text|R-QZB-ETK">'Tiettyjen hankinta-asiakirjojen saatavuutta on rajoitettu' (BT-14-Part) ei voida toistaa</entry>
 <entry key="rule|text|R-QZO-2Q1">'Hankinta-asiakirjojen ID' (OPT-140-Part) ei ole sallittu</entry>
+<entry key="rule|text|R-QZV-MQW">Yhtä tai useampaa kohteen 'Alihankkija' (OPT-301-Tenderer-SubCont) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-R0C-TRC">'Puhtaita ajoneuvoja koskevan direktiivin mukainen sopimustyyppi' (BT-735-Lot) ei voida toistaa</entry>
 <entry key="rule|text|R-R0J-MWK">'Sopimuksen voimassaoloa pidennetään palvelun tarjoamiseen tarvittavan keskeisen omaisuuden perusteella' (OPP-020-Contract) on sisällettävä arvo koodiluettelosta (indicator)</entry>
 <entry key="rule|text|R-R15-KUU">'Lisätiedot' (BT-45-Lot-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
@@ -2869,8 +2943,10 @@
 <entry key="rule|text|R-SRL-CUE">Attribuutin 'currencyID' on oltava läsnä kohteelle 'Tarjoukseen liittyvät seuraamukset' (BT-782-Tender-Currency)</entry>
 <entry key="rule|text|R-SRM-SIE">'Tarjouksen sijoitus on tiedossa' (BT-1711-Tender) on sisällettävä arvo koodiluettelosta (indicator)</entry>
 <entry key="rule|text|R-SRT-IVR">'Muu perustelu' (BT-135-Procedure) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
+<entry key="rule|text|R-SRW-OX5"></entry>
 <entry key="rule|text|R-SRY-PPE">'Menettelyn jälkimmäiseen vaiheeseen kutsuttaville ehdokkaille on asetettu enimmäismäärä' (BT-661-Lot) ei voida toistaa</entry>
 <entry key="rule|text|R-SS6-YEM">'Hankinta-asiakirjojen muutoksen päivämäärä' (BT-719-notice) on vastattava seuraavaa mallia: Date</entry>
+<entry key="rule|text|R-SS8-TXS"></entry>
 <entry key="rule|text|R-SSR-MQA">Kaikkien 'Vertailuperusteen luku' (BT-541) tärkeysjärjestyksen arvojen on oltava yhtä suuria tai pienempiä kuin esiintymien kokonaismäärä</entry>
 <entry key="rule|text|R-ST8-ZKH">'Muu kesto' (BT-538-Lot) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-STU-Y0J">'Ilmoituksen nimi' (BT-21-LotsGroup) ei ole sallittu</entry>
@@ -2945,7 +3021,6 @@
 <entry key="rule|text|R-THI-6J9">'Tiettyjen hankinta-asiakirjojen saatavuutta on rajoitettu' (BT-14-Part) ei ole sallittu</entry>
 <entry key="rule|text|R-THN-2EH">'Muutoksenhakumenettelyjen määräajoista lisätietoja tarjoava organisaatio' (OPT-301-Lot-ReviewInfo) on pakollinen, kun: 'Tietoa muutoksenhaun määräajoista' (BT-99-Lot) ei ole täytetty</entry>
 <entry key="rule|text|R-TI7-MI3">'Maa' (BT-5141-Lot) on sisällettävä arvo koodiluettelosta (country)</entry>
-<entry key="rule|text|R-TIF-EJ9">Jos 'Oikeusperusta' (BT-01) on eri kuin 'Muu', 'Maksut tehdään sähköisesti' (BT-93) on oltava 'Kyllä'</entry>
 <entry key="rule|text|R-TIJ-YEM">'Lisätiedot' (BT-45-Lot) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
 <entry key="rule|text|R-TIM-FW1">'Muu perustelu' (BT-135-Procedure) on pakollinen, kun: 'Perustelu sopimuksen tekemiselle suorahankintana' (BT-136-Result) ei ole täytetty.</entry>
 <entry key="rule|text|R-TIX-LG5">'Kuvaus' (BT-732-Lot) ei voi olla pidempi kuin 6 000 merkkiä</entry>
@@ -3008,6 +3083,7 @@
 <entry key="rule|text|R-U42-PTX">'Hankintasopimuksen saaneelta tarjoajien ryhmältä vaadittava oikeudellinen muoto' (BT-76-Lot) on oltava ilmoituksen kaikilla kielillä</entry>
 <entry key="rule|text|R-U4G-HRO">'Puhelin' (BT-503-Organization-TouchPoint) ei ole sallittu</entry>
 <entry key="rule|text|R-U4U-H53">'Koodi' (BT-67(a)-Procedure) on sisällettävä arvo koodiluettelosta (exclusion-ground)</entry>
+<entry key="rule|text|R-U5C-1IG">Yhtä tai useampaa kohteen 'Muutoksenhauissa väitetyt sääntöjenvastaisuudet tyypiltään' (BT-636-LotResult) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-U67-LR2">'Seuraamusten ja palkintojen koodi' (OPP-033-Tender) ei voida toistaa</entry>
 <entry key="rule|text|R-U6R-3XA">'Enimmäisarvo puitejärjestelyssä' (BT-271-Procedure) ei ole sallittu, kun: Missään erässä ei ole puitesopimusta</entry>
 <entry key="rule|text|R-U7F-U45">'Julkisen avaamisen aika' (BT-132(t)-Lot) on vastattava seuraavaa mallia: Time</entry>
@@ -3075,6 +3151,7 @@
 <entry key="rule|text|R-UW7-5K0">'Muutoksenhakupyynnön maksu' (BT-795-Review) on vastattava seuraavaa mallia: AmountValue</entry>
 <entry key="rule|text|R-UX0-FK9">Attribuutin 'listName' on oltava läsnä kohteelle 'Vaaditaan kehittynyt tai hyväksytty sähköinen allekirjoitus tai leima (sellaisena kuin se on määritelty asetuksessa (EU) N:o 910/2014)' (BT-744-Lot-List)</entry>
 <entry key="rule|text|R-UX9-G3Z">'Tarjous on vaihtoehtoinen tarjous' (BT-193-Tender) ei ole sallittu, kun: Erän menettely on päättynyt, eikä siitä tehty sopimusta</entry>
+<entry key="rule|text|R-UXA-3RW"></entry>
 <entry key="rule|text|R-UZN-BY6">'Muutoksenhauissa väitetyt sääntöjenvastaisuudet tyypiltään' (BT-636-LotResult) ei voida toistaa</entry>
 <entry key="rule|text|R-UZN-OE3">'Valintaperusteiden lähde' (BT-821-Lot) ei voida toistaa</entry>
 <entry key="rule|text|R-V00-H0E">'Organisaation koko' (BT-165-Organization-Company) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
@@ -3207,6 +3284,7 @@
 <entry key="rule|text|R-W4X-DYE">Vastaanotettujen tarjousten tilastot: 'Euroopan talousalueen ulkopuolisissa maissa rekisteröityjen tarjoajien tarjoukset' (BT-760-LotResult = t-no-eea) on ilmoitettava täsmälleen kerran</entry>
 <entry key="rule|text|R-W50-182">'Lisätiedot' (OPP-130-Business-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
 <entry key="rule|text|R-W5D-ELV">Attribuutin 'listName' on oltava läsnä kohteelle 'EED sovellettavissa' (BT-810-Lot-List)</entry>
+<entry key="rule|text|R-W5K-4JH"></entry>
 <entry key="rule|text|R-W5K-89C">'Turvallisuusselvityksen määräaika' (BT-78-Lot) ei ole sallittu, kun: 'Turvallisuusselvitys vaaditaan' (BT-578) on 'ei'</entry>
 <entry key="rule|text|R-W5U-HTX">'Menettely tapahtuu peräkkäisissä vaiheissa. Toisen vaiheen jälkeen joitakin osallistujia voidaan poistaa jokaisessa seuraavassa vaiheessa.' (BT-52-Lot) on pakollinen, kun: 'Menettelyn tyyppi' (BT-105) ei voi olla 'Kilpailullinen neuvottelumenettely', 'Innovaatiokumppanuus', 'Tarjouskilpailukutsun julkaisemisen jälkeinen neuvottelumenettely / tarjousperusteinen neuvottelumenettely'</entry>
 <entry key="rule|text|R-W5Y-YUF">'Suorituspaikka – Maantieteellinen kattavuus' (BT-727-Part) on sisällettävä arvo koodiluettelosta (other-place-service)</entry>
@@ -3214,6 +3292,7 @@
 <entry key="rule|text|R-W67-ZZ1">'Soveltuvuusvaatimusta käytetään valittaessa menettelyn jälkimmäiseen vaiheeseen kutsuttavia ehdokkaita' (BT-40-Lot) on pakollinen, kun: 'Menettelyn jälkimmäiseen vaiheeseen kutsuttaville ehdokkaille on asetettu enimmäismäärä' (BT-661-Lot) on 'kyllä' ja ilmoitus on tunnistettu 'Valintaperusteiden lähde'.</entry>
 <entry key="rule|text|R-W6N-0Q2">Kieli on määritettävä kohdalle 'Lisätiedot' (BT-300-Procedure)</entry>
 <entry key="rule|text|R-W70-F9B">'Tarjouksen tekninen ID' (OPT-321-Tender) ei ole sallittu</entry>
+<entry key="rule|text|R-W77-VOF">Yhtä tai useampaa kohteen 'Edellisen ilmoituksen tunniste' (BT-125(i)-Part) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-W79-U40">Alihankkija ei voi toimia roolissa 'Hankinta-asiakirjoja offline-tilassa tarjoava organisaatio'</entry>
 <entry key="rule|text|R-W7R-5S9">Attribuutin 'listName' on oltava läsnä kohteelle 'Hankintasopimuksen saaneelta tarjoajien ryhmittymältä vaaditaan tietty oikeudellinen muoto' (BT-761-Lot-List)</entry>
 <entry key="rule|text|R-W8E-8OB">Päätarjoaja ei voi toimia roolissa 'Sopimuksen suoritus- tai toteuttamispaikassa sovellettavista verotusta koskevista yleisistä säännöksistä tietoja antava organisaatio'</entry>
@@ -3277,7 +3356,9 @@
 <entry key="rule|text|R-WTY-2GL">'URL' (BT-124-Part) ei ole sallittu</entry>
 <entry key="rule|text|R-WU0-SUR">'Osien ryhmän arvo puitejärjestelyssä – Osien tunniste' (BT-556-NoticeResult) ei ole sallittu</entry>
 <entry key="rule|text|R-WUC-CEM">'Arvioidut tulot käyttöoikeuden myöntäneeltä ostajalta' (BT-160-Tender) on pakollinen, kun: 'Tarjouksen tekninen ID' (OPT-321-Tender) on täytetty.</entry>
+<entry key="rule|text|R-WUG-3YV"></entry>
 <entry key="rule|text|R-WUI-CVI">'Tarjouksen/hakemuksen jättäminen sähköisesti' (BT-17-Lot) on sisällettävä arvo koodiluettelosta (esubmission)</entry>
+<entry key="rule|text|R-WV1-9BB">Yhtä tai useampaa kohteen 'Tarjouksessa ilmoitettavat alihankintaa koskevat tiedot' (BT-651-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-WVK-2NX">'Tietojenvaihdon päätepiste (URL)' (BT-509-Organization-TouchPoint) ei ole sallittu, kun: 'Yhteyspisteen tekninen ID (TPO-XXX)' (OPT-201-Organization-TouchPoint) ei ole täytetty</entry>
 <entry key="rule|text|R-WVW-6J2">'Puitejärjestelyjen likimääräinen arvo' (BT-1118-NoticeResult) ei voida toistaa</entry>
 <entry key="rule|text|R-WW2-LM3">'Perustelu sähköisen toimittamismahdollisuuden puuttumiselle' (BT-19-Lot) ei ole sallittu</entry>
@@ -3303,6 +3384,7 @@
 <entry key="rule|text|R-X5E-5CA">'Ostajan oikeudellinen muoto' (BT-11-Procedure-Buyer) ei ole sallittu</entry>
 <entry key="rule|text|R-X5I-W0F">'Internetosoite' (BT-505-Organization-Company) ei voi olla pidempi kuin 400 merkkiä</entry>
 <entry key="rule|text|R-X5K-F36">'Kuvaus' (BT-745-Lot) ei ole sallittu</entry>
+<entry key="rule|text|R-X5L-7IK">Yhtä tai useampaa kohteen 'Liikennepalvelujen luonne' (OPP-040-Procedure) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-X5U-WHH">'Postiosoite' (BT-5101(c)-Part) ei voi olla pidempi kuin 400 merkkiä</entry>
 <entry key="rule|text|R-X5Z-YE6">'Maa' (BT-514-Organization-Company) on sisällettävä arvo koodiluettelosta (country)</entry>
 <entry key="rule|text|R-X64-71L">'Sopimuksen täytäntöönpanoa koskevat ehdot' (BT-70-Lot) ei voi olla pidempi kuin 6 000 merkkiä</entry>
@@ -3324,6 +3406,7 @@
 <entry key="rule|text|R-XCI-08U">'Käyttöoikeuden ennakoidun arvon laskentamenetelmä' (BT-163-Tender) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
 <entry key="rule|text|R-XCS-EPU">'Luku on tyypiltään painotus' (BT-7531-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-XCV-Q2O">'Kuvaus' (BT-24-Lot) ei ole sallittu</entry>
+<entry key="rule|text|R-XCZ-W1A"></entry>
 <entry key="rule|text|R-XDN-62E">Jokaisen viittauksen tarjoukseen (OPT-320-LotResult) on vastattava yhtä määritellyistä tarjouksista (OPT-321-Tender)</entry>
 <entry key="rule|text|R-XDW-0OS">'Pääasiallinen hankintalaji' (BT-23-Part) ei ole sallittu</entry>
 <entry key="rule|text|R-XE6-BDE">'Tarjousten vastaanottamisen määräaika' (BT-131(d)-Lot) ei voida toistaa</entry>
@@ -3340,6 +3423,7 @@
 <entry key="rule|text|R-XIN-QAK">Tulosilmoituksessa minkä tahansa ilmoituksen erän, jossa ei ole DPS:ää eikä puitesopimusta, on oltava täsmälleen yksi siihen liittyvä erätulos.</entry>
 <entry key="rule|text|R-XJ1-9AH">'Energiatehokkuusmerkintä' (BT-812-LotResult) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-XJ1-LLY">'Kesto' (OPA-36-Lot-Number) ei voida toistaa</entry>
+<entry key="rule|text|R-XK4-A7C">Yhtä tai useampaa kohteen 'Ympäristöä säästävien hankintojen kriteerit' (BT-805-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-XKG-C3J">'Julkistamattomien tietojen ryhmä' (BT-195-notice) on sisällettävä arvo koodiluettelosta (undisclosed-data-group)</entry>
 <entry key="rule|text|R-XL0-N2Q">'Ilmoituksen versio' (BT-757-notice) on vastattava seuraavaa mallia: NoticeVersionID</entry>
 <entry key="rule|text|R-XL4-LC5">'Muut ostajakategoriat' (BT-111-Lot-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
@@ -3367,6 +3451,7 @@
 <entry key="rule|text|R-XRY-8CI">'Edellisen ilmoituksen osan tunniste' (BT-1251-Part) ei ole sallittu</entry>
 <entry key="rule|text|R-XSJ-HJS">'Luokituksen tyyppi' (BT-26(a)-Lot) ei ole sallittu</entry>
 <entry key="rule|text|R-XSU-3GA">'Toimiala' (OPP-105-Business) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
+<entry key="rule|text|R-XT2-D3M"></entry>
 <entry key="rule|text|R-XTC-324">'Menettelyn oikeusperusta' (BT-01-notice) on sisällettävä arvo koodiluettelosta (legal-basis-12)</entry>
 <entry key="rule|text|R-XTO-IX7">Attribuutin 'listName' on oltava läsnä kohteelle 'EED säästömittari' (OPT-081-LotResult-List)</entry>
 <entry key="rule|text|R-XVA-DRD">'Vakuus vaaditaan' (BT-751-Lot) on sisällettävä arvo koodiluettelosta (tender-guarantee-required)</entry>
@@ -3391,6 +3476,7 @@
 <entry key="rule|text|R-Y03-TW0">'Palkittavan sijoitus' (BT-44-Lot) ei voida toistaa</entry>
 <entry key="rule|text|R-Y08-4SY">'Tarjoaja' (OPT-300-Tenderer) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>
 <entry key="rule|text|R-Y18-QDF">'Sopimuksen täytäntöönpanoa koskevat ehdot' (BT-70-Lot-Language) on sisällettävä arvo koodiluettelosta (eu-official-language)</entry>
+<entry key="rule|text|R-Y1J-EJJ">'EU:n rahoituksen tunniste' (BT-5010-Lot) ei ole sallittu, kun: expression|name|933</entry>
 <entry key="rule|text|R-Y1S-RV1">'Vertailuperusteen luku' (BT-541-LotsGroup-ThresholdNumber) on pakollinen, kun: 'Kuvaus' - 'Vertailuperuste' (BT-540-LotsGroup) on läsnä ja 'Vertailuperusteen luku' – 'Luku on tyypiltään painotus' (BT-541-LotsGroup-WeightNumber), 'Vertailuperusteen luku' – 'Luku on kiinteä arvo' (BT-541-LotsGroup-FixedNumber) &amp; 'Kuvaus käytettävästä pisteytyksestä, jos pisteytystä ei voida määrittää käyttämällä kriteerikohtaisia valintakenttiä' (BT-543-LotsGroup) eivät ole läsnä</entry>
 <entry key="rule|text|R-Y1T-IX7">Attribuutin 'listName' on oltava läsnä kohteelle 'Hankintayksikön toimiala' (BT-610-Procedure-Buyer-List)</entry>
 <entry key="rule|text|R-Y2N-9QI">'Menettelyn tyyppi' (BT-105-Procedure) on sisällettävä arvo koodiluettelosta (procedure-type-16)</entry>
@@ -3474,6 +3560,7 @@
 <entry key="rule|text|R-YWS-I8K">'Verolainsäädäntöä koskevia tietoja antava organisaatio' (OPT-301-Part-FiscalLegis) ei voida toistaa</entry>
 <entry key="rule|text|R-YY1-6NF">Attribuutin 'listName' on oltava läsnä kohteelle 'Pääasiallinen hankintalaji' (BT-23-Part-List)</entry>
 <entry key="rule|text|R-Z0J-AVA">'Postiosoite' (BT-5101(b)-Procedure) ei voi olla pidempi kuin 400 merkkiä</entry>
+<entry key="rule|text|R-Z0L-43E">Yhtä tai useampaa kohteen 'Kielet, joilla tarjoukset tai osallistumishakemukset voidaan toimittaa' (BT-97-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-Z0X-7DD">Jos 'Ilmoituksen tyyppi' (BT-02) on 'Hankintailmoitus tai käyttöoikeussopimusta koskeva ilmoitus – kevennetty järjestely', 'Ilmoituksen alatyyppi' (OPP-070) on oltava 33, 34 tai 35</entry>
 <entry key="rule|text|R-Z10-F9I">'Päättymispäivä' (BT-537-Part) ei ole sallittu, kun: 'Alkamispäivä' (BT-536-Part) ja 'Muu kesto' (BT-538-Part) ovat läsnä, tai 'Alkamispäivä' (BT-536-Part) ja 'Kesto' (BT-36-Part) ovat läsnä, tai 'Muu kesto' (BT-538-Part) on läsnä ja yhtä kuin 'Rajoittamaton'</entry>
 <entry key="rule|text|R-Z16-FZ0">'Edellisen ilmoituksen tunniste' (BT-125(i)-Lot) ei ole sallittu</entry>
@@ -3499,6 +3586,7 @@
 <entry key="rule|text|R-Z6L-4OI">'Perustelut vertailuperusteiden painotuksen ilmoittamatta jättämiselle' (BT-733-LotsGroup) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
 <entry key="rule|text|R-Z6N-98M">'Muutoksenhaun otsikko' (BT-788-Review) ei voi olla pidempi kuin 400 merkkiä</entry>
 <entry key="rule|text|R-Z76-WVJ">'Kuvaus' (BT-24-LotsGroup) ei ole sallittu</entry>
+<entry key="rule|text|R-Z78-71V">Yhtä tai useampaa kohteen 'EU:n rahoitusohjelma' (BT-7220-Lot) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-Z7F-8J9">'Organisaatio tai tietty yhteyshenkilö' (OPT-301-Lot-TenderEval-Scheme) on sisällettävä arvo koodiluettelosta (player-type)</entry>
 <entry key="rule|text|R-Z7I-C3B">'Organisaatio tai tietty yhteyshenkilö' (OPT-301-Part-AddInfo-Scheme) on sisällettävä arvo koodiluettelosta (player-type)</entry>
 <entry key="rule|text|R-Z81-MNC">'Tyyppi' (BT-539-LotsGroup) ei ole sallittu, kun: Erätunnistetta ei ole täytetty</entry>
@@ -3563,6 +3651,7 @@
 <entry key="rule|text|R-ZRC-29B">'Välityselin' (OPT-301-Lot-Mediator) on vastattava seuraavaa mallia: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-ZRL-17B">'Paikka' (BT-133-Lot) ei ole sallittu, kun: 'Menettelyn tyyppi' (BT-105-Procedure) ei ole 'Avoin'</entry>
 <entry key="rule|text|R-ZSL-9LA">'Vakuuden kuvaus' (BT-75-Lot) voi olla vain yhdellä ilmoituksen virallisella kielellä</entry>
+<entry key="rule|text|R-ZSN-03P">Yhtä tai useampaa kohteen 'Tarkastushakemuksen tekijän tunniste' (BT-808-Review) koodia käytetään useita kertoja.</entry>
 <entry key="rule|text|R-ZSO-7ZC">'Vähimmäisprosenttiosuus sopimuksen arvosta, joka toimeksisaajan on teetettävä alihankintana' (BT-64-Lot) ei voida toistaa</entry>
 <entry key="rule|text|R-ZTB-9VZ">'Lisätiedot' (BT-300-Part) voi esiintyä vain kerran jokaisella kielellä</entry>
 <entry key="rule|text|R-ZTO-4LO">'Käytetään nopeutettua menettelyä' (BT-106-Procedure) ei saa olla johtuvia tai lopettavia välilyöntejä</entry>

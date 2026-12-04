@@ -20,10 +20,21 @@ WHEN $org-tpo-id in OPT-200-Organization-Company DISPLAY #{${$label-id}}: ${BT-5
 LET text:$label-id, text*:$org-ids;
 DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organization-Company[OPT-200-Organization-Company == $org-id]:preferredLanguageText};
 
+--- TEMPLATE tenderer-and-subcontractors ---
+LET text:$label-id, text*:$org-ids;
+DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organization-Company[OPT-200-Organization-Company == $org-id]:preferredLanguageText};
+// Draft lines (TEDEMD-790, TEDEMD-957), kept as comments until they are ready: the subcontractors of the tenderer.
+// To activate them: remove the "// " of the lines for the leader or for the non-leader, and give this template two more
+// parameters, because they use $tenderer_id and $tpaid of the calling line, which a template does not see.
+// WITH OPT-300-Tenderer[OPT-300-Tenderer[OPT-210-Tenderer in $tpaid] == $tenderer_id] WHEN count(OPT-301-Tenderer-SubCont[OPT-210-Tenderer[$tenderer_id in OPT-301-Tenderer-MainCont] in $tpaid]) > 0 DISPLAY #{auxiliary|text|tenderer-subcontractor}; // TEDEMD-957 Subcontractors of this leader $tenderer_id
+// WITH OPT-301-Tenderer-SubCont[$tenderer_id in OPT-301-Tenderer-MainCont] INVOKE roles-and-org-names('field|name|BT-500-Organization-Company', OPT-301-Tenderer-SubCont); // Subcontractor of this leader $tenderer_id
+// WITH OPT-300-Tenderer[OPT-300-Tenderer[OPT-210-Tenderer in $tpaid] == $tenderer_id] WHEN count(OPT-301-Tenderer-SubCont[OPT-210-Tenderer[$tenderer_id in OPT-301-Tenderer-MainCont] in $tpaid]) > 0 DISPLAY #{auxiliary|text|tenderer-subcontractor}; // Subcontractors of this non-leader
+// WITH OPT-301-Tenderer-SubCont[$tenderer_id in OPT-301-Tenderer-MainCont] INVOKE roles-and-org-names('field|name|BT-500-Organization-Company', OPT-301-Tenderer-SubCont); // Subcontractor of this non-leader
+
 --- MAIN ---
 1 WITH ND-Root[OPT-300-Procedure-Buyer is present] DISPLAY #{auxiliary|text|buyer;${count(OPT-300-Procedure-Buyer)}}; // 1 Buyer
 	1 WITH ND-ContractingParty DISPLAY #{auxiliary|text|buyer}; // 1.1 Buyer
-		WITH ND-ContractingParty, text:$orgid=OPT-300-Procedure-Buyer DISPLAY #{field|name|BT-500-Organization-Company}: ${BT-500-Organization-Company:preferredLanguageText}; // Official name
+		WITH ND-ContractingParty, text:$orgid=OPT-300-Procedure-Buyer DISPLAY #{field|name|BT-500-Organization-Company}: ${BT-500-Organization-Company[OPT-200-Organization-Company == $orgid]:preferredLanguageText}; // Official name
 		WITH BT-11-Procedure-Buyer DISPLAY #{name}: #value; // Legal type of the buyer
 		WITH BT-10-Procedure-Buyer DISPLAY #{name}: #value; // Activity of the contracting authority
 2 DISPLAY #{auxiliary|text|procedure}; // 2 Procedure
@@ -265,20 +276,20 @@ DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organizati
 	                                       text:$lrid in OPT-322-LotResult[ $tenderid in OPT-320-LotResult[$contractid in OPT-315-LotResult]], 
 	                                       text:$lotid in BT-13713-LotResult[OPT-322-LotResult == $lrid] return $lotid) 
 	DISPLAY ${OPT-200-Organization-Company}  ${$lotswon}; // 8.1 Organisation Technical Identifier
-		WITH ND-Organization WHEN BT-500-Organization-Company:isMasked DISPLAY #{field|name|BT-500-Organization-Company}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{field|name|BT-500-Organization-Company}: ${BT-500-Organization-Company:preferredLanguageText} ; // Organisation Name
-		WITH BT-501-Organization-Company WHEN BT-501-Organization-Company:isMasked DISPLAY #{field|name|BT-501-Organization-Company}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{field|name|BT-501-Organization-Company}: ${BT-501-Organization-Company} ; // Organization Identifier
-		WITH BT-16-Organization-Company WHEN BT-16-Organization-Company:isMasked DISPLAY #{name}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{name}: $value; // Organization Part Name
-		WITH BT-510(a)-Organization-Company WHEN BT-510(a)-Organization-Company:isMasked DISPLAY #{name}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{name}: ${BT-510(a)-Organization-Company} ${BT-510(b)-Organization-Company} ${BT-510(c)-Organization-Company} ; // Postal address
-		WITH BT-513-Organization-Company WHEN BT-513-Organization-Company:isMasked DISPLAY #{name}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{name}: $value; // Organization City
-		WITH BT-512-Organization-Company WHEN BT-512-Organization-Company:isMasked DISPLAY #{name}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{name}: $value; // Organization Post Code
-		WITH BT-507-Organization-Company WHEN BT-507-Organization-Company:isMasked DISPLAY #{name}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{name}: #{BT-507-Organization-Company} (${BT-507-Organization-Company}) ; // Organization Country Subdivision
-		WITH BT-514-Organization-Company WHEN BT-514-Organization-Company:isMasked DISPLAY #{name}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{name}: #value; // Organization Country
-		WITH BT-502-Organization-Company WHEN BT-502-Organization-Company:isMasked DISPLAY #{name}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{name}: $value; // Organization Contact Point
-		WITH BT-506-Organization-Company WHEN BT-506-Organization-Company:isMasked DISPLAY #{name}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{name}: $value; // Organization Contact Email Address
-		WITH BT-503-Organization-Company WHEN BT-503-Organization-Company:isMasked DISPLAY #{name}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{name}: $value; // Organization Contact Telephone Number
-		WITH BT-739-Organization-Company WHEN BT-739-Organization-Company:isMasked DISPLAY #{name}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{name}: $value; // Organization Contact Fax
-		WITH BT-505-Organization-Company WHEN BT-505-Organization-Company:isMasked DISPLAY #{name}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{name}: $value; // Organization Internet Address
-		WITH BT-509-Organization-Company WHEN BT-509-Organization-Company:isMasked DISPLAY #{name}: #{auxiliary|text|undisclosed} OTHERWISE DISPLAY #{name}: $value; // Organization eDelivery Gateway
+		WITH ND-Organization DISPLAY #{field|name|BT-500-Organization-Company}: ${BT-500-Organization-Company:preferredLanguageText} ; // Organisation Name
+		WITH BT-501-Organization-Company DISPLAY #{field|name|BT-501-Organization-Company}: ${BT-501-Organization-Company} ; // Organization Identifier
+		WITH BT-16-Organization-Company DISPLAY #{name}: $value; // Organization Part Name
+		WITH BT-510(a)-Organization-Company WHEN BT-510(a)-Organization-Company:isMasked DISPLAY #{name}: $value OTHERWISE DISPLAY #{name}: ${BT-510(a)-Organization-Company} ${BT-510(b)-Organization-Company} ${BT-510(c)-Organization-Company} ; // Postal address. When withheld, $value shows "undisclosed".
+		WITH BT-513-Organization-Company DISPLAY #{name}: $value; // Organization City
+		WITH BT-512-Organization-Company DISPLAY #{name}: $value; // Organization Post Code
+		WITH BT-507-Organization-Company WHEN BT-507-Organization-Company:isMasked DISPLAY #{name}: #value OTHERWISE DISPLAY #{name}: #{BT-507-Organization-Company} (${BT-507-Organization-Company}) ; // Organization Country Subdivision. When withheld, #value shows "undisclosed".
+		WITH BT-514-Organization-Company DISPLAY #{name}: #value; // Organization Country
+		WITH BT-502-Organization-Company DISPLAY #{name}: $value; // Organization Contact Point
+		WITH BT-506-Organization-Company DISPLAY #{name}: $value; // Organization Contact Email Address
+		WITH BT-503-Organization-Company DISPLAY #{name}: $value; // Organization Contact Telephone Number
+		WITH BT-739-Organization-Company DISPLAY #{name}: $value; // Organization Contact Fax
+		WITH BT-505-Organization-Company DISPLAY #{name}: $value; // Organization Internet Address
+		WITH BT-509-Organization-Company DISPLAY #{name}: $value; // Organization eDelivery Gateway
 		WITH BT-508-Procedure-Buyer[OPT-300-Procedure-Buyer == $orgid] DISPLAY #{name}: $value; // Buyer Profile URL
 		WITH ND-Touchpoint DISPLAY #{auxiliary|text|other-contact-point}:; // TouchPoint / Other contact points
 			WITH ND-Touchpoint[BT-500-Organization-TouchPoint is present] DISPLAY #{field|name|BT-500-Organization-TouchPoint}: ${BT-500-Organization-TouchPoint:preferredLanguageText}; // Buyer Touchpoint Name
@@ -362,7 +373,7 @@ WITH BT-105-Procedure DISPLAY #{name}: #value; // Type of procedure
 // Each buyer: "Competent authority" in T01 and T02, "Buyer" in the other subtypes.
 # WITH OPT-300-Procedure-Buyer, text:$org = OPT-300-Procedure-Buyer WHEN OPP-070-notice in ['T01', 'T02'] DISPLAY #{auxiliary|text|buyer-competent} OTHERWISE DISPLAY #{auxiliary|text|buyer}; // Buyer
 	WITH ND-Company[OPT-200-Organization-Company == $org] WHEN OPP-070-notice in ['T01', 'T02'] DISPLAY #{auxiliary|text|buyer-competent}: ${BT-500-Organization-Company:preferredLanguageText} OTHERWISE DISPLAY #{auxiliary|text|buyer}: ${BT-500-Organization-Company:preferredLanguageText}; // Buyer name
-	WITH BT-506-Organization-Company[OPT-200-Organization-Company == $org] DISPLAY #{name}: $value@{concat('mailto:', BT-506-Organization-Company)}; // Email
+	WITH BT-506-Organization-Company[OPT-200-Organization-Company == $org] DISPLAY #{name}: $value; // Email
 	WITH ND-CompanyAddress[OPT-200-Organization-Company == $org] WHEN BT-507-Organization-Company is present and BT-513-Organization-Company is present DISPLAY #{BT-514-Organization-Company}, #{BT-507-Organization-Company} (${BT-507-Organization-Company}), ${BT-513-Organization-Company} WHEN BT-507-Organization-Company is present DISPLAY #{BT-514-Organization-Company}, #{BT-507-Organization-Company} (${BT-507-Organization-Company}) WHEN BT-513-Organization-Company is present DISPLAY #{BT-514-Organization-Company}, ${BT-513-Organization-Company} OTHERWISE DISPLAY #{BT-514-Organization-Company}; // Address
 //
 // Each part (prior information notices): identifier and title, then its main classification with
@@ -399,15 +410,15 @@ WITH BT-105-Procedure DISPLAY #{name}: #value; // Type of procedure
 	WITH ND-DirectAward[OPT-321-Tender is not present and BT-161-NoticeResult is not present and BT-118-NoticeResult is not present and BT-156-NoticeResult is not present] DISPLAY #{auxiliary|text|direct-award}:; // Direct award
 		DISPLAY #{field|name|BT-136-Procedure}:; // Justification for direct award
 		WITH BT-136-Procedure DISPLAY #value; // Justification
-	WITH BT-161-NoticeResult WHEN BT-161-NoticeResult:isMasked DISPLAY #{name}: #{auxiliary|text|unpublished} OTHERWISE DISPLAY #{name}: ${format-number(BT-161-NoticeResult, '###,##0.00')} ${BT-161-NoticeResult-Currency}; // Value of all contracts awarded in this notice
-	WITH BT-118-NoticeResult WHEN BT-118-NoticeResult:isMasked DISPLAY #{name}: #{auxiliary|text|unpublished} OTHERWISE DISPLAY #{name}: ${format-number(BT-118-NoticeResult, '###,##0.00')} ${BT-118-NoticeResult-Currency}; // Maximum value of the framework agreements in this notice
+	WITH BT-161-NoticeResult DISPLAY #{name}: ${BT-161-NoticeResult|2}; // Value of all contracts awarded in this notice
+	WITH BT-118-NoticeResult DISPLAY #{name}: ${BT-118-NoticeResult|2}; // Maximum value of the framework agreements in this notice
 	WITH BT-156-NoticeResult DISPLAY ${BT-556-NoticeResult} - #{name}: ${format-number(BT-156-NoticeResult, '###,##0.00')} ${BT-156-NoticeResult-Currency}; // Group of lots - maximum value of its framework agreements
 	# WITH ND-LotResult, text*:$contracts = OPT-315-LotResult, indicator:$winners = (BT-02-notice in ['veat', 'can-modif'] or (BT-142-LotResult in ['selec-w', 'unpublished'] and OPT-320-LotResult is present and OPT-315-LotResult is present)) and not(BT-142-LotResult in ['clos-nw', 'open-nw']) WHEN BT-142-LotResult is present DISPLAY ${BT-13713-LotResult}: #{BT-142-LotResult}; // Lot identifier: result, shown only when the result is known; the winning tenders are shown in any case
-		WITH BT-709-LotResult[$winners] WHEN BT-709-LotResult:isMasked DISPLAY #{name}: #{auxiliary|text|unpublished} OTHERWISE DISPLAY #{name}: ${format-number(BT-709-LotResult, '###,##0.00')} ${BT-709-LotResult-Currency}; // Maximum value of the framework agreement
-		WITH BT-660-LotResult[$winners] WHEN BT-660-LotResult:isMasked DISPLAY #{name}: #{auxiliary|text|unpublished} OTHERWISE DISPLAY #{name}: ${format-number(BT-660-LotResult, '###,##0.00')} ${BT-660-LotResult-Currency}; // Re-estimated value of the framework agreement
+		WITH BT-709-LotResult[$winners] DISPLAY #{name}: ${BT-709-LotResult|2}; // Maximum value of the framework agreement
+		WITH BT-660-LotResult[$winners] DISPLAY #{name}: ${BT-660-LotResult|2}; // Re-estimated value of the framework agreement
 		WITH OPT-320-LotResult[$winners and count(for text:$tender in OPT-320-LotResult, text:$contract in OPT-316-Contract[$tender in BT-3202-Contract] return OPT-300-Tenderer[OPT-210-Tenderer in OPT-310-Tender[OPT-321-Tender == $tender]]) > 0], text:$tenderid = OPT-320-LotResult DISPLAY #{field|name|BT-3201-Tender}: ${BT-3201-Tender[OPT-321-Tender == $tenderid]}; // Tender identifier, for each tender of the lot result that has a contract and a tenderer
 			WITH BT-13714-Tender[OPT-321-Tender == $tenderid] DISPLAY #{name}: $value; // Identifier of lot or group of lots
-			WITH BT-720-Tender[OPT-321-Tender == $tenderid] WHEN BT-720-Tender:isMasked DISPLAY #{name}: #{auxiliary|text|unpublished} OTHERWISE DISPLAY #{name}: ${format-number(BT-720-Tender, '###,##0.00')} ${BT-720-Tender-Currency}; // Value of the tender
+			WITH BT-720-Tender[OPT-321-Tender == $tenderid] DISPLAY #{name}: ${BT-720-Tender|2}; // Value of the tender
 			WITH ND-SettledContract[$tenderid in BT-3202-Contract and OPT-316-Contract in $contracts] WHEN BT-150-Contract is present DISPLAY #{field|name|BT-150-Contract}: ${BT-150-Contract}; // Contract identifier, when given, for each contract of the lot result signed for the tender
 				WITH ND-SettledContract[BT-721-Contract is present] DISPLAY ${BT-721-Contract:preferredLanguageText}; // Contract title
 				WITH BT-145-Contract DISPLAY #{name}: ${BT-145-Contract|short}; // Date of the conclusion of the contract

@@ -182,11 +182,11 @@
         "nodes" : [ "ND-LotResult" ]
       }, {
         "ruleId" : "R-VXR-RRM",
-        "fields" : [ "BT-759-LotResult", "BT-760-LotResult" ],
+        "fields" : [ "BT-760-LotResult", "BT-759-LotResult" ],
         "nodes" : [ "ND-LotResult" ]
       }, {
         "ruleId" : "R-W4X-DYE",
-        "fields" : [ "BT-759-LotResult", "BT-760-LotResult" ],
+        "fields" : [ "BT-760-LotResult", "BT-759-LotResult" ],
         "nodes" : [ "ND-LotResult" ]
       } ]
     },
@@ -4768,7 +4768,7 @@
         "nodes" : [ "ND-FinancingParty" ]
       }, {
         "ruleId" : "R-8KH-1QO",
-        "nodes" : [ "ND-Lot" ]
+        "nodes" : [ "ND-LotResult" ]
       }, {
         "ruleId" : "R-OYW-GFQ",
         "fields" : [ "BT-137-Lot", "OPT-200-Organization-Company", "BT-22-Lot", "OPT-321-Tender", "BT-150-Contract", "OPT-210-Tenderer", "OPT-310-Tender", "OPT-316-Contract", "OPT-315-LotResult", "OPT-322-LotResult" ]
@@ -4790,7 +4790,7 @@
         "nodes" : [ "ND-PayerParty" ]
       }, {
         "ruleId" : "R-JI0-FGD",
-        "nodes" : [ "ND-Lot" ]
+        "nodes" : [ "ND-LotResult" ]
       }, {
         "ruleId" : "R-7RA-6G3",
         "fields" : [ "BT-137-Lot", "OPT-200-Organization-Company", "BT-22-Lot", "OPT-321-Tender", "BT-150-Contract", "OPT-210-Tenderer", "OPT-310-Tender", "OPT-316-Contract", "OPT-315-LotResult", "OPT-322-LotResult" ]
@@ -15877,7 +15877,7 @@
     },
     "requiredBy" : {
       "assert" : {
-        "fields" : [ "BT-644-Lot", "BT-137-Lot", "BT-630(d)-Lot", "OPT-140-Lot", "BT-06-Lot", "BT-805-Lot", "OPT-301-LotResult-Financing", "OPT-301-LotResult-Paying", "BT-50-Lot", "BT-97-Lot", "BT-5010-Lot", "BT-7220-Lot", "BT-735-Lot" ]
+        "fields" : [ "BT-644-Lot", "BT-137-Lot", "BT-630(d)-Lot", "OPT-140-Lot", "BT-06-Lot", "BT-805-Lot", "BT-50-Lot", "BT-97-Lot", "BT-5010-Lot", "BT-7220-Lot", "BT-735-Lot" ]
       }
     }
   }, {

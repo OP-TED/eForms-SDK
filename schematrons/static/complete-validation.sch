@@ -2066,8 +2066,6 @@
         <diagnostic id="ND-ContractingParty_OPT-300-Procedure-SProvider" see="field:OPT-300-Procedure-SProvider">cac:Party/cac:ServiceProviderParty/cac:Party/cac:PartyIdentification/cbc:ID</diagnostic>
         <diagnostic id="ND-Lot_BT-06-Lot" see="field:BT-06-Lot">cac:ProcurementProject/cac:ProcurementAdditionalType[cbc:ProcurementTypeCode/@listName='strategic-procurement']/cbc:ProcurementTypeCode</diagnostic>
         <diagnostic id="ND-Lot_BT-805-Lot" see="field:BT-805-Lot">cac:ProcurementProject/cac:ProcurementAdditionalType[cbc:ProcurementTypeCode/@listName='gpp-criteria']/cbc:ProcurementTypeCode</diagnostic>
-        <diagnostic id="ND-Lot_OPT-301-LotResult-Financing" see="field:OPT-301-LotResult-Financing">../ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/cac:FinancingParty/cac:PartyIdentification/cbc:ID</diagnostic>
-        <diagnostic id="ND-Lot_OPT-301-LotResult-Paying" see="field:OPT-301-LotResult-Paying">../ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/cac:PayerParty/cac:PartyIdentification/cbc:ID</diagnostic>
         <diagnostic id="ND-LotMainClassification_BT-262-Lot" see="field:BT-262-Lot">cbc:ItemClassificationCode</diagnostic>
         <diagnostic id="ND-LotTenderingProcess_BT-125_i_-Lot" see="field:BT-125(i)-Lot">cac:NoticeDocumentReference/cbc:ID</diagnostic>
         <diagnostic id="ND-ProcedureMainClassification_BT-262-Procedure" see="field:BT-262-Procedure">cbc:ItemClassificationCode</diagnostic>
