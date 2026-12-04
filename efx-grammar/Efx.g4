@@ -142,11 +142,13 @@ primitiveType: Text | Indicator | Number | Date | Time | Duration;
  * holds. Only a context variable can stand before the two colons.
  * A predicate keeps the elements of a sequence for which its condition holds; an index selects
  * the nth element of the whole sequence. The keyword at tells the two apart, so the parser
- * decides on the token after the bracket.
+ * decides on the token after the bracket. After the name of a dictionary, the same brackets
+ * hold the key to look up; the parser cannot tell a dictionary from a sequence, so the key is
+ * read as a predicate and the translator decides.
  */
 expression
     : OpenParenthesis expression CloseParenthesis                       # parenthesizedExpression
-    | expression OpenBracket expression CloseBracket                    # predicateOrLookupExpression
+    | expression OpenBracket predicate CloseBracket                     # predicateOrLookupExpression
     | expression OpenBracket At expression CloseBracket                 # indexedExpression
     | expression Slash AtPrefix attributeName=Identifier                # attributeExpression
     | variableReference ColonColon linkedFieldReference                 # fieldFromContextExpression
@@ -243,6 +245,7 @@ variableReference: VariablePrefix variableName=Identifier;
 fieldContext: (absoluteFieldReference | linkedFieldReference) contextBracket*;
 nodeContext: (absoluteNodeReference | simpleNodeReference) contextBracket*;
 contextBracket: OpenBracket (predicate | At position=expression) CloseBracket;
+// The condition in brackets, or the key after the name of a dictionary.
 predicate: expression;
 
 /*
