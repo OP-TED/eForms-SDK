@@ -56,11 +56,12 @@ Bullet: STAR -> pushMode(SKIP_WHITESPACE);
 // Mode switching ---------------------------------------------------------------------------------
 
 
-// The LET, WITH, WHEN and ENDPOINT keywords switch the lexer to EXPRESSION mode.
+// The LET, WITH, WHEN, UNLESS and ENDPOINT keywords switch the lexer to EXPRESSION mode.
 LET: LET_KEYWORD -> pushMode(SKIP_WHITESPACE), pushMode(EXPRESSION);
 ENDPOINT: ENDPOINT_KEYWORD -> pushMode(SKIP_WHITESPACE), pushMode(EXPRESSION);
 WITH: WITH_KEYWORD -> pushMode(SKIP_WHITESPACE), pushMode(EXPRESSION);
 WHEN: WHEN_KEYWORD -> pushMode(SKIP_WHITESPACE), pushMode(EXPRESSION);
+UNLESS: UNLESS_KEYWORD -> pushMode(SKIP_WHITESPACE), pushMode(EXPRESSION);
 
 // Every rule ends with a semicolon, which takes the lexer back to this mode. The next rule of the
 // same rule set starts here, with ASSERT, REPORT, WHEN, OTHERWISE ASSERT or OTHERWISE REPORT, and
@@ -350,6 +351,9 @@ TemplateSectionHeaderStartInExpression: '---' '-'* (TAB | SPACE)* 'TEMPLATE' (TA
 // Encountering WHEN in an expression block indicates that conditional templates or rules follow.
 // We should remain in EXPRESSION mode to process the first condition.
 WhenInExpression: WHEN_KEYWORD -> type(WHEN);
+// UNLESS, after the context of a template line, also keeps the lexer in EXPRESSION mode, for the
+// fields that follow MASKED.
+UnlessInExpression: UNLESS_KEYWORD -> type(UNLESS);
 
 // Keywords ---------------------------------------------------------------------------------------
 
@@ -402,6 +406,9 @@ INDEX: INDEX_KEYWORD;
 BY: BY_KEYWORD;
 COMPUTE: COMPUTE_KEYWORD;
 SELECT: SELECT_KEYWORD;
+// MASKED follows UNLESS or WHEN in a template line, before the fields that can be withheld whose
+// masking the line checks.
+MASKED: 'MASKED';
 
 // The keywords of behaviours, which are written after ASSERT in the place of an expression.
 // They are in upper case only, as the other statement keywords.
@@ -622,6 +629,7 @@ fragment WITH_KEYWORD: 'WITH';
 fragment INVOKE_KEYWORD: 'INVOKE';
 fragment DISPLAY_KEYWORD: 'DISPLAY';
 fragment WHEN_KEYWORD: 'WHEN';
+fragment UNLESS_KEYWORD: 'UNLESS';
 fragment OTHERWISE_KEYWORD: 'OTHERWISE';
 fragment ASSERT_KEYWORD: 'ASSERT';
 fragment REPORT_KEYWORD: 'REPORT';
