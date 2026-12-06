@@ -142,11 +142,13 @@ primitiveType: Text | Indicator | Number | Date | Time | Duration;
  * holds. Only a context variable can stand before the two colons.
  * A predicate keeps the elements of a sequence for which its condition holds; an index selects
  * the nth element of the whole sequence. The keyword at tells the two apart, so the parser
- * decides on the token after the bracket.
+ * decides on the token after the bracket. After the name of a dictionary, the same brackets
+ * hold the key to look up; the parser cannot tell a dictionary from a sequence, so the key is
+ * read as a predicate and the translator decides.
  */
 expression
     : OpenParenthesis expression CloseParenthesis                       # parenthesizedExpression
-    | expression OpenBracket expression CloseBracket                    # predicateOrLookupExpression
+    | expression OpenBracket predicate CloseBracket                     # predicateOrLookupExpression
     | expression OpenBracket At expression CloseBracket                 # indexedExpression
     | expression Slash AtPrefix attributeName=Identifier                # attributeExpression
     | variableReference ColonColon linkedFieldReference                 # fieldFromContextExpression
@@ -243,6 +245,7 @@ variableReference: VariablePrefix variableName=Identifier;
 fieldContext: (absoluteFieldReference | linkedFieldReference) contextBracket*;
 nodeContext: (absoluteNodeReference | simpleNodeReference) contextBracket*;
 contextBracket: OpenBracket (predicate | At position=expression) CloseBracket;
+// The condition in brackets, or the key after the name of a dictionary.
 predicate: expression;
 
 /*
@@ -765,7 +768,7 @@ headerSectionLines
     ;
 
 headerHeadingTemplate: (WITH contextDeclarationBlock)? (chooseHeadingTemplate | displayHeadingTemplate);
-headerNormalTemplate: (WITH contextDeclarationBlock)? (chooseNormalTemplate | displayNormalTemplate);
+headerNormalTemplate: (WITH contextDeclarationBlock)? (chooseNormalTemplate | displayNormalTemplate | unlessMaskedTemplate);
 
 /* 
  * Global-declarations allow the definition of variables, dictionaries and/or functions that can be used throughout the entire template-file.
@@ -799,12 +802,15 @@ dictionaryKeyClause: BY expression;
  * A template line that starts with a bullet ('*') is a bulleted line: it displays a normal
  * template and cannot invoke a template.
  * Any other template line that displays a template displays a normal template.
+ *
+ * A line can also choose what it displays by whether fields that can be withheld are masked, with
+ * UNLESS MASKED or WHEN MASKED: see unlessMaskedTemplate.
  */
 templateLine: headingLine | bulletedLine | normalLine | invokingLine;
 
 headingLine: indentation? (OutlineNumber | AutoOutlineNumber | NoOutlineNumber | OutlineTag) (WITH contextDeclarationBlock)? (chooseHeadingTemplate | displayHeadingTemplate) Semicolon;
-bulletedLine: indentation? Bullet (WITH contextDeclarationBlock)? (chooseNormalTemplate | displayNormalTemplate) Semicolon;
-normalLine: indentation? (WITH contextDeclarationBlock)? (chooseNormalTemplate | displayNormalTemplate) Semicolon;
+bulletedLine: indentation? Bullet (WITH contextDeclarationBlock)? (chooseNormalTemplate | displayNormalTemplate | unlessMaskedTemplate) Semicolon;
+normalLine: indentation? (WITH contextDeclarationBlock)? (chooseNormalTemplate | displayNormalTemplate | unlessMaskedTemplate) Semicolon;
 invokingLine: indentation? (WITH contextDeclarationBlock)? (chooseInvokeTemplate | invokeTemplate) Semicolon;
 
 indentation: Tabs | Spaces | MixedIndent;
@@ -822,7 +828,8 @@ indentation: Tabs | Spaces | MixedIndent;
 normalTemplate: caption=templateFragment (Colon content=templateFragment?)?;
 
 /**
- * A heading template has no caption. Every colon in it is displayed as it is written.
+ * A heading template has no caption. Every colon in it is displayed as it is written. Only the
+ * alternative that WHEN MASKED chooses has a caption in a heading (see whenMaskedTemplate).
  */
 headingTemplate: templateFragment (Colon templateFragment?)*;
 
@@ -928,8 +935,14 @@ otherAssetId: OtherAssetId | AssetType | LabelType;
 
 pluraliser: expressionBlock;
 
-chooseNormalTemplate: whenNormalTemplate+ otherwiseNormalTemplate?;
-chooseHeadingTemplate: whenHeadingTemplate+ otherwiseHeadingTemplate?;
+chooseNormalTemplate
+    : whenMaskedTemplate (whenNormalTemplate+ otherwiseNormalTemplate? | otherwiseNormalTemplate)
+    | whenNormalTemplate+ otherwiseNormalTemplate?
+    ;
+chooseHeadingTemplate
+    : whenMaskedTemplate (whenHeadingTemplate+ otherwiseHeadingTemplate? | otherwiseHeadingTemplate)
+    | whenHeadingTemplate+ otherwiseHeadingTemplate?
+    ;
 chooseInvokeTemplate: whenInvokeTemplate+ otherwiseInvokeTemplate?;
 displayNormalTemplate: DISPLAY normalTemplate;
 displayHeadingTemplate: DISPLAY headingTemplate;
@@ -942,6 +955,29 @@ whenInvokeTemplate: WHEN expression invokeTemplate;
 otherwiseNormalTemplate: OTHERWISE DISPLAY? normalTemplate;
 otherwiseHeadingTemplate: OTHERWISE DISPLAY? headingTemplate;
 otherwiseInvokeTemplate: OTHERWISE invokeTemplate;
+
+/*
+ * A template line can choose what it displays by whether fields that can be withheld are masked:
+ * whether the notice withheld them and holds their privacy mask in the place of their value.
+ * MASKED is followed by the fields, which can only be fields that can be withheld; any of them
+ * masked selects the alternative. What the line displays then is a caption, followed by the
+ * non-disclosure information of the fields, which the viewer displays in the place of the
+ * content.
+ *
+ * UNLESS MASKED displays a normal template unless any of the fields is masked. The template must
+ * have a caption and content: when a field is masked, the line displays the caption and the
+ * non-disclosure information, so the reader always knows what is not disclosed. UNLESS MASKED
+ * displays a single template: it has no WHEN or OTHERWISE.
+ *   WITH BT-00-Number UNLESS MASKED BT-00-Number DISPLAY #{name}: ${BT-00-Number * 2};
+ *
+ * WHEN MASKED is the first alternative of a line that chooses what it displays, and is followed
+ * by WHEN, OTHERWISE or both. What follows its DISPLAY, if anything, is the caption.
+ *   WITH BT-00-Indicator WHEN MASKED BT-00-Indicator DISPLAY #{name}
+ *     WHEN BT-00-Indicator == TRUE DISPLAY #{name}: #{code|name|indicator.true};
+ */
+unlessMaskedTemplate: UNLESS MASKED withholdableFields DISPLAY caption=templateFragment Colon content=templateFragment;
+whenMaskedTemplate: WHEN MASKED withholdableFields DISPLAY caption=templateFragment?;
+withholdableFields: FieldId (Comma FieldId)*;
 
 functionDeclaration
     : LET typeDeclaration Colon FunctionPrefix functionName=Identifier
