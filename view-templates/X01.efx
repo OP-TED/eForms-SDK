@@ -18,11 +18,11 @@ WHEN $org-tpo-id in OPT-200-Organization-Company DISPLAY #{${$label-id}}: ${BT-5
 
 --- TEMPLATE roles-and-org-names ---
 LET text:$label-id, text*:$org-ids;
-DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organization-Company[OPT-200-Organization-Company == $org-id]:preferredLanguageText};
+UNLESS MASKED BT-500-Organization-Company[OPT-200-Organization-Company in $org-ids] DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organization-Company[OPT-200-Organization-Company == $org-id]:preferredLanguageText};
 
 --- TEMPLATE tenderer-and-subcontractors ---
 LET text:$label-id, text*:$org-ids;
-DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organization-Company[OPT-200-Organization-Company == $org-id]:preferredLanguageText};
+UNLESS MASKED BT-500-Organization-Company[OPT-200-Organization-Company in $org-ids] DISPLAY #{${$label-id}}: ${for text:$org-id in $org-ids return BT-500-Organization-Company[OPT-200-Organization-Company == $org-id]:preferredLanguageText};
 // Draft lines (TEDEMD-790, TEDEMD-957), kept as comments until they are ready: the subcontractors of the tenderer.
 // To activate them: remove the "// " of the lines for the leader or for the non-leader, and give this template two more
 // parameters, because they use $tenderer_id and $tpaid of the calling line, which a template does not see.
