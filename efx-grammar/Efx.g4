@@ -964,6 +964,14 @@ otherwiseInvokeTemplate: OTHERWISE invokeTemplate;
  * non-disclosure information of the fields, which the viewer displays in the place of the
  * content.
  *
+ * Each field can be followed by predicates and indexes, which select the occurrences of the field
+ * that the line displays. Only these occurrences are asked whether they are masked, as when a
+ * template displays the field itself: an occurrence that the line does not display, such as the
+ * name of another organisation, does not hide the line.
+ *   WITH ND-ReviewStatus, text:$id = BT-807-Review
+ *     UNLESS MASKED BT-500-Organization-Company[OPT-200-Organization-Company == $id]
+ *     DISPLAY #{field|name|BT-500-Organization-Company}: ${concat(BT-500-Organization-Company[OPT-200-Organization-Company == $id]:preferredLanguageText, ' (', $id, ')')};
+ *
  * UNLESS MASKED displays a normal template unless any of the fields is masked. The template must
  * have a caption and content: when a field is masked, the line displays the caption and the
  * non-disclosure information, so the reader always knows what is not disclosed. UNLESS MASKED
@@ -977,7 +985,8 @@ otherwiseInvokeTemplate: OTHERWISE invokeTemplate;
  */
 unlessMaskedTemplate: UNLESS MASKED withholdableFields DISPLAY caption=templateFragment Colon content=templateFragment;
 whenMaskedTemplate: WHEN MASKED withholdableFields DISPLAY caption=templateFragment?;
-withholdableFields: FieldId (Comma FieldId)*;
+withholdableFields: withholdableField (Comma withholdableField)*;
+withholdableField: simpleFieldReference contextBracket*;
 
 functionDeclaration
     : LET typeDeclaration Colon FunctionPrefix functionName=Identifier
