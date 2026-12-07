@@ -16,7 +16,16 @@ The goal of SDK 2 is to introduce a new version of EFX (the eForms Expression La
 
 ## Contents
 
-This pre-release contains the following changes since alpha.6. The EFX language does not change, so templates and rules written for alpha.6 need no change.
+This pre-release contains the following changes since alpha.6. The EFX language gains two clauses for template lines. Templates and rules written for alpha.6 need no change.
+
+### EFX language
+
+- **Lines that depend on undisclosed fields.** A template line can now name the fields it depends on that can be withheld from publication, after the new keyword MASKED. When any of them is masked, the line displays its caption followed by the non-disclosure information of these fields, instead of a result calculated from masking values.
+  - `UNLESS MASKED` keeps the caption of the line: `WITH BT-541-Lot-WeightNumber UNLESS MASKED BT-541-Lot-WeightNumber DISPLAY #{name}: ${format-number(BT-541-Lot-WeightNumber, '#,##0.##')};`
+  - `WHEN MASKED` is the first choice of a line that chooses what it displays, and has a caption of its own.
+  - A field named after MASKED can be followed by predicates and indexes, so that only the values the line displays are checked.
+
+  Applications that render templates need the EFX Toolkit 2.0.0-alpha.11 or later.
 
 ### Fields
 
