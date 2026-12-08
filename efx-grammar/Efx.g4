@@ -250,13 +250,21 @@ predicate: expression;
 
 /*
  * The privacy properties of a field describe the field, not its value.
+ * The four that say whether a field was withheld, is withheld, is disclosed or is masked can follow
+ * a field with a predicate or an index, as after MASKED (see unlessMaskedTemplate). The predicate
+ * or the index selects the occurrences that isMasked and isDisclosed look at:
+ * BT-00-Text[BT-00-Code == 'x']:isMasked is true when any of the occurrences selected is masked,
+ * and isDisclosed when none of them is. For a field with a withholding condition, all four look
+ * only at the occurrences selected that satisfy the condition; for any other field, wasWithheld
+ * and isWithheld depend only on what the notice withholds.
+ * Whether a field can be withheld, and its privacy code, concern the field itself.
  */
 fieldProperty
-    : fieldMention Colon WasWithheld                                    # fieldWasWithheldProperty
-    | fieldMention Colon IsWithheld                                     # fieldIsWithheldProperty
+    : withholdableField Colon WasWithheld                               # fieldWasWithheldProperty
+    | withholdableField Colon IsWithheld                                # fieldIsWithheldProperty
+    | withholdableField Colon IsDisclosed                               # fieldIsDisclosedProperty
+    | withholdableField Colon IsMasked                                  # fieldIsMaskedProperty
     | fieldMention Colon IsWithholdable                                 # fieldIsWithholdableProperty
-    | fieldMention Colon IsDisclosed                                    # fieldIsDisclosedProperty
-    | fieldMention Colon IsMasked                                       # fieldIsMaskedProperty
     | fieldMention Colon PrivacyCode                                    # fieldPrivacyCodeProperty
     ;
 
@@ -964,6 +972,14 @@ otherwiseInvokeTemplate: OTHERWISE invokeTemplate;
  * non-disclosure information of the fields, which the viewer displays in the place of the
  * content.
  *
+ * Each field can be followed by a predicate or an index, which selects the occurrences of the
+ * field that the line displays. Only these occurrences are asked whether they are masked, as when
+ * a template displays the field itself: an occurrence that the line does not display, such as the
+ * name of another organisation, does not hide the line.
+ *   WITH ND-ReviewStatus, text:$id = BT-807-Review
+ *     UNLESS MASKED BT-500-Organization-Company[OPT-200-Organization-Company == $id]
+ *     DISPLAY #{field|name|BT-500-Organization-Company}: ${concat(BT-500-Organization-Company[OPT-200-Organization-Company == $id]:preferredLanguageText, ' (', $id, ')')};
+ *
  * UNLESS MASKED displays a normal template unless any of the fields is masked. The template must
  * have a caption and content: when a field is masked, the line displays the caption and the
  * non-disclosure information, so the reader always knows what is not disclosed. UNLESS MASKED
@@ -977,7 +993,8 @@ otherwiseInvokeTemplate: OTHERWISE invokeTemplate;
  */
 unlessMaskedTemplate: UNLESS MASKED withholdableFields DISPLAY caption=templateFragment Colon content=templateFragment;
 whenMaskedTemplate: WHEN MASKED withholdableFields DISPLAY caption=templateFragment?;
-withholdableFields: FieldId (Comma FieldId)*;
+withholdableFields: withholdableField (Comma withholdableField)*;
+withholdableField: simpleFieldReference contextBracket?;
 
 functionDeclaration
     : LET typeDeclaration Colon FunctionPrefix functionName=Identifier
