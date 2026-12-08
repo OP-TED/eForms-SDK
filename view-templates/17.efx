@@ -292,10 +292,10 @@ UNLESS MASKED BT-500-Organization-Company[OPT-200-Organization-Company in $org-i
 		WITH ND-Organization DISPLAY #{field|name|BT-500-Organization-Company}: ${BT-500-Organization-Company:preferredLanguageText} ; // Organisation Name
 		WITH BT-501-Organization-Company DISPLAY #{field|name|BT-501-Organization-Company}: ${BT-501-Organization-Company} ; // Organization Identifier
 		WITH BT-16-Organization-Company DISPLAY #{name}: $value; // Organization Part Name
-		WITH BT-510(a)-Organization-Company WHEN BT-510(a)-Organization-Company:isMasked DISPLAY #{name}: $value OTHERWISE DISPLAY #{name}: ${BT-510(a)-Organization-Company} ${BT-510(b)-Organization-Company} ${BT-510(c)-Organization-Company} ; // Postal address. When withheld, $value shows "undisclosed".
+		WITH BT-510(a)-Organization-Company WHEN MASKED BT-510(a)-Organization-Company DISPLAY #{name} OTHERWISE DISPLAY #{name}: ${BT-510(a)-Organization-Company} ${BT-510(b)-Organization-Company} ${BT-510(c)-Organization-Company} ; // Postal address. When withheld, the line shows its caption and the non-disclosure information.
 		WITH BT-513-Organization-Company DISPLAY #{name}: $value; // Organization City
 		WITH BT-512-Organization-Company DISPLAY #{name}: $value; // Organization Post Code
-		WITH BT-507-Organization-Company WHEN BT-507-Organization-Company:isMasked DISPLAY #{name}: #value OTHERWISE DISPLAY #{name}: #{BT-507-Organization-Company} (${BT-507-Organization-Company}) ; // Organization Country Subdivision. When withheld, #value shows "undisclosed".
+		WITH BT-507-Organization-Company WHEN MASKED BT-507-Organization-Company DISPLAY #{name} OTHERWISE DISPLAY #{name}: #{BT-507-Organization-Company} (${BT-507-Organization-Company}) ; // Organization Country Subdivision. When withheld, the line shows its caption and the non-disclosure information.
 		WITH BT-514-Organization-Company DISPLAY #{name}: #value; // Organization Country
 		WITH BT-502-Organization-Company DISPLAY #{name}: $value; // Organization Contact Point
 		WITH BT-506-Organization-Company DISPLAY #{name}: $value; // Organization Contact Email Address

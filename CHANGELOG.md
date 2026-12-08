@@ -22,8 +22,8 @@ This pre-release contains the following changes since alpha.6. The EFX language 
 
 - **Lines that depend on undisclosed fields.** A template line can now name the fields it depends on that can be withheld from publication, after the new keyword MASKED. When any of them is masked, the line displays its caption followed by the non-disclosure information of these fields, instead of a result calculated from masking values.
   - `UNLESS MASKED` keeps the caption of the line: `WITH BT-541-Lot-WeightNumber UNLESS MASKED BT-541-Lot-WeightNumber DISPLAY #{name}: ${format-number(BT-541-Lot-WeightNumber, '#,##0.##')};`
-  - `WHEN MASKED` is the first choice of a line that chooses what it displays, and has a caption of its own.
-  - A field named after MASKED can be followed by predicates and indexes, so that only the values the line displays are checked.
+  - `WHEN MASKED` is the first choice of a line that chooses what it displays, and can have a caption of its own.
+  - A field named after MASKED can be followed by a predicate or an index, so that only the values the line displays are checked.
 
   Applications that render templates need the EFX Toolkit 2.0.0-alpha.11 or later.
 
@@ -45,7 +45,7 @@ This pre-release contains the following changes since alpha.6. The EFX language 
 
 ### View templates
 
-- **Undisclosed values are marked by the viewer.** The templates no longer test whether a value is withheld and no longer write "undisclosed" themselves: they display the field, and the application that renders the template marks a withheld value. With the EFX Toolkit, this needs version 2.0.0-alpha.11 or later; with an earlier version, a withheld value is no longer marked.
+- **Withheld values are marked by the viewer or by the line.** The templates no longer write "undisclosed" themselves. When a line only displays a value that can be withheld from publication, the application that renders the template marks it when it is withheld. When a line does more with such a value, for example adds text to it, calculates with it or chooses what to display by it, the template uses `WHEN MASKED` or `UNLESS MASKED`: when the value is withheld, the line shows its caption and the non-disclosure information instead. Published values are shown as before. With the EFX Toolkit, this needs version 2.0.0-alpha.11 or later.
 - **Buyers:** the official name shown for each buyer is now that buyer's own name. Before, every buyer showed the name of the first organisation.
 - **E-mail addresses:** the templates display an e-mail address as its value and no longer build a `mailto:` link themselves. Viewers already show such a value as a link.
 - The global declarations of each view template gain the template `tenderer-and-subcontractors`, which keeps draft lines about subcontractors as comments until they are ready.
