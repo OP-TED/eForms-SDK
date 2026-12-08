@@ -206,10 +206,10 @@ UNLESS MASKED BT-500-Organization-Company[OPT-200-Organization-Company in $org-i
 		WITH BT-633-Organization[BT-633-Organization == TRUE or BT-633-Organization:isMasked] WHEN MASKED BT-633-Organization DISPLAY #{field|name|BT-633-Organization} OTHERWISE DISPLAY #{field|name|BT-633-Organization}; // The organisation is a natural person. When withheld, the line shows its caption and the non-disclosure information.
 		WITH BT-501-Organization-Company DISPLAY #{field|name|BT-501-Organization-Company}: ${BT-501-Organization-Company} ; // Organization Identifier
 		WITH BT-16-Organization-Company DISPLAY #{name}: $value; // Organization Part Name
-		WITH BT-510(a)-Organization-Company WHEN BT-510(a)-Organization-Company:isMasked DISPLAY #{name}: $value OTHERWISE DISPLAY #{name}: ${BT-510(a)-Organization-Company} ${BT-510(b)-Organization-Company} ${BT-510(c)-Organization-Company} ; // Postal address. When withheld, $value shows "undisclosed".
+		WITH BT-510(a)-Organization-Company WHEN MASKED BT-510(a)-Organization-Company DISPLAY #{name} OTHERWISE DISPLAY #{name}: ${BT-510(a)-Organization-Company} ${BT-510(b)-Organization-Company} ${BT-510(c)-Organization-Company} ; // Postal address. When withheld, the line shows its caption and the non-disclosure information.
 		WITH BT-513-Organization-Company DISPLAY #{name}: $value; // Organization City
 		WITH BT-512-Organization-Company DISPLAY #{name}: $value; // Organization Post Code
-		WITH BT-507-Organization-Company WHEN BT-507-Organization-Company:isMasked DISPLAY #{name}: #value OTHERWISE DISPLAY #{name}: #{BT-507-Organization-Company} (${BT-507-Organization-Company}) ; // Organization Country Subdivision. When withheld, #value shows "undisclosed".
+		WITH BT-507-Organization-Company WHEN MASKED BT-507-Organization-Company DISPLAY #{name} OTHERWISE DISPLAY #{name}: #{BT-507-Organization-Company} (${BT-507-Organization-Company}) ; // Organization Country Subdivision. When withheld, the line shows its caption and the non-disclosure information.
 		WITH BT-514-Organization-Company DISPLAY #{name}: #value; // Organization Country
 		WITH BT-502-Organization-Company DISPLAY #{name}: $value; // Organization Contact Point
 		WITH BT-506-Organization-Company DISPLAY #{name}: $value; // Organization Contact Email Address
@@ -241,12 +241,12 @@ UNLESS MASKED BT-500-Organization-Company[OPT-200-Organization-Company in $org-i
 			WITH ND-Organization[(OPT-200-Organization-Company in OPT-300-Tenderer) or ?exists-common-value(OPT-201-Organization-TouchPoint, OPT-300-Tenderer)] DISPLAY #{auxiliary|text|organisation-tenderer}; // Tenderer Organisation (Tenderer)
 			WITH ND-Organization[(OPT-200-Organization-Company in OPT-301-Tenderer-SubCont) or ?exists-common-value(OPT-201-Organization-TouchPoint, OPT-301-Tenderer-SubCont)] DISPLAY #{auxiliary|text|organisation-subcontractor}; // Subcontractor Organisation (SubContractor)
 			WITH ND-UBO[OPT-202-UBO in $uboid] DISPLAY #{auxiliary|text|beneficial-owner}; // Beneficial Owner
-				WITH BT-500-UBO WHEN BT-500-UBO:isMasked DISPLAY #{name}: $value OTHERWISE DISPLAY #{name}: ${OPT-160-UBO} ${BT-500-UBO}; // Beneficial Owner Name. When withheld, $value shows "undisclosed".
+				WITH BT-500-UBO WHEN MASKED BT-500-UBO DISPLAY #{name} OTHERWISE DISPLAY #{name}: ${OPT-160-UBO} ${BT-500-UBO}; // Beneficial Owner Name. When withheld, the line shows its caption and the non-disclosure information.
 				WITH ND-UBO[BT-706-UBO is present] DISPLAY #{field|name|BT-706-UBO}: #{BT-706-UBO}; // Beneficial Owner Nationality (singular)
-				WITH BT-510(a)-UBO WHEN BT-510(a)-UBO:isMasked DISPLAY #{name}: $value OTHERWISE DISPLAY #{name}: ${BT-510(a)-UBO} ${BT-510(b)-UBO} ${BT-510(c)-UBO}; // Beneficial Owner Postal Address. When withheld, $value shows "undisclosed".
+				WITH BT-510(a)-UBO WHEN MASKED BT-510(a)-UBO DISPLAY #{name} OTHERWISE DISPLAY #{name}: ${BT-510(a)-UBO} ${BT-510(b)-UBO} ${BT-510(c)-UBO}; // Beneficial Owner Postal Address. When withheld, the line shows its caption and the non-disclosure information.
 				WITH BT-513-UBO DISPLAY #{name}: $value; // Beneficial Owner City
 				WITH BT-512-UBO DISPLAY #{name}: $value; // Beneficial Owner Post Code
-				WITH BT-507-UBO WHEN BT-507-UBO:isMasked DISPLAY #{name}: #value OTHERWISE DISPLAY #{name}: #{BT-507-UBO} ($value) ; // Beneficial Owner Country Subdivision. When withheld, #value shows "undisclosed".
+				WITH BT-507-UBO WHEN MASKED BT-507-UBO DISPLAY #{name} OTHERWISE DISPLAY #{name}: #{BT-507-UBO} ($value) ; // Beneficial Owner Country Subdivision. When withheld, the line shows its caption and the non-disclosure information.
 				WITH BT-514-UBO DISPLAY #{name}: #{BT-514-UBO}; // Beneficial Owner Country
 				WITH BT-506-UBO DISPLAY #{name}: $value; // Beneficial Owner Contact Email Address
 				WITH BT-503-UBO DISPLAY #{name}: $value; // Beneficial Owner Telephone Number
