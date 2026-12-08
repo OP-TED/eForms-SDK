@@ -127,7 +127,6 @@
 <entry key="expression|name|353">'Rodzaj procedury' (BT-105) nie jest 'Otwarta', 'Ograniczona' lub 'Negocjacyjna z uprzednią publikacją zaproszenia do ubiegania się o zamówienie / konkurencyjna z negocjacjami'</entry>
 <entry key="expression|name|354">'Rodzaj procedury' (BT-105) nie jest 'Ograniczona' ani 'Negocjacyjna z uprzednią publikacją zaproszenia do ubiegania się o zamówienie / konkurencyjna z negocjacjami'</entry>
 <entry key="expression|name|355">Organizacja nie jest nabywcą lub istnieje tylko jeden nabywca</entry>
-<entry key="expression|name|357">'Podstawa prawna' (BT-01) to 'Dyrektywa 2014/23/UE', a 'Rodzaj procedury' (BT-105) to 'Negocjacyjna bez uprzedniej publikacji zaproszenia do ubiegania się o zamówienie' lub 'Inna procedura jednoetapowa' lub 'Inna procedura wieloetapowa'</entry>
 <entry key="expression|name|358">'Rodzaj domniemanej nieprawidłowości' (BT-636-LotResult) nie jest wypełnione</entry>
 <entry key="expression|name|359">'Liczba odwołujących się' (BT-712(a)-LotResult) nie jest wypełnione</entry>
 <entry key="expression|name|361">Czas trwania części musi być dłuższy niż 4 lata</entry>
@@ -248,9 +247,7 @@
 <entry key="expression|name|615">Kod kryterium wyboru (BT-809) nie istnieje</entry>
 <entry key="expression|name|616">Organizacja jest nabywcą, a dynamiczny system zakupów może być również używany przez nabywców nie wymienionych w tym zawiadomieniu, a 'Centralna jednostka zakupująca nabywająca dostawy i/lub usługi przeznaczone dla innych nabywców' (OPP-052) nie jest wypełnione</entry>
 <entry key="expression|name|617">Organizacja jest nabywcą, a dynamiczny system zakupów może być również używany przez nabywców nie wymienionych w tym zawiadomieniu, a 'Centralna jednostka zakupująca nabywająca dostawy i/lub usługi przeznaczone dla innych nabywców' (OPP-052) nie jest wypełnione</entry>
-<entry key="expression|name|619">'Procedura jest przyspieszona' (BT-106-Procedure) jest 'tak'</entry>
 <entry key="expression|name|62">'Status wyboru zwycięzcy' (BT-142-LotResult) nie jest 'Nie wyłoniono zwycięzcy, a procedura konkurencyjna została zamknięta.'</entry>
-<entry key="expression|name|620">'Procedura jest przyspieszona' (BT-106-Procedure) jest 'tak'</entry>
 <entry key="expression|name|621">Powiadomienie nie zostało zidentyfikowane jako 'Źródło podstaw do wykluczenia'</entry>
 <entry key="expression|name|622">Kraj działalności (BT-514-Business) używa kodów pocztowych</entry>
 <entry key="expression|name|623">Kraj organizacji (BT-514-Organization-Company) używa kodów pocztowych</entry>

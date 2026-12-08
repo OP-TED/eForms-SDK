@@ -127,7 +127,6 @@
 <entry key="expression|name|353">'Menettelyn tyyppi' (BT-105) ei ole 'Avoin', 'Rajoitettu' tai 'Tarjouskilpailukutsun julkaisemisen jälkeinen neuvottelumenettely / tarjousperusteinen neuvottelumenettely'</entry>
 <entry key="expression|name|354">'Menettelyn tyyppi' (BT-105) ei ole 'Rajoitettu' tai 'Tarjouskilpailukutsun julkaisemisen jälkeinen neuvottelumenettely / tarjousperusteinen neuvottelumenettely'</entry>
 <entry key="expression|name|355">Organisaatio ei ole ostaja, tai on vain yksi ostaja</entry>
-<entry key="expression|name|357">'Oikeusperusta' (BT-01) on 'Direktiivi 2014/23/EU', ja 'Menettelyn tyyppi' (BT-105) on 'Neuvottelumenettely ilman edeltävää tarjouskilpailukutsua' tai 'Muu yksivaiheinen menettely' tai 'Muu monivaiheinen menettely'</entry>
 <entry key="expression|name|358">'Muutoksenhauissa väitetyt sääntöjenvastaisuudet tyypiltään' (BT-636-LotResult) ei ole täytetty</entry>
 <entry key="expression|name|359">'Valituksen tekijöiden lukumäärä' (BT-712(a)-LotResult) ei ole täytetty</entry>
 <entry key="expression|name|361">Erän kestoajan on oltava yli 4 vuotta</entry>
@@ -248,9 +247,7 @@
 <entry key="expression|name|615">Olevan valintakriteerin (BT-809) koodia ei ole</entry>
 <entry key="expression|name|616">Organisaatio on ostaja, ja dynaaminen hankintajärjestelmä on myös käytettävissä ostajille, jotka eivät ole tässä ilmoituksessa, ja 'Muille ostajille tarkoitettuja tavaroita ja/tai palveluja hankkiva yhteishankintayksikkö' (OPP-052) ei ole täytetty</entry>
 <entry key="expression|name|617">Organisaatio on ostaja, ja dynaaminen hankintajärjestelmä on myös käytettävissä ostajille, jotka eivät ole tässä ilmoituksessa, ja 'Muille ostajille tarkoitettuja tavaroita ja/tai palveluja hankkiva yhteishankintayksikkö' (OPP-052) ei ole täytetty</entry>
-<entry key="expression|name|619">'Käytetään nopeutettua menettelyä' (BT-106-Procedure) on 'kyllä'</entry>
 <entry key="expression|name|62">'Voittajan valinnan tila' (BT-142-LotResult) ei ole 'Voittajaa ei valittu ja kilpailu on suljettu.'</entry>
-<entry key="expression|name|620">'Käytetään nopeutettua menettelyä' (BT-106-Procedure) on 'kyllä'</entry>
 <entry key="expression|name|621">Ilmoitusta ei ole tunnistettu 'Poissulkemisperusteiden ilmoittamispaikka':ksi</entry>
 <entry key="expression|name|622">Maa, jossa liiketoiminta (BT-514-Business) tapahtuu, käyttää postinumeroita</entry>
 <entry key="expression|name|623">Maan organisaatio (BT-514-Organization-Company) käyttää postinumeroita</entry>

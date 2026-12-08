@@ -35,6 +35,8 @@
 	</rule>
 	<rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot'][$noticeSubType = '23']">
 		<assert id="BR-BT-00644-0030" role="ERROR" diagnostics="ND-Lot_BT-644-Lot" test="count(cac:TenderingTerms/cac:AwardingTerms/cac:Prize/cbc:ValueAmount) &gt; 0 or not(cac:TenderingTerms/cac:AwardingTerms/cbc:FollowupContractIndicator != true())">rule|text|BR-BT-00644-0030</assert>
+		<assert id="BR-BT-05010-0088" role="ERROR" diagnostics="ND-Lot_BT-5010-Lot" test="count(cac:TenderingTerms/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Funding/efbc:FinancingIdentifier) = 0 or not(cac:TenderingTerms/cbc:FundingProgramCode[@listName='eu-funded']/normalize-space(text()) = 'no-eu-funds')">rule|text|BR-BT-05010-0088</assert>
+		<assert id="BR-BT-07220-0089" role="ERROR" diagnostics="ND-Lot_BT-7220-Lot" test="count(cac:TenderingTerms/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Funding/cbc:FundingProgramCode) = 0 or not(cac:TenderingTerms/cbc:FundingProgramCode[@listName='eu-funded']/normalize-space(text()) = 'no-eu-funds')">rule|text|BR-BT-07220-0089</assert>
 	</rule>
 	<rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject[$noticeSubType = '23']">
 		<assert id="BR-BT-00531-0080" role="ERROR" diagnostics="ND-LotProcurementScope_BT-531-Lot" test="count(cac:ProcurementAdditionalType[cbc:ProcurementTypeCode/@listName='contract-nature']/cbc:ProcurementTypeCode) = 0 or (cbc:ProcurementTypeCode[@listName='contract-nature'])">rule|text|BR-BT-00531-0080</assert>

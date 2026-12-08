@@ -127,7 +127,6 @@
 <entry key="expression|name|353">'Vrsta postopka' (BT-105) ni 'Odprti postopek', 'Omejeni postopek' ali 'S pogajanji, s predhodno objavo javnega razpisa / konkurenčni postopek s pogajanji'</entry>
 <entry key="expression|name|354">'Vrsta postopka' (BT-105) ni 'Omejeni postopek' ali 'S pogajanji, s predhodno objavo javnega razpisa / konkurenčni postopek s pogajanji'</entry>
 <entry key="expression|name|355">Organizacija ni kupec oziroma obstaja samo en kupec</entry>
-<entry key="expression|name|357">'Pravna podlaga' (BT-01) je 'Direktiva 2014/23/EU' in 'Vrsta postopka' (BT-105) je 'S pogajanji, brez predhodnega javnega razpisa' ali 'Drugi enostopenjski postopek' ali 'Drugi večstopenjski postopek'</entry>
 <entry key="expression|name|358">'Vrsta domnevne nepravilnosti' (BT-636-LotResult) ni izpolnjeno</entry>
 <entry key="expression|name|359">'Število pritožnikov' (BT-712(a)-LotResult) ni izpolnjeno</entry>
 <entry key="expression|name|361">Trajanje sklopa mora biti daljše od 4 let</entry>
@@ -248,9 +247,7 @@
 <entry key="expression|name|615">Koda izbirnega kriterija (BT-809) ne obstaja</entry>
 <entry key="expression|name|616">Organizacija je kupec, in dinamični sistem nakupa je uporaben tudi za kupce, ki niso navedeni v tem obvestilu, in 'Osrednji nabavni organ, ki nabavlja blago in/ali storitve za druge kupce' (OPP-052) ni izpolnjeno</entry>
 <entry key="expression|name|617">Organizacija je kupec, in dinamični sistem nakupa je uporaben tudi za kupce, ki niso navedeni v tem obvestilu, in 'Osrednji nabavni organ, ki nabavlja blago in/ali storitve za druge kupce' (OPP-052) ni izpolnjeno</entry>
-<entry key="expression|name|619">'Postopek je pospešen' (BT-106-Procedure) je 'da'</entry>
 <entry key="expression|name|62">'Status izbire ponudnika' (BT-142-LotResult) ni 'Zmagovalec ni bil izbran, javni razpis pa je zaključen.'</entry>
-<entry key="expression|name|620">'Postopek je pospešen' (BT-106-Procedure) je 'da'</entry>
 <entry key="expression|name|621">Obvestilo ni bilo prepoznano kot 'Vir izključitvenih razlogov'</entry>
 <entry key="expression|name|622">Država poslovanja (BT-514-Business) uporablja poštne kode</entry>
 <entry key="expression|name|623">Država organizacije (BT-514-Organization-Company) uporablja poštne kode</entry>
