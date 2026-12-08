@@ -16249,14 +16249,6 @@ WITH ND-Lot
     AS ERROR R-5DY-WRA
     FOR OPT-140-Lot
     IN 7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,CEI,E1,E3,T01;
-  ASSERT count(OPT-301-LotResult-Financing) == count(distinct-values(OPT-301-LotResult-Financing))
-    AS ERROR R-8KH-1QO
-    FOR OPT-301-LotResult-Financing
-    IN 25,26,27,29,30,31,32,33,34,35,36,37,38,39,40,E4,E5,E6;
-  ASSERT count(OPT-301-LotResult-Paying) == count(distinct-values(OPT-301-LotResult-Paying))
-    AS ERROR R-JI0-FGD
-    FOR OPT-301-LotResult-Paying
-    IN 25,26,27,29,30,31,32,33,34,35,36,37,38,39,40,E4,E5,E6;
 
 WITH ND-LotAwardCriteria
   WHEN BT-541-Lot-WeightNumber[BT-5421-Lot == 'ord-imp'] is present
@@ -16500,10 +16492,12 @@ WITH ND-LotResult
     AS ERROR R-TWR-L6X
     FOR BT-13713-LotResult
     IN *;
+  WHEN (BT-760-LotResult is present)
   ASSERT ((count(BT-759-LotResult[BT-760-LotResult == 't-small']) == 1) and (count(BT-759-LotResult[BT-760-LotResult == 't-micro']) == 1) and (count(BT-759-LotResult[BT-760-LotResult == 't-med']) == 1) and (count(BT-759-LotResult[BT-760-LotResult == 't-sme']) == 0)) or ((count(BT-759-LotResult[BT-760-LotResult == 't-small']) == 0) and (count(BT-759-LotResult[BT-760-LotResult == 't-micro']) == 0) and (count(BT-759-LotResult[BT-760-LotResult == 't-med']) == 0) and (count(BT-759-LotResult[BT-760-LotResult == 't-sme']) == 1))
     AS ERROR R-VXR-RRM
     FOR BT-13713-LotResult
     IN 29,30,31,32,33,34,35,36,37,E4,E5;
+  WHEN (BT-760-LotResult is present)
   ASSERT (count(BT-759-LotResult[BT-760-LotResult == 't-no-eea']) == 1)
     AS ERROR R-W4X-DYE
     FOR BT-13713-LotResult
@@ -16539,6 +16533,14 @@ WITH ND-LotResult
     AS ERROR R-OUU-3K9
     FOR BT-760-LotResult
     IN 29,30,31,32,33,34,35,36,37,E4,E5;
+  ASSERT count(OPT-301-LotResult-Financing) == count(distinct-values(OPT-301-LotResult-Financing))
+    AS ERROR R-8KH-1QO
+    FOR OPT-301-LotResult-Financing
+    IN 25,26,27,29,30,31,32,33,34,35,36,37,38,39,40,E4,E5,E6;
+  ASSERT count(OPT-301-LotResult-Paying) == count(distinct-values(OPT-301-LotResult-Paying))
+    AS ERROR R-JI0-FGD
+    FOR OPT-301-LotResult-Paying
+    IN 25,26,27,29,30,31,32,33,34,35,36,37,38,39,40,E4,E5,E6;
   ASSERT count(OPT-315-LotResult) == count(distinct-values(OPT-315-LotResult))
     AS ERROR R-ARX-ZQK
     FOR OPT-315-LotResult
@@ -17071,10 +17073,6 @@ WITH ND-Root
   ASSERT ((BT-03-notice == 'competition') and (BT-02-notice in [...competition])) or not(BT-03-notice == 'competition')
     AS ERROR R-YN8-HNM
     FOR BT-02-notice
-    IN *;
-  ASSERT ((BT-758-notice is present) and ((every date:$x in BT-630(d)-Lot satisfies BT-05(a)-notice > $x) or (every date:$x in BT-131(d)-Lot satisfies BT-05(a)-notice > $x) or (every date:$x in BT-1311(d)-Lot satisfies BT-05(a)-notice > $x)) and not(BT-140-notice == 'cancel')) or not((BT-758-notice is present) and ((every date:$x in BT-630(d)-Lot satisfies BT-05(a)-notice > $x) or (every date:$x in BT-131(d)-Lot satisfies BT-05(a)-notice > $x) or (every date:$x in BT-1311(d)-Lot satisfies BT-05(a)-notice > $x)))
-    AS ERROR R-ECS-9RO
-    FOR BT-05(a)-notice
     IN *;
   WHEN BT-758-notice is not present
   ASSERT (BT-127-notice > BT-05(a)-notice) or not(BT-127-notice is present) or not(BT-05(a)-notice is present)

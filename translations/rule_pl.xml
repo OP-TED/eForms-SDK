@@ -87,6 +87,7 @@
 <entry key="rule|text|R-0G3-D6Y">'Wartość najniższej dopuszczalnej oferty' (BT-710-LotResult) nie jest dozwolony</entry>
 <entry key="rule|text|R-0GM-5FO">'Uzasadnienie' (BT-755-Lot) musi być obecne we wszystkich językach urzędowych ogłoszenia</entry>
 <entry key="rule|text|R-0GM-R5N">'Kod pocztowy' (OPP-111-Business) nie jest dozwolony</entry>
+<entry key="rule|text|R-0H4-QFU"></entry>
 <entry key="rule|text|R-0HL-B80">'Uzasadnienie zastrzeżenia dostępu do niektórych dokumentów zamówienia' (BT-707-Part) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-0HZ-AFS">'Adres strony internetowej' (BT-505-Organization-Company) musi być zgodne z następującym wzorem: URL</entry>
 <entry key="rule|text|R-0IU-8M5">'Opis modyfikacji' (BT-202-Contract) nie jest dozwolony</entry>
@@ -146,6 +147,7 @@
 <entry key="rule|text|R-0Y6-N76">Należy określić język dla 'Opis stosowanej metody, jeżeli nie można przypisać wagi kryteriom' (BT-543-Lot)</entry>
 <entry key="rule|text|R-0YR-FA4">'Odwołanie – ID' (BT-784-Review) jest obowiązkowy, kiedy: 'Odwołanie lub decyzja' (BT-783-Review) jest obecny i jest 'Decyzja' i wniosek nie został wycofany.</entry>
 <entry key="rule|text|R-0Z2-68K">'Adres pocztowy' (BT-510(c)-Business) nie może się powtarzać</entry>
+<entry key="rule|text|R-0Z4-8N4">Jeden lub więcej kodów dla 'Języki, w których dokumenty zamówienia są oficjalnie dostępne' (BT-708-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-0ZY-V9H">Atrybut 'listName' musi być obecny dla 'Liczba jest rodzajem progu' (BT-5423-Lot-List)</entry>
 <entry key="rule|text|R-104-8VP">'Więcej informacji na temat funduszy UE' (BT-6110-Contract) nie może być dłuższe niż 6 000 znaków</entry>
 <entry key="rule|text|R-10E-FFV">'Wykorzystane istotne aktywa względem łącznych aktywów potrzebnych do świadczenia usług publicznych' (OPP-022-Contract) nie jest dozwolony</entry>
@@ -161,6 +163,7 @@
 <entry key="rule|text|R-14R-QXL">'Dokumenty zamówienia zmieniono w dniu' (BT-718-notice) nie jest dozwolony</entry>
 <entry key="rule|text|R-14S-7S9">'Nazwa' (BT-632-Part) nie jest dozwolony</entry>
 <entry key="rule|text|R-14S-N55">'Organ mediacyjny' (OPT-301-Part-Mediator) nie może mieć spacji na początku ani na końcu</entry>
+<entry key="rule|text|R-153-S0E">Jeden lub więcej kodów dla 'Podejście do ograniczania wpływu na środowisko' (BT-774-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-158-J5V">'Oferta – Płatności – Wartość – Dodatkowe informacje' (BT-780-Tender) nie jest dozwolony</entry>
 <entry key="rule|text|R-15A-IUM">'Lista EED (pozycja)' (BT-811(b)-Lot) nie jest dozwolony, kiedy: 'EED dotyczy' (BT-810) nie jest 'tak'</entry>
 <entry key="rule|text|R-15W-Y6A">'Organizacja lub konkretny punkt kontaktowy' (OPT-301-Part-FiscalLegis-Scheme) musi zawierać wartość z listy kodów (player-type)</entry>
@@ -233,8 +236,8 @@
 <entry key="rule|text|R-1T6-VI9">Atrybut 'listName' musi być obecny dla 'Wymagana jest umowa o poufności' (BT-801-Lot-List)</entry>
 <entry key="rule|text|R-1U4-4EB">Należy określić język dla 'Oficjalna nazwa' (BT-500-Organization-Company)</entry>
 <entry key="rule|text|R-1V9-T0T">'Opis' (BT-122-Lot) może być obecne tylko raz dla każdego języka</entry>
-<entry key="rule|text|R-1VD-2C8">Jeśli 'Podstawa prawna' (BT-01) to 'Dyrektywa 2014/24/UE' i 'Rodzaj ogłoszenia' (BT-02) to 'Ogłoszenie o zamówieniu lub ogłoszenie o koncesji – tryb standardowy' i 'Rodzaj procedury' (BT-105) to 'Dialog konkurencyjny', wtedy 'Minimalna liczba kandydatów, którzy zostaną zaproszeni do udziału w drugim etapie procedury' (BT-50) musi być większe niż 2</entry>
 <entry key="rule|text|R-1W7-XBJ">'Adres pocztowy' (BT-5101(c)-Procedure) nie jest dozwolony</entry>
+<entry key="rule|text|R-1XE-15L">Jeden lub więcej kodów dla 'Nazwa projektu lub programu finansowanego przez UE' (BT-722-Contract) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-1XJ-7IU">'Oferty wariantowe' (BT-63-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-1Y2-6KV">Należy określić język dla 'Nadrzędne powody związane z interesem publicznym' (BT-688-LotResult)</entry>
 <entry key="rule|text|R-1Y2-7ZG">'Uzasadnienie' (BT-755-Lot) może być obecne tylko raz dla każdego języka</entry>
@@ -258,6 +261,7 @@
 <entry key="rule|text|R-285-4TL">Należy określić język dla 'Opis' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Adres pocztowy' (BT-5101(b)-Lot) nie może być dłuższe niż 400 znaków</entry>
 <entry key="rule|text|R-28H-LGE">'Grupa części zamówienia' (BT-137-LotsGroup) nie jest dozwolony</entry>
+<entry key="rule|text|R-295-V9H">'Główna klasyfikacja' (BT-262-Part) i 'Dodatkowa klasyfikacja' (BT-263-Part) muszą się różnić</entry>
 <entry key="rule|text|R-29H-VTU">'Oferta została sklasyfikowana' (BT-1711-Tender) nie może się powtarzać</entry>
 <entry key="rule|text|R-29Q-MU1">'Liczba jest rodzajem progu' (BT-7532-Lot) nie jest dozwolony, kiedy: 'Kryteria zostaną wykorzystane do kwalifikacji kandydatów zapraszanych do drugiego etapu procedury' (BT-40) nie jest 'tak' lub 'Liczba jest rodzajem wagi' (BT-7531) jest wypełnione</entry>
 <entry key="rule|text|R-29Q-XK8">'Zużycie energii w kWh/rok' (BT-813-LotResult) nie jest dozwolony</entry>
@@ -276,9 +280,11 @@
 <entry key="rule|text|R-2DL-YLF">'Techniczne ID otrzymanej oferty' (OPT-320-LotResult) jest obowiązkowy, kiedy: 'Wyniki części zamówienia' jest wypełniony i oferta na część objętą 'Procedura - Część zamówienia - Wynik' jest wypełniona i oferta jest wypełniona i część jest określona dla 'Procedura - Część zamówienia - Wynik' i konkurs nie jest w toku.</entry>
 <entry key="rule|text|R-2E3-963">'Techniczne ID otrzymanej oferty' (OPT-320-LotResult) nie jest dozwolony, kiedy: Nie ma LotResult, ani nie ma przetargu na część objętą przez LotResult i nie ma przetargu na żadną grupę części, która zawierałaby część LotResult, albo nie ma przetargu i nie określono żadnej części dla LotResult</entry>
 <entry key="rule|text|R-2EH-UCI">'Zamówienie wchodzi w zakres dyrektywy Parlamentu Europejskiego i Rady 2009/33/WE (dyrektywa w sprawie czystych ekologicznie pojazdów – CVD)' (BT-717-Lot) nie może się powtarzać</entry>
+<entry key="rule|text|R-2EK-PWS">Jeden lub więcej kodów dla 'Warunki zamówienia – Kod' (OPP-030-Tender) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-2EZ-KXZ">'Wykaz aktywów wykorzystywanych do świadczenia usług publicznych' (OPP-021-Contract-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-2F3-U3P">'Techniczne ID organizacji (ORG-XXX)' (OPT-200-Organization-Company) jest obowiązkowy</entry>
 <entry key="rule|text|R-2FQ-K21">'URL ogłoszenia' (OPP-122-Business) musi być zgodne z następującym wzorem: URL</entry>
+<entry key="rule|text|R-2G2-JZV"></entry>
 <entry key="rule|text|R-2GG-ETL">'Dynamiczny system zakupów jest zakończony' (BT-119-LotResult) nie może się powtarzać</entry>
 <entry key="rule|text|R-2GJ-U0Q">'Nazwa' (BT-734-LotsGroup) nie jest dozwolony, kiedy: 'Opis' (BT-540-LotsGroup) nie jest wypełnione</entry>
 <entry key="rule|text|R-2GK-01L">'Kryterium udzielenia - Liczba' (BT-541-Lot-FixedNumber) nie może się powtarzać</entry>
@@ -311,6 +317,7 @@
 <entry key="rule|text|R-2MU-56X">'Zamówienia na innowacje' (BT-776-Lot) musi zawierać wartość z listy kodów (innovative-acquisition)</entry>
 <entry key="rule|text|R-2NO-W3R">'Właściwe prawo transgraniczne' (BT-09(a)-Procedure) nie jest dozwolony</entry>
 <entry key="rule|text|R-2O2-GZ5">'Wartość najniższej dopuszczalnej oferty' (BT-710-LotResult) musi być pozytywny.</entry>
+<entry key="rule|text|R-2O7-OSL">Jeden lub więcej kodów dla 'Umowa - identyfikator oferty' (BT-3202-Contract) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-2O9-U3M">'Adres pocztowy' (BT-5101(a)-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-2OT-STD">'Członkowie sądu konkursowego' (BT-46-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-2OX-PDZ">'Miejscowość' (BT-513-Organization-TouchPoint) nie jest dozwolony, kiedy: 'Kraj' (BT-514-Organization-TouchPoint) nie jest wypełnione</entry>
@@ -360,6 +367,7 @@
 <entry key="rule|text|R-34C-A09">'Data wyboru zwycięzcy' (BT-1451-Contract) jest obowiązkowy, kiedy: 'Techniczne ID umowy' (OPT-316-Contract) jest wypełniony.</entry>
 <entry key="rule|text|R-34M-B6S">'Okres obowiązywania' (OPA-36-Lot-Number) nie jest dozwolony, kiedy: 'Data początkowa' i 'Data zakończenia trwania' (BT-536-Lot, BT-537-Lot) są obecne, lub 'Inny okres' (BT-538-Lot) jest obecny</entry>
 <entry key="rule|text|R-34S-B3C">Atrybut 'listName' musi być obecny dla 'Klasyfikacja - Rodzaj' (BT-26(a)-Part)</entry>
+<entry key="rule|text|R-350-LF0">Jeden lub więcej kodów dla 'Promowany cel społeczny' (BT-775-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-35B-HO0">'Zwycięzca jest notowany na rynku regulowanym' (BT-746-Organization) nie jest dozwolony, kiedy: Organizacja nie jest oferentem ani podwykonawcą</entry>
 <entry key="rule|text|R-35C-UQS">'Wartość wszystkich umów przyznanych w tym zawiadomieniu' (BT-161-NoticeResult) nie jest dozwolony, kiedy: Jest to umowa ramowa</entry>
 <entry key="rule|text|R-35J-TJD">'Okres obowiązywania umowy przedłuża się ze względu na istotne aktywa niezbędne do realizacji usługi' (OPP-020-Contract) nie może się powtarzać</entry>
@@ -398,6 +406,7 @@
 <entry key="rule|text|R-3GR-OJ4">'Data rejestracji' (OPP-113-Business-European) jest obowiązkowy, kiedy: 'Numer rejestracyjny' (BT-501-Business-European) jest wypełniony.</entry>
 <entry key="rule|text|R-3GY-WF2">'Grupa – Umowa ramowa – Wartość – ID części zamówienia' (BT-556-NoticeResult) musi być zgodne z następującym wzorem: GroupID</entry>
 <entry key="rule|text|R-3I3-VGQ">'Wewnętrzny identyfikator' (BT-22-Part) nie może mieć spacji na początku ani na końcu</entry>
+<entry key="rule|text|R-3I6-C4A"></entry>
 <entry key="rule|text|R-3I9-81L">'Decyzja sądu konkursowego jest wiążąca dla nabywcy' (BT-42-Lot) jest obowiązkowy</entry>
 <entry key="rule|text|R-3IA-EGN">'Cele w zakresie jakości – Opis' (OPT-072-Lot) jest obowiązkowy</entry>
 <entry key="rule|text|R-3IO-5VP">'Podstawa prawna postępowania' (BT-01-notice) musi zawierać wartość z listy kodów (legal-basis-24)</entry>
@@ -408,6 +417,7 @@
 <entry key="rule|text|R-3K4-290">'Ponownie oszacowana wartość umów ramowych w grupie części zamówienia' (BT-1561-NoticeResult) musi być zgodne z następującym wzorem: AmountValue</entry>
 <entry key="rule|text|R-3KK-ZDO">'Adres pocztowy' (BT-5101(a)-Part) nie jest dozwolony, kiedy: 'Miejscowość' (BT-5131) nie jest wypełnione</entry>
 <entry key="rule|text|R-3L8-M5E">'Lista EED (pozycja)' (BT-811(b)-LotResult) musi zawierać wartość z listy kodów (energy-efficiency-item)</entry>
+<entry key="rule|text|R-3LC-YYC">Jeden lub więcej kodów dla 'Typ pojazdu' (OPT-155-LotResult) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-3LL-3UB"></entry>
 <entry key="rule|text|R-3M1-VOG">'Kod uzasadnienia nieujawnienia' (BT-197-notice) nie może się powtarzać</entry>
 <entry key="rule|text|R-3M4-NKV">'Adres pocztowy' (BT-510(b)-Business) nie może się powtarzać</entry>
@@ -440,13 +450,13 @@
 <entry key="rule|text|R-3VW-WVH">'Faks' (BT-739-Business) nie jest dozwolony</entry>
 <entry key="rule|text|R-3W3-QW6">'E-mail' (BT-506-Organization-Company) nie może się powtarzać</entry>
 <entry key="rule|text|R-3W4-5AQ">'Organizacja udzielająca informacji na temat przepisów dotyczących zatrudnienia' (OPT-301-Lot-EmployLegis) nie może mieć spacji na początku ani na końcu</entry>
-<entry key="rule|text|R-3W6-9F2">Jeśli 'Podstawa prawna' (BT-01) to 'Dyrektywa 2009/81/WE', 'Procedura jest przyspieszona' (BT-106) może być 'Tak' tylko jeśli 'Rodzaj procedury' (BT-105) to 'Ograniczona' lub 'Negocjacyjna z uprzednią publikacją zaproszenia do ubiegania się o zamówienie / konkurencyjna z negocjacjami'</entry>
 <entry key="rule|text|R-3WI-XVA">'Opis' (BT-24-LotsGroup) nie może być dłuższe niż 6 000 znaków</entry>
 <entry key="rule|text|R-3X8-HHT">'Podejście do ograniczania wpływu na środowisko' (BT-774-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-3XL-C0F">'Wykaz aktywów wykorzystywanych do świadczenia usług publicznych' (OPP-021-Contract) jest obowiązkowy, kiedy: 'Okres obowiązywania umowy przedłuża się ze względu na istotne aktywa niezbędne do realizacji usługi' (OPP-020-Contract) jest 'tak'.</entry>
 <entry key="rule|text|R-3Y1-TWR">'Pozycja oferty' (BT-171-Tender) nie może się powtarzać</entry>
 <entry key="rule|text|R-3Y4-YQD">'Liczba jest rodzajem progu' (BT-7532-Lot) musi zawierać wartość z listy kodów (number-threshold)</entry>
 <entry key="rule|text|R-3Y4-ZYH">'Centralna jednostka zakupująca udzielająca zamówień publicznych lub zawierająca umowy ramowe w zakresie robót budowlanych, dostaw lub usług przeznaczonych dla innych nabywców' (OPP-051-Organization) nie jest dozwolony, kiedy: Organizacja nie jest 'Nabywca'</entry>
+<entry key="rule|text|R-3Y9-519">Jeden lub więcej kodów dla 'ID dokumentów zakupu' (OPT-140-Part) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-3YH-YR3">'Zastrzeżony udział' (BT-71-Part) nie może się powtarzać</entry>
 <entry key="rule|text|R-3YP-47W">Każdy dostawca informacji o prawie pracy dla części (OPT-301-Lot-EmployLegis) lub części (OPT-301-Part-EmployLegis) musi pasować do jednego z innych punktów kontaktowych (OPT-201-Organization-Touchpoint) określonych organizacji (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-3YY-P60">Atrybut 'listName' musi być obecny dla 'Wykonanie zamówienia musi odbywać się w ramach programów zatrudnienia chronionego' (BT-736-Part-List)</entry>
@@ -496,6 +506,7 @@
 <entry key="rule|text|R-4ER-YWA">'Informacje o zastrzeżonych dokumentach są dostępne pod adresem' (BT-615-Lot) nie może się powtarzać</entry>
 <entry key="rule|text|R-4FB-BWG">Wartość 'Przybliżona wartość umów ramowych' (BT-1118) musi być równa sumie 'Ponownie oszacowana wartość umowy ramowej' (BT-660)</entry>
 <entry key="rule|text|R-4FO-VSV">'Miejscowość' (BT-513-Business) nie jest dozwolony</entry>
+<entry key="rule|text|R-4HG-Z5F">Jeden lub więcej kodów dla 'Kraj pochodzenia produktu lub usługi' (BT-191-Tender) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-4HS-L2D">'Informacje dodatkowe' (BT-728-Procedure-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-4HU-JGJ">Atrybut 'listName' musi być obecny dla 'Obowiązkowe wskazanie podwykonawstwa' (BT-651-Lot-List)</entry>
 <entry key="rule|text|R-4HZ-RTR">'Informacje dodatkowe' (OPP-130-Business) nie jest dozwolony</entry>
@@ -544,6 +555,7 @@
 <entry key="rule|text|R-4Z3-VLE">'Organizacja zapewniająca dostęp offline do dokumentów zamówienia' (OPT-301-Lot-DocProvider) nie jest dozwolony</entry>
 <entry key="rule|text|R-4ZM-110">'Uzasadnienie okresu obowiązywania umowy ramowej' (BT-109-Lot-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-4ZO-KIE">'Informacje dodatkowe' (OPP-130-Business) musi być obecne we wszystkich językach urzędowych ogłoszenia</entry>
+<entry key="rule|text|R-4ZT-6BK">Jeden lub więcej kodów dla 'Cel zamówienia strategicznego' (BT-06-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-4ZU-5UE">Każdy sygnatariusz umowy (OPT-300) musi pasować do jednej z określonych organizacji (OPT-200)</entry>
 <entry key="rule|text|R-500-PG2">'Odwołanie – sekcja ogłoszenia – ID' (BT-786-Review) musi być zgodne z następującym wzorem: AnySectionIdentifier</entry>
 <entry key="rule|text|R-506-DAW">'Główny powód zmiany' (BT-140-notice) nie może się powtarzać</entry>
@@ -579,6 +591,7 @@
 <entry key="rule|text|R-5CF-VJC">'Adres pocztowy' (BT-5101(c)-Part) nie może się powtarzać</entry>
 <entry key="rule|text|R-5CL-CSZ">Należy określić język dla 'Więcej informacji na temat funduszy UE' (BT-6110-Contract)</entry>
 <entry key="rule|text|R-5DD-4SZ">'Wielkość podmiotu gospodarczego' (BT-165-Organization-Company) nie jest dozwolony, kiedy: Organizacja nie jest oferentem ani podwykonawcą</entry>
+<entry key="rule|text|R-5DY-WRA">Jeden lub więcej kodów dla 'ID dokumentów zakupu' (OPT-140-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-5EF-TOW">'Techniczne ID umowy' (OPT-316-Contract) jest obowiązkowy, kiedy: 'Status wyboru zwycięzcy' (BT-142-LotResult) jest 'Wyłoniono co najmniej jednego zwycięzcę.'.</entry>
 <entry key="rule|text|R-5ES-NF4">'Oferta – Kary' (BT-782-Tender) nie może się powtarzać</entry>
 <entry key="rule|text|R-5EZ-3OO">'Data zmiany dokumentów zamówienia' (BT-719-notice) nie jest dozwolony, kiedy: Wskaźnik 'Dokumenty przetargowe uległy zmianie' (BT-718-notice) nie jest 'tak'</entry>
@@ -643,6 +656,7 @@
 <entry key="rule|text|R-62V-ADZ">'Informacje dodatkowe' (BT-728-Lot) nie jest dozwolony, kiedy: 'Miejsce realizacji – Zakres geograficzny' (BT-727) i 'Kraj' (BT-5141) nie są wypełnione</entry>
 <entry key="rule|text|R-63K-USI">Należy określić język dla 'Opis modyfikacji' (BT-202-Contract)</entry>
 <entry key="rule|text|R-640-0AA">'Ilość efektywności energetycznej' (BT-815-LotResult) nie jest dozwolony</entry>
+<entry key="rule|text|R-641-FPR">Jeden lub więcej kodów dla 'Organizacja podpisująca umowę' (OPT-300-Contract-Signatory) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-647-E7M">'Termin wyrażenia zainteresowania' (BT-630(t)-Lot) jest obowiązkowy</entry>
 <entry key="rule|text|R-64H-NE2">'Właściwe prawo transgraniczne' (BT-09(a)-Procedure) nie może się powtarzać</entry>
 <entry key="rule|text|R-658-4VI">'Rodzaj procedury' (BT-105-Procedure) musi zawierać wartość z listy kodów (procedure-type-30)</entry>
@@ -724,6 +738,7 @@
 <entry key="rule|text|R-6UU-FG6">'Zamówienie jest udzielane w ramach umowy ramowej' (BT-768-Contract) nie może się powtarzać</entry>
 <entry key="rule|text|R-6VL-8OH">'Organizacja, której budżet jest wykorzystywany do sfinansowania umowy' (OPT-301-LotResult-Financing) nie może się powtarzać</entry>
 <entry key="rule|text|R-6VL-B10">'Miejsce' (BT-133-Lot) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
+<entry key="rule|text|R-6VN-7BL">Jeden lub więcej kodów dla 'Odwołanie - Decyzja - Rodzaj' (BT-790-Review) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-6W0-3H4">'Centralna jednostka zakupująca udzielająca zamówień publicznych lub zawierająca umowy ramowe w zakresie robót budowlanych, dostaw lub usług przeznaczonych dla innych nabywców' (OPP-051-Organization) nie może się powtarzać</entry>
 <entry key="rule|text|R-6X2-5OH">'Punkt kontaktowy' (BT-502-Organization-TouchPoint) nie może się powtarzać</entry>
 <entry key="rule|text|R-6X3-JH6">'Dostęp do niektórych dokumentów zamówienia jest zastrzeżony' (BT-14-Part) nie może mieć spacji na początku ani na końcu</entry>
@@ -744,6 +759,7 @@
 <entry key="rule|text|R-738-QV9">'Podstawa prawna postępowania' (BT-01-notice) musi zawierać wartość z listy kodów (legal-basis-25)</entry>
 <entry key="rule|text|R-73S-7UE">'Data zakończenia trwania' (BT-537-Part) nie jest dozwolony</entry>
 <entry key="rule|text|R-745-0Q8">'Dodatkowe informacje na temat umowy o poufności' (BT-802-Lot-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
+<entry key="rule|text|R-74D-21G"></entry>
 <entry key="rule|text|R-74M-HPF">'Informacje dodatkowe' (BT-45-Lot) może być obecne tylko raz dla każdego języka</entry>
 <entry key="rule|text|R-74W-QKQ">'Uzasadnienie zastrzeżenia dostępu do niektórych dokumentów zamówienia' (BT-707-Lot) jest obowiązkowy, kiedy: 'Dostęp do niektórych dokumentów zamówienia jest zastrzeżony' (BT-14-Lot) jest ograniczony.</entry>
 <entry key="rule|text|R-759-611">'Rodzaj procedury' (BT-105-Procedure) musi zawierać wartość z listy kodów (procedure-type-e3)</entry>
@@ -759,12 +775,12 @@
 <entry key="rule|text|R-78U-RA4">Należy określić język dla 'Oficjalna nazwa' (BT-500-Organization-TouchPoint)</entry>
 <entry key="rule|text|R-78W-5KF">'Odwołanie - Decyzja - Rodzaj' (BT-790-Review) musi zawierać wartość z listy kodów (review-decision-type)</entry>
 <entry key="rule|text|R-799-RVG">'Organizacja zapewniająca dostęp offline do dokumentów zamówienia' (OPT-301-Part-DocProvider) nie może się powtarzać</entry>
-<entry key="rule|text|R-79L-GAQ">Jeśli 'Podstawa prawna' (BT-01) to 'Dyrektywa 2014/24/UE' i 'Rodzaj ogłoszenia' (BT-02) to 'Ogłoszenie o zamówieniu lub ogłoszenie o koncesji – tryb standardowy' i 'Rodzaj procedury' (BT-105) to 'Negocjacyjna z uprzednią publikacją zaproszenia do ubiegania się o zamówienie / konkurencyjna z negocjacjami', wtedy 'Minimalna liczba kandydatów, którzy zostaną zaproszeni do udziału w drugim etapie procedury' (BT-50) musi być większe niż 2</entry>
 <entry key="rule|text|R-79N-L1C">'Identyfikator zmodyfikowanego kontraktu' (BT-1501(c)-Contract) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-7A3-68C">'Rodzaj procedury' (BT-105-Procedure) musi zawierać wartość z listy kodów (procedure-type-e5)</entry>
 <entry key="rule|text|R-7A6-0LY">'Maksymalna wartość umowy ramowej' (BT-709-LotResult) musi być pozytywny.</entry>
 <entry key="rule|text|R-7AA-KT0">'Maksymalna wartość umowy ramowej w ramach grupy części zamówienia' (BT-157-LotsGroup-Currency) musi zawierać wartość z listy kodów (currency)</entry>
 <entry key="rule|text|R-7AV-ICK">'Uzasadnienie bezpośredniego udzielenia zamówienia' (BT-136-Procedure) nie może mieć spacji na początku ani na końcu</entry>
+<entry key="rule|text|R-7BG-GRQ"></entry>
 <entry key="rule|text|R-7BI-C5C">'Termin występowania z wnioskiem o dodatkowe informacje' (BT-13(d)-Part) nie może się powtarzać</entry>
 <entry key="rule|text|R-7BN-OH2">'Ewentualne zamówienie na usługi po przeprowadzonym konkursie zostanie udzielone jednemu ze zwycięzców konkursu' (BT-41-Lot) nie może się powtarzać</entry>
 <entry key="rule|text|R-7C4-XPJ">'Typ pojazdu' (OPT-155-LotResult) nie jest dozwolony</entry>
@@ -849,24 +865,27 @@
 <entry key="rule|text|R-82H-T1S">'Identyfikator ogłoszenia' (BT-701-notice) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-83Q-579">'Rodzaj procedury' (BT-105-Procedure) musi zawierać wartość z listy kodów (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Kod pocztowy' (BT-5121-Lot) nie jest dozwolony</entry>
+<entry key="rule|text|R-83T-R62">'Główna klasyfikacja' (BT-262-Procedure) i 'Dodatkowa klasyfikacja' (BT-263-Procedure) muszą się różnić</entry>
 <entry key="rule|text|R-84B-NYP">'Rodzaj procedury' (BT-105-Procedure) nie może się powtarzać</entry>
 <entry key="rule|text|R-84F-J20">'Informacje dodatkowe' (BT-728-Part) może być obecne tylko raz dla każdego języka</entry>
+<entry key="rule|text|R-84J-H6Z">Jeden lub więcej kodów dla 'Języki, w których dokumenty zamówienia (lub ich części) są nieoficjalnie dostępne' (BT-737-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-84K-WUG">Każde istniejące 'Inne punkty kontaktowe' musi być powiązane z co najmniej jedną z następujących podroli: 'Organizacja udzielająca dodatkowych informacji na temat postępowania o udzielenie zamówienia'; 'Organizacja zapewniająca dostęp offline do dokumentów zamówienia'; 'Organizacja udzielająca informacji na temat ogólnych ram regulujących kwestie ochrony zatrudnienia i warunków pracy, mających zastosowanie w miejscu, w którym zamówienie ma być realizowane'; 'Organizacja udzielająca informacji na temat ogólnych ram regulujących kwestie ochrony środowiska, mających zastosowanie w miejscu, w którym zamówienie ma być realizowane'; 'Organizacja udzielająca informacji na temat ogólnych ram regulujących kwestie podatków, mających zastosowanie w miejscu, w którym zamówienie ma być realizowane'; 'Organ mediacyjny'; 'Organizacja udzielająca dodatkowych informacji na temat procedur odwoławczych'; 'Organ odwoławczy', 'Organizacja rozpatrująca oferty', 'Organizacja rozpatrująca wnioski o dopuszczenie do udziału'; 'Organ odwoławczy'; Wniosek o przegląd</entry>
 <entry key="rule|text|R-84P-BQY">'Maksymalna wartość umów ramowych w tej grupie części zamówienia' (BT-156-NoticeResult) nie jest dozwolony, kiedy: 'Grupa – Umowa ramowa – Wartość – ID części zamówienia' (BT-557) nie jest wypełnione</entry>
 <entry key="rule|text|R-84V-U4G">'Informacje dodatkowe' (BT-728-Procedure) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
 <entry key="rule|text|R-853-P13">'Organizacja lub konkretny punkt kontaktowy' (OPT-301-Lot-AddInfo-Scheme) musi zawierać wartość z listy kodów (player-type)</entry>
 <entry key="rule|text|R-85F-07E">Wszystkie wartości dla kolejności ważności w 'Kryterium udzielenia - Liczba' (BT-541) muszą być różne</entry>
 <entry key="rule|text|R-85G-XN1">'EED miernik konsumpcji' (OPT-080-LotResult) jest obowiązkowy, kiedy: 'Lista EED' (Podstawa) (BT-811(a)-LotResult) istnieje i nie jest ustawione na 'Etykieta energetyczna'.</entry>
+<entry key="rule|text|R-85H-DNU">Jeden lub więcej kodów dla 'Dodatkowy charakter zamówienia' (BT-531-Procedure) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-85N-D68">'Informacje dodatkowe' (BT-45-Lot) nie jest dozwolony, kiedy: 'Rodzaj procedury' (BT-105) nie jest 'Partnerstwo innowacyjne' ani 'Dialog konkurencyjny'</entry>
 <entry key="rule|text|R-860-JT7">'Kod do podziału dochodów ze sprzedaży biletów' (OPP-035-Tender) jest obowiązkowy</entry>
 <entry key="rule|text|R-862-4Q8">'Ogłoszenie, które stworzyło umowę ramową' (OPT-100-Contract) nie może się powtarzać</entry>
 <entry key="rule|text|R-869-ZE9">'Odwołanie – URL' (BT-794-Review) musi być zgodne z następującym wzorem: URL</entry>
 <entry key="rule|text|R-86R-H9G">'Adres pocztowy' (BT-5101(b)-Procedure) nie jest dozwolony</entry>
-<entry key="rule|text|R-875-79B">Jeśli 'Podstawa prawna' (BT-01) to 'Dyrektywa 2014/25/UE', 'Procedura jest przyspieszona' (BT-106) może być 'Tak' tylko jeśli 'Rodzaj procedury' (BT-105) to 'Otwarta', 'Ograniczona', 'Negocjacyjna z uprzednią publikacją zaproszenia do ubiegania się o zamówienie / konkurencyjna z negocjacjami' lub 'Dialog konkurencyjny'</entry>
 <entry key="rule|text|R-87J-1YY">'Techniczne ID umowy' (OPT-316-Contract) jest obowiązkowy, kiedy: 'Identyfikator umowy' (BT-150-Contract) istnieje.</entry>
 <entry key="rule|text|R-87T-C2A">Każdy odbiorca oferty przetargowej (OPT-301-Lot-TenderReceipt) lub (OPT-301-Part-TenderReceipt) musi pasować do jednego z innych punktów kontaktowych (OPT-201-Organization-Touchpoint) określonych organizacji (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-88C-ZK4">'Organizacja udzielająca informacji na temat przepisów podatkowych' (OPT-301-Part-FiscalLegis) musi być zgodne z następującym wzorem: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-88T-RD6">'Odwołanie - Środek odwoławczy - Rodzaj' (BT-792-Review) nie jest dozwolony, kiedy: 'Odwołanie lub decyzja' (BT-783-Review) nie jest obecny lub jest 'Decyzja' a 'Odwołanie - Decyzja - Rodzaj' (BT-790-Review) nie jest ani 'Uwzględniono' ani 'Inne'</entry>
+<entry key="rule|text|R-896-2QY"></entry>
 <entry key="rule|text|R-89L-YUS">'Identyfikator procedury' (BT-04-notice) nie może się powtarzać</entry>
 <entry key="rule|text|R-8AH-0G7">'Odwołanie – Opłata' (BT-795-Review) nie może się powtarzać</entry>
 <entry key="rule|text|R-8AP-SSJ">'Termin występowania z wnioskiem o dodatkowe informacje' (BT-13(d)-Lot) nie może się powtarzać</entry>
@@ -896,7 +915,9 @@
 <entry key="rule|text|R-8JD-5LS">'Techniczne ID otrzymanej oferty' (OPT-320-LotResult) nie może się powtarzać</entry>
 <entry key="rule|text|R-8JJ-Q1A">'Odwołanie - Decyzja - Rodzaj' (BT-790-Review) nie jest dozwolony, kiedy: 'Odwołanie lub decyzja' (BT-783-Review) nie jest obecny lub nie jest 'Decyzja' lub wniosek został wycofany</entry>
 <entry key="rule|text|R-8JW-OE9">'Kryteria zostaną wykorzystane do kwalifikacji kandydatów zapraszanych do drugiego etapu procedury' (BT-40-Lot) musi zawierać wartość z listy kodów (indicator)</entry>
+<entry key="rule|text|R-8KH-1QO">Jeden lub więcej kodów dla 'Organizacja, której budżet jest wykorzystywany do sfinansowania umowy' (OPT-301-LotResult-Financing) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-8KH-I9M">'Opis' (BT-95-Lot-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
+<entry key="rule|text|R-8KP-ERJ"></entry>
 <entry key="rule|text|R-8KU-E0U">'Przeważające wykorzystanie aktywów' (OPP-023-Contract) nie jest dozwolony</entry>
 <entry key="rule|text|R-8KZ-KRB">'Termin składania ofert' (BT-131(d)-Lot) musi być zgodne z następującym wzorem: Date</entry>
 <entry key="rule|text|R-8LF-NTW">'Kraj' (BT-514-Organization-TouchPoint) nie jest dozwolony</entry>
@@ -974,6 +995,7 @@
 <entry key="rule|text|R-9E1-MVH">'Część' (BT-137-Part) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-9E5-1EA">'Oszczędność energii w kWh/rok' (BT-814-LotResult) nie jest dozwolony</entry>
 <entry key="rule|text|R-9F0-Z1E">'Data wyboru zwycięzcy' (BT-1451-Contract) nie może się powtarzać</entry>
+<entry key="rule|text|R-9FQ-A49">Jeden lub więcej kodów dla 'Identyfikator poprzedniego ogłoszenia' (BT-125(i)-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-9GQ-TQS">'Charakter zamówienia' (BT-23-Lot) musi zawierać wartość z listy kodów (contract-nature)</entry>
 <entry key="rule|text|R-9HD-DIN">'Adres pocztowy' (BT-5101(a)-Procedure) nie jest dozwolony, kiedy: 'Miejscowość' (BT-5131) nie jest wypełnione</entry>
 <entry key="rule|text|R-9HT-GF5">'Rodzaj otrzymanych ofert lub wniosków' (BT-760-LotResult) nie jest dozwolony, kiedy: Wybrana wartość dla 'Status wyboru zwycięzcy' (BT-142-LotResult) jest równa 'Nie wyłoniono jeszcze zwycięzcy, ale procedura konkurencyjna jest nadal w toku.', lub wybrana wartość dla 'Status wyboru zwycięzcy' (BT-142-LotResult) jest równa 'Nie wyłoniono zwycięzcy, a procedura konkurencyjna została zamknięta.' i 'Powód, dla którego nie wyłoniono zwycięzcy' (BT-144-LotResult) jest równa 'Nie otrzymano żadnych ofert, wniosków o dopuszczenie do udziału lub projektów'</entry>
@@ -985,6 +1007,7 @@
 <entry key="rule|text|R-9KB-RN0">'Inne uzasadnienie' (BT-135-Procedure) nie jest dozwolony, kiedy: 'Uzasadnienie bezpośredniego udzielenia zamówienia' (BT-136-Result) jest wypełnione</entry>
 <entry key="rule|text|R-9KO-YP7">'Techniczne ID oferty' (OPT-321-Tender) jest obowiązkowy, kiedy: Udzielono zamówienia na co najmniej jedną z części</entry>
 <entry key="rule|text|R-9KT-03L">'Podmiot świadczący usługi w zakresie zamówień' (OPT-300-Procedure-SProvider) nie może się powtarzać</entry>
+<entry key="rule|text|R-9KT-CGL"></entry>
 <entry key="rule|text|R-9LD-OGW">Atrybut 'listName' musi być obecny dla 'Zagraniczne środki dotacyjne' (BT-682-Tender-List)</entry>
 <entry key="rule|text|R-9LK-RQL">Należy określić język dla 'Opis' (BT-122-Lot)</entry>
 <entry key="rule|text|R-9LR-D20">'Powód, dla którego nie wyłoniono zwycięzcy' (BT-144-LotResult) nie jest dozwolony, kiedy: 'Status wyboru zwycięzcy' (BT-142-LotResult) nie jest 'Nie wyłoniono zwycięzcy, a procedura konkurencyjna została zamknięta.'</entry>
@@ -1047,6 +1070,7 @@
 <entry key="rule|text|R-A6U-WF5">'Pozycja oferty' (BT-171-Tender) musi być zgodne z następującym wzorem: Integer</entry>
 <entry key="rule|text|R-A7Z-PII">'Tytuł ogłoszenia' (OPP-121-Business) nie jest dozwolony</entry>
 <entry key="rule|text|R-A80-JR5">'Języki, w których dokumenty zamówienia są oficjalnie dostępne' (BT-708-Part) nie jest dozwolony</entry>
+<entry key="rule|text|R-A81-0D9">Jeden lub więcej kodów dla 'Dodatkowa klasyfikacja' (BT-263-Procedure) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-A87-VLI">'Okres obowiązywania umowy przedłuża się ze względu na istotne aktywa niezbędne do realizacji usługi' (OPP-020-Contract) jest obowiązkowy, kiedy: 'Techniczne ID umowy' (OPT-316-Contract) jest wypełniony.</entry>
 <entry key="rule|text|R-A8E-QZT">'Metoda stosowana do obliczenia szacunkowej wartości koncesji' (BT-163-Tender) nie może być dłuższe niż 6 000 znaków</entry>
 <entry key="rule|text|R-A8Q-VDB">'Identyfikator procedury' (BT-04-notice) musi być zgodne z następującym wzorem: ProcedureOrNoticeID</entry>
@@ -1103,13 +1127,16 @@
 <entry key="rule|text|R-AR0-ASS">'Kraj' (BT-5141-Part) jest obowiązkowy, kiedy: 'Miejsce realizacji – Zakres geograficzny' (BT-727-Part) to 'W dowolnym miejscu' lub 'W dowolnym miejscu w Europejskim Obszarze Gospodarczym'.</entry>
 <entry key="rule|text|R-AR0-OPR">Organizacja nie posiada identyfikatora technicznego (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-ARR-F5W">Główny oferent nie może występować jako 'Organizacja zapewniająca dostęp offline do dokumentów zamówienia'</entry>
+<entry key="rule|text|R-ARX-ZQK">Jeden lub więcej kodów dla 'Odniesienie do umowy' (OPT-315-LotResult) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-ARZ-PVM">'Liczba otrzymanych ofert lub wniosków o dopuszczenie do udziału' (BT-759-LotResult) musi być większe lub równe 0. 'Liczba otrzymanych ofert lub wniosków o dopuszczenie do udziału' (BT-759-LotResult) musi być mniejsze lub równe 9999</entry>
 <entry key="rule|text|R-ASY-HWA">'Adres dokumentów zamówienia' (BT-15-Part) nie jest dozwolony, kiedy: 'Dostęp do niektórych dokumentów zamówienia jest zastrzeżony' (BT-14-Part) jest ograniczone</entry>
 <entry key="rule|text|R-ATK-LE9">'Maksymalna liczba części zamówienia, których można udzielić jednemu oferentowi' (BT-33-Procedure) musi być niższe lub równe 'Maksymalna liczba części zamówienia, na które jeden oferent może składać oferty' (BT-31-Procedure)</entry>
 <entry key="rule|text|R-ATN-2JG">'Rodzaj procedury' (BT-105-Procedure) musi zawierać wartość z listy kodów (procedure-type-28)</entry>
 <entry key="rule|text|R-ATO-Z02">Atrybut 'listName' musi być obecny dla 'Kraj' (BT-514-UBO-List)</entry>
+<entry key="rule|text|R-ATR-N27"></entry>
 <entry key="rule|text|R-AU5-1Q3">'Kryteria kwalifikacji - Zaproszenie do drugiego etapu - Liczba' (BT-752-Lot-ThresholdNumber) nie może się powtarzać</entry>
 <entry key="rule|text|R-AU7-NKG">Atrybut 'listName' musi być obecny dla 'Obowiązek oferenta dotyczący podwykonawstwa' (BT-65-Lot-List)</entry>
+<entry key="rule|text|R-AUB-20A"></entry>
 <entry key="rule|text|R-AUI-7B0">'Powód, dla którego nie wyłoniono zwycięzcy' (BT-144-LotResult) nie jest dozwolony</entry>
 <entry key="rule|text|R-AUW-11O">'Podwykonawstwo - Wartość procentowa jest znana' (BT-731-Tender) nie jest dozwolony</entry>
 <entry key="rule|text|R-AV1-UHQ">'Źródło kryteriów kwalifikacji' (BT-821-Lot) nie może mieć spacji na początku ani na końcu</entry>
@@ -1121,6 +1148,7 @@
 <entry key="rule|text|R-AWY-5XJ">wpis 'Miejsce odbioru nagrody' (BT-44-Lot) został uzupełniony o automatyczną wartość zastępczą. W razie potrzeby proszę podać prawidłową wartość.</entry>
 <entry key="rule|text|R-AY8-F36">'Odwołanie – Wycofanie – Powody' (BT-798-Review) nie może być dłuższe niż 6 000 znaków</entry>
 <entry key="rule|text|R-AY8-GW5">'Maksymalna liczba uczestników' (BT-113-Lot) nie może się powtarzać</entry>
+<entry key="rule|text|R-AYD-85H">Jeden lub więcej kodów dla 'Źródło kryteriów kwalifikacji' (BT-821-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-AYM-VBT">'Oficjalna nazwa' (BT-500-UBO) nie jest dozwolony, kiedy: 'Przynależność państwowa właściciela' (BT-706) nie jest wypełnione</entry>
 <entry key="rule|text|R-AYU-A97">'Opis' (BT-67(b)-Procedure) nie może być dłuższe niż 6 000 znaków</entry>
 <entry key="rule|text|R-AZE-TWJ">'Organizacja zapewniająca dostęp offline do dokumentów zamówienia' (OPT-301-Part-DocProvider) musi być zgodne z następującym wzorem: OrgOrTouchPointID</entry>
@@ -1142,6 +1170,7 @@
 <entry key="rule|text|R-B5U-DBG">'Uzasadnienie bezpośredniego udzielenia zamówienia' (BT-136-Procedure) jest obowiązkowy, kiedy: 'Rodzaj procedury' (BT-105) jest 'Negocjacyjna bez uprzedniej publikacji zaproszenia do ubiegania się o zamówienie'.</entry>
 <entry key="rule|text|R-B5X-9UN">Atrybut 'schemeName' musi być obecny dla 'Część zamówienia' (BT-137-LotsGroup-Scheme)</entry>
 <entry key="rule|text|R-B68-CVW">'Uwzględnione części zamówienia' (BT-1375-Procedure) nie może się powtarzać</entry>
+<entry key="rule|text|R-B6F-SLQ">Jeden lub więcej kodów dla 'Dodatkowy charakter zamówienia' (BT-531-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-B6S-SAS">'Warunki zamówienia – Opis (inne niż alokacja przychodów)' (OPP-031-Tender-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-B79-7QD">'Kraj' (OPP-112-Business) musi zawierać wartość z listy kodów (country)</entry>
 <entry key="rule|text|R-B7P-M8J">'Adres strony internetowej z przepisami podatkowymi' (OPT-110-Lot-FiscalLegis) nie może się powtarzać</entry>
@@ -1217,13 +1246,16 @@
 <entry key="rule|text|R-BV9-5FL">Główny oferent nie może występować jako 'Organizacja rozpatrująca oferty'</entry>
 <entry key="rule|text|R-BVU-0OO">'Powód modyfikacji' (BT-200-Contract) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-BWE-0QK">'Opis gwarancji finansowej' (BT-75-Lot) nie może być dłuższe niż 6 000 znaków</entry>
+<entry key="rule|text|R-BXJ-MMD"></entry>
 <entry key="rule|text|R-BXT-YTN">Musisz podać wszystkie lub żadną z liczb całkowitej liczby 'Oferty, których nie zweryfikowano pod kątem dopuszczalności lub niedopuszczalności' (BT-760-LotResult = t-no-verif), 'Oferty zweryfikowane jako niedopuszczalne' (BT-760-LotResult = t-verif-inad) i 'Oferty zweryfikowane jako niedopuszczalne z powodu rażąco niskiej ceny lub rażąco niskiego kosztu' (BT-760-LotResult = t-verif-inad-low)</entry>
 <entry key="rule|text|R-BY9-C49">'Zamówienie jest objęte zakresem Porozumienia w sprawie zamówień rządowych (GPA)' (BT-115-Lot) musi zawierać wartość z listy kodów (indicator)</entry>
 <entry key="rule|text|R-BYS-RWD">Należy określić język dla 'Miejsce' (BT-133-Lot)</entry>
 <entry key="rule|text|R-BYY-BZS">'Klasyfikacja - Rodzaj' (BT-26(m)-Procedure) musi zawierać wartość z listy kodów (classification-type)</entry>
 <entry key="rule|text|R-BZC-RE0">'Adres na potrzeby zgłoszenia' (BT-18-Lot) nie może być dłuższe niż 400 znaków</entry>
+<entry key="rule|text|R-BZI-D8T"></entry>
 <entry key="rule|text|R-BZX-QUG">Atrybut 'listName' musi być obecny dla 'Rodzaj domniemanej nieprawidłowości' (BT-636-LotResult-List)</entry>
 <entry key="rule|text|R-C0I-53A">'Kryteria zostaną wykorzystane do kwalifikacji kandydatów zapraszanych do drugiego etapu procedury' (BT-40-Lot) nie jest dozwolony, kiedy: 'Kryterium kwalifikacji' (BT-809-Lot) nie istnieje lub 'Procedura zostanie przeprowadzona w kolejnych etapach. Na każdym etapie niektórzy uczestnicy mogą zostać wyeliminowani' (BT-52-Lot) nie jest 'tak' lub 'Rodzaj procedury' (BT-105) nie jest 'Dialog konkurencyjny', 'Partnerstwo innowacyjne', 'Negocjacyjna z uprzednią publikacją zaproszenia do ubiegania się o zamówienie / konkurencyjna z negocjacjami', 'Inna procedura wieloetapowa' lub 'Ograniczona'</entry>
+<entry key="rule|text|R-C19-KO9">Jeden lub więcej kodów dla 'Kategoria pojazdu' (BT-723-LotResult) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-C1A-QH0">'Zgłoszenie elektroniczne' (BT-17-Lot) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-C2N-R12">'Podstawa prawna postępowania' (BT-01-notice) musi zawierać wartość z listy kodów (legal-basis-33)</entry>
 <entry key="rule|text|R-C2T-N1D">'Kod pocztowy' (BT-512-Business) nie może się powtarzać</entry>
@@ -1239,6 +1271,7 @@
 <entry key="rule|text|R-C80-A4I">'Wartość nagrody' (BT-644-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-C87-8GT">'Identyfikator organu przeglądowego' (BT-807-Review) nie jest dozwolony, kiedy: 'Odwołanie lub decyzja' (BT-783-Review) nie jest obecny</entry>
 <entry key="rule|text|R-C9F-E2I">'Opis zmian' (BT-141(a)-notice) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
+<entry key="rule|text|R-C9R-N3P">Jeden lub więcej kodów dla 'Zamówienia na innowacje' (BT-776-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-C9R-U66">'Informacje dodatkowe' (BT-300-LotsGroup-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-CA0-1WZ">'Powód, dla którego nie wyłoniono zwycięzcy' (BT-144-LotResult) jest obowiązkowy, kiedy: 'Status wyboru zwycięzcy' (BT-142-LotResult) jest 'Nie wyłoniono zwycięzcy, a procedura konkurencyjna została zamknięta.'.</entry>
 <entry key="rule|text|R-CA6-XCV">'Organ odwoławczy – Rodzaj' (BT-799-ReviewBody) jest obowiązkowy, kiedy: 'Odwołanie lub decyzja' (BT-783-Review) jest obecny i jest 'Decyzja' i wniosek nie został wycofany.</entry>
@@ -1262,6 +1295,7 @@
 <entry key="rule|text|R-CGH-LX2">Jeśli 'Zastrzeżony udział' (BT-71) to 'Udział jest zastrzeżony dla organizacji realizujących misję publiczną i spełniających inne odpowiednie warunki określone w przepisach.', wtedy 'Okres obowiązywania' (BT-36) musi być krótsze lub równe 3 latom lub 'Data początkowa' (BT-536) musi być wcześniej niż 'Data zakończenia trwania' (BT-537) maksymalnie o 3 lata</entry>
 <entry key="rule|text|R-CGK-ZAT">'Techniczne ID punktu kontaktowego (TPO-XXX)' (OPT-201-Organization-TouchPoint) nie może się powtarzać</entry>
 <entry key="rule|text|R-CGP-QUH">'Nabywca zastrzega sobie prawo do udzielenia zamówienia na podstawie początkowych ofert bez dalszych negocjacji' (BT-120-Lot) nie jest dozwolony</entry>
+<entry key="rule|text|R-CH5-Q78">Jeden lub więcej kodów dla 'Główny wykonawca do podwykonawcy' (OPT-301-Tenderer-MainCont) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-CHP-9T7">'Adres pocztowy' (BT-5101(b)-Procedure) nie jest dozwolony, kiedy: 'Adres pocztowy' (BT-5101(a)-Procedure) nie jest wypełnione</entry>
 <entry key="rule|text|R-CHQ-XEL">'Data zawarcia umowy' (BT-145-Contract) musi być zgodne z następującym wzorem: Date</entry>
 <entry key="rule|text|R-CHV-UFF">'Podstawa prawna procedury (opis)' (BT-01(d)-Procedure) musi być obecne we wszystkich językach urzędowych ogłoszenia</entry>
@@ -1326,15 +1360,18 @@
 <entry key="rule|text|R-D6N-X3H">'Opis zmian' (BT-141(a)-notice) musi być obecne we wszystkich językach urzędowych ogłoszenia</entry>
 <entry key="rule|text|R-D75-CZO">'Ogłoszenie – data wysłania' (BT-05(a)-notice) jest obowiązkowy</entry>
 <entry key="rule|text|R-D7C-U42">'Zagraniczne środki dotacyjne' (BT-682-Tender) nie jest dozwolony, kiedy: Oferta nie została złożona ani dla partii, dla której 'Regulacja dotycząca zagranicznych dotacji' (BT-681-Lot) jest ustawiony na 'tak', ani dla grupy partii zawierającej partię, dla której 'Regulacja dotycząca zagranicznych dotacji' (BT-681-Lot) jest ustawiony na 'tak'</entry>
+<entry key="rule|text|R-D7Z-16P">Jeden lub więcej kodów dla 'Techniczne ID otrzymanej oferty' (OPT-320-LotResult) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-D80-EP9">'Cele w zakresie jakości – Opis' (OPT-072-Lot-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-D8A-77K">'Procedura jest przyspieszona' (BT-106-Procedure) jest obowiązkowy, kiedy: 'Rodzaj procedury' (BT-105) jest 'Otwarta', 'Ograniczona' lub 'Negocjacyjna z uprzednią publikacją zaproszenia do ubiegania się o zamówienie / konkurencyjna z negocjacjami'.</entry>
 <entry key="rule|text|R-D8A-8PA">'Organizacja przyjmująca oferty' (OPT-301-Part-TenderReceipt) musi być zgodne z następującym wzorem: OrgOrTouchPointID</entry>
+<entry key="rule|text|R-D8N-S1D"></entry>
 <entry key="rule|text|R-D92-E3B">'Tytuł' (BT-21-LotsGroup-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-D9C-MQY">'Podstawa prawna postępowania' (BT-01-notice) musi zawierać wartość z listy kodów (legal-basis-1)</entry>
 <entry key="rule|text|R-D9W-2Q2">'Kryteria zostaną wykorzystane do kwalifikacji kandydatów zapraszanych do drugiego etapu procedury' (BT-40-Lot) nie może się powtarzać</entry>
 <entry key="rule|text|R-D9Z-AZY">'Podpodział krajowy (NUTS)' (BT-5071-Part) nie jest dozwolony</entry>
 <entry key="rule|text|R-DAA-F9E">'Przynależność państwowa właściciela' (BT-706-UBO) musi zawierać wartość z listy kodów (country)</entry>
 <entry key="rule|text|R-DAK-GU1">Atrybut 'listName' musi być obecny dla 'Rodzaj' (BT-539-LotsGroup-List)</entry>
+<entry key="rule|text|R-DBF-8XX">Jeden lub więcej kodów dla 'Zastrzeżony udział' (BT-71-Part) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-DCI-JBD">'Przybliżona wartość umów ramowych' (BT-1118-NoticeResult) musi być pozytywny.</entry>
 <entry key="rule|text|R-DCS-FM2">'Informacje o terminach odwołania' (BT-99-Lot) musi być obecne we wszystkich językach urzędowych ogłoszenia</entry>
 <entry key="rule|text|R-DCV-QWD">'Odwołanie lub decyzja' (BT-783-Review) nie może mieć spacji na początku ani na końcu</entry>
@@ -1348,6 +1385,7 @@
 <entry key="rule|text|R-DFE-SV4">'Cel zamówienia strategicznego' (BT-06-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-DFX-8SA">'Organizacja udzielająca dodatkowych informacji na temat procedur odwoławczych' (OPT-301-Lot-ReviewInfo) nie może się powtarzać</entry>
 <entry key="rule|text|R-DFY-0OU">'Określona forma prawna musi zostać przyjęta przez grupę oferentów, której udzielono zamówienia' (BT-761-Lot) nie może się powtarzać</entry>
+<entry key="rule|text|R-DGA-09F">Jeden lub więcej kodów dla 'Identyfikator funduszy UE' (BT-5011-Contract) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-DGG-B2D">'Data publicznego otwarcia' (BT-132(d)-Lot) musi być zgodne z następującym wzorem: Date</entry>
 <entry key="rule|text|R-DH7-Q55">'Klasyfikacja - Rodzaj' (BT-26(a)-Lot) musi zawierać wartość z listy kodów (classification-type)</entry>
 <entry key="rule|text|R-DHB-GD6">'Obowiązkowe wskazanie podwykonawstwa' (BT-651-Lot) nie jest dozwolony, kiedy: 'Obowiązek oferenta dotyczący podwykonawstwa' (BT-66) nie jest wypełnione</entry>
@@ -1433,7 +1471,6 @@
 <entry key="rule|text|R-EC1-IVM">'Oficjalna nazwa' (BT-500-Organization-TouchPoint) nie jest dozwolony, kiedy: 'Techniczne ID punktu kontaktowego (TPO-XXX)' (OPT-201-Organization-TouchPoint) nie jest wypełnione</entry>
 <entry key="rule|text|R-EC2-RC8">'Organizacja, której budżet jest wykorzystywany do sfinansowania umowy' (OPT-301-LotResult-Financing) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-ECG-BGM">'Opis' (BT-67(b)-Procedure) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
-<entry key="rule|text|R-ECS-9RO">W przypadku wszystkich ogłoszeń z takim samym 'Identyfikator procedury' (BT-04), jeśli 'Typ formularza' (BT-03) to 'Zmiana', 'Ogłoszenie – data wysłania' (BT-05) jest późniejsze niż: 'Termin wyrażenia zainteresowania' (BT-630), 'Termin składania wniosków o dopuszczenie do udziału' (BT-1311) lub 'Termin składania ofert' (BT-131) i 'Typ formularza' (BT-03) zmienionego ogłoszenia to 'Procedura konkurencyjna', wtedy 'Główny powód zmiany' (BT-140) musi być inne niż „Pierwotne ogłoszenie zostaje unieważnione” i „Nabywca zamierza unieważnić pierwotne ogłoszenie”</entry>
 <entry key="rule|text|R-EDA-JIW">'Kraj' (BT-514-Organization-TouchPoint) nie jest dozwolony, kiedy: 'Oficjalna nazwa' (BT-500-Organization-TouchPoint) nie jest wypełnione</entry>
 <entry key="rule|text|R-EDG-COR">'Profil nabywcy' (BT-508-Procedure-Buyer) jest obowiązkowy</entry>
 <entry key="rule|text|R-EDO-Y5P">'Etykieta efektywności energetycznej' (BT-812-LotResult) nie jest dozwolony, kiedy: 'Lista EED' (Podstawa) (BT-811(a)-LotResult) nie jest ustawiony na 'Etykieta energetyczna'</entry>
@@ -1501,6 +1538,7 @@
 <entry key="rule|text|R-EY9-TNA">'Wartość najniższej dopuszczalnej oferty' (BT-710-LotResult) nie jest dozwolony, kiedy: 'Wartość najwyższej dopuszczalnej oferty' (BT-711-LotResult) nie jest wypełnione</entry>
 <entry key="rule|text|R-EYL-YTM">'Dodatkowy charakter zamówienia' (BT-531-Part) musi zawierać wartość z listy kodów (contract-nature)</entry>
 <entry key="rule|text|R-EYM-XDV">'Fakturowanie elektroniczne' (BT-743-Lot) musi zawierać wartość z listy kodów (einvoicing)</entry>
+<entry key="rule|text|R-EZ4-9BN">Jeden lub więcej kodów dla 'Cele w zakresie jakości – Kod' (OPT-071-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-EZE-W7Q">'Adres pocztowy' (BT-510(b)-UBO) nie może się powtarzać</entry>
 <entry key="rule|text|R-EZS-9MF">'Liczba kilometrów – usługi publiczne w zakresie transportu pasażerskiego' (OPP-080-Tender) nie może się powtarzać</entry>
 <entry key="rule|text|R-F0F-IJI">'Identyfikator poprzedniego postępowania uzasadniającego bezpośrednie udzielenie zamówienia' (BT-1252-Procedure) nie jest dozwolony</entry>
@@ -1556,6 +1594,7 @@
 <entry key="rule|text|R-FIG-XB6">Jeśli 'Podstawa prawna' (BT-01) to 'Dyrektywa 2014/25/UE', 'Procedura jest przyspieszona' (BT-106) może być 'Tak' tylko jeśli 'Rodzaj procedury' (BT-105) to 'Otwarta', 'Ograniczona', 'Negocjacyjna z uprzednią publikacją zaproszenia do ubiegania się o zamówienie / konkurencyjna z negocjacjami' lub 'Dialog konkurencyjny'</entry>
 <entry key="rule|text|R-FII-O9O">'Opis' (BT-762-notice) nie może być dłuższe niż 6 000 znaków</entry>
 <entry key="rule|text|R-FIS-JDP">'Ostateczny korzystający właściciel' (OPT-160-UBO) nie jest dozwolony</entry>
+<entry key="rule|text|R-FJC-YA8">Jeden lub więcej kodów dla 'Dodatkowy charakter zamówienia' (BT-531-Part) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-FJL-G72">'Adres pocztowy' (BT-5101(b)-Part) nie może być dłuższe niż 400 znaków</entry>
 <entry key="rule|text|R-FJN-SJW">Jeśli 'Rodzaj ogłoszenia' (BT-02) to 'Ogłoszenie o istnieniu systemu kwalifikowania', wtedy 'Podrodzaj ogłoszenia' (OPP-070) musi wynosić 15</entry>
 <entry key="rule|text|R-FKQ-L9Q">Należy określić język dla 'Opis' (BT-777-Lot)</entry>
@@ -1571,6 +1610,7 @@
 <entry key="rule|text|R-FN7-Y5E">'Adres dokumentów zamówienia' (BT-15-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-FO2-OOM">'Alokacja przychodów' (OPP-032-Tender) nie może się powtarzać</entry>
 <entry key="rule|text|R-FO6-V3G">'E-mail' (BT-506-Organization-Company) musi być zgodne z następującym wzorem: Email</entry>
+<entry key="rule|text|R-FOG-SJL"></entry>
 <entry key="rule|text|R-FOQ-UWA">Należy określić język dla 'Informacje dodatkowe' (BT-45-Lot)</entry>
 <entry key="rule|text|R-FPA-DWD">Jeśli 'Rodzaj ogłoszenia' (BT-02) to 'Ogłoszenie o zamówieniu lub ogłoszenie o koncesji – tryb standardowy', wtedy 'Podrodzaj ogłoszenia' (OPP-070) musi wynosić 16, 17, 18, 19 lub E3</entry>
 <entry key="rule|text|R-FQ2-UTZ">'Techniczne ID oferty' (OPT-321-Tender) musi być zgodne z następującym wzorem: TenderID</entry>
@@ -1591,6 +1631,7 @@
 <entry key="rule|text|R-FX1-3BK">'Organizacja udzielająca dodatkowych informacji na temat postępowania o udzielenie zamówienia' (OPT-301-Part-AddInfo) nie może się powtarzać</entry>
 <entry key="rule|text|R-FXF-GC1">'Kraj' (BT-5141-Lot) nie jest dozwolony, kiedy: 'Miejsce realizacji – Zakres geograficzny' (BT-727-Lot) to 'W dowolnym miejscu' lub 'W dowolnym miejscu w Europejskim Obszarze Gospodarczym'</entry>
 <entry key="rule|text|R-FXL-HEO">'Kryterium udzielenia - Liczba' (BT-541-LotsGroup-ThresholdNumber) nie może się powtarzać</entry>
+<entry key="rule|text|R-FXS-FBD">Jeden lub więcej kodów dla 'Odwołanie – sekcja ogłoszenia – ID' (BT-786-Review) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-FXT-O0Z">'Opis' (BT-777-Lot-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-FYY-0NE">'Oferent musi złożyć oferty dotyczące wszystkich części zamówienia' (BT-763-Procedure) nie może się powtarzać</entry>
 <entry key="rule|text|R-FZ8-OB8">'Data publikacji ogłoszenia' (OPP-123-Business) jest obowiązkowy</entry>
@@ -1614,6 +1655,7 @@
 <entry key="rule|text|R-G4L-Y99">Atrybut 'listName' musi być obecny dla 'Lista EED' (BT-811(a)-LotResult-List)</entry>
 <entry key="rule|text|R-G4U-DH2">'Adres pocztowy' (BT-5101(b)-Procedure) nie może się powtarzać</entry>
 <entry key="rule|text|R-G51-FB4">'Miejsce realizacji – Zakres geograficzny' (BT-727-Procedure) nie jest dozwolony</entry>
+<entry key="rule|text|R-G5B-4D6">Jeden lub więcej kodów dla 'Dodatkowa klasyfikacja' (BT-263-Part) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-G6N-V7J">'Identyfikator sekcji' (BT-13716-notice) nie jest dozwolony</entry>
 <entry key="rule|text|R-G6R-MLP">'ID dokumentu z przepisami podatkowymi' (OPT-111-Lot-FiscalLegis) nie może się powtarzać</entry>
 <entry key="rule|text|R-G6W-L0L">'Źródło podstaw do wykluczenia' (BT-806-Procedure) musi zawierać wartość z listy kodów (exclusion-grounds-source)</entry>
@@ -1641,6 +1683,7 @@
 <entry key="rule|text|R-GC6-X8V">'Opis modyfikacji' (BT-202-Contract) musi być obecne we wszystkich językach urzędowych ogłoszenia</entry>
 <entry key="rule|text|R-GCQ-AYE">'Strona oferująca' (OPT-310-Tender) musi być zgodne z następującym wzorem: TenderPartyID</entry>
 <entry key="rule|text|R-GCU-EMY">'Oferta – Płatności – Wartość' (BT-779-Tender) nie jest dozwolony</entry>
+<entry key="rule|text|R-GCW-JSQ">Jeden lub więcej kodów dla 'Konkretny środek IPI' (BT-685-LotResult) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-GDR-P7A">'Nazwa' (BT-632-Lot) nie może być dłuższe niż 400 znaków</entry>
 <entry key="rule|text|R-GE6-KC0">'Opis' (BT-745-Lot-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-GFD-SH3">'Opis' (BT-540-Lot) nie może być dłuższe niż 6 000 znaków</entry>
@@ -1696,6 +1739,7 @@
 <entry key="rule|text|R-GYM-04B">Należy określić język dla 'Forma prawna, jaką musi przyjąć grupa oferentów, której udzielono zamówienia' (BT-76-Lot)</entry>
 <entry key="rule|text|R-GYS-QL9">'Przewidywana data publikacji ogłoszenia o zamówieniu w ramach danego postępowania' (BT-127-notice) nie jest dozwolony</entry>
 <entry key="rule|text|R-H1B-C4O">Atrybut 'listName' musi być obecny dla 'Kod do podziału dochodów ze sprzedaży biletów' (OPP-035-Tender-List)</entry>
+<entry key="rule|text|R-H1O-WM9">Jeden lub więcej kodów dla 'Języki, w których dokumenty zamówienia (lub ich części) są nieoficjalnie dostępne' (BT-737-Part) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-H1W-J6T">'Zasady finansowe' (BT-77-Lot) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
 <entry key="rule|text|R-H1X-510">'Dodatkowe kategorie nabywców' (BT-111-Lot) nie może być dłuższe niż 6 000 znaków</entry>
 <entry key="rule|text|R-H28-5VO">'Odwołanie – ID' (BT-784-Review) nie może być dłuższe niż 100 znaków</entry>
@@ -1808,6 +1852,7 @@
 <entry key="rule|text|R-I74-V9N">'Uzasadnienie, dlaczego zgłoszenia elektroniczne są niemożliwe' (BT-19-Lot) musi zawierać wartość z listy kodów (no-esubmission-justification)</entry>
 <entry key="rule|text|R-I7G-1DZ">'Wyniki – ID części zamówienia' (BT-13713-LotResult) musi być powiązane z istniejącym 'Część zamówienia' (BT-137-Tender)</entry>
 <entry key="rule|text|R-I7I-20Q">'Wykonanie jest zarezerwowane dla określonego zawodu. Odwołanie do podstawy prawnej' (OPT-070-Lot) musi być obecne we wszystkich językach urzędowych ogłoszenia</entry>
+<entry key="rule|text|R-I7U-HEX"></entry>
 <entry key="rule|text|R-I7U-TJA">'Języki, w których dokumenty zamówienia (lub ich części) są nieoficjalnie dostępne' (BT-737-Lot) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-I82-B1Z">Należy określić język dla 'Opis' (BT-67(b)-Procedure)</entry>
 <entry key="rule|text|R-I8A-14Q">'Identyfikator funduszy UE' (BT-5010-Lot) nie może się powtarzać</entry>
@@ -1819,6 +1864,7 @@
 <entry key="rule|text|R-I9A-UIE">'Organizacja rozpatrująca oferty' (OPT-301-Part-TenderEval) musi być zgodne z następującym wzorem: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-I9F-1WR">'Więcej informacji na temat funduszy UE' (BT-6140-Lot-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-I9N-17I">'Wymagane jest poświadczenie bezpieczeństwa' (BT-578-Lot) nie może mieć spacji na początku ani na końcu</entry>
+<entry key="rule|text|R-IA8-2MI">Jeden lub więcej kodów dla 'Przynależność państwowa właściciela' (BT-706-UBO) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-IAB-TIB">'Podpodział krajowy (NUTS)' (BT-507-Business) nie jest dozwolony</entry>
 <entry key="rule|text|R-IAO-UZA">'Adres dokumentów zamówienia' (BT-15-Lot) musi być zgodne z następującym wzorem: URL</entry>
 <entry key="rule|text|R-IAP-K2Y">Jeżeli 'Charakter zamówienia' (BT-23) to 'Usługi' a 'Klasyfikacja - Rodzaj' (BT-26) to CPV, to 'Główna klasyfikacja' (BT-262) musi zaczynać się od 49 do 98</entry>
@@ -1836,6 +1882,7 @@
 <entry key="rule|text|R-IDO-DNT">Organizacja działająca jako główny wykonawca nie może mieć 'Inne punkty kontaktowe'</entry>
 <entry key="rule|text|R-IDP-M6E">'Ewentualne zamówienie na usługi po przeprowadzonym konkursie zostanie udzielone jednemu ze zwycięzców konkursu' (BT-41-Lot) jest obowiązkowy</entry>
 <entry key="rule|text|R-IE4-78B">'Ta część zostanie wszczęta ponownie' (BT-634-Lot) musi zawierać wartość z listy kodów (indicator)</entry>
+<entry key="rule|text|R-IE5-RYC">Jeden lub więcej kodów dla 'Podstawa prawna CVD w celu ustalenia, która kategoria procedury udzielania zamówień ma zastosowanie' (BT-735-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-IEQ-Y52">'Wyjątek od stosowania środka IPI' (BT-687-LotResult) nie może się powtarzać</entry>
 <entry key="rule|text|R-IEU-4Q4">'Organizacja lub konkretny punkt kontaktowy' (OPT-301-Lot-ReviewInfo-Scheme) musi zawierać wartość z listy kodów (player-type)</entry>
 <entry key="rule|text|R-IF7-MO3">'Główna klasyfikacja' (BT-262-Part) jest obowiązkowy</entry>
@@ -1865,6 +1912,7 @@
 <entry key="rule|text|R-IO8-427">'Nabywca zastrzega sobie prawo do udzielenia zamówienia na podstawie początkowych ofert bez dalszych negocjacji' (BT-120-Lot) nie może się powtarzać</entry>
 <entry key="rule|text|R-IOH-BFA">'Inne uzasadnienie' (BT-135-Procedure) może być obecne tylko raz dla każdego języka</entry>
 <entry key="rule|text|R-IOS-9NX">'Kary i wynagrodzenia – Opis' (OPP-034-Tender) musi być obecne we wszystkich językach urzędowych ogłoszenia</entry>
+<entry key="rule|text|R-IOZ-EX2">Jeden lub więcej kodów dla 'Identyfikator funduszy UE' (BT-5010-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-IP8-TT8">'Uzasadnienie' (BT-755-Lot) jest obowiązkowy, kiedy: Kryteria dostępności nie są uwzględnione z uzasadnieniem.</entry>
 <entry key="rule|text|R-IQ0-79Q">'Podpodział krajowy (NUTS)' (BT-5071-Procedure) musi odpowiadać jednemu z kodów NUTS dla określonego 'Kraj' (BT-5141-Procedure)</entry>
 <entry key="rule|text|R-IQ6-ORT">'Adres strony internetowej z przepisami środowiskowymi' (OPT-120-Part-EnvironLegis) nie może się powtarzać</entry>
@@ -1918,6 +1966,7 @@
 <entry key="rule|text|R-J61-TQ6">Należy określić język dla 'Dodatkowe kategorie nabywców' (BT-111-Lot)</entry>
 <entry key="rule|text|R-J67-ID9">'Rodzaj procedury' (BT-105-Procedure) musi zawierać wartość z listy kodów (procedure-type-22)</entry>
 <entry key="rule|text|R-J6A-ZY4">'Opis' (BT-122-Lot) nie jest dozwolony</entry>
+<entry key="rule|text|R-J7E-Z3K">Jeden lub więcej kodów dla 'Źródło podstaw do wykluczenia' (BT-806-Procedure) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-J7T-D1R">'Kod uzasadnienia nieujawnienia' (BT-197-notice) nie jest dozwolony, kiedy: 'Pole do publikacji w późniejszym terminie' (BT-195-notice) jest puste</entry>
 <entry key="rule|text|R-J7W-X4X">'ID dokumentu z przepisami pracy' (OPT-113-Part-EmployLegis) nie może się powtarzać</entry>
 <entry key="rule|text|R-J81-2RF">'Nazwa' (BT-632-Part) nie może być dłuższe niż 400 znaków</entry>
@@ -1950,6 +1999,7 @@
 <entry key="rule|text|R-JHH-8H4">'Adres pocztowy' (BT-510(c)-Organization-TouchPoint) nie jest dozwolony</entry>
 <entry key="rule|text|R-JHH-W2J">'Charakter zamówienia' (BT-23-Lot) jest obowiązkowy</entry>
 <entry key="rule|text|R-JHP-6IR">'Nabywca' (OPT-300-Procedure-Buyer) nie może się powtarzać</entry>
+<entry key="rule|text|R-JI0-FGD">Jeden lub więcej kodów dla 'Organizacja realizująca płatność' (OPT-301-LotResult-Paying) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-JJ6-NWN">'Data rejestracji' (OPP-113-Business-European) nie jest dozwolony, kiedy: Dotyczy rejestracji działalności gospodarczej w UE</entry>
 <entry key="rule|text|R-JJ9-LJU">'Rodzaj otrzymanych ofert lub wniosków' (BT-760-LotResult) jest obowiązkowy, kiedy: Wartość wybrana dla 'Status wyboru zwycięzcy' (BT-142-LotResult) nie jest równa 'Nie wyłoniono jeszcze zwycięzcy, ale procedura konkurencyjna jest nadal w toku.', i (wartość wybrana dla 'Status wyboru zwycięzcy' (BT-142-LotResult) nie jest równa 'Nie wyłoniono zwycięzcy, a procedura konkurencyjna została zamknięta.' lub 'Powód, dla którego nie wyłoniono zwycięzcy' (BT-144-LotResult) nie jest równa 'Nie otrzymano żadnych ofert, wniosków o dopuszczenie do udziału lub projektów'), i (nie dotyczy to umowy w ramach 'Umowa ramowa, bez ponownego poddania zamówienia procedurze konkurencyjnej').</entry>
 <entry key="rule|text|R-JJO-Y8P">Atrybut 'schemeName' musi być obecny dla 'Numer rejestracyjny' (BT-501-Business-National-Scheme)</entry>
@@ -1976,6 +2026,7 @@
 <entry key="rule|text|R-JQM-K79">'Adres pocztowy' (BT-5101(a)-Part) nie może się powtarzać</entry>
 <entry key="rule|text|R-JRA-L3U">'Szacowane przychody od nabywcy, który udzielił koncesji' (BT-160-Tender-Currency) musi zawierać wartość z listy kodów (currency)</entry>
 <entry key="rule|text|R-JS1-NVO">'Klasyfikacja - Rodzaj' (BT-26(m)-Part) musi zawierać wartość z listy kodów (classification-type)</entry>
+<entry key="rule|text|R-JS4-9RM">Jeden lub więcej kodów dla 'Podmiot świadczący usługi w zakresie zamówień' (OPT-300-Procedure-SProvider) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-JS4-MVI">Statystyki otrzymanych zgłoszeń: 'Otrzymane oferty lub wnioski o dopuszczenie do udziału' (BT-146) nie może być niższe niż suma otrzymanych niedopuszczonych ofert (BT-741) i otrzymanych niezweryfikowanych ofert (BT-742)</entry>
 <entry key="rule|text|R-JSY-DPU">'Procedura odbędzie się w kolejnych etapach. Po drugim etapie niektórzy uczestnicy mogą zostać wyeliminowani na każdym kolejnym etapie.' (BT-52-Lot) nie może się powtarzać</entry>
 <entry key="rule|text|R-JT4-6G1">'Adres pocztowy' (BT-510(c)-Business) nie jest dozwolony, kiedy: 'Adres pocztowy' (BT-510(b)-Business) nie jest wypełnione</entry>
@@ -1983,6 +2034,7 @@
 <entry key="rule|text|R-JU1-PZN">'Minimalna liczba kandydatów, którzy zostaną zaproszeni do udziału w drugim etapie procedury' (BT-50-Lot) jest obowiązkowy, kiedy: 'Rodzaj procedury' (BT-105) nie jest 'Otwarta', 'Inna procedura jednoetapowa' ani 'Negocjacyjna bez uprzedniej publikacji zaproszenia do ubiegania się o zamówienie'.</entry>
 <entry key="rule|text|R-JU4-93S">'Okres, przez który oferta musi pozostać ważna' (BT-98-Lot) jest obowiązkowy, kiedy: 'Rodzaj procedury' (BT-105-Procedure) to 'Otwarta'</entry>
 <entry key="rule|text|R-JUK-VQC">'Faks' (BT-739-Business) musi być zgodne z następującym wzorem: PhoneNumber</entry>
+<entry key="rule|text|R-JV0-5SU">Jeden lub więcej kodów dla 'Podstawa prawna CVD w celu ustalenia, która kategoria procedury udzielania zamówień ma zastosowanie' (BT-735-LotResult) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-JVA-772">'Zastrzeżony udział' (BT-71-Part) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-JVP-HA1">'Opis' (BT-24-Procedure-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-JVS-OT0">'Centralna jednostka zakupująca udzielająca zamówień publicznych lub zawierająca umowy ramowe w zakresie robót budowlanych, dostaw lub usług przeznaczonych dla innych nabywców' (OPP-051-Organization) musi zawierać wartość z listy kodów (indicator)</entry>
@@ -1995,6 +2047,7 @@
 <entry key="rule|text|R-JY1-HQZ">'Liczba odwołujących się' (BT-712(a)-LotResult) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-JY3-XUO">'Języki, w których dokumenty zamówienia (lub ich części) są nieoficjalnie dostępne' (BT-737-Part) nie może się powtarzać</entry>
 <entry key="rule|text|R-JY6-ZCA">'Stosuje się dynamiczny system zakupów' (BT-766-Lot) nie jest dozwolony</entry>
+<entry key="rule|text|R-JZ8-LHZ"></entry>
 <entry key="rule|text|R-JZT-ARM">Należy określić język dla 'Uzasadnienie, dlaczego nie określono wagi kryteriów udzielenia zamówienia' (BT-733-LotsGroup)</entry>
 <entry key="rule|text|R-K2B-HVV">'Informacje dodatkowe' (BT-772-Lot) może być obecne tylko raz dla każdego języka</entry>
 <entry key="rule|text|R-K2D-YUJ">Jeśli 'Rodzaj ogłoszenia' (BT-02) to 'Ogłoszenie o modyfikacji umowy', wtedy 'Podrodzaj ogłoszenia' (OPP-070) musi wynosić 38, 39 lub 40</entry>
@@ -2018,6 +2071,7 @@
 <entry key="rule|text|R-K82-PDC">Atrybut 'currencyID' musi być obecny dla 'Maksymalna wartość umowy ramowej' (BT-271-LotsGroup-Currency)</entry>
 <entry key="rule|text|R-K83-E0W">'Odwołanie - Nieprawidłowości - Rodzaj' (BT-791-Review) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-K8J-Z02">'Identyfikator umowy' (BT-150-Contract) nie może być dłuższe niż 100 znaków</entry>
+<entry key="rule|text|R-K9C-3NQ">Jeden lub więcej kodów dla 'Odwołanie - Środek odwoławczy - Rodzaj' (BT-792-Review) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-K9C-M9T">'Ewentualne zamówienie na usługi po przeprowadzonym konkursie zostanie udzielone jednemu ze zwycięzców konkursu' (BT-41-Lot) musi zawierać wartość z listy kodów (indicator)</entry>
 <entry key="rule|text|R-K9F-94S">'Opis kryterium selekcji' (BT-750-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-K9N-G9A">'Uzasadnienie okresu obowiązywania umowy ramowej' (BT-109-Lot) nie jest dozwolony, kiedy: Czas trwania części musi być dłuższy niż 4 lata</entry>
@@ -2035,6 +2089,7 @@
 <entry key="rule|text|R-KCK-FII">'Opis zmian' (BT-141(a)-notice) nie jest dozwolony, kiedy: 'Identyfikator sekcji' (BT-13716-notice) nie jest wypełnione</entry>
 <entry key="rule|text|R-KCP-BOB">Atrybut 'schemeName' musi być obecny dla 'Organizacja pełniąca tę rolę' (OPT-300-Contract-Signatory-Scheme)</entry>
 <entry key="rule|text|R-KDE-3U3">Atrybut 'schemeName' musi być obecny dla 'Identyfikator organu przeglądowego' (BT-807-Review-Scheme)</entry>
+<entry key="rule|text|R-KDN-YQK"></entry>
 <entry key="rule|text|R-KDS-XM8">'Organ odwoławczy' (OPT-301-Lot-ReviewOrg) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-KDT-87Z">Atrybut 'listName' musi być obecny dla 'Procedura jest przyspieszona' (BT-106-Procedure-List)</entry>
 <entry key="rule|text|R-KDY-JH5">'Wielkość podmiotu gospodarczego' (BT-165-Organization-Company) nie może się powtarzać</entry>
@@ -2154,6 +2209,7 @@
 <entry key="rule|text|R-LRO-7N2">Jeśli 'Rodzaj ogłoszenia' (BT-02) to 'Ogłoszenie o wynikach konkursu', wtedy 'Podrodzaj ogłoszenia' (OPP-070) musi wynosić 36 lub 37</entry>
 <entry key="rule|text|R-LRR-EKP">'Zasady finansowe' (BT-77-Lot) może być obecne tylko raz dla każdego języka</entry>
 <entry key="rule|text|R-LS1-XHT">'Opis' (BT-24-Procedure) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
+<entry key="rule|text|R-LSI-MIJ">Jeden lub więcej kodów dla 'Powód modyfikacji' (BT-200-Contract) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-LSL-GT5">'Telefon' (BT-503-UBO) nie może się powtarzać</entry>
 <entry key="rule|text|R-LSQ-KB2">Wartości dla kolejności ważności w 'Kryterium udzielenia - Liczba' (BT-541) muszą być liczbami całkowitymi</entry>
 <entry key="rule|text|R-LSR-W0O">'Oferty wariantowe' (BT-63-Lot) musi zawierać wartość z listy kodów (permission)</entry>
@@ -2175,6 +2231,7 @@
 <entry key="rule|text|R-LWO-QQO">Jeśli 'Zastrzeżony udział' (BT-71) to 'Udział jest zastrzeżony dla organizacji realizujących misję publiczną i spełniających inne odpowiednie warunki określone w przepisach.', wtedy 'Okres obowiązywania' (BT-36) musi być krótsze lub równe 3 latom lub 'Data początkowa' (BT-536) musi być wcześniej niż 'Data zakończenia trwania' (BT-537) maksymalnie o 3 lata</entry>
 <entry key="rule|text|R-LX4-GC8">'Procedura odbędzie się w kolejnych etapach. Po drugim etapie niektórzy uczestnicy mogą zostać wyeliminowani na każdym kolejnym etapie.' (BT-52-Lot) nie jest dozwolony, kiedy: 'Rodzaj procedury' (BT-105) jest 'Otwarta' lub 'Inna procedura jednoetapowa' lub 'Negocjacyjna bez uprzedniej publikacji zaproszenia do ubiegania się o zamówienie'</entry>
 <entry key="rule|text|R-LY5-Y08">'Punkt kontaktowy' (BT-502-Organization-Company) nie może się powtarzać</entry>
+<entry key="rule|text|R-LYL-6W2"></entry>
 <entry key="rule|text|R-LYN-FA4">'Organizacja przyjmująca oferty' (OPT-301-Part-TenderReceipt) nie jest dozwolony</entry>
 <entry key="rule|text|R-LYW-6GA">'Informacje dodatkowe' (BT-728-Part) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
 <entry key="rule|text|R-LZZ-5XE">'Faks' (BT-739-UBO) nie jest dozwolony, kiedy: 'Oficjalna nazwa' (BT-500-UBO) nie jest wypełnione</entry>
@@ -2182,6 +2239,7 @@
 <entry key="rule|text|R-M0D-1YQ">Atrybut 'listName' musi być obecny dla 'Uzasadnienie, dlaczego zgłoszenia elektroniczne są niemożliwe' (BT-19-Lot-List)</entry>
 <entry key="rule|text|R-M0R-60V">'Kod pocztowy' (BT-5121-Lot) nie jest dozwolony, kiedy: 'Miejscowość' (BT-5131) nie jest wypełnione</entry>
 <entry key="rule|text|R-M0S-4UQ">'Odwołanie – Wycofanie – Data' (BT-797-Review) nie jest dozwolony, kiedy: 'Odwołanie – Wycofanie' (BT-796-Review) nie jest ustawiony na 'tak'</entry>
+<entry key="rule|text|R-M0W-ZDV">Jeden lub więcej kodów dla 'Języki, w których dokumenty zamówienia są oficjalnie dostępne' (BT-708-Part) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-M0Y-T7P">'Data wyboru zwycięzcy' (BT-1451-Contract) nie jest dozwolony, kiedy: 'Techniczne ID umowy' (OPT-316-Contract) nie jest wypełnione</entry>
 <entry key="rule|text|R-M1R-PVG">'Podpodział krajowy (NUTS)' (BT-507-Organization-TouchPoint) jest obowiązkowy, kiedy: 'Kraj' (BT-514-Organization-TouchPoint) ma kody NUTS.</entry>
 <entry key="rule|text|R-M1W-HGJ">'Opis' (BT-554-Tender) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
@@ -2233,6 +2291,7 @@
 <entry key="rule|text|R-MJ6-YA8">'Maksymalna liczba uczestników' (BT-113-Lot) musi być większe lub równe 0. 'Maksymalna liczba uczestników' (BT-113-Lot) musi być mniejsze lub równe 9999</entry>
 <entry key="rule|text|R-MJS-M95">'Opis stosowanej metody, jeżeli nie można przypisać wagi kryteriom' (BT-543-LotsGroup) nie jest dozwolony, kiedy: 'Kryterium udzielenia - Liczba' (BT-541-LotsGroup) nie jest puste</entry>
 <entry key="rule|text|R-MKN-TDC">'Sektor działalności instytucji zamawiającej' (BT-10-Procedure-Buyer) musi zawierać wartość z listy kodów (authority-activity)</entry>
+<entry key="rule|text|R-MKU-QPQ">Jeden lub więcej kodów dla 'Odwołanie - Nieprawidłowości - Rodzaj' (BT-791-Review) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-MKU-T6V">'Kod pocztowy' (OPP-111-Business) jest obowiązkowy, kiedy: 'Numer rejestracyjny' (BT-501-Business-European) jest wypełniony.</entry>
 <entry key="rule|text|R-MKV-GB2">'Klasyfikacja - Rodzaj' (BT-26(m)-Lot) nie jest dozwolony, kiedy: 'Główna klasyfikacja' (BT-262-Lot) nie jest wypełnione</entry>
 <entry key="rule|text|R-MLA-LYX">'Adres na potrzeby wymiany informacji (URL)' (BT-509-Organization-TouchPoint) nie może się powtarzać</entry>
@@ -2274,6 +2333,7 @@
 <entry key="rule|text|R-MXP-FJO">'Adres na potrzeby zgłoszenia' (BT-18-Lot) musi być zgodne z następującym wzorem: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Charakter usług transportowych' (OPP-040-Procedure) nie może się powtarzać</entry>
 <entry key="rule|text|R-MY2-0SB">'Techniczne ID umowy' (OPT-316-Contract) musi być zgodne z następującym wzorem: ContractID</entry>
+<entry key="rule|text|R-MYC-2V3">'Główna klasyfikacja' (BT-262-Lot) i 'Dodatkowa klasyfikacja' (BT-263-Lot) muszą się różnić</entry>
 <entry key="rule|text|R-MYZ-6HR">'Zastosowanie mają środki Instrumentu Zamówień Międzynarodowych' (BT-684-Lot) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-MZJ-ZZT">Atrybut 'listName' musi być obecny dla 'Charakter usług transportowych' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Maksymalna wartość umowy ramowej' (BT-709-LotResult) nie jest dozwolony, kiedy: Nie jest zaangażowana żadna umowa ramowa</entry>
@@ -2302,6 +2362,7 @@
 <entry key="rule|text|R-N84-P14">'Maksymalna wartość umowy ramowej' (BT-271-Procedure) nie może się powtarzać</entry>
 <entry key="rule|text|R-N8K-ETT">'Maksymalna wartość umów ramowych w tym ogłoszeniu' (BT-118-NoticeResult) nie jest dozwolony</entry>
 <entry key="rule|text|R-N8L-J6D">'Opis' (BT-95-Lot) nie jest dozwolony, kiedy: 'To jest zamówienie powtarzalne' (BT-94-Lot) nie jest 'tak'</entry>
+<entry key="rule|text|R-N8O-ZTD">Jeden lub więcej kodów dla 'Zastrzeżony udział' (BT-71-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-N8R-LJM">'Zastosowanie kryteriów dostępności dla osób niepełnosprawnych w specyfikacjach technicznych' (BT-754-Lot) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-N8Z-537">'Zwycięzca jest notowany na rynku regulowanym' (BT-746-Organization) nie może się powtarzać</entry>
 <entry key="rule|text|R-N98-U8D">'Grupa informacji nieujawnionych' (BT-195-notice) nie może się powtarzać</entry>
@@ -2321,6 +2382,7 @@
 <entry key="rule|text|R-NC5-EDU">'Podstawa prawna postępowania' (BT-01-notice) musi zawierać wartość z listy kodów (legal-basis-4)</entry>
 <entry key="rule|text|R-NCJ-HEI">'Odniesienie do umowy' (OPT-315-LotResult) nie jest dozwolony, kiedy: 'Status wyboru zwycięzcy' (BT-142-LotResult) nie jest 'Wyłoniono co najmniej jednego zwycięzcę.'; 'Techniczne ID wyniku partii (RES-XXX)' (OPT-322) nie jest wypełnione</entry>
 <entry key="rule|text|R-ND0-BYD">'Adres strony internetowej' (BT-505-Organization-Company) nie może się powtarzać</entry>
+<entry key="rule|text|R-NDT-RX2"></entry>
 <entry key="rule|text|R-NDZ-7WH">'Identyfikator wnioskodawcy przeglądu' (BT-808-Review) nie jest dozwolony, kiedy: 'Odwołanie lub decyzja' (BT-783-Review) nie jest obecny</entry>
 <entry key="rule|text|R-NE3-BFZ">'Dodatkowy charakter zamówienia' (BT-531-Procedure) nie jest dozwolony, kiedy: 'Charakter zamówienia' (BT-23-Procedure) nie jest wypełnione</entry>
 <entry key="rule|text|R-NEB-QC8">'Adres pocztowy' (BT-510(b)-Organization-TouchPoint) nie jest dozwolony</entry>
@@ -2335,18 +2397,17 @@
 <entry key="rule|text|R-NGI-VCO">'Rodzaj świadczonej usługi' (OPT-030-Procedure-SProvider) nie może się powtarzać</entry>
 <entry key="rule|text|R-NGV-GYI">'Aukcja elektroniczna odbywa się pod następującym adresem' (BT-123-Lot) nie jest dozwolony, kiedy: 'Stosuje się aukcję elektroniczną' (BT-767-Lot) nie jest 'tak'</entry>
 <entry key="rule|text|R-NGY-CKS">Należy określić język dla 'Odwołanie – Tytuł' (BT-788-Review)</entry>
-<entry key="rule|text|R-NHJ-EEF">Jeśli 'Podstawa prawna' (BT-01) to 'Dyrektywa 2014/24/UE' lub 'Rozporządzenie (UE, Euratom) 2018/1046' i 'Rodzaj ogłoszenia' (BT-02) to 'Ogłoszenie o zamówieniu lub ogłoszenie o koncesji – tryb standardowy' i 'Rodzaj procedury' (BT-105) to 'Ograniczona', wtedy 'Minimalna liczba kandydatów, którzy zostaną zaproszeni do udziału w drugim etapie procedury' (BT-50) musi być większe niż 4</entry>
 <entry key="rule|text|R-NHL-J8N">'Maksymalna wartość umowy ramowej' (BT-271-Lot) nie jest dozwolony, kiedy: Brak umowy ramowej dla części</entry>
 <entry key="rule|text|R-NHM-QS9">'Tytuł' (BT-21-Procedure) nie jest dozwolony</entry>
 <entry key="rule|text|R-NHR-1G9">'Zastosowanie mają środki Instrumentu Zamówień Międzynarodowych' (BT-684-Lot) nie może się powtarzać</entry>
 <entry key="rule|text|R-NHX-M6G">Należy określić język dla 'Opis' (BT-762-notice)</entry>
+<entry key="rule|text|R-NI6-766">Jeden lub więcej kodów dla 'Dodatkowa klasyfikacja' (BT-263-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-NIF-YFB">'E-mail' (BT-506-Organization-TouchPoint) nie może się powtarzać</entry>
 <entry key="rule|text|R-NII-VGS">'Maksymalna wartość umów ramowych w tej grupie części zamówienia' (BT-156-NoticeResult) nie może się powtarzać</entry>
 <entry key="rule|text|R-NIK-TDL">'Dodatkowy charakter zamówienia' (BT-531-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-NJ3-HMC">'Nazwa publikacji' (OPP-120-Business) jest obowiązkowy</entry>
 <entry key="rule|text|R-NJF-SY5">'Kod do podziału dochodów ze sprzedaży biletów' (OPP-035-Tender) nie jest dozwolony</entry>
 <entry key="rule|text|R-NJK-AW2">'Opis opcji' (BT-54-Lot) może być obecne tylko raz dla każdego języka</entry>
-<entry key="rule|text|R-NK0-YUT">Jeśli 'Podstawa prawna' (BT-01) to 'Dyrektywa 2014/24/UE' i 'Rodzaj ogłoszenia' (BT-02) to 'Ogłoszenie o zamówieniu lub ogłoszenie o koncesji – tryb standardowy' i 'Rodzaj procedury' (BT-105) to 'Partnerstwo innowacyjne', wtedy 'Minimalna liczba kandydatów, którzy zostaną zaproszeni do udziału w drugim etapie procedury' (BT-50) musi być większe niż 2</entry>
 <entry key="rule|text|R-NKJ-0QQ">'Sektor działalności podmiotu zamawiającego' (BT-610-Procedure-Buyer) jest obowiązkowy</entry>
 <entry key="rule|text|R-NLB-1WP">'Okres, przez który oferta musi pozostać ważna' (OPA-98-Lot-Number) nie jest dozwolony, kiedy: Wartość 'Rodzaj procedury' (BT-105) nie jest równa 'Otwarta' lub 'Inna procedura jednoetapowa'</entry>
 <entry key="rule|text|R-NM6-ZNV">'Zamówienia na innowacje' (BT-776-Lot) nie może się powtarzać</entry>
@@ -2356,11 +2417,13 @@
 <entry key="rule|text|R-NO4-JU5">'Zagraniczne środki dotacyjne' (BT-682-Tender) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-NO5-2UV">'Lista EED (podstawa)' (BT-811(a)-Lot) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-NPA-RR6">'Opis' (BT-732-Lot-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
+<entry key="rule|text|R-NPB-DVC"></entry>
 <entry key="rule|text|R-NQR-1YP">'Identyfikator procedury' (BT-04-notice) jest obowiązkowy</entry>
 <entry key="rule|text|R-NQS-0BU">'Centralna jednostka zakupująca nabywająca dostawy i/lub usługi przeznaczone dla innych nabywców' (OPP-052-Organization) musi zawierać wartość z listy kodów (indicator)</entry>
 <entry key="rule|text|R-NR2-XSY">'To ogłoszenie zawiera informacje dotyczące' (OPP-100-Business) nie może się powtarzać</entry>
 <entry key="rule|text|R-NRA-9OD">'Techniczne ID organizacji (ORG-XXX)' (OPT-200-Organization-Company) musi być zgodne z następującym wzorem: OrganizationID</entry>
 <entry key="rule|text|R-NRM-M6T">'Opis' (BT-24-Lot) musi być obecne we wszystkich językach urzędowych ogłoszenia</entry>
+<entry key="rule|text|R-NRO-EET"></entry>
 <entry key="rule|text|R-NRP-9LX">'Informacje dodatkowe' (BT-300-Procedure) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
 <entry key="rule|text|R-NS6-OYF">'Miejsce realizacji – Zakres geograficzny' (BT-727-Part) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-NSE-K67">'Więcej informacji na temat funduszy UE' (BT-6140-Lot) nie jest dozwolony</entry>
@@ -2406,7 +2469,9 @@
 <entry key="rule|text|R-O6D-MVO">'Tytuł' (BT-21-Procedure-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-O6I-37D">'Wykonanie jest zarezerwowane dla określonego zawodu. Odwołanie do podstawy prawnej' (OPT-070-Lot) jest obowiązkowy, kiedy: 'Wykonanie zamówienia musi odbywać się w ramach programów zatrudnienia chronionego' (BT-736-Lot) jest 'tak'.</entry>
 <entry key="rule|text|R-O7H-UC3">'Opis stosowanej metody, jeżeli nie można przypisać wagi kryteriom' (BT-543-LotsGroup) musi być obecne we wszystkich językach urzędowych ogłoszenia</entry>
+<entry key="rule|text|R-O7M-33I">Jeden lub więcej kodów dla 'Identyfikator poprzedniego ogłoszenia o udzieleniu zamówienia' (BT-1501(n)-Contract) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-O7T-C62">Statystyki otrzymanych zgłoszeń: Całkowita liczba otrzymanych 'Oferty' (BT-759-LotResult[BT-760-LotResult = tenders]) musi wynosić co najmniej 1, jeśli partia została przyznana i podpisano co najmniej 1 umowę</entry>
+<entry key="rule|text|R-O7Z-LMR"></entry>
 <entry key="rule|text|R-O8D-DU9">'Okres obowiązywania' (BT-36-Part-Unit) musi zawierać wartość z listy kodów (duration-unit)</entry>
 <entry key="rule|text|R-O8T-P6S">'Nazwa' (BT-734-LotsGroup) może być obecne tylko raz dla każdego języka</entry>
 <entry key="rule|text|R-O9X-JA8">'Opis' (BT-540-Lot) nie jest dozwolony</entry>
@@ -2452,6 +2517,7 @@
 <entry key="rule|text|R-OO2-8CS">'Kod pocztowy' (BT-512-Organization-Company) jest obowiązkowy, kiedy: Kraj organizacji (BT-514-Organization-Company) używa kodów pocztowych</entry>
 <entry key="rule|text|R-OO4-S8S">'Odwołanie – Wycofanie – Powody' (BT-798-Review-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-OOP-5JO">'Szacunkowa wartość bez VAT' (BT-27-LotsGroup) nie może się powtarzać</entry>
+<entry key="rule|text|R-OOW-K37">Jeden lub więcej kodów dla 'Identyfikator sekcji' (BT-13716-notice) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-OP5-SFT">'Opis przesłanek wykluczenia' (BT-67(b)-Procedure-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-OPB-4YL">'Opis opcji' (BT-54-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-OPL-XZL">'Data rejestracji' (OPP-113-Business-European) musi być zgodne z następującym wzorem: Date</entry>
@@ -2467,12 +2533,14 @@
 <entry key="rule|text|R-OTN-KIC">'Inne uzasadnienie' (BT-135-Procedure) nie jest dozwolony</entry>
 <entry key="rule|text|R-OTT-AB2">'Termin – Składanie odpowiedzi' (BT-800(t)-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-OUJ-1QW">'Termin uzyskania poświadczenia bezpieczeństwa' (BT-78-Lot) nie może się powtarzać</entry>
+<entry key="rule|text|R-OUU-3K9">Jeden lub więcej kodów dla 'Rodzaj otrzymanych ofert lub wniosków' (BT-760-LotResult) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-OVA-H2C">Jeśli 'Podrodzaj ogłoszenia' (OPP-070) jest 'T02', to 'Status wyboru zwycięzcy' (BT-142-LotResult) musi być 'Wyłoniono co najmniej jednego zwycięzcę.'</entry>
 <entry key="rule|text|R-OVA-HI2">'Określona forma prawna musi zostać przyjęta przez grupę oferentów, której udzielono zamówienia' (BT-761-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-OVA-Z75">'Program funduszy UE' (BT-7220-Lot) musi zawierać wartość z listy kodów (eu-programme)</entry>
 <entry key="rule|text|R-OVZ-GEM">'Opis' (BT-09(b)-Procedure) jest obowiązkowy, kiedy: 'Właściwe prawo transgraniczne' (BT-09(a)-Procedure) jest wypełniony.</entry>
 <entry key="rule|text|R-OW7-8QY">'Podstawa prawna postępowania' (BT-01-notice) musi zawierać wartość z listy kodów (legal-basis-26)</entry>
 <entry key="rule|text|R-OWD-66B">Atrybut 'listName' musi być obecny dla 'Status prawny nabywcy' (BT-11-Procedure-Buyer-List)</entry>
+<entry key="rule|text|R-OWU-D67">Jeden lub więcej kodów dla 'Sektor działalności' (OPP-105-Business) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-OWX-IL9">'Techniczne ID otrzymanej oferty' (OPT-320-LotResult) nie jest dozwolony</entry>
 <entry key="rule|text|R-OXE-TG2">Podoferent nie może występować jako 'Organizacja udzielająca dodatkowych informacji na temat procedur odwoławczych'</entry>
 <entry key="rule|text|R-OXK-VNA">'Adres pocztowy' (BT-510(c)-UBO) nie może się powtarzać</entry>
@@ -2557,6 +2625,8 @@
 <entry key="rule|text|R-PJD-QD1">'Klasyfikacja - Rodzaj' (BT-26(a)-Procedure) musi zawierać wartość z listy kodów (classification-type)</entry>
 <entry key="rule|text|R-PJF-HTA">'Data zakończenia trwania' (BT-537-Lot) nie jest dozwolony, kiedy: 'Data początkowa' (BT-536-Lot) i 'Inny okres' (BT-538-Lot) są obecne, lub 'Data początkowa' (BT-536-Lot) i 'Okres obowiązywania' (BT-36-Lot) są obecne, lub 'Inny okres' (BT-538-Lot) jest obecny i równy 'Nieograniczony'</entry>
 <entry key="rule|text|R-PJU-PM5">Atrybut 'listName' musi być obecny dla 'Kod wymagań wykonania' (OPT-060-Lot-List)</entry>
+<entry key="rule|text|R-PJV-Y9S"></entry>
+<entry key="rule|text|R-PJW-Z6O">Jeden lub więcej kodów dla 'Organizacja pełniąca tę rolę' (OPT-302-Organization) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-PJX-WS0">Wartości dla kolejności ważności w 'Kryterium udzielenia - Liczba' (BT-541) muszą być liczbami całkowitymi</entry>
 <entry key="rule|text|R-PK3-69D">Atrybut 'listName' musi być obecny dla 'Inny okres' (BT-538-Lot-List)</entry>
 <entry key="rule|text|R-PL0-I58">'Rodzaj świadczonej usługi' (OPT-030-Procedure-SProvider) jest obowiązkowy, kiedy: Dostawca usług został zidentyfikowany.</entry>
@@ -2571,6 +2641,7 @@
 <entry key="rule|text|R-PPJ-5TI">'Adres pocztowy' (BT-5101(c)-Procedure) nie może się powtarzać</entry>
 <entry key="rule|text|R-PPJ-YHZ">'Podstawa prawna postępowania' (BT-01-notice) musi zawierać wartość z listy kodów (legal-basis-x02)</entry>
 <entry key="rule|text|R-PQ5-GN0">'Języki, w których można składać oferty lub wnioski o dopuszczenie do udziału' (BT-97-Lot) nie może mieć spacji na początku ani na końcu</entry>
+<entry key="rule|text|R-PQC-1EJ">'Program funduszy UE' (BT-7220-Lot) nie jest dozwolony, kiedy: expression|name|933</entry>
 <entry key="rule|text|R-PQX-OB8">W przypadku dynamicznego systemu zakupów 'Termin składania wniosków o dopuszczenie do udziału' (BT-1311) musi być takie samo jak 'Data zakończenia trwania' (BT-537)</entry>
 <entry key="rule|text|R-PR7-YHL">'Wartość podwykonawstwa' (BT-553-Tender-Currency) musi zawierać wartość z listy kodów (currency)</entry>
 <entry key="rule|text|R-PRU-G8G">'Organizacja przyjmująca oferty' (OPT-301-Lot-TenderReceipt) nie jest dozwolony</entry>
@@ -2690,6 +2761,7 @@
 <entry key="rule|text|R-QTW-KPY">'Numer rejestracyjny' (BT-501-Business-European) nie jest dozwolony</entry>
 <entry key="rule|text|R-QU2-JJ2">Podoferent nie może występować jako 'Organizacja podpisująca umowę'</entry>
 <entry key="rule|text|R-QUR-467">'Tytuł' (BT-21-Procedure) jest obowiązkowy</entry>
+<entry key="rule|text|R-QUV-5GN">Jeden lub więcej kodów dla 'Uwzględnione części zamówienia' (BT-1375-Procedure) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-QV7-V0B">'Uzasadnienie okresu obowiązywania umowy ramowej' (BT-109-Lot) jest obowiązkowy, kiedy: Czas trwania części nie jest dłuższy niż 7 lat.</entry>
 <entry key="rule|text|R-QVH-SKK">Każdy odbiorca oferty przetargowej (OPT-301-Lot-TenderReceipt) lub (OPT-301-Part-TenderReceipt) musi pasować do jednego z innych punktów kontaktowych (OPT-201-Organization-Touchpoint) określonych organizacji (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-QVU-VYH">'Liczba odwołujących się' (BT-712(a)-LotResult) nie jest dozwolony</entry>
@@ -2704,6 +2776,7 @@
 <entry key="rule|text|R-QZ8-IC0">'Data publikacji ogłoszenia' (OPP-123-Business) musi być zgodne z następującym wzorem: Date</entry>
 <entry key="rule|text|R-QZB-ETK">'Dostęp do niektórych dokumentów zamówienia jest zastrzeżony' (BT-14-Part) nie może się powtarzać</entry>
 <entry key="rule|text|R-QZO-2Q1">'ID dokumentów zakupu' (OPT-140-Part) nie jest dozwolony</entry>
+<entry key="rule|text|R-QZV-MQW">Jeden lub więcej kodów dla 'Podwykonawca' (OPT-301-Tenderer-SubCont) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-R0C-TRC">'Podstawa prawna CVD w celu ustalenia, która kategoria procedury udzielania zamówień ma zastosowanie' (BT-735-Lot) nie może się powtarzać</entry>
 <entry key="rule|text|R-R0J-MWK">'Okres obowiązywania umowy przedłuża się ze względu na istotne aktywa niezbędne do realizacji usługi' (OPP-020-Contract) musi zawierać wartość z listy kodów (indicator)</entry>
 <entry key="rule|text|R-R15-KUU">'Informacje dodatkowe' (BT-45-Lot-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
@@ -2869,8 +2942,10 @@
 <entry key="rule|text|R-SRL-CUE">Atrybut 'currencyID' musi być obecny dla 'Oferta – Kary' (BT-782-Tender-Currency)</entry>
 <entry key="rule|text|R-SRM-SIE">'Oferta została sklasyfikowana' (BT-1711-Tender) musi zawierać wartość z listy kodów (indicator)</entry>
 <entry key="rule|text|R-SRT-IVR">'Inne uzasadnienie' (BT-135-Procedure) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
+<entry key="rule|text|R-SRW-OX5"></entry>
 <entry key="rule|text|R-SRY-PPE">'Wskazano maksymalną liczbę kandydatów, którzy zostaną zaproszeni do udziału w drugim etapie procedury' (BT-661-Lot) nie może się powtarzać</entry>
 <entry key="rule|text|R-SS6-YEM">'Data zmiany dokumentów zamówienia' (BT-719-notice) musi być zgodne z następującym wzorem: Date</entry>
+<entry key="rule|text|R-SS8-TXS"></entry>
 <entry key="rule|text|R-SSR-MQA">Wszystkie wartości dla kolejności ważności w 'Kryterium udzielenia - Liczba' (BT-541) muszą być mniejsze lub równe całkowitej liczbie wystąpień</entry>
 <entry key="rule|text|R-ST8-ZKH">'Inny okres' (BT-538-Lot) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-STU-Y0J">'Tytuł' (BT-21-LotsGroup) nie jest dozwolony</entry>
@@ -2945,7 +3020,6 @@
 <entry key="rule|text|R-THI-6J9">'Dostęp do niektórych dokumentów zamówienia jest zastrzeżony' (BT-14-Part) nie jest dozwolony</entry>
 <entry key="rule|text|R-THN-2EH">'Organizacja udzielająca dodatkowych informacji na temat procedur odwoławczych' (OPT-301-Lot-ReviewInfo) jest obowiązkowy, kiedy: 'Informacje o terminach odwołania' (BT-99-Lot) nie jest wypełniony</entry>
 <entry key="rule|text|R-TI7-MI3">'Kraj' (BT-5141-Lot) musi zawierać wartość z listy kodów (country)</entry>
-<entry key="rule|text|R-TIF-EJ9">Jeśli 'Podstawa prawna' (BT-01) jest inne niż 'Inne', wtedy 'Stosowane będą płatności elektroniczne' (BT-93) musi być 'Tak'</entry>
 <entry key="rule|text|R-TIJ-YEM">'Informacje dodatkowe' (BT-45-Lot) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
 <entry key="rule|text|R-TIM-FW1">'Inne uzasadnienie' (BT-135-Procedure) jest obowiązkowy, kiedy: 'Uzasadnienie bezpośredniego udzielenia zamówienia' (BT-136-Result) nie jest wypełniony.</entry>
 <entry key="rule|text|R-TIX-LG5">'Opis' (BT-732-Lot) nie może być dłuższe niż 6 000 znaków</entry>
@@ -3008,6 +3082,7 @@
 <entry key="rule|text|R-U42-PTX">'Forma prawna, jaką musi przyjąć grupa oferentów, której udzielono zamówienia' (BT-76-Lot) musi być obecne we wszystkich językach urzędowych ogłoszenia</entry>
 <entry key="rule|text|R-U4G-HRO">'Telefon' (BT-503-Organization-TouchPoint) nie jest dozwolony</entry>
 <entry key="rule|text|R-U4U-H53">'Kod' (BT-67(a)-Procedure) musi zawierać wartość z listy kodów (exclusion-ground)</entry>
+<entry key="rule|text|R-U5C-1IG">Jeden lub więcej kodów dla 'Rodzaj domniemanej nieprawidłowości' (BT-636-LotResult) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-U67-LR2">'Kary i wynagrodzenia – Kod' (OPP-033-Tender) nie może się powtarzać</entry>
 <entry key="rule|text|R-U6R-3XA">'Maksymalna wartość umowy ramowej' (BT-271-Procedure) nie jest dozwolony, kiedy: Żadna z części nie zawiera umowy ramowej</entry>
 <entry key="rule|text|R-U7F-U45">'Czas publicznego otwarcia' (BT-132(t)-Lot) musi być zgodne z następującym wzorem: Time</entry>
@@ -3075,6 +3150,7 @@
 <entry key="rule|text|R-UW7-5K0">'Odwołanie – Opłata' (BT-795-Review) musi być zgodne z następującym wzorem: AmountValue</entry>
 <entry key="rule|text|R-UX0-FK9">Atrybut 'listName' musi być obecny dla 'Wymagane jest użycie zaawansowanego lub kwalifikowanego podpisu elektronicznego lub pieczęci elektronicznej (zgodnie z definicją w rozporządzeniu (UE) nr 910/2014)' (BT-744-Lot-List)</entry>
 <entry key="rule|text|R-UX9-G3Z">'Oferta jest ofertą wariantową' (BT-193-Tender) nie jest dozwolony, kiedy: Procedura dotycząca tej części jest zakończona i zamówienie nie zostało przyznane</entry>
+<entry key="rule|text|R-UXA-3RW"></entry>
 <entry key="rule|text|R-UZN-BY6">'Rodzaj domniemanej nieprawidłowości' (BT-636-LotResult) nie może się powtarzać</entry>
 <entry key="rule|text|R-UZN-OE3">'Źródło kryteriów kwalifikacji' (BT-821-Lot) nie może się powtarzać</entry>
 <entry key="rule|text|R-V00-H0E">'Wielkość podmiotu gospodarczego' (BT-165-Organization-Company) nie może mieć spacji na początku ani na końcu</entry>
@@ -3207,6 +3283,7 @@
 <entry key="rule|text|R-W4X-DYE">Statystyki otrzymanych zgłoszeń: Całkowita liczba 'Oferty złożone przez oferentów z siedzibą w państwach spoza Europejskiego Obszaru Gospodarczego' (BT-760-LotResult = t-no-eea) musi być określona dokładnie raz</entry>
 <entry key="rule|text|R-W50-182">'Informacje dodatkowe' (OPP-130-Business-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
 <entry key="rule|text|R-W5D-ELV">Atrybut 'listName' musi być obecny dla 'EED dotyczy' (BT-810-Lot-List)</entry>
+<entry key="rule|text|R-W5K-4JH"></entry>
 <entry key="rule|text|R-W5K-89C">'Termin uzyskania poświadczenia bezpieczeństwa' (BT-78-Lot) nie jest dozwolony, kiedy: 'Wymagane jest poświadczenie bezpieczeństwa' (BT-578) to 'nie'</entry>
 <entry key="rule|text|R-W5U-HTX">'Procedura odbędzie się w kolejnych etapach. Po drugim etapie niektórzy uczestnicy mogą zostać wyeliminowani na każdym kolejnym etapie.' (BT-52-Lot) jest obowiązkowy, kiedy: 'Rodzaj procedury' (BT-105) nie może być 'Dialog konkurencyjny', 'Partnerstwo innowacyjne'; 'Negocjacyjna z uprzednią publikacją zaproszenia do ubiegania się o zamówienie / konkurencyjna z negocjacjami'</entry>
 <entry key="rule|text|R-W5Y-YUF">'Miejsce realizacji – Zakres geograficzny' (BT-727-Part) musi zawierać wartość z listy kodów (other-place-service)</entry>
@@ -3214,6 +3291,7 @@
 <entry key="rule|text|R-W67-ZZ1">'Kryteria zostaną wykorzystane do kwalifikacji kandydatów zapraszanych do drugiego etapu procedury' (BT-40-Lot) jest obowiązkowy, kiedy: 'Wskazano maksymalną liczbę kandydatów, którzy zostaną zaproszeni do udziału w drugim etapie procedury' (BT-661-Część) jest 'tak' i ogłoszenie zostało zidentyfikowane jako 'Źródło kryteriów kwalifikacji'.</entry>
 <entry key="rule|text|R-W6N-0Q2">Należy określić język dla 'Informacje dodatkowe' (BT-300-Procedure)</entry>
 <entry key="rule|text|R-W70-F9B">'Techniczne ID oferty' (OPT-321-Tender) nie jest dozwolony</entry>
+<entry key="rule|text|R-W77-VOF">Jeden lub więcej kodów dla 'Identyfikator poprzedniego ogłoszenia' (BT-125(i)-Part) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-W79-U40">Podoferent nie może występować jako 'Organizacja zapewniająca dostęp offline do dokumentów zamówienia'</entry>
 <entry key="rule|text|R-W7R-5S9">Atrybut 'listName' musi być obecny dla 'Określona forma prawna musi zostać przyjęta przez grupę oferentów, której udzielono zamówienia' (BT-761-Lot-List)</entry>
 <entry key="rule|text|R-W8E-8OB">Główny oferent nie może występować jako 'Organizacja udzielająca informacji na temat ogólnych ram regulujących kwestie podatków, mających zastosowanie w miejscu, w którym zamówienie ma być realizowane'</entry>
@@ -3277,7 +3355,9 @@
 <entry key="rule|text|R-WTY-2GL">'Adres URL' (BT-124-Part) nie jest dozwolony</entry>
 <entry key="rule|text|R-WU0-SUR">'Grupa – Umowa ramowa – Wartość – ID części zamówienia' (BT-556-NoticeResult) nie jest dozwolony</entry>
 <entry key="rule|text|R-WUC-CEM">'Szacowane przychody od nabywcy, który udzielił koncesji' (BT-160-Tender) jest obowiązkowy, kiedy: 'Techniczne ID oferty' (OPT-321-Tender) jest wypełniony.</entry>
+<entry key="rule|text|R-WUG-3YV"></entry>
 <entry key="rule|text|R-WUI-CVI">'Zgłoszenie elektroniczne' (BT-17-Lot) musi zawierać wartość z listy kodów (esubmission)</entry>
+<entry key="rule|text|R-WV1-9BB">Jeden lub więcej kodów dla 'Obowiązkowe wskazanie podwykonawstwa' (BT-651-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-WVK-2NX">'Adres na potrzeby wymiany informacji (URL)' (BT-509-Organization-TouchPoint) nie jest dozwolony, kiedy: 'Techniczne ID punktu kontaktowego (TPO-XXX)' (OPT-201-Organization-TouchPoint) nie jest wypełnione</entry>
 <entry key="rule|text|R-WVW-6J2">'Przybliżona wartość umów ramowych' (BT-1118-NoticeResult) nie może się powtarzać</entry>
 <entry key="rule|text|R-WW2-LM3">'Uzasadnienie, dlaczego zgłoszenia elektroniczne są niemożliwe' (BT-19-Lot) nie jest dozwolony</entry>
@@ -3303,6 +3383,7 @@
 <entry key="rule|text|R-X5E-5CA">'Status prawny nabywcy' (BT-11-Procedure-Buyer) nie jest dozwolony</entry>
 <entry key="rule|text|R-X5I-W0F">'Adres strony internetowej' (BT-505-Organization-Company) nie może być dłuższe niż 400 znaków</entry>
 <entry key="rule|text|R-X5K-F36">'Opis' (BT-745-Lot) nie jest dozwolony</entry>
+<entry key="rule|text|R-X5L-7IK">Jeden lub więcej kodów dla 'Charakter usług transportowych' (OPP-040-Procedure) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-X5U-WHH">'Adres pocztowy' (BT-5101(c)-Part) nie może być dłuższe niż 400 znaków</entry>
 <entry key="rule|text|R-X5Z-YE6">'Kraj' (BT-514-Organization-Company) musi zawierać wartość z listy kodów (country)</entry>
 <entry key="rule|text|R-X64-71L">'Warunki dotyczące realizacji zamówienia' (BT-70-Lot) nie może być dłuższe niż 6 000 znaków</entry>
@@ -3324,6 +3405,7 @@
 <entry key="rule|text|R-XCI-08U">'Metoda stosowana do obliczenia szacunkowej wartości koncesji' (BT-163-Tender) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
 <entry key="rule|text|R-XCS-EPU">'Liczba jest rodzajem wagi' (BT-7531-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-XCV-Q2O">'Opis' (BT-24-Lot) nie jest dozwolony</entry>
+<entry key="rule|text|R-XCZ-W1A"></entry>
 <entry key="rule|text|R-XDN-62E">Każde odniesienie do oferty z (OPT-320-LotResult) musi odpowiadać jednej z określonych ofert (OPT-321-Tender)</entry>
 <entry key="rule|text|R-XDW-0OS">'Charakter zamówienia' (BT-23-Part) nie jest dozwolony</entry>
 <entry key="rule|text|R-XE6-BDE">'Termin składania ofert' (BT-131(d)-Lot) nie może się powtarzać</entry>
@@ -3340,6 +3422,7 @@
 <entry key="rule|text|R-XIN-QAK">Dla Ogłoszenia o Wyniku, każda Część w ogłoszeniu bez DPS i Umowy Ramowej, musi mieć dokładnie jeden powiązany Wynik Części.</entry>
 <entry key="rule|text|R-XJ1-9AH">'Etykieta efektywności energetycznej' (BT-812-LotResult) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-XJ1-LLY">'Okres obowiązywania' (OPA-36-Lot-Number) nie może się powtarzać</entry>
+<entry key="rule|text|R-XK4-A7C">Jeden lub więcej kodów dla 'Zielone zamówienia - Kryteria' (BT-805-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-XKG-C3J">'Grupa informacji nieujawnionych' (BT-195-notice) musi zawierać wartość z listy kodów (undisclosed-data-group)</entry>
 <entry key="rule|text|R-XL0-N2Q">'Ogłoszenie - Wersja' (BT-757-notice) musi być zgodne z następującym wzorem: NoticeVersionID</entry>
 <entry key="rule|text|R-XL4-LC5">'Dodatkowe kategorie nabywców' (BT-111-Lot-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
@@ -3367,6 +3450,7 @@
 <entry key="rule|text|R-XRY-8CI">'Identyfikator części poprzedniego ogłoszenia' (BT-1251-Part) nie jest dozwolony</entry>
 <entry key="rule|text|R-XSJ-HJS">'Klasyfikacja - Rodzaj' (BT-26(a)-Lot) nie jest dozwolony</entry>
 <entry key="rule|text|R-XSU-3GA">'Sektor działalności' (OPP-105-Business) nie może mieć spacji na początku ani na końcu</entry>
+<entry key="rule|text|R-XT2-D3M"></entry>
 <entry key="rule|text|R-XTC-324">'Podstawa prawna postępowania' (BT-01-notice) musi zawierać wartość z listy kodów (legal-basis-12)</entry>
 <entry key="rule|text|R-XTO-IX7">Atrybut 'listName' musi być obecny dla 'EED miernik oszczędności' (OPT-081-LotResult-List)</entry>
 <entry key="rule|text|R-XVA-DRD">'Wymagane jest zabezpieczenie' (BT-751-Lot) musi zawierać wartość z listy kodów (tender-guarantee-required)</entry>
@@ -3391,6 +3475,7 @@
 <entry key="rule|text|R-Y03-TW0">'Miejsce odbioru nagrody' (BT-44-Lot) nie może się powtarzać</entry>
 <entry key="rule|text|R-Y08-4SY">'Oferent' (OPT-300-Tenderer) nie może mieć spacji na początku ani na końcu</entry>
 <entry key="rule|text|R-Y18-QDF">'Warunki dotyczące realizacji zamówienia' (BT-70-Lot-Language) musi zawierać wartość z listy kodów (eu-official-language)</entry>
+<entry key="rule|text|R-Y1J-EJJ">'Identyfikator funduszy UE' (BT-5010-Lot) nie jest dozwolony, kiedy: expression|name|933</entry>
 <entry key="rule|text|R-Y1S-RV1">'Kryterium udzielenia - Liczba' (BT-541-LotsGroup-ThresholdNumber) jest obowiązkowy, kiedy: 'Opis' - 'Kryterium udzielenia' (BT-540-LotsGroup) jest obecny, a 'Kryterium udzielenia - Liczba' – 'Liczba jest rodzajem wagi' (BT-541-LotsGroup-WeightNumber), 'Kryterium udzielenia - Liczba' – 'Liczba jest rodzajem progu' (BT-541-LotsGroup-ThresholdNumber) &amp; 'Opis stosowanej metody, jeżeli nie można przypisać wagi kryteriom' (BT-543-LotsGroup) nie są obecne</entry>
 <entry key="rule|text|R-Y1T-IX7">Atrybut 'listName' musi być obecny dla 'Sektor działalności podmiotu zamawiającego' (BT-610-Procedure-Buyer-List)</entry>
 <entry key="rule|text|R-Y2N-9QI">'Rodzaj procedury' (BT-105-Procedure) musi zawierać wartość z listy kodów (procedure-type-16)</entry>
@@ -3474,6 +3559,7 @@
 <entry key="rule|text|R-YWS-I8K">'Organizacja udzielająca informacji na temat przepisów podatkowych' (OPT-301-Part-FiscalLegis) nie może się powtarzać</entry>
 <entry key="rule|text|R-YY1-6NF">Atrybut 'listName' musi być obecny dla 'Charakter zamówienia' (BT-23-Part-List)</entry>
 <entry key="rule|text|R-Z0J-AVA">'Adres pocztowy' (BT-5101(b)-Procedure) nie może być dłuższe niż 400 znaków</entry>
+<entry key="rule|text|R-Z0L-43E">Jeden lub więcej kodów dla 'Języki, w których można składać oferty lub wnioski o dopuszczenie do udziału' (BT-97-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-Z0X-7DD">Jeśli 'Rodzaj ogłoszenia' (BT-02) to 'Ogłoszenie o udzieleniu zamówienia lub ogłoszenie o udzieleniu koncesji – tryb uproszczony', wtedy 'Podrodzaj ogłoszenia' (OPP-070) musi wynosić 33, 34 lub 35</entry>
 <entry key="rule|text|R-Z10-F9I">'Data zakończenia trwania' (BT-537-Part) nie jest dozwolony, kiedy: 'Data początkowa' (BT-536-Part) i 'Inny okres' (BT-538-Part) są obecne, lub 'Data początkowa' (BT-536-Part) i 'Okres obowiązywania' (BT-36-Part) są obecne, lub 'Inny okres' (BT-538-Part) jest obecny i równy 'Nieograniczony'</entry>
 <entry key="rule|text|R-Z16-FZ0">'Identyfikator poprzedniego ogłoszenia' (BT-125(i)-Lot) nie jest dozwolony</entry>
@@ -3499,6 +3585,7 @@
 <entry key="rule|text|R-Z6L-4OI">'Uzasadnienie, dlaczego nie określono wagi kryteriów udzielenia zamówienia' (BT-733-LotsGroup) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
 <entry key="rule|text|R-Z6N-98M">'Odwołanie – Tytuł' (BT-788-Review) nie może być dłuższe niż 400 znaków</entry>
 <entry key="rule|text|R-Z76-WVJ">'Opis' (BT-24-LotsGroup) nie jest dozwolony</entry>
+<entry key="rule|text|R-Z78-71V">Jeden lub więcej kodów dla 'Program funduszy UE' (BT-7220-Lot) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-Z7F-8J9">'Organizacja lub konkretny punkt kontaktowy' (OPT-301-Lot-TenderEval-Scheme) musi zawierać wartość z listy kodów (player-type)</entry>
 <entry key="rule|text|R-Z7I-C3B">'Organizacja lub konkretny punkt kontaktowy' (OPT-301-Part-AddInfo-Scheme) musi zawierać wartość z listy kodów (player-type)</entry>
 <entry key="rule|text|R-Z81-MNC">'Rodzaj' (BT-539-LotsGroup) nie jest dozwolony, kiedy: Identyfikator części nie jest wypełniony</entry>
@@ -3563,6 +3650,7 @@
 <entry key="rule|text|R-ZRC-29B">'Organ mediacyjny' (OPT-301-Lot-Mediator) musi być zgodne z następującym wzorem: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-ZRL-17B">'Miejsce' (BT-133-Lot) nie jest dozwolony, kiedy: 'Rodzaj procedury' (BT-105-Procedure) nie jest 'Otwarta'</entry>
 <entry key="rule|text|R-ZSL-9LA">'Opis gwarancji finansowej' (BT-75-Lot) może być sporządzone wyłącznie w jednym z języków urzędowych ogłoszenia</entry>
+<entry key="rule|text|R-ZSN-03P">Jeden lub więcej kodów dla 'Identyfikator wnioskodawcy przeglądu' (BT-808-Review) jest używanych wielokrotnie.</entry>
 <entry key="rule|text|R-ZSO-7ZC">'Minimalny odsetek wartości zamówienia, jaki wykonawca musi zlecić podwykonawcom' (BT-64-Lot) nie może się powtarzać</entry>
 <entry key="rule|text|R-ZTB-9VZ">'Informacje dodatkowe' (BT-300-Part) może być obecne tylko raz dla każdego języka</entry>
 <entry key="rule|text|R-ZTO-4LO">'Procedura jest przyspieszona' (BT-106-Procedure) nie może mieć spacji na początku ani na końcu</entry>

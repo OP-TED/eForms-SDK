@@ -87,6 +87,7 @@
 <entry key="rule|text|R-0G3-D6Y">'Hodnota najnižšej prípustnej ponuky' (BT-710-LotResult) nie je povolené</entry>
 <entry key="rule|text|R-0GM-5FO">'Odôvodnenie' (BT-755-Lot) musí byť prítomný vo všetkých úradných jazykoch oznámenia</entry>
 <entry key="rule|text|R-0GM-R5N">'PSČ' (OPP-111-Business) nie je povolené</entry>
+<entry key="rule|text|R-0H4-QFU"></entry>
 <entry key="rule|text|R-0HL-B80">'Odôvodnenie obmedzeného prístupu k určitým súťažným podkladom' (BT-707-Part) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-0HZ-AFS">'Internetová adresa' (BT-505-Organization-Company) musí zodpovedať tomuto vzoru: URL</entry>
 <entry key="rule|text|R-0IU-8M5">'Opis zmien' (BT-202-Contract) nie je povolené</entry>
@@ -146,6 +147,7 @@
 <entry key="rule|text|R-0Y6-N76">Musí sa uviesť jazyk pre 'Opis metódy, ktorá sa má použiť, keď váhu nemožno vyjadriť pomocou kritérií' (BT-543-Lot)</entry>
 <entry key="rule|text|R-0YR-FA4">'Identifikátor preskúmania' (BT-784-Review) je povinné, keď: 'Žiadosť preskúmanie alebo rozhodnutie o nej' (BT-783-Review) je prítomné a je 'Rozhodnutie' a žiadosť nebola stiahnutá.</entry>
 <entry key="rule|text|R-0Z2-68K">'Poštová adresa' (BT-510(c)-Business) sa nemôže opakovať</entry>
+<entry key="rule|text|R-0Z4-8N4">Jeden alebo viac kódov pre 'Jazyky, v ktorých sú súťažné podklady oficiálne k dispozícii' (BT-708-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-0ZY-V9H">Atribút 'listName' musí byť prítomný pre 'Číslo je typom prahovej hodnoty' (BT-5423-Lot-List)</entry>
 <entry key="rule|text|R-104-8VP">'Viac podrobností o finančných prostriedkoch EÚ' (BT-6110-Contract) nemôže byť dlhší ako 6 000 znaky(-ov)</entry>
 <entry key="rule|text|R-10E-FFV">'Význam základných aktív poskytovaných v súvislosti s celkovými aktívami potrebnými na poskytovanie verejných služieb' (OPP-022-Contract) nie je povolené</entry>
@@ -161,6 +163,7 @@
 <entry key="rule|text|R-14R-QXL">'Súťažné podklady boli zmenené dňa' (BT-718-notice) nie je povolené</entry>
 <entry key="rule|text|R-14S-7S9">'Názov' (BT-632-Part) nie je povolené</entry>
 <entry key="rule|text|R-14S-N55">'Sprostredkovateľská organizácia' (OPT-301-Part-Mediator) nesmie mať na začiatku ani na konci medzery</entry>
+<entry key="rule|text|R-153-S0E">Jeden alebo viac kódov pre 'Prístup zameraný na znižovanie environmentálnych vplyvov' (BT-774-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-158-J5V">'Doplňujúce informácie o hodnote platieb na základe ponuky' (BT-780-Tender) nie je povolené</entry>
 <entry key="rule|text|R-15A-IUM">'Zoznam EED (položka)' (BT-811(b)-Lot) nie je povolené, keď: 'EED je aplikovateľná' (BT-810) nie je 'áno'</entry>
 <entry key="rule|text|R-15W-Y6A">'Organizácia alebo konkrétny kontaktný bod' (OPT-301-Part-FiscalLegis-Scheme) musí obsahovať hodnotu zo zoznamu kódov (player-type)</entry>
@@ -233,8 +236,8 @@
 <entry key="rule|text|R-1T6-VI9">Atribút 'listName' musí byť prítomný pre 'Vyžaduje sa dohoda o nezverejňovaní informácií' (BT-801-Lot-List)</entry>
 <entry key="rule|text|R-1U4-4EB">Musí sa uviesť jazyk pre 'Úradný názov' (BT-500-Organization-Company)</entry>
 <entry key="rule|text|R-1V9-T0T">'Opis' (BT-122-Lot) sa môže vyskytovať len raz za každý jazyk</entry>
-<entry key="rule|text|R-1VD-2C8">Ak 'Právny základ' (BT-01) je 'Smernica 2014/24/EÚ' a 'Typ oznámenia' (BT-02) je 'Oznámenie o vyhlásení verejného obstarávania alebo oznámenie o koncesii – štandardný režim' a 'Druh postupu' (BT-105) je 'Súťažný dialóg', potom 'Minimálny počet záujemcov, ktorí budú pozvaní do druhej fázy postupu' (BT-50) musí byť väčší ako 2</entry>
 <entry key="rule|text|R-1W7-XBJ">'Poštová adresa' (BT-5101(c)-Procedure) nie je povolené</entry>
+<entry key="rule|text|R-1XE-15L">Jeden alebo viac kódov pre 'Názov projektu alebo programu financovaného z prostriedkov EÚ' (BT-722-Contract) sa používa viackrát.</entry>
 <entry key="rule|text|R-1XJ-7IU">'Varianty' (BT-63-Lot) nie je povolené</entry>
 <entry key="rule|text|R-1Y2-6KV">Musí sa uviesť jazyk pre 'Prevažujúce dôvody súvisiace s verejným záujmom' (BT-688-LotResult)</entry>
 <entry key="rule|text|R-1Y2-7ZG">'Odôvodnenie' (BT-755-Lot) sa môže vyskytovať len raz za každý jazyk</entry>
@@ -258,6 +261,7 @@
 <entry key="rule|text|R-285-4TL">Musí sa uviesť jazyk pre 'Opis' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Poštová adresa' (BT-5101(b)-Lot) nemôže byť dlhší ako 400 znaky(-ov)</entry>
 <entry key="rule|text|R-28H-LGE">'Skupina častí' (BT-137-LotsGroup) nie je povolené</entry>
+<entry key="rule|text|R-295-V9H">'Hlavná klasifikácia' (BT-262-Part) a 'Doplňujúca klasifikácia' (BT-263-Part) musí byť iný</entry>
 <entry key="rule|text|R-29H-VTU">'Ponuka bola zaradená do poradia' (BT-1711-Tender) sa nemôže opakovať</entry>
 <entry key="rule|text|R-29Q-MU1">'Číslo je typom prahovej hodnoty' (BT-7532-Lot) nie je povolené, keď: 'Kritériá sa použijú na výber záujemcov, ktorí budú pozvaní do druhej fázy postupu' (BT-40) nie je 'áno' alebo 'Číslo je typom váhy' (BT-7531) je vyplnený</entry>
 <entry key="rule|text|R-29Q-XK8">'Spotreba energie v kWh/rok' (BT-813-LotResult) nie je povolené</entry>
@@ -276,9 +280,11 @@
 <entry key="rule|text|R-2DL-YLF">'Technické ID prijatej ponuky' (OPT-320-LotResult) je povinné, keď: 'Výsledky častí' je vyplnený a ponuka na časť pokrytú 'Výsledok postupu obstarávania podľa časti' je vyplnená a ponuka je vyplnená a časť je špecifikovaná pre 'Výsledok postupu obstarávania podľa časti' a súťaž neprebieha.</entry>
 <entry key="rule|text|R-2E3-963">'Technické ID prijatej ponuky' (OPT-320-LotResult) nie je povolené, keď: Neexistuje LotResult, alebo neexistuje ponuka pre časť pokrytú LotResult a neexistuje ponuka pre žiadnu skupinu častí, ktorá by obsahovala časť LotResult, alebo neexistuje ponuka a žiadna časť nie je špecifikovaná pre LotResult</entry>
 <entry key="rule|text|R-2EH-UCI">'Obstarávanie patrí do rozsahu pôsobnosti smernice Európskeho parlamentu a Rady 2009/33/ES (smernica o ekologických vozidlách)' (BT-717-Lot) sa nemôže opakovať</entry>
+<entry key="rule|text|R-2EK-PWS">Jeden alebo viac kódov pre 'Kód zmluvných podmienok' (OPP-030-Tender) sa používa viackrát.</entry>
 <entry key="rule|text|R-2EZ-KXZ">'Zoznam aktív používaných na poskytovanie verejných služieb' (OPP-021-Contract-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-2F3-U3P">'Technické ID organizácie (ORG-XXX)' (OPT-200-Organization-Company) je povinné</entry>
 <entry key="rule|text|R-2FQ-K21">'URL oznámenia' (OPP-122-Business) musí zodpovedať tomuto vzoru: URL</entry>
+<entry key="rule|text|R-2G2-JZV"></entry>
 <entry key="rule|text|R-2GG-ETL">'Dynamický nákupný systém je ukončený' (BT-119-LotResult) sa nemôže opakovať</entry>
 <entry key="rule|text|R-2GJ-U0Q">'Názov' (BT-734-LotsGroup) nie je povolené, keď: 'Opis' (BT-540-LotsGroup) nie je vyplnený</entry>
 <entry key="rule|text|R-2GK-01L">'Číslo kritéria na vyhodnotenie ponúk' (BT-541-Lot-FixedNumber) sa nemôže opakovať</entry>
@@ -311,6 +317,7 @@
 <entry key="rule|text|R-2MU-56X">'Inovačné obstarávanie' (BT-776-Lot) musí obsahovať hodnotu zo zoznamu kódov (innovative-acquisition)</entry>
 <entry key="rule|text|R-2NO-W3R">'Uplatniteľné cezhraničné právne predpisy' (BT-09(a)-Procedure) nie je povolené</entry>
 <entry key="rule|text|R-2O2-GZ5">'Hodnota najnižšej prípustnej ponuky' (BT-710-LotResult) musí byť pozitívny.</entry>
+<entry key="rule|text|R-2O7-OSL">Jeden alebo viac kódov pre 'Identifikátor ponuky' (BT-3202-Contract) sa používa viackrát.</entry>
 <entry key="rule|text|R-2O9-U3M">'Poštová adresa' (BT-5101(a)-Lot) nie je povolené</entry>
 <entry key="rule|text|R-2OT-STD">'Členovia poroty' (BT-46-Lot) nie je povolené</entry>
 <entry key="rule|text|R-2OX-PDZ">'Mesto' (BT-513-Organization-TouchPoint) nie je povolené, keď: 'Krajina' (BT-514-Organization-TouchPoint) nie je vyplnený</entry>
@@ -360,6 +367,7 @@
 <entry key="rule|text|R-34C-A09">'Dátum výberu víťaza' (BT-1451-Contract) je povinné, keď: 'Technické ID zmluvy' (OPT-316-Contract) je vyplnený.</entry>
 <entry key="rule|text|R-34M-B6S">'Trvanie' (OPA-36-Lot-Number) nie je povolené, keď: 'Dátum začatia' a 'Dátum konca trvania' (BT-536-Lot, BT-537-Lot) sú prítomné, alebo 'Iné trvanie' (BT-538-Lot) je prítomný</entry>
 <entry key="rule|text|R-34S-B3C">Atribút 'listName' musí byť prítomný pre 'Typ klasifikácie' (BT-26(a)-Part)</entry>
+<entry key="rule|text|R-350-LF0">Jeden alebo viac kódov pre 'Podporovaný sociálny cieľ' (BT-775-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-35B-HO0">'Víťaz je kótovaný na regulovanom trhu' (BT-746-Organization) nie je povolené, keď: Organizácia nie je uchádzačom ani subdodávateľom</entry>
 <entry key="rule|text|R-35C-UQS">'Hodnota všetkých zmlúv udelených v tomto oznámení' (BT-161-NoticeResult) nie je povolené, keď: Ide o rámcovú zmluvu</entry>
 <entry key="rule|text|R-35J-TJD">'Trvanie zmluvy sa predlžuje z dôvodu základných aktív potrebných na poskytovanie služby' (OPP-020-Contract) sa nemôže opakovať</entry>
@@ -398,6 +406,7 @@
 <entry key="rule|text|R-3GR-OJ4">'Dátum registrácie' (OPP-113-Business-European) je povinné, keď: 'Registračné číslo' (BT-501-Business-European) je vyplnený.</entry>
 <entry key="rule|text|R-3GY-WF2">'Identifikátor časti rámcovej hodnoty skupiny' (BT-556-NoticeResult) musí zodpovedať tomuto vzoru: GroupID</entry>
 <entry key="rule|text|R-3I3-VGQ">'Interný identifikátor' (BT-22-Part) nesmie mať na začiatku ani na konci medzery</entry>
+<entry key="rule|text|R-3I6-C4A"></entry>
 <entry key="rule|text|R-3I9-81L">'Rozhodnutie poroty je pre kupujúceho záväzné' (BT-42-Lot) je povinné</entry>
 <entry key="rule|text|R-3IA-EGN">'Opis cieľa kvality' (OPT-072-Lot) je povinné</entry>
 <entry key="rule|text|R-3IO-5VP">'Právny základ postupu' (BT-01-notice) musí obsahovať hodnotu zo zoznamu kódov (legal-basis-24)</entry>
@@ -408,6 +417,7 @@
 <entry key="rule|text|R-3K4-290">'Prehodnotená hodnota rámcových dohôd v rámci skupiny častí' (BT-1561-NoticeResult) musí zodpovedať tomuto vzoru: AmountValue</entry>
 <entry key="rule|text|R-3KK-ZDO">'Poštová adresa' (BT-5101(a)-Part) nie je povolené, keď: 'Mesto' (BT-5131) nie je vyplnený</entry>
 <entry key="rule|text|R-3L8-M5E">'Zoznam EED (položka)' (BT-811(b)-LotResult) musí obsahovať hodnotu zo zoznamu kódov (energy-efficiency-item)</entry>
+<entry key="rule|text|R-3LC-YYC">Jeden alebo viac kódov pre 'Typ vozidla' (OPT-155-LotResult) sa používa viackrát.</entry>
 <entry key="rule|text|R-3LL-3UB"></entry>
 <entry key="rule|text|R-3M1-VOG">'Kód odôvodnenia nezverejnenia' (BT-197-notice) sa nemôže opakovať</entry>
 <entry key="rule|text|R-3M4-NKV">'Poštová adresa' (BT-510(b)-Business) sa nemôže opakovať</entry>
@@ -440,13 +450,13 @@
 <entry key="rule|text|R-3VW-WVH">'Fax' (BT-739-Business) nie je povolené</entry>
 <entry key="rule|text|R-3W3-QW6">'E-mail' (BT-506-Organization-Company) sa nemôže opakovať</entry>
 <entry key="rule|text|R-3W4-5AQ">'Organizácia poskytujúca informácie o pracovnoprávnych predpisoch' (OPT-301-Lot-EmployLegis) nesmie mať na začiatku ani na konci medzery</entry>
-<entry key="rule|text|R-3W6-9F2">Ak je 'Právny základ' (BT-01) 'Smernica 2009/81/ES', 'Postup je zrýchlený' (BT-106) môže byť 'Áno' len ak je 'Druh postupu' (BT-105) 'Užšia súťaž' alebo 'Rokovacie konanie so zverejnením výzvy na súťaž/súťažné obstarávanie s rokovacím konaním'</entry>
 <entry key="rule|text|R-3WI-XVA">'Opis' (BT-24-LotsGroup) nemôže byť dlhší ako 6 000 znaky(-ov)</entry>
 <entry key="rule|text|R-3X8-HHT">'Prístup zameraný na znižovanie environmentálnych vplyvov' (BT-774-Lot) nie je povolené</entry>
 <entry key="rule|text|R-3XL-C0F">'Zoznam aktív používaných na poskytovanie verejných služieb' (OPP-021-Contract) je povinné, keď: 'Trvanie zmluvy sa predlžuje z dôvodu základných aktív potrebných na poskytovanie služby' (OPP-020-Contract) je 'áno'.</entry>
 <entry key="rule|text|R-3Y1-TWR">'Poradie ponuky' (BT-171-Tender) sa nemôže opakovať</entry>
 <entry key="rule|text|R-3Y4-YQD">'Číslo je typom prahovej hodnoty' (BT-7532-Lot) musí obsahovať hodnotu zo zoznamu kódov (number-threshold)</entry>
 <entry key="rule|text|R-3Y4-ZYH">'Centrálna obstarávacia organizácia, ktorá zadáva verejné zákazky alebo uzatvára rámcové dohody na stavebné práce, dodávky tovaru alebo služby určené pre iných kupujúcich' (OPP-051-Organization) nie je povolené, keď: Organizácia nie je 'Kupujúci'</entry>
+<entry key="rule|text|R-3Y9-519">Jeden alebo viac kódov pre 'ID dokumentov o nákupe' (OPT-140-Part) sa používa viackrát.</entry>
 <entry key="rule|text|R-3YH-YR3">'Vyhradená účasť' (BT-71-Part) sa nemôže opakovať</entry>
 <entry key="rule|text|R-3YP-47W">Každý poskytovateľ informácií o pracovnoprávnych právnych predpisoch pre časť (OPT-301-Lot-EmployLegis) alebo časť (OPT-301-Part-EmployLegis) musí zodpovedať jednému z ostatných kontaktných miest (OPT-201-Organization-Touchpoint) vymedzených organizácií (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-3YY-P60">Atribút 'listName' musí byť prítomný pre 'Plnenie zmluvy sa musí vykonať v rámci programov chránených pracovísk' (BT-736-Part-List)</entry>
@@ -496,6 +506,7 @@
 <entry key="rule|text|R-4ER-YWA">'Informácie o súťažných podkladoch sú dostupné na' (BT-615-Lot) sa nemôže opakovať</entry>
 <entry key="rule|text|R-4FB-BWG">Hodnota 'Približná hodnota rámcových dohôd' (BT-1118) sa musí rovnať súčtu 'Prehodnotená hodnota rámcovej dohody' (BT-660)</entry>
 <entry key="rule|text|R-4FO-VSV">'Mesto' (BT-513-Business) nie je povolené</entry>
+<entry key="rule|text|R-4HG-Z5F">Jeden alebo viac kódov pre 'Krajina pôvodu výrobku alebo služby' (BT-191-Tender) sa používa viackrát.</entry>
 <entry key="rule|text|R-4HS-L2D">'Doplňujúce informácie' (BT-728-Procedure-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-4HU-JGJ">Atribút 'listName' musí byť prítomný pre 'Povinné označenie zadávania zákaziek subdodávateľom' (BT-651-Lot-List)</entry>
 <entry key="rule|text|R-4HZ-RTR">'Doplňujúce informácie' (OPP-130-Business) nie je povolené</entry>
@@ -544,6 +555,7 @@
 <entry key="rule|text|R-4Z3-VLE">'Organizácia poskytujúca offline prístup k súťažným podkladom' (OPT-301-Lot-DocProvider) nie je povolené</entry>
 <entry key="rule|text|R-4ZM-110">'Odôvodnenie trvania rámcovej dohody' (BT-109-Lot-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-4ZO-KIE">'Doplňujúce informácie' (OPP-130-Business) musí byť prítomný vo všetkých úradných jazykoch oznámenia</entry>
+<entry key="rule|text|R-4ZT-6BK">Jeden alebo viac kódov pre 'Cieľ strategického verejného obstarávania' (BT-06-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-4ZU-5UE">Každý signatár zmluvy (OPT-300) musí zodpovedať jednej z vymedzených organizácií (OPT-200)</entry>
 <entry key="rule|text|R-500-PG2">'Identifikátor oddielu oznámenia o preskúmaní' (BT-786-Review) musí zodpovedať tomuto vzoru: AnySectionIdentifier</entry>
 <entry key="rule|text|R-506-DAW">'Hlavný dôvod zmeny' (BT-140-notice) sa nemôže opakovať</entry>
@@ -579,6 +591,7 @@
 <entry key="rule|text|R-5CF-VJC">'Poštová adresa' (BT-5101(c)-Part) sa nemôže opakovať</entry>
 <entry key="rule|text|R-5CL-CSZ">Musí sa uviesť jazyk pre 'Viac podrobností o finančných prostriedkoch EÚ' (BT-6110-Contract)</entry>
 <entry key="rule|text|R-5DD-4SZ">'Veľkosť hospodárskeho subjektu' (BT-165-Organization-Company) nie je povolené, keď: Organizácia nie je uchádzačom ani subdodávateľom</entry>
+<entry key="rule|text|R-5DY-WRA">Jeden alebo viac kódov pre 'ID dokumentov o nákupe' (OPT-140-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-5EF-TOW">'Technické ID zmluvy' (OPT-316-Contract) je povinné, keď: 'Stav výberu víťaza' (BT-142-LotResult) je 'Bol vybratý aspoň jeden víťaz.'.</entry>
 <entry key="rule|text|R-5ES-NF4">'Sankcie v súvislosti s ponukou' (BT-782-Tender) sa nemôže opakovať</entry>
 <entry key="rule|text|R-5EZ-3OO">'Dátum opravy súťažných podkladov' (BT-719-notice) nie je povolené, keď: Indikátor 'Obstarávacie dokumenty sa zmenili' (BT-718-notice) nie je 'áno'</entry>
@@ -643,6 +656,7 @@
 <entry key="rule|text|R-62V-ADZ">'Doplňujúce informácie' (BT-728-Lot) nie je povolené, keď: 'Miesto plnenia – Geografický rozsah' (BT-727) a 'Krajina' (BT-5141) nie sú vyplnené</entry>
 <entry key="rule|text|R-63K-USI">Musí sa uviesť jazyk pre 'Opis zmien' (BT-202-Contract)</entry>
 <entry key="rule|text|R-640-0AA">'Množstvo energetickej efektívnosti' (BT-815-LotResult) nie je povolené</entry>
+<entry key="rule|text|R-641-FPR">Jeden alebo viac kódov pre 'Organizácia podpisujúca zmluvu' (OPT-300-Contract-Signatory) sa používa viackrát.</entry>
 <entry key="rule|text|R-647-E7M">'Lehota na predkladanie vyjadrení záujmu' (BT-630(t)-Lot) je povinné</entry>
 <entry key="rule|text|R-64H-NE2">'Uplatniteľné cezhraničné právne predpisy' (BT-09(a)-Procedure) sa nemôže opakovať</entry>
 <entry key="rule|text|R-658-4VI">'Druh postupu' (BT-105-Procedure) musí obsahovať hodnotu zo zoznamu kódov (procedure-type-30)</entry>
@@ -724,6 +738,7 @@
 <entry key="rule|text|R-6UU-FG6">'Zmluva je uzavretá na základe rámcovej dohody' (BT-768-Contract) sa nemôže opakovať</entry>
 <entry key="rule|text|R-6VL-8OH">'Organizácia, ktorej rozpočet sa používa na úhradu zákazky' (OPT-301-LotResult-Financing) sa nemôže opakovať</entry>
 <entry key="rule|text|R-6VL-B10">'Miesto' (BT-133-Lot) môže byť len v jednom z úradných jazykov oznámenia</entry>
+<entry key="rule|text|R-6VN-7BL">Jeden alebo viac kódov pre 'Typ rozhodnutia o preskúmaní' (BT-790-Review) sa používa viackrát.</entry>
 <entry key="rule|text|R-6W0-3H4">'Centrálna obstarávacia organizácia, ktorá zadáva verejné zákazky alebo uzatvára rámcové dohody na stavebné práce, dodávky tovaru alebo služby určené pre iných kupujúcich' (OPP-051-Organization) sa nemôže opakovať</entry>
 <entry key="rule|text|R-6X2-5OH">'Kontaktné miesto' (BT-502-Organization-TouchPoint) sa nemôže opakovať</entry>
 <entry key="rule|text|R-6X3-JH6">'Obmedzený prístup k súťažným podkladom' (BT-14-Part) nesmie mať na začiatku ani na konci medzery</entry>
@@ -744,6 +759,7 @@
 <entry key="rule|text|R-738-QV9">'Právny základ postupu' (BT-01-notice) musí obsahovať hodnotu zo zoznamu kódov (legal-basis-25)</entry>
 <entry key="rule|text|R-73S-7UE">'Dátum konca trvania' (BT-537-Part) nie je povolené</entry>
 <entry key="rule|text|R-745-0Q8">'Doplňujúce informácie o dohode o nezverejňovaní informácií' (BT-802-Lot-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
+<entry key="rule|text|R-74D-21G"></entry>
 <entry key="rule|text|R-74M-HPF">'Doplňujúce informácie' (BT-45-Lot) sa môže vyskytovať len raz za každý jazyk</entry>
 <entry key="rule|text|R-74W-QKQ">'Odôvodnenie obmedzeného prístupu k určitým súťažným podkladom' (BT-707-Lot) je povinné, keď: 'Obmedzený prístup k súťažným podkladom' (BT-14-Lot) je obmedzený.</entry>
 <entry key="rule|text|R-759-611">'Druh postupu' (BT-105-Procedure) musí obsahovať hodnotu zo zoznamu kódov (procedure-type-e3)</entry>
@@ -759,12 +775,12 @@
 <entry key="rule|text|R-78U-RA4">Musí sa uviesť jazyk pre 'Úradný názov' (BT-500-Organization-TouchPoint)</entry>
 <entry key="rule|text|R-78W-5KF">'Typ rozhodnutia o preskúmaní' (BT-790-Review) musí obsahovať hodnotu zo zoznamu kódov (review-decision-type)</entry>
 <entry key="rule|text|R-799-RVG">'Organizácia poskytujúca offline prístup k súťažným podkladom' (OPT-301-Part-DocProvider) sa nemôže opakovať</entry>
-<entry key="rule|text|R-79L-GAQ">Ak 'Právny základ' (BT-01) je 'Smernica 2014/24/EÚ' a 'Typ oznámenia' (BT-02) je 'Oznámenie o vyhlásení verejného obstarávania alebo oznámenie o koncesii – štandardný režim' a 'Druh postupu' (BT-105) je 'Rokovacie konanie so zverejnením výzvy na súťaž/súťažné obstarávanie s rokovacím konaním', potom 'Minimálny počet záujemcov, ktorí budú pozvaní do druhej fázy postupu' (BT-50) musí byť väčší ako 2</entry>
 <entry key="rule|text|R-79N-L1C">'Identifikátor upraveného kontraktu' (BT-1501(c)-Contract) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-7A3-68C">'Druh postupu' (BT-105-Procedure) musí obsahovať hodnotu zo zoznamu kódov (procedure-type-e5)</entry>
 <entry key="rule|text|R-7A6-0LY">'Maximálna hodnota rámcovej dohody' (BT-709-LotResult) musí byť pozitívne.</entry>
 <entry key="rule|text|R-7AA-KT0">'Maximálna hodnota rámcovej dohody v rámci skupiny častí' (BT-157-LotsGroup-Currency) musí obsahovať hodnotu zo zoznamu kódov (currency)</entry>
 <entry key="rule|text|R-7AV-ICK">'Odôvodnenie zámeru uzavrieť zmluvu' (BT-136-Procedure) nesmie mať na začiatku ani na konci medzery</entry>
+<entry key="rule|text|R-7BG-GRQ"></entry>
 <entry key="rule|text|R-7BI-C5C">'Lehota na vyžiadanie doplňujúcich informácií' (BT-13(d)-Part) sa nemôže opakovať</entry>
 <entry key="rule|text|R-7BN-OH2">'Každá zmluva o poskytnutí služieb po súťaži bude zadaná jednému z víťazov súťaže' (BT-41-Lot) sa nemôže opakovať</entry>
 <entry key="rule|text|R-7C4-XPJ">'Typ vozidla' (OPT-155-LotResult) nie je povolené</entry>
@@ -849,24 +865,27 @@
 <entry key="rule|text|R-82H-T1S">'Identifikátor oznámenia' (BT-701-notice) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-83Q-579">'Druh postupu' (BT-105-Procedure) musí obsahovať hodnotu zo zoznamu kódov (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'PSČ' (BT-5121-Lot) nie je povolené</entry>
+<entry key="rule|text|R-83T-R62">'Hlavná klasifikácia' (BT-262-Procedure) a 'Doplňujúca klasifikácia' (BT-263-Procedure) musí byť iný</entry>
 <entry key="rule|text|R-84B-NYP">'Druh postupu' (BT-105-Procedure) sa nemôže opakovať</entry>
 <entry key="rule|text|R-84F-J20">'Doplňujúce informácie' (BT-728-Part) sa môže vyskytovať len raz za každý jazyk</entry>
+<entry key="rule|text|R-84J-H6Z">Jeden alebo viac kódov pre 'Jazyky, v ktorých sú súťažné podklady (alebo ich časti) neoficiálne k dispozícii' (BT-737-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-84K-WUG">Všetky existujúce 'Ostatné kontaktné miesta' musia byť spojené aspoň s jednou z týchto úloh alebo vedľajších úloh: 'Organizácia poskytujúca doplňujúce informácie o postupe verejného obstarávania'; 'Organizácia poskytujúca offline prístup k súťažným podkladom'; 'Organizácia poskytujúca informácie týkajúce sa všeobecného regulačného rámca pre ochranu zamestnanosti a pracovné podmienky uplatňovaného v mieste plnenia zákazky'; 'Organizácia poskytujúca informácie týkajúce sa všeobecného regulačného rámca pre ochranu životného prostredia uplatňovaného v mieste plnenia zákazky'; 'Organizácia poskytujúca informácie týkajúce sa všeobecného regulačného rámca pre dane uplatňovaného v mieste plnenia zákazky'; 'Sprostredkovateľská organizácia'; 'Organizácia poskytujúca ďalšie informácie o postupy preskúmania'; 'Organizácia pre preskúmanie', 'Organizácia spracúvajúca ponuky', 'Organizácia spracúvajúca žiadosti o účasť'; 'Orgán zodpovedný za preskúmanie'; žiadateľ o preskúmanie</entry>
 <entry key="rule|text|R-84P-BQY">'Maximálna hodnota rámcových dohôd v tejto skupine častí' (BT-156-NoticeResult) nie je povolené, keď: 'Identifikátor časti rámcovej hodnoty skupiny' (BT-557) nie je vyplnený</entry>
 <entry key="rule|text|R-84V-U4G">'Doplňujúce informácie' (BT-728-Procedure) môže byť len v jednom z úradných jazykov oznámenia</entry>
 <entry key="rule|text|R-853-P13">'Organizácia alebo konkrétny kontaktný bod' (OPT-301-Lot-AddInfo-Scheme) musí obsahovať hodnotu zo zoznamu kódov (player-type)</entry>
 <entry key="rule|text|R-85F-07E">Všetky hodnoty pre poradie dôležitosti v 'Číslo kritéria na vyhodnotenie ponúk' (BT-541) musia byť rôzne</entry>
 <entry key="rule|text|R-85G-XN1">'Metrika spotreby EED' (OPT-080-LotResult) je povinné, keď: 'Zoznam EED' (Základ) (BT-811(a)-LotResult) existuje a nie je nastavené na 'Energetický štítok'.</entry>
+<entry key="rule|text|R-85H-DNU">Jeden alebo viac kódov pre 'Doplňujúci druh zmluvy' (BT-531-Procedure) sa používa viackrát.</entry>
 <entry key="rule|text|R-85N-D68">'Doplňujúce informácie' (BT-45-Lot) nie je povolené, keď: 'Druh postupu' (BT-105) nie je 'Inovatívne partnerstvo' alebo 'Súťažný dialóg'</entry>
 <entry key="rule|text|R-860-JT7">'Kód na rozdelenie príjmov z predaja lístkov' (OPP-035-Tender) je povinné</entry>
 <entry key="rule|text|R-862-4Q8">'Oznámenie, ktoré vytvorilo rámcovú dohodu' (OPT-100-Contract) sa nemôže opakovať</entry>
 <entry key="rule|text|R-869-ZE9">'Preskúmanie (URL)' (BT-794-Review) musí zodpovedať tomuto vzoru: URL</entry>
 <entry key="rule|text|R-86R-H9G">'Poštová adresa' (BT-5101(b)-Procedure) nie je povolené</entry>
-<entry key="rule|text|R-875-79B">Ak je 'Právny základ' (BT-01) 'Smernica 2014/25/EÚ', 'Postup je zrýchlený' (BT-106) môže byť 'Áno' len ak je 'Druh postupu' (BT-105) 'Verejná súťaž', 'Užšia súťaž', 'Rokovacie konanie so zverejnením výzvy na súťaž/súťažné obstarávanie s rokovacím konaním' alebo 'Súťažný dialóg'</entry>
 <entry key="rule|text|R-87J-1YY">'Technické ID zmluvy' (OPT-316-Contract) je povinné, keď: 'Identifikátor zmluvy' (BT-150-Contract) existuje.</entry>
 <entry key="rule|text|R-87T-C2A">Každý príjemca ponuky (OPT-301-Lot-TenderReceipt) alebo (OPT-301-Part-TenderReceipt) musí zodpovedať jednému z ostatných kontaktných miest (OPT-201-Organization-Touchpoint) vymedzených organizácií (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-88C-ZK4">'Organizácia poskytujúca informácie o daňových predpisoch' (OPT-301-Part-FiscalLegis) musí zodpovedať tomuto vzoru: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-88T-RD6">'Typ prostriedku nápravy podľa preskúmania' (BT-792-Review) nie je povolené, keď: 'Žiadosť preskúmanie alebo rozhodnutie o nej' (BT-783-Review) nie je prítomný alebo je 'Rozhodnutie' a 'Typ rozhodnutia o preskúmaní' (BT-790-Review) nie je ani 'Prijaté' ani 'Iné'</entry>
+<entry key="rule|text|R-896-2QY"></entry>
 <entry key="rule|text|R-89L-YUS">'Identifikátor postupu' (BT-04-notice) sa nemôže opakovať</entry>
 <entry key="rule|text|R-8AH-0G7">'Poplatok za žiadosť o preskúmanie' (BT-795-Review) sa nemôže opakovať</entry>
 <entry key="rule|text|R-8AP-SSJ">'Lehota na vyžiadanie doplňujúcich informácií' (BT-13(d)-Lot) sa nemôže opakovať</entry>
@@ -896,7 +915,9 @@
 <entry key="rule|text|R-8JD-5LS">'Technické ID prijatej ponuky' (OPT-320-LotResult) sa nemôže opakovať</entry>
 <entry key="rule|text|R-8JJ-Q1A">'Typ rozhodnutia o preskúmaní' (BT-790-Review) nie je povolené, keď: 'Žiadosť preskúmanie alebo rozhodnutie o nej' (BT-783-Review) nie je prítomný alebo nie je 'Rozhodnutie' alebo bola žiadosť stiahnutá</entry>
 <entry key="rule|text|R-8JW-OE9">'Kritériá sa použijú na výber záujemcov, ktorí budú pozvaní do druhej fázy postupu' (BT-40-Lot) musí obsahovať hodnotu zo zoznamu kódov (indicator)</entry>
+<entry key="rule|text|R-8KH-1QO">Jeden alebo viac kódov pre 'Organizácia, ktorej rozpočet sa používa na úhradu zákazky' (OPT-301-LotResult-Financing) sa používa viackrát.</entry>
 <entry key="rule|text|R-8KH-I9M">'Opis' (BT-95-Lot-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
+<entry key="rule|text|R-8KP-ERJ"></entry>
 <entry key="rule|text|R-8KU-E0U">'Prevládajúce použitie aktív' (OPP-023-Contract) nie je povolené</entry>
 <entry key="rule|text|R-8KZ-KRB">'Lehota na prijímanie ponúk' (BT-131(d)-Lot) musí zodpovedať tomuto vzoru: Date</entry>
 <entry key="rule|text|R-8LF-NTW">'Krajina' (BT-514-Organization-TouchPoint) nie je povolené</entry>
@@ -974,6 +995,7 @@
 <entry key="rule|text|R-9E1-MVH">'Časť' (BT-137-Part) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-9E5-1EA">'Úspora energie v kWh/roku' (BT-814-LotResult) nie je povolené</entry>
 <entry key="rule|text|R-9F0-Z1E">'Dátum výberu víťaza' (BT-1451-Contract) sa nemôže opakovať</entry>
+<entry key="rule|text|R-9FQ-A49">Jeden alebo viac kódov pre 'Identifikátor predchádzajúceho oznámenia' (BT-125(i)-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-9GQ-TQS">'Druh zmluvy' (BT-23-Lot) musí obsahovať hodnotu zo zoznamu kódov (contract-nature)</entry>
 <entry key="rule|text|R-9HD-DIN">'Poštová adresa' (BT-5101(a)-Procedure) nie je povolené, keď: 'Mesto' (BT-5131) nie je vyplnený</entry>
 <entry key="rule|text|R-9HT-GF5">'Typ prijatých ponúk' (BT-760-LotResult) nie je povolené, keď: Hodnota vybraná pre 'Stav výberu víťaza' (BT-142-LotResult) je rovná 'Víťaz zatiaľ nebol vybratý, ale súťaž stále prebieha.', alebo hodnota vybraná pre 'Stav výberu víťaza' (BT-142-LotResult) je rovná 'Nebol vybratý žiadny víťaz a súťaž je ukončená.' a 'Dôvod, prečo víťaz nebol vybraný' (BT-144-LotResult) je rovná 'Neboli prijaté žiadne ponuky, žiadosti o účasť ani projekty'</entry>
@@ -985,6 +1007,7 @@
 <entry key="rule|text|R-9KB-RN0">'Iné odôvodnenie' (BT-135-Procedure) nie je povolené, keď: 'Odôvodnenie zámeru uzavrieť zmluvu' (BT-136-Result) je vyplnený</entry>
 <entry key="rule|text|R-9KO-YP7">'Technické ID ponuky' (OPT-321-Tender) je povinné, keď: Bola pridelená aspoň jedna časť</entry>
 <entry key="rule|text|R-9KT-03L">'Poskytovateľ obstarávacích služieb' (OPT-300-Procedure-SProvider) sa nemôže opakovať</entry>
+<entry key="rule|text|R-9KT-CGL"></entry>
 <entry key="rule|text|R-9LD-OGW">Atribút 'listName' musí byť prítomný pre 'Zahraničné dotácie' (BT-682-Tender-List)</entry>
 <entry key="rule|text|R-9LK-RQL">Musí sa uviesť jazyk pre 'Opis' (BT-122-Lot)</entry>
 <entry key="rule|text|R-9LR-D20">'Dôvod, prečo víťaz nebol vybraný' (BT-144-LotResult) nie je povolené, keď: 'Stav výberu víťaza' (BT-142-LotResult) nie je 'Nebol vybratý žiadny víťaz a súťaž je ukončená.'</entry>
@@ -1047,6 +1070,7 @@
 <entry key="rule|text|R-A6U-WF5">'Poradie ponuky' (BT-171-Tender) musí zodpovedať tomuto vzoru: Integer</entry>
 <entry key="rule|text|R-A7Z-PII">'Názov oznámenia' (OPP-121-Business) nie je povolené</entry>
 <entry key="rule|text|R-A80-JR5">'Jazyky, v ktorých sú súťažné podklady oficiálne k dispozícii' (BT-708-Part) nie je povolené</entry>
+<entry key="rule|text|R-A81-0D9">Jeden alebo viac kódov pre 'Doplňujúca klasifikácia' (BT-263-Procedure) sa používa viackrát.</entry>
 <entry key="rule|text|R-A87-VLI">'Trvanie zmluvy sa predlžuje z dôvodu základných aktív potrebných na poskytovanie služby' (OPP-020-Contract) je povinné, keď: 'Technické ID zmluvy' (OPT-316-Contract) je vyplnený.</entry>
 <entry key="rule|text|R-A8E-QZT">'Metóda použitá na výpočet predpokladanej hodnoty koncesie' (BT-163-Tender) nemôže byť dlhší ako 6 000 znaky(-ov)</entry>
 <entry key="rule|text|R-A8Q-VDB">'Identifikátor postupu' (BT-04-notice) musí zodpovedať tomuto vzoru: ProcedureOrNoticeID</entry>
@@ -1103,13 +1127,16 @@
 <entry key="rule|text|R-AR0-ASS">'Krajina' (BT-5141-Part) je povinné, keď: 'Miesto plnenia – Geografický rozsah' (BT-727-Part) je 'Kdekoľvek' alebo 'Kdekoľvek v Európskom hospodárskom priestore'.</entry>
 <entry key="rule|text|R-AR0-OPR">Organizácii chýba jej technický identifikátor (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-ARR-F5W">Hlavný uchádzač nemôže konať ako 'Organizácia poskytujúca offline prístup k súťažným podkladom'</entry>
+<entry key="rule|text|R-ARX-ZQK">Jeden alebo viac kódov pre 'Odkaz na zmluvu' (OPT-315-LotResult) sa používa viackrát.</entry>
 <entry key="rule|text|R-ARZ-PVM">'Počet prijatých ponúk alebo žiadostí o účasť' (BT-759-LotResult) musí byť väčšie alebo sa rovnať 0. 'Počet prijatých ponúk alebo žiadostí o účasť' (BT-759-LotResult) musí byť menšie alebo sa rovnať 9999</entry>
 <entry key="rule|text|R-ASY-HWA">'Adresa súťažných podkladov' (BT-15-Part) nie je povolené, keď: 'Obmedzený prístup k súťažným podkladom' (BT-14-Part) je obmedzený</entry>
 <entry key="rule|text|R-ATK-LE9">'Maximálny počet častí, za ktoré môžu byť zmluvy zadané jednému uchádzačovi' (BT-33-Procedure) musí byť nižší alebo rovnaký ako 'Maximálny počet častí, za ktoré môže jeden uchádzač predložiť ponuky' (BT-31-Procedure)</entry>
 <entry key="rule|text|R-ATN-2JG">'Druh postupu' (BT-105-Procedure) musí obsahovať hodnotu zo zoznamu kódov (procedure-type-28)</entry>
 <entry key="rule|text|R-ATO-Z02">Atribút 'listName' musí byť prítomný pre 'Krajina' (BT-514-UBO-List)</entry>
+<entry key="rule|text|R-ATR-N27"></entry>
 <entry key="rule|text|R-AU5-1Q3">'Číslo výzvy spojenej s podmienkami účasti druhej fázy' (BT-752-Lot-ThresholdNumber) sa nemôže opakovať</entry>
 <entry key="rule|text|R-AU7-NKG">Atribút 'listName' musí byť prítomný pre 'Povinnosť, ktorú musí uchádzač splniť v prípade zadania zákazky subdodávateľovi' (BT-65-Lot-List)</entry>
+<entry key="rule|text|R-AUB-20A"></entry>
 <entry key="rule|text|R-AUI-7B0">'Dôvod, prečo víťaz nebol vybraný' (BT-144-LotResult) nie je povolené</entry>
 <entry key="rule|text|R-AUW-11O">'Percentuálny podiel subdodávok je známy' (BT-731-Tender) nie je povolené</entry>
 <entry key="rule|text|R-AV1-UHQ">'Zdroj podmienok účasti' (BT-821-Lot) nesmie mať na začiatku ani na konci medzery</entry>
@@ -1121,6 +1148,7 @@
 <entry key="rule|text|R-AWY-5XJ">'Umiestnenie oceneného súťažiteľa' (BT-44-Lot) bola vyplnená automatickou zástupnou hodnotou. Podľa potreby uveďte správnu hodnotu.</entry>
 <entry key="rule|text|R-AY8-F36">'Dôvody stiahnutia žiadosti o preskúmanie' (BT-798-Review) nemôže byť dlhší ako 6 000 znaky(-ov)</entry>
 <entry key="rule|text|R-AY8-GW5">'Maximálny počet účastníkov' (BT-113-Lot) sa nemôže opakovať</entry>
+<entry key="rule|text|R-AYD-85H">Jeden alebo viac kódov pre 'Zdroj podmienok účasti' (BT-821-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-AYM-VBT">'Úradný názov' (BT-500-UBO) nie je povolené, keď: 'Štátna príslušnosť vlastníka' (BT-706) nie je vyplnený</entry>
 <entry key="rule|text|R-AYU-A97">'Opis' (BT-67(b)-Procedure) nemôže byť dlhší ako 6 000 znaky(-ov)</entry>
 <entry key="rule|text|R-AZE-TWJ">'Organizácia poskytujúca offline prístup k súťažným podkladom' (OPT-301-Part-DocProvider) musí zodpovedať tomuto vzoru: OrgOrTouchPointID</entry>
@@ -1142,6 +1170,7 @@
 <entry key="rule|text|R-B5U-DBG">'Odôvodnenie zámeru uzavrieť zmluvu' (BT-136-Procedure) je povinné, keď: 'Druh postupu' (BT-105) je 'Rokovacie konanie bez zverejnenia výzvy na súťaž'.</entry>
 <entry key="rule|text|R-B5X-9UN">Atribút 'schemeName' musí byť prítomný pre 'Časť' (BT-137-LotsGroup-Scheme)</entry>
 <entry key="rule|text|R-B68-CVW">'Zahrnuté časti' (BT-1375-Procedure) sa nemôže opakovať</entry>
+<entry key="rule|text|R-B6F-SLQ">Jeden alebo viac kódov pre 'Doplňujúci druh zmluvy' (BT-531-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-B6S-SAS">'Opis zmluvných podmienok (iný ako alokácia príjmov)' (OPP-031-Tender-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-B79-7QD">'Krajina' (OPP-112-Business) musí obsahovať hodnotu zo zoznamu kódov (country)</entry>
 <entry key="rule|text|R-B7P-M8J">'Webová adresa daňovej legislatívy' (OPT-110-Lot-FiscalLegis) sa nemôže opakovať</entry>
@@ -1217,13 +1246,16 @@
 <entry key="rule|text|R-BV9-5FL">Hlavný uchádzač nemôže konať ako 'Organizácia spracúvajúca ponuky'</entry>
 <entry key="rule|text|R-BVU-0OO">'Dôvod zmeny' (BT-200-Contract) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-BWE-0QK">'Opis finančnej zábezpeky' (BT-75-Lot) nemôže byť dlhší ako 6 000 znaky(-ov)</entry>
+<entry key="rule|text|R-BXJ-MMD"></entry>
 <entry key="rule|text|R-BXT-YTN">Musíte uviesť všetky alebo žiadne z čísel celkového počtu 'Ponuky, v prípade ktorých nebolo overené, či sú alebo nie sú prípustné' (BT-760-LotResult = t-no-verif), 'Ponuky overené a neprípustné' (BT-760-LotResult = t-verif-inad) a 'Ponuky overené a neprípustné z dôvodu neobvykle nízkej ceny alebo nízkych nákladov' (BT-760-LotResult = t-verif-inad-low)</entry>
 <entry key="rule|text|R-BY9-C49">'Na toto verejné obstarávanie sa vzťahuje Dohoda o vládnom obstarávaní (GPA)' (BT-115-Lot) musí obsahovať hodnotu zo zoznamu kódov (indicator)</entry>
 <entry key="rule|text|R-BYS-RWD">Musí sa uviesť jazyk pre 'Miesto' (BT-133-Lot)</entry>
 <entry key="rule|text|R-BYY-BZS">'Typ klasifikácie' (BT-26(m)-Procedure) musí obsahovať hodnotu zo zoznamu kódov (classification-type)</entry>
 <entry key="rule|text|R-BZC-RE0">'Adresa na predkladanie' (BT-18-Lot) nemôže byť dlhší ako 400 znaky(-ov)</entry>
+<entry key="rule|text|R-BZI-D8T"></entry>
 <entry key="rule|text|R-BZX-QUG">Atribút 'listName' musí byť prítomný pre 'Typ údajnej nezrovnalosti' (BT-636-LotResult-List)</entry>
 <entry key="rule|text|R-C0I-53A">'Kritériá sa použijú na výber záujemcov, ktorí budú pozvaní do druhej fázy postupu' (BT-40-Lot) nie je povolené, keď: 'Podmienka účasti' (BT-809-Lot) neexistuje alebo 'Postup prebieha v po sebe nasledujúcich fázach. V každej fáze môžu byť niektorí účastníci vylúčení' (BT-52-Lot) nie je 'áno' alebo 'Druh postupu' (BT-105) nie je 'Súťažný dialóg', 'Inovatívne partnerstvo', 'Rokovacie konanie so zverejnením výzvy na súťaž/súťažné obstarávanie s rokovacím konaním', 'Iný viacfázový postup' alebo 'Užšia súťaž'</entry>
+<entry key="rule|text|R-C19-KO9">Jeden alebo viac kódov pre 'Kategória vozidla' (BT-723-LotResult) sa používa viackrát.</entry>
 <entry key="rule|text|R-C1A-QH0">'Elektronické predkladanie' (BT-17-Lot) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-C2N-R12">'Právny základ postupu' (BT-01-notice) musí obsahovať hodnotu zo zoznamu kódov (legal-basis-33)</entry>
 <entry key="rule|text|R-C2T-N1D">'PSČ' (BT-512-Business) sa nemôže opakovať</entry>
@@ -1239,6 +1271,7 @@
 <entry key="rule|text|R-C80-A4I">'Hodnota ceny' (BT-644-Lot) nie je povolené</entry>
 <entry key="rule|text|R-C87-8GT">'Identifikátor orgánu preskúmania' (BT-807-Review) nie je povolené, keď: 'Žiadosť preskúmanie alebo rozhodnutie o nej' (BT-783-Review) nie je prítomný</entry>
 <entry key="rule|text|R-C9F-E2I">'Opis zmien' (BT-141(a)-notice) môže byť len v jednom z úradných jazykov oznámenia</entry>
+<entry key="rule|text|R-C9R-N3P">Jeden alebo viac kódov pre 'Inovačné obstarávanie' (BT-776-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-C9R-U66">'Doplňujúce informácie' (BT-300-LotsGroup-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-CA0-1WZ">'Dôvod, prečo víťaz nebol vybraný' (BT-144-LotResult) je povinné, keď: 'Stav výberu víťaza' (BT-142-LotResult) je 'Nebol vybratý žiadny víťaz a súťaž je ukončená.'.</entry>
 <entry key="rule|text|R-CA6-XCV">'Typ orgánu zodpovedného za preskúmanie' (BT-799-ReviewBody) je povinné, keď: 'Žiadosť preskúmanie alebo rozhodnutie o nej' (BT-783-Review) je prítomné a je 'Rozhodnutie' a žiadosť nebola stiahnutá.</entry>
@@ -1262,6 +1295,7 @@
 <entry key="rule|text|R-CGH-LX2">Ak 'Vyhradená účasť' (BT-71) je 'Účasť je vyhradená pre organizácie vykonávajúce verejnú službu a spĺňajú ďalšie príslušné podmienky v právnych predpisoch.', potom 'Trvanie' (BT-36) musí byť kratší alebo rovný 3 rokom, alebo 'Dátum začatia' (BT-536) musí byť skôr ako 'Dátum konca trvania' (BT-537) o maximálne 3 roky</entry>
 <entry key="rule|text|R-CGK-ZAT">'Technické ID kontaktného miesta (TPO-XXX)' (OPT-201-Organization-TouchPoint) sa nemôže opakovať</entry>
 <entry key="rule|text|R-CGP-QUH">'Kupujúci si vyhradzuje právo zadať zákazku na základe pôvodných ponúk bez ďalších rokovaní' (BT-120-Lot) nie je povolené</entry>
+<entry key="rule|text|R-CH5-Q78">Jeden alebo viac kódov pre 'Hlavný dodávateľ subdodávateľovi' (OPT-301-Tenderer-MainCont) sa používa viackrát.</entry>
 <entry key="rule|text|R-CHP-9T7">'Poštová adresa' (BT-5101(b)-Procedure) nie je povolené, keď: 'Poštová adresa' (BT-5101(a)-Procedure) nie je vyplnený</entry>
 <entry key="rule|text|R-CHQ-XEL">'Dátum uzavretia zmluvy' (BT-145-Contract) musí zodpovedať tomuto vzoru: Date</entry>
 <entry key="rule|text|R-CHV-UFF">'Právny základ postupu (opis)' (BT-01(d)-Procedure) musí byť prítomný vo všetkých úradných jazykoch oznámenia</entry>
@@ -1326,15 +1360,18 @@
 <entry key="rule|text|R-D6N-X3H">'Opis zmien' (BT-141(a)-notice) musí byť prítomný vo všetkých úradných jazykoch oznámenia</entry>
 <entry key="rule|text|R-D75-CZO">'Dátum odoslania oznámenia' (BT-05(a)-notice) je povinné</entry>
 <entry key="rule|text|R-D7C-U42">'Zahraničné dotácie' (BT-682-Tender) nie je povolené, keď: Ponuka nebola podaná ani pre dávku, pre ktorú je 'Nariadenie o zahraničných dotáciách' (BT-681-Lot) nastavený na 'áno', ani pre skupinu dávok obsahujúcu dávku, pre ktorú je 'Nariadenie o zahraničných dotáciách' (BT-681-Lot) nastavený na 'áno'</entry>
+<entry key="rule|text|R-D7Z-16P">Jeden alebo viac kódov pre 'Technické ID prijatej ponuky' (OPT-320-LotResult) sa používa viackrát.</entry>
 <entry key="rule|text|R-D80-EP9">'Opis cieľa kvality' (OPT-072-Lot-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-D8A-77K">'Postup je zrýchlený' (BT-106-Procedure) je povinné, keď: 'Druh postupu' (BT-105) je 'Verejná súťaž', 'Užšia súťaž' alebo 'Rokovacie konanie so zverejnením výzvy na súťaž/súťažné obstarávanie s rokovacím konaním'.</entry>
 <entry key="rule|text|R-D8A-8PA">'Organizácia prijímajúca ponuky' (OPT-301-Part-TenderReceipt) musí zodpovedať tomuto vzoru: OrgOrTouchPointID</entry>
+<entry key="rule|text|R-D8N-S1D"></entry>
 <entry key="rule|text|R-D92-E3B">'Názov' (BT-21-LotsGroup-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-D9C-MQY">'Právny základ postupu' (BT-01-notice) musí obsahovať hodnotu zo zoznamu kódov (legal-basis-1)</entry>
 <entry key="rule|text|R-D9W-2Q2">'Kritériá sa použijú na výber záujemcov, ktorí budú pozvaní do druhej fázy postupu' (BT-40-Lot) sa nemôže opakovať</entry>
 <entry key="rule|text|R-D9Z-AZY">'Nižšia územná jednotka krajiny (NUTS)' (BT-5071-Part) nie je povolené</entry>
 <entry key="rule|text|R-DAA-F9E">'Štátna príslušnosť vlastníka' (BT-706-UBO) musí obsahovať hodnotu zo zoznamu kódov (country)</entry>
 <entry key="rule|text|R-DAK-GU1">Atribút 'listName' musí byť prítomný pre 'Typ' (BT-539-LotsGroup-List)</entry>
+<entry key="rule|text|R-DBF-8XX">Jeden alebo viac kódov pre 'Vyhradená účasť' (BT-71-Part) sa používa viackrát.</entry>
 <entry key="rule|text|R-DCI-JBD">'Približná hodnota rámcových dohôd' (BT-1118-NoticeResult) musí byť pozitívny.</entry>
 <entry key="rule|text|R-DCS-FM2">'Informácie o lehotách na preskúmanie' (BT-99-Lot) musí byť prítomný vo všetkých úradných jazykoch oznámenia</entry>
 <entry key="rule|text|R-DCV-QWD">'Žiadosť preskúmanie alebo rozhodnutie o nej' (BT-783-Review) nesmie mať na začiatku ani na konci medzery</entry>
@@ -1348,6 +1385,7 @@
 <entry key="rule|text|R-DFE-SV4">'Cieľ strategického verejného obstarávania' (BT-06-Lot) nie je povolené</entry>
 <entry key="rule|text|R-DFX-8SA">'Organizácia poskytujúca ďalšie informácie o postupy preskúmania' (OPT-301-Lot-ReviewInfo) sa nemôže opakovať</entry>
 <entry key="rule|text|R-DFY-0OU">'Skupina uchádzačov, ktorej bude zadaná zákazka, musí mať určitú právnu formu' (BT-761-Lot) sa nemôže opakovať</entry>
+<entry key="rule|text|R-DGA-09F">Jeden alebo viac kódov pre 'Identifikátor finančných prostriedkov EÚ' (BT-5011-Contract) sa používa viackrát.</entry>
 <entry key="rule|text|R-DGG-B2D">'Dátum verejného otvárania' (BT-132(d)-Lot) musí zodpovedať tomuto vzoru: Date</entry>
 <entry key="rule|text|R-DH7-Q55">'Typ klasifikácie' (BT-26(a)-Lot) musí obsahovať hodnotu zo zoznamu kódov (classification-type)</entry>
 <entry key="rule|text|R-DHB-GD6">'Povinné označenie zadávania zákaziek subdodávateľom' (BT-651-Lot) nie je povolené, keď: 'Povinnosť, ktorú musí uchádzač splniť v prípade zadania zákazky subdodávateľovi' (BT-66) nie je vyplnený</entry>
@@ -1433,7 +1471,6 @@
 <entry key="rule|text|R-EC1-IVM">'Úradný názov' (BT-500-Organization-TouchPoint) nie je povolené, keď: 'Technické ID kontaktného miesta (TPO-XXX)' (OPT-201-Organization-TouchPoint) nie je vyplnený</entry>
 <entry key="rule|text|R-EC2-RC8">'Organizácia, ktorej rozpočet sa používa na úhradu zákazky' (OPT-301-LotResult-Financing) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-ECG-BGM">'Opis' (BT-67(b)-Procedure) môže byť len v jednom z úradných jazykov oznámenia</entry>
-<entry key="rule|text|R-ECS-9RO">V prípade všetkých oznámení s rovnakým 'Identifikátor postupu' (BT-04), ak 'Typ formulára' (BT-03) je 'Zmena', 'Dátum odoslania oznámenia' (BT-05) je neskorší ako: 'Lehota na predkladanie vyjadrení záujmu' (BT-630), 'Lehota na prijímanie žiadostí o účasť' (BT-1311) alebo 'Lehota na prijímanie ponúk' (BT-131) a 'Typ formulára' (BT-03) zmeneného oznámenia je 'Súťaž', potom 'Hlavný dôvod zmeny' (BT-140) musí byť iný ako „Pôvodné oznámenie je zrušené“ a „Kupujúci má v úmysle zrušiť pôvodné oznámenie“</entry>
 <entry key="rule|text|R-EDA-JIW">'Krajina' (BT-514-Organization-TouchPoint) nie je povolené, keď: 'Úradný názov' (BT-500-Organization-TouchPoint) nie je vyplnený</entry>
 <entry key="rule|text|R-EDG-COR">'Profil kupujúceho' (BT-508-Procedure-Buyer) je povinné</entry>
 <entry key="rule|text|R-EDO-Y5P">'Štítok energetickej efektívnosti' (BT-812-LotResult) nie je povolené, keď: 'Zoznam EED' (Základ) (BT-811(a)-LotResult) nie je nastavený na 'Energetický štítok'</entry>
@@ -1501,6 +1538,7 @@
 <entry key="rule|text|R-EY9-TNA">'Hodnota najnižšej prípustnej ponuky' (BT-710-LotResult) nie je povolené, keď: 'Hodnota najvyššej prípustnej ponuky' (BT-711-LotResult) nie je vyplnený</entry>
 <entry key="rule|text|R-EYL-YTM">'Doplňujúci druh zmluvy' (BT-531-Part) musí obsahovať hodnotu zo zoznamu kódov (contract-nature)</entry>
 <entry key="rule|text|R-EYM-XDV">'Elektronická fakturácia' (BT-743-Lot) musí obsahovať hodnotu zo zoznamu kódov (einvoicing)</entry>
+<entry key="rule|text|R-EZ4-9BN">Jeden alebo viac kódov pre 'Kód cieľa kvality' (OPT-071-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-EZE-W7Q">'Poštová adresa' (BT-510(b)-UBO) sa nemôže opakovať</entry>
 <entry key="rule|text|R-EZS-9MF">'Služby vo verejnom záujme v osobnej doprave v kilometroch' (OPP-080-Tender) sa nemôže opakovať</entry>
 <entry key="rule|text|R-F0F-IJI">'Identifikátor predchádzajúceho postupu odôvodňujúceho zámer uzavrieť zmluvu' (BT-1252-Procedure) nie je povolené</entry>
@@ -1556,6 +1594,7 @@
 <entry key="rule|text|R-FIG-XB6">Ak je 'Právny základ' (BT-01) 'Smernica 2014/25/EÚ', 'Postup je zrýchlený' (BT-106) môže byť 'Áno' len ak je 'Druh postupu' (BT-105) 'Verejná súťaž', 'Užšia súťaž', 'Rokovacie konanie so zverejnením výzvy na súťaž/súťažné obstarávanie s rokovacím konaním' alebo 'Súťažný dialóg'</entry>
 <entry key="rule|text|R-FII-O9O">'Opis' (BT-762-notice) nemôže byť dlhší ako 6 000 znaky(-ov)</entry>
 <entry key="rule|text|R-FIS-JDP">'Konečný úžitkový vlastník' (OPT-160-UBO) nie je povolené</entry>
+<entry key="rule|text|R-FJC-YA8">Jeden alebo viac kódov pre 'Doplňujúci druh zmluvy' (BT-531-Part) sa používa viackrát.</entry>
 <entry key="rule|text|R-FJL-G72">'Poštová adresa' (BT-5101(b)-Part) nemôže byť dlhší ako 400 znaky(-ov)</entry>
 <entry key="rule|text|R-FJN-SJW">Ak 'Typ oznámenia' (BT-02) je 'Oznámenie o existencii kvalifikačného systému', potom 'Podtyp oznámenia' (OPP-070) musí byť 15</entry>
 <entry key="rule|text|R-FKQ-L9Q">Musí sa uviesť jazyk pre 'Opis' (BT-777-Lot)</entry>
@@ -1571,6 +1610,7 @@
 <entry key="rule|text|R-FN7-Y5E">'Adresa súťažných podkladov' (BT-15-Lot) nie je povolené</entry>
 <entry key="rule|text|R-FO2-OOM">'Alokácia príjmov' (OPP-032-Tender) sa nemôže opakovať</entry>
 <entry key="rule|text|R-FO6-V3G">'E-mail' (BT-506-Organization-Company) musí zodpovedať tomuto vzoru: Email</entry>
+<entry key="rule|text|R-FOG-SJL"></entry>
 <entry key="rule|text|R-FOQ-UWA">Musí sa uviesť jazyk pre 'Doplňujúce informácie' (BT-45-Lot)</entry>
 <entry key="rule|text|R-FPA-DWD">Ak 'Typ oznámenia' (BT-02) je 'Oznámenie o vyhlásení verejného obstarávania alebo oznámenie o koncesii – štandardný režim', potom 'Podtyp oznámenia' (OPP-070) musí byť 16, 17, 18, 19 alebo E3</entry>
 <entry key="rule|text|R-FQ2-UTZ">'Technické ID ponuky' (OPT-321-Tender) musí zodpovedať tomuto vzoru: TenderID</entry>
@@ -1591,6 +1631,7 @@
 <entry key="rule|text|R-FX1-3BK">'Organizácia poskytujúca doplňujúce informácie o postupe verejného obstarávania' (OPT-301-Part-AddInfo) sa nemôže opakovať</entry>
 <entry key="rule|text|R-FXF-GC1">'Krajina' (BT-5141-Lot) nie je povolené, keď: 'Miesto plnenia – Geografický rozsah' (BT-727-Lot) je 'Kdekoľvek' alebo 'Kdekoľvek v Európskom hospodárskom priestore'</entry>
 <entry key="rule|text|R-FXL-HEO">'Číslo kritéria na vyhodnotenie ponúk' (BT-541-LotsGroup-ThresholdNumber) sa nemôže opakovať</entry>
+<entry key="rule|text|R-FXS-FBD">Jeden alebo viac kódov pre 'Identifikátor oddielu oznámenia o preskúmaní' (BT-786-Review) sa používa viackrát.</entry>
 <entry key="rule|text|R-FXT-O0Z">'Opis' (BT-777-Lot-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-FYY-0NE">'Uchádzač musí predložiť ponuky pre všetky časti' (BT-763-Procedure) sa nemôže opakovať</entry>
 <entry key="rule|text|R-FZ8-OB8">'Dátum uverejnenia oznámenia' (OPP-123-Business) je povinné</entry>
@@ -1614,6 +1655,7 @@
 <entry key="rule|text|R-G4L-Y99">Atribút 'listName' musí byť prítomný pre 'Zoznam EED' (BT-811(a)-LotResult-List)</entry>
 <entry key="rule|text|R-G4U-DH2">'Poštová adresa' (BT-5101(b)-Procedure) sa nemôže opakovať</entry>
 <entry key="rule|text|R-G51-FB4">'Miesto plnenia – Geografický rozsah' (BT-727-Procedure) nie je povolené</entry>
+<entry key="rule|text|R-G5B-4D6">Jeden alebo viac kódov pre 'Doplňujúca klasifikácia' (BT-263-Part) sa používa viackrát.</entry>
 <entry key="rule|text|R-G6N-V7J">'Identifikátor oddielu' (BT-13716-notice) nie je povolené</entry>
 <entry key="rule|text|R-G6R-MLP">'ID dokumentu daňovej legislatívy' (OPT-111-Lot-FiscalLegis) sa nemôže opakovať</entry>
 <entry key="rule|text|R-G6W-L0L">'Zdroj dôvodov na vylúčenie' (BT-806-Procedure) musí obsahovať hodnotu zo zoznamu kódov (exclusion-grounds-source)</entry>
@@ -1641,6 +1683,7 @@
 <entry key="rule|text|R-GC6-X8V">'Opis zmien' (BT-202-Contract) musí byť prítomný vo všetkých úradných jazykoch oznámenia</entry>
 <entry key="rule|text|R-GCQ-AYE">'Ponúkajúca strana' (OPT-310-Tender) musí zodpovedať tomuto vzoru: TenderPartyID</entry>
 <entry key="rule|text|R-GCU-EMY">'Hodnota platieb na základe ponuky' (BT-779-Tender) nie je povolené</entry>
+<entry key="rule|text|R-GCW-JSQ">Jeden alebo viac kódov pre 'Špecifické opatrenie IPI' (BT-685-LotResult) sa používa viackrát.</entry>
 <entry key="rule|text|R-GDR-P7A">'Názov' (BT-632-Lot) nemôže byť dlhší ako 400 znaky(-ov)</entry>
 <entry key="rule|text|R-GE6-KC0">'Opis' (BT-745-Lot-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-GFD-SH3">'Opis' (BT-540-Lot) nemôže byť dlhší ako 6 000 znaky(-ov)</entry>
@@ -1696,6 +1739,7 @@
 <entry key="rule|text|R-GYM-04B">Musí sa uviesť jazyk pre 'Právna forma, ktorú musí mať skupina uchádzačov, ktorej bude zadaná zákazka' (BT-76-Lot)</entry>
 <entry key="rule|text|R-GYS-QL9">'Predpokladaný dátum uverejnenia oznámenia o vyhlásení verejného obstarávania v rámci tohto postupu' (BT-127-notice) nie je povolené</entry>
 <entry key="rule|text|R-H1B-C4O">Atribút 'listName' musí byť prítomný pre 'Kód na rozdelenie príjmov z predaja lístkov' (OPP-035-Tender-List)</entry>
+<entry key="rule|text|R-H1O-WM9">Jeden alebo viac kódov pre 'Jazyky, v ktorých sú súťažné podklady (alebo ich časti) neoficiálne k dispozícii' (BT-737-Part) sa používa viackrát.</entry>
 <entry key="rule|text|R-H1W-J6T">'Mechanizmus financovania' (BT-77-Lot) môže byť len v jednom z úradných jazykov oznámenia</entry>
 <entry key="rule|text|R-H1X-510">'Doplňujúce krytie kupujúceho' (BT-111-Lot) nemôže byť dlhší ako 6 000 znaky(-ov)</entry>
 <entry key="rule|text|R-H28-5VO">'Identifikátor preskúmania' (BT-784-Review) nemôže byť dlhší ako 100 znaky(-ov)</entry>
@@ -1808,6 +1852,7 @@
 <entry key="rule|text|R-I74-V9N">'Odôvodnenie, prečo nie je možné elektronické predkladanie' (BT-19-Lot) musí obsahovať hodnotu zo zoznamu kódov (no-esubmission-justification)</entry>
 <entry key="rule|text|R-I7G-1DZ">'Identifikátor časti výsledku' (BT-13713-LotResult) musí byť spojený s existujúcim 'Časť' (BT-137-Tender)</entry>
 <entry key="rule|text|R-I7I-20Q">'Vykonanie je vyhradené pre konkrétnu profesiu. Odkaz na právny základ' (OPT-070-Lot) musí byť prítomný vo všetkých úradných jazykoch oznámenia</entry>
+<entry key="rule|text|R-I7U-HEX"></entry>
 <entry key="rule|text|R-I7U-TJA">'Jazyky, v ktorých sú súťažné podklady (alebo ich časti) neoficiálne k dispozícii' (BT-737-Lot) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-I82-B1Z">Musí sa uviesť jazyk pre 'Opis' (BT-67(b)-Procedure)</entry>
 <entry key="rule|text|R-I8A-14Q">'Identifikátor finančných prostriedkov EÚ' (BT-5010-Lot) sa nemôže opakovať</entry>
@@ -1819,6 +1864,7 @@
 <entry key="rule|text|R-I9A-UIE">'Organizácia spracúvajúca ponuky' (OPT-301-Part-TenderEval) musí zodpovedať tomuto vzoru: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-I9F-1WR">'Viac podrobností o finančných prostriedkoch EÚ' (BT-6140-Lot-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-I9N-17I">'Vyžaduje sa bezpečnostná previerka' (BT-578-Lot) nesmie mať na začiatku ani na konci medzery</entry>
+<entry key="rule|text|R-IA8-2MI">Jeden alebo viac kódov pre 'Štátna príslušnosť vlastníka' (BT-706-UBO) sa používa viackrát.</entry>
 <entry key="rule|text|R-IAB-TIB">'Nižšia územná jednotka krajiny (NUTS)' (BT-507-Business) nie je povolené</entry>
 <entry key="rule|text|R-IAO-UZA">'Adresa súťažných podkladov' (BT-15-Lot) musí zodpovedať tomuto vzoru: URL</entry>
 <entry key="rule|text|R-IAP-K2Y">Ak 'Druh zmluvy' (BT-23) je 'Služby' a 'Typ klasifikácie' (BT-26) je CPV, potom 'Hlavná klasifikácia' (BT-262) musí začínať číslami 49 až 98</entry>
@@ -1836,6 +1882,7 @@
 <entry key="rule|text|R-IDO-DNT">Organizácia, ktorá koná ako hlavný dodávateľ, nemôže mať 'Ostatné kontaktné miesta'</entry>
 <entry key="rule|text|R-IDP-M6E">'Každá zmluva o poskytnutí služieb po súťaži bude zadaná jednému z víťazov súťaže' (BT-41-Lot) je povinné</entry>
 <entry key="rule|text|R-IE4-78B">'Táto časť sa vyhlási znova.' (BT-634-Lot) musí obsahovať hodnotu zo zoznamu kódov (indicator)</entry>
+<entry key="rule|text|R-IE5-RYC">Jeden alebo viac kódov pre 'Právny základ CVD na stanovenie toho, ktorá kategória postupu obstarávania sa uplatňuje' (BT-735-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-IEQ-Y52">'Výnimka z uplatnenia opatrenia IPI' (BT-687-LotResult) sa nemôže opakovať</entry>
 <entry key="rule|text|R-IEU-4Q4">'Organizácia alebo konkrétny kontaktný bod' (OPT-301-Lot-ReviewInfo-Scheme) musí obsahovať hodnotu zo zoznamu kódov (player-type)</entry>
 <entry key="rule|text|R-IF7-MO3">'Hlavná klasifikácia' (BT-262-Part) je povinné</entry>
@@ -1865,6 +1912,7 @@
 <entry key="rule|text|R-IO8-427">'Kupujúci si vyhradzuje právo zadať zákazku na základe pôvodných ponúk bez ďalších rokovaní' (BT-120-Lot) sa nemôže opakovať</entry>
 <entry key="rule|text|R-IOH-BFA">'Iné odôvodnenie' (BT-135-Procedure) sa môže vyskytovať len raz za každý jazyk</entry>
 <entry key="rule|text|R-IOS-9NX">'Opis sankcií a odmien' (OPP-034-Tender) musí byť prítomný vo všetkých úradných jazykoch oznámenia</entry>
+<entry key="rule|text|R-IOZ-EX2">Jeden alebo viac kódov pre 'Identifikátor finančných prostriedkov EÚ' (BT-5010-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-IP8-TT8">'Odôvodnenie' (BT-755-Lot) je povinné, keď: Kritériá prístupnosti nie sú zahrnuté s odôvodnením.</entry>
 <entry key="rule|text|R-IQ0-79Q">'Nižšia územná jednotka krajiny (NUTS)' (BT-5071-Procedure) musí zodpovedať jednému z kódov NUTS pre špecifikovaný 'Krajina' (BT-5141-Procedure)</entry>
 <entry key="rule|text|R-IQ6-ORT">'Webová adresa environmentálnej legislatívy' (OPT-120-Part-EnvironLegis) sa nemôže opakovať</entry>
@@ -1918,6 +1966,7 @@
 <entry key="rule|text|R-J61-TQ6">Musí sa uviesť jazyk pre 'Doplňujúce krytie kupujúceho' (BT-111-Lot)</entry>
 <entry key="rule|text|R-J67-ID9">'Druh postupu' (BT-105-Procedure) musí obsahovať hodnotu zo zoznamu kódov (procedure-type-22)</entry>
 <entry key="rule|text|R-J6A-ZY4">'Opis' (BT-122-Lot) nie je povolené</entry>
+<entry key="rule|text|R-J7E-Z3K">Jeden alebo viac kódov pre 'Zdroj dôvodov na vylúčenie' (BT-806-Procedure) sa používa viackrát.</entry>
 <entry key="rule|text|R-J7T-D1R">'Kód odôvodnenia nezverejnenia' (BT-197-notice) nie je povolené, keď: 'Pole pre neskoršie uverejnenie' (BT-195-notice) je prázdny</entry>
 <entry key="rule|text|R-J7W-X4X">'ID dokumentu pracovnej legislatívy' (OPT-113-Part-EmployLegis) sa nemôže opakovať</entry>
 <entry key="rule|text|R-J81-2RF">'Názov' (BT-632-Part) nemôže byť dlhší ako 400 znaky(-ov)</entry>
@@ -1950,6 +1999,7 @@
 <entry key="rule|text|R-JHH-8H4">'Poštová adresa' (BT-510(c)-Organization-TouchPoint) nie je povolené</entry>
 <entry key="rule|text|R-JHH-W2J">'Druh zmluvy' (BT-23-Lot) je povinné</entry>
 <entry key="rule|text|R-JHP-6IR">'Kupujúci' (OPT-300-Procedure-Buyer) sa nemôže opakovať</entry>
+<entry key="rule|text|R-JI0-FGD">Jeden alebo viac kódov pre 'Organizácia vykonávajúca platbu' (OPT-301-LotResult-Paying) sa používa viackrát.</entry>
 <entry key="rule|text|R-JJ6-NWN">'Dátum registrácie' (OPP-113-Business-European) nie je povolené, keď: Uplatňuje sa na registráciu podnikov v EÚ</entry>
 <entry key="rule|text|R-JJ9-LJU">'Typ prijatých ponúk' (BT-760-LotResult) je povinné, keď: Hodnota zvolená pre 'Stav výberu víťaza' (BT-142-LotResult) nie je rovnaká ako 'Víťaz zatiaľ nebol vybratý, ale súťaž stále prebieha.', a (hodnota zvolená pre 'Stav výberu víťaza' (BT-142-LotResult) nie je rovnaká ako 'Nebol vybratý žiadny víťaz a súťaž je ukončená.' alebo 'Dôvod, prečo víťaz nebol vybraný' (BT-144-LotResult) nie je rovnaká ako 'Neboli prijaté žiadne ponuky, žiadosti o účasť ani projekty'), a (nejde o zmluvu v rámci 'Rámcová dohoda, bez opätovného vyhlásenia súťaže').</entry>
 <entry key="rule|text|R-JJO-Y8P">Atribút 'schemeName' musí byť prítomný pre 'Registračné číslo' (BT-501-Business-National-Scheme)</entry>
@@ -1976,6 +2026,7 @@
 <entry key="rule|text|R-JQM-K79">'Poštová adresa' (BT-5101(a)-Part) sa nemôže opakovať</entry>
 <entry key="rule|text|R-JRA-L3U">'Predpokladané príjmy plynúce od kupujúceho, ktorý udelil koncesiu' (BT-160-Tender-Currency) musí obsahovať hodnotu zo zoznamu kódov (currency)</entry>
 <entry key="rule|text|R-JS1-NVO">'Typ klasifikácie' (BT-26(m)-Part) musí obsahovať hodnotu zo zoznamu kódov (classification-type)</entry>
+<entry key="rule|text|R-JS4-9RM">Jeden alebo viac kódov pre 'Poskytovateľ obstarávacích služieb' (OPT-300-Procedure-SProvider) sa používa viackrát.</entry>
 <entry key="rule|text|R-JS4-MVI">Štatistika prijatých ponúk: 'Prijaté ponuky alebo žiadosti o účasť' (BT-146) nesmie byť nižší ako súčet prijatých neprípustných ponúk (BT-741) a doručených neoverených ponúk (BT-742)</entry>
 <entry key="rule|text|R-JSY-DPU">'Postup sa uskutoční v postupných fázach. Po druhej fáze môžu byť v každej nasledujúcej fáze niektorí účastníci vylúčení.' (BT-52-Lot) sa nemôže opakovať</entry>
 <entry key="rule|text|R-JT4-6G1">'Poštová adresa' (BT-510(c)-Business) nie je povolené, keď: 'Poštová adresa' (BT-510(b)-Business) nie je vyplnený</entry>
@@ -1983,6 +2034,7 @@
 <entry key="rule|text|R-JU1-PZN">'Minimálny počet záujemcov, ktorí budú pozvaní do druhej fázy postupu' (BT-50-Lot) je povinné, keď: 'Druh postupu' (BT-105) nie je 'Verejná súťaž', 'Iný jednofázový postup' alebo 'Rokovacie konanie bez zverejnenia výzvy na súťaž'.</entry>
 <entry key="rule|text|R-JU4-93S">'Doba, počas ktorej musí ponuka zostať platná' (BT-98-Lot) je povinné, keď: 'Druh postupu' (BT-105-Procedure) je 'Verejná súťaž'</entry>
 <entry key="rule|text|R-JUK-VQC">'Fax' (BT-739-Business) musí zodpovedať tomuto vzoru: PhoneNumber</entry>
+<entry key="rule|text|R-JV0-5SU">Jeden alebo viac kódov pre 'Právny základ CVD na stanovenie toho, ktorá kategória postupu obstarávania sa uplatňuje' (BT-735-LotResult) sa používa viackrát.</entry>
 <entry key="rule|text|R-JVA-772">'Vyhradená účasť' (BT-71-Part) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-JVP-HA1">'Opis' (BT-24-Procedure-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-JVS-OT0">'Centrálna obstarávacia organizácia, ktorá zadáva verejné zákazky alebo uzatvára rámcové dohody na stavebné práce, dodávky tovaru alebo služby určené pre iných kupujúcich' (OPP-051-Organization) musí obsahovať hodnotu zo zoznamu kódov (indicator)</entry>
@@ -1995,6 +2047,7 @@
 <entry key="rule|text|R-JY1-HQZ">'Počet sťažovateľov' (BT-712(a)-LotResult) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-JY3-XUO">'Jazyky, v ktorých sú súťažné podklady (alebo ich časti) neoficiálne k dispozícii' (BT-737-Part) sa nemôže opakovať</entry>
 <entry key="rule|text|R-JY6-ZCA">'Uplatňuje sa dynamický nákupný systém' (BT-766-Lot) nie je povolené</entry>
+<entry key="rule|text|R-JZ8-LHZ"></entry>
 <entry key="rule|text|R-JZT-ARM">Musí sa uviesť jazyk pre 'Odôvodnenie neuvedenia váhy pri kritériách na vyhodnotenie ponúk' (BT-733-LotsGroup)</entry>
 <entry key="rule|text|R-K2B-HVV">'Doplňujúce informácie' (BT-772-Lot) sa môže vyskytovať len raz za každý jazyk</entry>
 <entry key="rule|text|R-K2D-YUJ">Ak 'Typ oznámenia' (BT-02) je 'Oznámenie o úprave zmluvy', potom 'Podtyp oznámenia' (OPP-070) musí byť 38, 39 alebo 40</entry>
@@ -2018,6 +2071,7 @@
 <entry key="rule|text|R-K82-PDC">Atribút 'currencyID' musí byť prítomný pre 'Maximálna hodnota rámcovej dohody' (BT-271-LotsGroup-Currency)</entry>
 <entry key="rule|text|R-K83-E0W">'Typ nezrovnalosti podľa preskúmania' (BT-791-Review) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-K8J-Z02">'Identifikátor zmluvy' (BT-150-Contract) nemôže byť dlhší ako 100 znaky(-ov)</entry>
+<entry key="rule|text|R-K9C-3NQ">Jeden alebo viac kódov pre 'Typ prostriedku nápravy podľa preskúmania' (BT-792-Review) sa používa viackrát.</entry>
 <entry key="rule|text|R-K9C-M9T">'Každá zmluva o poskytnutí služieb po súťaži bude zadaná jednému z víťazov súťaže' (BT-41-Lot) musí obsahovať hodnotu zo zoznamu kódov (indicator)</entry>
 <entry key="rule|text|R-K9F-94S">'Popis výberového kritéria' (BT-750-Lot) nie je povolené</entry>
 <entry key="rule|text|R-K9N-G9A">'Odôvodnenie trvania rámcovej dohody' (BT-109-Lot) nie je povolené, keď: Trvanie časti musí byť dlhšie ako 4 roky</entry>
@@ -2035,6 +2089,7 @@
 <entry key="rule|text|R-KCK-FII">'Opis zmien' (BT-141(a)-notice) nie je povolené, keď: 'Identifikátor oddielu' (BT-13716-notice) nie je vyplnený</entry>
 <entry key="rule|text|R-KCP-BOB">Atribút 'schemeName' musí byť prítomný pre 'Organizácia, ktorá plní túto úlohu' (OPT-300-Contract-Signatory-Scheme)</entry>
 <entry key="rule|text|R-KDE-3U3">Atribút 'schemeName' musí byť prítomný pre 'Identifikátor orgánu preskúmania' (BT-807-Review-Scheme)</entry>
+<entry key="rule|text|R-KDN-YQK"></entry>
 <entry key="rule|text|R-KDS-XM8">'Organizácia pre preskúmanie' (OPT-301-Lot-ReviewOrg) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-KDT-87Z">Atribút 'listName' musí byť prítomný pre 'Postup je zrýchlený' (BT-106-Procedure-List)</entry>
 <entry key="rule|text|R-KDY-JH5">'Veľkosť hospodárskeho subjektu' (BT-165-Organization-Company) sa nemôže opakovať</entry>
@@ -2154,6 +2209,7 @@
 <entry key="rule|text|R-LRO-7N2">Ak 'Typ oznámenia' (BT-02) je 'Oznámenie o výsledku súťaže návrhov', potom 'Podtyp oznámenia' (OPP-070) musí byť 36 alebo 37</entry>
 <entry key="rule|text|R-LRR-EKP">'Mechanizmus financovania' (BT-77-Lot) sa môže vyskytovať len raz za každý jazyk</entry>
 <entry key="rule|text|R-LS1-XHT">'Opis' (BT-24-Procedure) môže byť len v jednom z úradných jazykov oznámenia</entry>
+<entry key="rule|text|R-LSI-MIJ">Jeden alebo viac kódov pre 'Dôvod zmeny' (BT-200-Contract) sa používa viackrát.</entry>
 <entry key="rule|text|R-LSL-GT5">'Telefón' (BT-503-UBO) sa nemôže opakovať</entry>
 <entry key="rule|text|R-LSQ-KB2">Hodnoty pre poradie dôležitosti v 'Číslo kritéria na vyhodnotenie ponúk' (BT-541) musia byť celé čísla</entry>
 <entry key="rule|text|R-LSR-W0O">'Varianty' (BT-63-Lot) musí obsahovať hodnotu zo zoznamu kódov (permission)</entry>
@@ -2175,6 +2231,7 @@
 <entry key="rule|text|R-LWO-QQO">Ak 'Vyhradená účasť' (BT-71) je 'Účasť je vyhradená pre organizácie vykonávajúce verejnú službu a spĺňajú ďalšie príslušné podmienky v právnych predpisoch.', potom 'Trvanie' (BT-36) musí byť kratší alebo rovný 3 rokom, alebo 'Dátum začatia' (BT-536) musí byť skôr ako 'Dátum konca trvania' (BT-537) o maximálne 3 roky</entry>
 <entry key="rule|text|R-LX4-GC8">'Postup sa uskutoční v postupných fázach. Po druhej fáze môžu byť v každej nasledujúcej fáze niektorí účastníci vylúčení.' (BT-52-Lot) nie je povolené, keď: 'Druh postupu' (BT-105) je 'Verejná súťaž' alebo 'Iný jednofázový postup' alebo 'Rokovacie konanie bez zverejnenia výzvy na súťaž'</entry>
 <entry key="rule|text|R-LY5-Y08">'Kontaktné miesto' (BT-502-Organization-Company) sa nemôže opakovať</entry>
+<entry key="rule|text|R-LYL-6W2"></entry>
 <entry key="rule|text|R-LYN-FA4">'Organizácia prijímajúca ponuky' (OPT-301-Part-TenderReceipt) nie je povolené</entry>
 <entry key="rule|text|R-LYW-6GA">'Doplňujúce informácie' (BT-728-Part) môže byť len v jednom z úradných jazykov oznámenia</entry>
 <entry key="rule|text|R-LZZ-5XE">'Fax' (BT-739-UBO) nie je povolené, keď: 'Úradný názov' (BT-500-UBO) nie je vyplnený</entry>
@@ -2182,6 +2239,7 @@
 <entry key="rule|text|R-M0D-1YQ">Atribút 'listName' musí byť prítomný pre 'Odôvodnenie, prečo nie je možné elektronické predkladanie' (BT-19-Lot-List)</entry>
 <entry key="rule|text|R-M0R-60V">'PSČ' (BT-5121-Lot) nie je povolené, keď: 'Mesto' (BT-5131) nie je vyplnený</entry>
 <entry key="rule|text|R-M0S-4UQ">'Dátum stiahnutia žiadosti o preskúmanie' (BT-797-Review) nie je povolené, keď: 'Stiahnutie žiadosti o preskúmanie' (BT-796-Review) nie je nastavený na 'áno'</entry>
+<entry key="rule|text|R-M0W-ZDV">Jeden alebo viac kódov pre 'Jazyky, v ktorých sú súťažné podklady oficiálne k dispozícii' (BT-708-Part) sa používa viackrát.</entry>
 <entry key="rule|text|R-M0Y-T7P">'Dátum výberu víťaza' (BT-1451-Contract) nie je povolené, keď: 'Technické ID zmluvy' (OPT-316-Contract) nie je vyplnený</entry>
 <entry key="rule|text|R-M1R-PVG">'Nižšia územná jednotka krajiny (NUTS)' (BT-507-Organization-TouchPoint) je povinné, keď: 'Krajina' (BT-514-Organization-TouchPoint) má kódy NUTS.</entry>
 <entry key="rule|text|R-M1W-HGJ">'Opis' (BT-554-Tender) môže byť len v jednom z úradných jazykov oznámenia</entry>
@@ -2233,6 +2291,7 @@
 <entry key="rule|text|R-MJ6-YA8">'Maximálny počet účastníkov' (BT-113-Lot) musí byť väčšie alebo sa rovnať 0. 'Maximálny počet účastníkov' (BT-113-Lot) musí byť menšie alebo sa rovnať 9999</entry>
 <entry key="rule|text|R-MJS-M95">'Opis metódy, ktorá sa má použiť, keď váhu nemožno vyjadriť pomocou kritérií' (BT-543-LotsGroup) nie je povolené, keď: 'Číslo kritéria na vyhodnotenie ponúk' (BT-541-LotsGroup) nie je prázdny</entry>
 <entry key="rule|text|R-MKN-TDC">'Činnosť verejného obstarávateľa' (BT-10-Procedure-Buyer) musí obsahovať hodnotu zo zoznamu kódov (authority-activity)</entry>
+<entry key="rule|text|R-MKU-QPQ">Jeden alebo viac kódov pre 'Typ nezrovnalosti podľa preskúmania' (BT-791-Review) sa používa viackrát.</entry>
 <entry key="rule|text|R-MKU-T6V">'PSČ' (OPP-111-Business) je povinné, keď: 'Registračné číslo' (BT-501-Business-European) je vyplnený.</entry>
 <entry key="rule|text|R-MKV-GB2">'Typ klasifikácie' (BT-26(m)-Lot) nie je povolené, keď: 'Hlavná klasifikácia' (BT-262-Lot) nie je vyplnený</entry>
 <entry key="rule|text|R-MLA-LYX">'Koncový bod výmeny informácií (URL)' (BT-509-Organization-TouchPoint) sa nemôže opakovať</entry>
@@ -2274,6 +2333,7 @@
 <entry key="rule|text|R-MXP-FJO">'Adresa na predkladanie' (BT-18-Lot) musí zodpovedať tomuto vzoru: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Charakter dopravných služieb' (OPP-040-Procedure) sa nemôže opakovať</entry>
 <entry key="rule|text|R-MY2-0SB">'Technické ID zmluvy' (OPT-316-Contract) musí zodpovedať tomuto vzoru: ContractID</entry>
+<entry key="rule|text|R-MYC-2V3">'Hlavná klasifikácia' (BT-262-Lot) a 'Doplňujúca klasifikácia' (BT-263-Lot) musí byť iný</entry>
 <entry key="rule|text|R-MYZ-6HR">'Uplatňujú sa opatrenia nástroja medzinárodného obstarávania' (BT-684-Lot) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-MZJ-ZZT">Atribút 'listName' musí byť prítomný pre 'Charakter dopravných služieb' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Maximálna hodnota rámcovej dohody' (BT-709-LotResult) nie je povolené, keď: Nie je zahrnutá žiadna rámcová dohoda</entry>
@@ -2302,6 +2362,7 @@
 <entry key="rule|text|R-N84-P14">'Maximálna hodnota rámcovej dohody' (BT-271-Procedure) sa nemôže opakovať</entry>
 <entry key="rule|text|R-N8K-ETT">'Maximálna hodnota rámcových dohôd v tomto oznámení' (BT-118-NoticeResult) nie je povolené</entry>
 <entry key="rule|text|R-N8L-J6D">'Opis' (BT-95-Lot) nie je povolené, keď: 'Toto je opakujúce sa verejné obstarávanie' (BT-94-Lot) nie je 'áno'</entry>
+<entry key="rule|text|R-N8O-ZTD">Jeden alebo viac kódov pre 'Vyhradená účasť' (BT-71-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-N8R-LJM">'Uplatnenie kritérií prístupnosti pre osoby so zdravotným postihnutím, uvedených v technických špecifikáciách' (BT-754-Lot) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-N8Z-537">'Víťaz je kótovaný na regulovanom trhu' (BT-746-Organization) sa nemôže opakovať</entry>
 <entry key="rule|text|R-N98-U8D">'Skupina nezverejnených informácií' (BT-195-notice) sa nemôže opakovať</entry>
@@ -2321,6 +2382,7 @@
 <entry key="rule|text|R-NC5-EDU">'Právny základ postupu' (BT-01-notice) musí obsahovať hodnotu zo zoznamu kódov (legal-basis-4)</entry>
 <entry key="rule|text|R-NCJ-HEI">'Odkaz na zmluvu' (OPT-315-LotResult) nie je povolené, keď: 'Stav výberu víťaza' (BT-142-LotResult) nie je 'Bol vybratý aspoň jeden víťaz.'; 'Technické ID výsledku časti (RES-XXX)' (OPT-322) nie je vyplnený</entry>
 <entry key="rule|text|R-ND0-BYD">'Internetová adresa' (BT-505-Organization-Company) sa nemôže opakovať</entry>
+<entry key="rule|text|R-NDT-RX2"></entry>
 <entry key="rule|text|R-NDZ-7WH">'Identifikátor žiadateľa o preskúmanie' (BT-808-Review) nie je povolené, keď: 'Žiadosť preskúmanie alebo rozhodnutie o nej' (BT-783-Review) nie je prítomný</entry>
 <entry key="rule|text|R-NE3-BFZ">'Doplňujúci druh zmluvy' (BT-531-Procedure) nie je povolené, keď: 'Druh zmluvy' (BT-23-Procedure) nie je vyplnený</entry>
 <entry key="rule|text|R-NEB-QC8">'Poštová adresa' (BT-510(b)-Organization-TouchPoint) nie je povolené</entry>
@@ -2335,18 +2397,17 @@
 <entry key="rule|text|R-NGI-VCO">'Typ poskytovanej služby' (OPT-030-Procedure-SProvider) sa nemôže opakovať</entry>
 <entry key="rule|text|R-NGV-GYI">'Elektronická aukcia sa uskutočňuje na tejto adrese' (BT-123-Lot) nie je povolené, keď: 'Použije sa elektronická aukcia' (BT-767-Lot) nie je 'áno'</entry>
 <entry key="rule|text|R-NGY-CKS">Musí sa uviesť jazyk pre 'Názov preskúmania' (BT-788-Review)</entry>
-<entry key="rule|text|R-NHJ-EEF">Ak 'Právny základ' (BT-01) je 'Smernica 2014/24/EÚ' alebo 'Nariadenie (EÚ, Euratom) 2018/1046' a 'Typ oznámenia' (BT-02) je 'Oznámenie o vyhlásení verejného obstarávania alebo oznámenie o koncesii – štandardný režim' a 'Druh postupu' (BT-105) je 'Užšia súťaž', potom 'Minimálny počet záujemcov, ktorí budú pozvaní do druhej fázy postupu' (BT-50) musí byť väčší ako 4</entry>
 <entry key="rule|text|R-NHL-J8N">'Maximálna hodnota rámcovej dohody' (BT-271-Lot) nie je povolené, keď: V danej časti neexistuje rámcová dohoda</entry>
 <entry key="rule|text|R-NHM-QS9">'Názov' (BT-21-Procedure) nie je povolené</entry>
 <entry key="rule|text|R-NHR-1G9">'Uplatňujú sa opatrenia nástroja medzinárodného obstarávania' (BT-684-Lot) sa nemôže opakovať</entry>
 <entry key="rule|text|R-NHX-M6G">Musí sa uviesť jazyk pre 'Opis' (BT-762-notice)</entry>
+<entry key="rule|text|R-NI6-766">Jeden alebo viac kódov pre 'Doplňujúca klasifikácia' (BT-263-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-NIF-YFB">'E-mail' (BT-506-Organization-TouchPoint) sa nemôže opakovať</entry>
 <entry key="rule|text|R-NII-VGS">'Maximálna hodnota rámcových dohôd v tejto skupine častí' (BT-156-NoticeResult) sa nemôže opakovať</entry>
 <entry key="rule|text|R-NIK-TDL">'Doplňujúci druh zmluvy' (BT-531-Lot) nie je povolené</entry>
 <entry key="rule|text|R-NJ3-HMC">'Názov uverejnenia' (OPP-120-Business) je povinné</entry>
 <entry key="rule|text|R-NJF-SY5">'Kód na rozdelenie príjmov z predaja lístkov' (OPP-035-Tender) nie je povolené</entry>
 <entry key="rule|text|R-NJK-AW2">'Popis možností' (BT-54-Lot) sa môže vyskytovať len raz za každý jazyk</entry>
-<entry key="rule|text|R-NK0-YUT">Ak 'Právny základ' (BT-01) je 'Smernica 2014/24/EÚ' a 'Typ oznámenia' (BT-02) je 'Oznámenie o vyhlásení verejného obstarávania alebo oznámenie o koncesii – štandardný režim' a 'Druh postupu' (BT-105) je 'Inovatívne partnerstvo', potom 'Minimálny počet záujemcov, ktorí budú pozvaní do druhej fázy postupu' (BT-50) musí byť väčší ako 2</entry>
 <entry key="rule|text|R-NKJ-0QQ">'Činnosť obstarávateľa' (BT-610-Procedure-Buyer) je povinné</entry>
 <entry key="rule|text|R-NLB-1WP">'Doba, počas ktorej musí ponuka zostať platná' (OPA-98-Lot-Number) nie je povolené, keď: Hodnota 'Druh postupu' (BT-105) nie je rovná 'Verejná súťaž' alebo 'Iný jednofázový postup'</entry>
 <entry key="rule|text|R-NM6-ZNV">'Inovačné obstarávanie' (BT-776-Lot) sa nemôže opakovať</entry>
@@ -2356,11 +2417,13 @@
 <entry key="rule|text|R-NO4-JU5">'Zahraničné dotácie' (BT-682-Tender) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-NO5-2UV">'Zoznam EED (základ)' (BT-811(a)-Lot) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-NPA-RR6">'Opis' (BT-732-Lot-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
+<entry key="rule|text|R-NPB-DVC"></entry>
 <entry key="rule|text|R-NQR-1YP">'Identifikátor postupu' (BT-04-notice) je povinné</entry>
 <entry key="rule|text|R-NQS-0BU">'Centrálna obstarávacia organizácia, ktorá obstaráva dodávky tovaru a/alebo služby určené pre iných kupujúcich' (OPP-052-Organization) musí obsahovať hodnotu zo zoznamu kódov (indicator)</entry>
 <entry key="rule|text|R-NR2-XSY">'Toto oznámenie obsahuje informácie týkajúce sa' (OPP-100-Business) sa nemôže opakovať</entry>
 <entry key="rule|text|R-NRA-9OD">'Technické ID organizácie (ORG-XXX)' (OPT-200-Organization-Company) musí zodpovedať tomuto vzoru: OrganizationID</entry>
 <entry key="rule|text|R-NRM-M6T">'Opis' (BT-24-Lot) musí byť prítomný vo všetkých úradných jazykoch oznámenia</entry>
+<entry key="rule|text|R-NRO-EET"></entry>
 <entry key="rule|text|R-NRP-9LX">'Doplňujúce informácie' (BT-300-Procedure) môže byť len v jednom z úradných jazykov oznámenia</entry>
 <entry key="rule|text|R-NS6-OYF">'Miesto plnenia – Geografický rozsah' (BT-727-Part) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-NSE-K67">'Viac podrobností o finančných prostriedkoch EÚ' (BT-6140-Lot) nie je povolené</entry>
@@ -2406,7 +2469,9 @@
 <entry key="rule|text|R-O6D-MVO">'Názov' (BT-21-Procedure-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-O6I-37D">'Vykonanie je vyhradené pre konkrétnu profesiu. Odkaz na právny základ' (OPT-070-Lot) je povinné, keď: 'Plnenie zmluvy sa musí vykonať v rámci programov chránených pracovísk' (BT-736-Lot) je 'áno'.</entry>
 <entry key="rule|text|R-O7H-UC3">'Opis metódy, ktorá sa má použiť, keď váhu nemožno vyjadriť pomocou kritérií' (BT-543-LotsGroup) musí byť prítomný vo všetkých úradných jazykoch oznámenia</entry>
+<entry key="rule|text|R-O7M-33I">Jeden alebo viac kódov pre 'Identifikátor predchádzajúceho oznámenia o udelení zmluvy' (BT-1501(n)-Contract) sa používa viackrát.</entry>
 <entry key="rule|text|R-O7T-C62">Štatistika prijatých ponúk: Celkový počet prijatých 'Ponuky' (BT-759-LotResult[BT-760-LotResult = tenders]) musí byť najmenej 1, ak bola zákazka pridelená a bola podpísaná aspoň 1 zmluva</entry>
+<entry key="rule|text|R-O7Z-LMR"></entry>
 <entry key="rule|text|R-O8D-DU9">'Trvanie' (BT-36-Part-Unit) musí obsahovať hodnotu zo zoznamu kódov (duration-unit)</entry>
 <entry key="rule|text|R-O8T-P6S">'Názov' (BT-734-LotsGroup) sa môže vyskytovať len raz za každý jazyk</entry>
 <entry key="rule|text|R-O9X-JA8">'Opis' (BT-540-Lot) nie je povolené</entry>
@@ -2452,6 +2517,7 @@
 <entry key="rule|text|R-OO2-8CS">'PSČ' (BT-512-Organization-Company) je povinné, keď: Krajina organizácie (BT-514-Organization-Company) používa poštové smerové čísla</entry>
 <entry key="rule|text|R-OO4-S8S">'Dôvody stiahnutia žiadosti o preskúmanie' (BT-798-Review-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-OOP-5JO">'Predpokladaná hodnota bez DPH' (BT-27-LotsGroup) sa nemôže opakovať</entry>
+<entry key="rule|text|R-OOW-K37">Jeden alebo viac kódov pre 'Identifikátor oddielu' (BT-13716-notice) sa používa viackrát.</entry>
 <entry key="rule|text|R-OP5-SFT">'Popis dôvodov vylúčenia' (BT-67(b)-Procedure-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-OPB-4YL">'Popis možností' (BT-54-Lot) nie je povolené</entry>
 <entry key="rule|text|R-OPL-XZL">'Dátum registrácie' (OPP-113-Business-European) musí zodpovedať tomuto vzoru: Date</entry>
@@ -2467,12 +2533,14 @@
 <entry key="rule|text|R-OTN-KIC">'Iné odôvodnenie' (BT-135-Procedure) nie je povolené</entry>
 <entry key="rule|text|R-OTT-AB2">'Lehota na doručenie odpovedí' (BT-800(t)-Lot) nie je povolené</entry>
 <entry key="rule|text|R-OUJ-1QW">'Lehota na získanie bezpečnostnej previerky' (BT-78-Lot) sa nemôže opakovať</entry>
+<entry key="rule|text|R-OUU-3K9">Jeden alebo viac kódov pre 'Typ prijatých ponúk' (BT-760-LotResult) sa používa viackrát.</entry>
 <entry key="rule|text|R-OVA-H2C">Ak 'Podtyp oznámenia' (OPP-070) je 'T02', potom 'Stav výberu víťaza' (BT-142-LotResult) musí byť 'Bol vybratý aspoň jeden víťaz.'</entry>
 <entry key="rule|text|R-OVA-HI2">'Skupina uchádzačov, ktorej bude zadaná zákazka, musí mať určitú právnu formu' (BT-761-Lot) nie je povolené</entry>
 <entry key="rule|text|R-OVA-Z75">'Program súvisiaci s finančnými prostriedkami EÚ' (BT-7220-Lot) musí obsahovať hodnotu zo zoznamu kódov (eu-programme)</entry>
 <entry key="rule|text|R-OVZ-GEM">'Opis' (BT-09(b)-Procedure) je povinné, keď: 'Uplatniteľné cezhraničné právne predpisy' (BT-09(a)-Procedure) je vyplnený.</entry>
 <entry key="rule|text|R-OW7-8QY">'Právny základ postupu' (BT-01-notice) musí obsahovať hodnotu zo zoznamu kódov (legal-basis-26)</entry>
 <entry key="rule|text|R-OWD-66B">Atribút 'listName' musí byť prítomný pre 'Typ kupujúceho podľa právnych predpisov' (BT-11-Procedure-Buyer-List)</entry>
+<entry key="rule|text|R-OWU-D67">Jeden alebo viac kódov pre 'Odvetvie činnosti' (OPP-105-Business) sa používa viackrát.</entry>
 <entry key="rule|text|R-OWX-IL9">'Technické ID prijatej ponuky' (OPT-320-LotResult) nie je povolené</entry>
 <entry key="rule|text|R-OXE-TG2">Vedľajší uchádzač nemôže konať ako 'Organizácia poskytujúca ďalšie informácie o postupy preskúmania'</entry>
 <entry key="rule|text|R-OXK-VNA">'Poštová adresa' (BT-510(c)-UBO) sa nemôže opakovať</entry>
@@ -2557,6 +2625,8 @@
 <entry key="rule|text|R-PJD-QD1">'Typ klasifikácie' (BT-26(a)-Procedure) musí obsahovať hodnotu zo zoznamu kódov (classification-type)</entry>
 <entry key="rule|text|R-PJF-HTA">'Dátum konca trvania' (BT-537-Lot) nie je povolené, keď: 'Dátum začatia' (BT-536-Lot) a 'Iné trvanie' (BT-538-Lot) sú prítomné, alebo 'Dátum začatia' (BT-536-Lot) a 'Trvanie' (BT-36-Lot) sú prítomné, alebo 'Iné trvanie' (BT-538-Lot) je prítomný a rovný 'Neobmedzený'</entry>
 <entry key="rule|text|R-PJU-PM5">Atribút 'listName' musí byť prítomný pre 'Kód požiadaviek na plnenie' (OPT-060-Lot-List)</entry>
+<entry key="rule|text|R-PJV-Y9S"></entry>
+<entry key="rule|text|R-PJW-Z6O">Jeden alebo viac kódov pre 'Organizácia, ktorá plní túto úlohu' (OPT-302-Organization) sa používa viackrát.</entry>
 <entry key="rule|text|R-PJX-WS0">Hodnoty pre poradie dôležitosti v 'Číslo kritéria na vyhodnotenie ponúk' (BT-541) musia byť celé čísla</entry>
 <entry key="rule|text|R-PK3-69D">Atribút 'listName' musí byť prítomný pre 'Iné trvanie' (BT-538-Lot-List)</entry>
 <entry key="rule|text|R-PL0-I58">'Typ poskytovanej služby' (OPT-030-Procedure-SProvider) je povinné, keď: Poskytovateľ služieb je identifikovaný.</entry>
@@ -2571,6 +2641,7 @@
 <entry key="rule|text|R-PPJ-5TI">'Poštová adresa' (BT-5101(c)-Procedure) sa nemôže opakovať</entry>
 <entry key="rule|text|R-PPJ-YHZ">'Právny základ postupu' (BT-01-notice) musí obsahovať hodnotu zo zoznamu kódov (legal-basis-x02)</entry>
 <entry key="rule|text|R-PQ5-GN0">'Jazyky, v ktorých možno predložiť ponuky alebo žiadosti o účasť' (BT-97-Lot) nesmie mať na začiatku ani na konci medzery</entry>
+<entry key="rule|text|R-PQC-1EJ">'Program súvisiaci s finančnými prostriedkami EÚ' (BT-7220-Lot) nie je povolené, keď: expression|name|933</entry>
 <entry key="rule|text|R-PQX-OB8">'Lehota na prijímanie žiadostí o účasť' (BT-1311) musí byť rovnaký ako 'Dátum konca trvania' (BT-537) v prípade dynamického nákupného systému</entry>
 <entry key="rule|text|R-PR7-YHL">'Hodnota subdodávky' (BT-553-Tender-Currency) musí obsahovať hodnotu zo zoznamu kódov (currency)</entry>
 <entry key="rule|text|R-PRU-G8G">'Organizácia prijímajúca ponuky' (OPT-301-Lot-TenderReceipt) nie je povolené</entry>
@@ -2690,6 +2761,7 @@
 <entry key="rule|text|R-QTW-KPY">'Registračné číslo' (BT-501-Business-European) nie je povolené</entry>
 <entry key="rule|text|R-QU2-JJ2">Vedľajší uchádzač nemôže konať ako 'Organizácia podpisujúca zmluvu'</entry>
 <entry key="rule|text|R-QUR-467">'Názov' (BT-21-Procedure) je povinné</entry>
+<entry key="rule|text|R-QUV-5GN">Jeden alebo viac kódov pre 'Zahrnuté časti' (BT-1375-Procedure) sa používa viackrát.</entry>
 <entry key="rule|text|R-QV7-V0B">'Odôvodnenie trvania rámcovej dohody' (BT-109-Lot) je povinné, keď: Doba trvania časti nie je dlhšia ako 7 rokov.</entry>
 <entry key="rule|text|R-QVH-SKK">Každý príjemca ponuky (OPT-301-Lot-TenderReceipt) alebo (OPT-301-Part-TenderReceipt) musí zodpovedať jednému z ostatných kontaktných miest (OPT-201-Organization-Touchpoint) vymedzených organizácií (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-QVU-VYH">'Počet sťažovateľov' (BT-712(a)-LotResult) nie je povolené</entry>
@@ -2704,6 +2776,7 @@
 <entry key="rule|text|R-QZ8-IC0">'Dátum uverejnenia oznámenia' (OPP-123-Business) musí zodpovedať tomuto vzoru: Date</entry>
 <entry key="rule|text|R-QZB-ETK">'Obmedzený prístup k súťažným podkladom' (BT-14-Part) sa nemôže opakovať</entry>
 <entry key="rule|text|R-QZO-2Q1">'ID dokumentov o nákupe' (OPT-140-Part) nie je povolené</entry>
+<entry key="rule|text|R-QZV-MQW">Jeden alebo viac kódov pre 'Subdodávateľ' (OPT-301-Tenderer-SubCont) sa používa viackrát.</entry>
 <entry key="rule|text|R-R0C-TRC">'Právny základ CVD na stanovenie toho, ktorá kategória postupu obstarávania sa uplatňuje' (BT-735-Lot) sa nemôže opakovať</entry>
 <entry key="rule|text|R-R0J-MWK">'Trvanie zmluvy sa predlžuje z dôvodu základných aktív potrebných na poskytovanie služby' (OPP-020-Contract) musí obsahovať hodnotu zo zoznamu kódov (indicator)</entry>
 <entry key="rule|text|R-R15-KUU">'Doplňujúce informácie' (BT-45-Lot-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
@@ -2869,8 +2942,10 @@
 <entry key="rule|text|R-SRL-CUE">Atribút 'currencyID' musí byť prítomný pre 'Sankcie v súvislosti s ponukou' (BT-782-Tender-Currency)</entry>
 <entry key="rule|text|R-SRM-SIE">'Ponuka bola zaradená do poradia' (BT-1711-Tender) musí obsahovať hodnotu zo zoznamu kódov (indicator)</entry>
 <entry key="rule|text|R-SRT-IVR">'Iné odôvodnenie' (BT-135-Procedure) môže byť len v jednom z úradných jazykov oznámenia</entry>
+<entry key="rule|text|R-SRW-OX5"></entry>
 <entry key="rule|text|R-SRY-PPE">'Existuje maximálny počet záujemcov, ktorí budú pozvaní do druhej fázy postupu' (BT-661-Lot) sa nemôže opakovať</entry>
 <entry key="rule|text|R-SS6-YEM">'Dátum opravy súťažných podkladov' (BT-719-notice) musí zodpovedať tomuto vzoru: Date</entry>
+<entry key="rule|text|R-SS8-TXS"></entry>
 <entry key="rule|text|R-SSR-MQA">Všetky hodnoty pre poradie dôležitosti v 'Číslo kritéria na vyhodnotenie ponúk' (BT-541) musia byť menšie alebo rovné celkovému počtu výskytov</entry>
 <entry key="rule|text|R-ST8-ZKH">'Iné trvanie' (BT-538-Lot) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-STU-Y0J">'Názov' (BT-21-LotsGroup) nie je povolené</entry>
@@ -2945,7 +3020,6 @@
 <entry key="rule|text|R-THI-6J9">'Obmedzený prístup k súťažným podkladom' (BT-14-Part) nie je povolené</entry>
 <entry key="rule|text|R-THN-2EH">'Organizácia poskytujúca ďalšie informácie o postupy preskúmania' (OPT-301-Lot-ReviewInfo) je povinné, keď: 'Informácie o lehotách na preskúmanie' (BT-99-Lot) nie je vyplnený</entry>
 <entry key="rule|text|R-TI7-MI3">'Krajina' (BT-5141-Lot) musí obsahovať hodnotu zo zoznamu kódov (country)</entry>
-<entry key="rule|text|R-TIF-EJ9">Ak 'Právny základ' (BT-01) je iný ako 'Iné', potom 'Bude sa využívať elektronická platba' (BT-93) musí byť 'Áno'</entry>
 <entry key="rule|text|R-TIJ-YEM">'Doplňujúce informácie' (BT-45-Lot) môže byť len v jednom z úradných jazykov oznámenia</entry>
 <entry key="rule|text|R-TIM-FW1">'Iné odôvodnenie' (BT-135-Procedure) je povinné, keď: 'Odôvodnenie zámeru uzavrieť zmluvu' (BT-136-Result) nie je vyplnený.</entry>
 <entry key="rule|text|R-TIX-LG5">'Opis' (BT-732-Lot) nemôže byť dlhší ako 6 000 znaky(-ov)</entry>
@@ -3008,6 +3082,7 @@
 <entry key="rule|text|R-U42-PTX">'Právna forma, ktorú musí mať skupina uchádzačov, ktorej bude zadaná zákazka' (BT-76-Lot) musí byť prítomný vo všetkých úradných jazykoch oznámenia</entry>
 <entry key="rule|text|R-U4G-HRO">'Telefón' (BT-503-Organization-TouchPoint) nie je povolené</entry>
 <entry key="rule|text|R-U4U-H53">'Kód' (BT-67(a)-Procedure) musí obsahovať hodnotu zo zoznamu kódov (exclusion-ground)</entry>
+<entry key="rule|text|R-U5C-1IG">Jeden alebo viac kódov pre 'Typ údajnej nezrovnalosti' (BT-636-LotResult) sa používa viackrát.</entry>
 <entry key="rule|text|R-U67-LR2">'Kód sankcií a odmien' (OPP-033-Tender) sa nemôže opakovať</entry>
 <entry key="rule|text|R-U6R-3XA">'Maximálna hodnota rámcovej dohody' (BT-271-Procedure) nie je povolené, keď: V žiadnej z častí neexistuje rámcová dohoda</entry>
 <entry key="rule|text|R-U7F-U45">'Čas verejného otvárania' (BT-132(t)-Lot) musí zodpovedať tomuto vzoru: Time</entry>
@@ -3075,6 +3150,7 @@
 <entry key="rule|text|R-UW7-5K0">'Poplatok za žiadosť o preskúmanie' (BT-795-Review) musí zodpovedať tomuto vzoru: AmountValue</entry>
 <entry key="rule|text|R-UX0-FK9">Atribút 'listName' musí byť prítomný pre 'Vyžaduje sa zdokonalený alebo kvalifikovaný elektronický podpis alebo elektronická pečať [v zmysle nariadenia (EÚ) č. 910/2014]' (BT-744-Lot-List)</entry>
 <entry key="rule|text|R-UX9-G3Z">'Ponuka je variantné riešenie' (BT-193-Tender) nie je povolené, keď: Konanie pre danú časť je dokončené a časť nebola pridelená</entry>
+<entry key="rule|text|R-UXA-3RW"></entry>
 <entry key="rule|text|R-UZN-BY6">'Typ údajnej nezrovnalosti' (BT-636-LotResult) sa nemôže opakovať</entry>
 <entry key="rule|text|R-UZN-OE3">'Zdroj podmienok účasti' (BT-821-Lot) sa nemôže opakovať</entry>
 <entry key="rule|text|R-V00-H0E">'Veľkosť hospodárskeho subjektu' (BT-165-Organization-Company) nesmie mať na začiatku ani na konci medzery</entry>
@@ -3207,6 +3283,7 @@
 <entry key="rule|text|R-W4X-DYE">Štatistika prijatých ponúk: Celkový počet 'Ponuky od uchádzačov registrovaných v krajinách mimo Európskeho hospodárskeho priestoru' (BT-760-LotResult = t-no-eea) musí byť uvedený presne raz</entry>
 <entry key="rule|text|R-W50-182">'Doplňujúce informácie' (OPP-130-Business-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
 <entry key="rule|text|R-W5D-ELV">Atribút 'listName' musí byť prítomný pre 'EED je aplikovateľná' (BT-810-Lot-List)</entry>
+<entry key="rule|text|R-W5K-4JH"></entry>
 <entry key="rule|text|R-W5K-89C">'Lehota na získanie bezpečnostnej previerky' (BT-78-Lot) nie je povolené, keď: 'Vyžaduje sa bezpečnostná previerka' (BT-578) je 'nie'</entry>
 <entry key="rule|text|R-W5U-HTX">'Postup sa uskutoční v postupných fázach. Po druhej fáze môžu byť v každej nasledujúcej fáze niektorí účastníci vylúčení.' (BT-52-Lot) je povinné, keď: 'Druh postupu' (BT-105) nesmie byť ani 'Súťažný dialóg', 'Inovatívne partnerstvo'; 'Rokovacie konanie so zverejnením výzvy na súťaž/súťažné obstarávanie s rokovacím konaním'</entry>
 <entry key="rule|text|R-W5Y-YUF">'Miesto plnenia – Geografický rozsah' (BT-727-Part) musí obsahovať hodnotu zo zoznamu kódov (other-place-service)</entry>
@@ -3214,6 +3291,7 @@
 <entry key="rule|text|R-W67-ZZ1">'Kritériá sa použijú na výber záujemcov, ktorí budú pozvaní do druhej fázy postupu' (BT-40-Lot) je povinné, keď: 'Existuje maximálny počet záujemcov, ktorí budú pozvaní do druhej fázy postupu' (BT-661-Lot) je 'áno' a oznámenie bolo identifikované ako 'Zdroj podmienok účasti'.</entry>
 <entry key="rule|text|R-W6N-0Q2">Musí sa uviesť jazyk pre 'Doplňujúce informácie' (BT-300-Procedure)</entry>
 <entry key="rule|text|R-W70-F9B">'Technické ID ponuky' (OPT-321-Tender) nie je povolené</entry>
+<entry key="rule|text|R-W77-VOF">Jeden alebo viac kódov pre 'Identifikátor predchádzajúceho oznámenia' (BT-125(i)-Part) sa používa viackrát.</entry>
 <entry key="rule|text|R-W79-U40">Vedľajší uchádzač nemôže konať ako 'Organizácia poskytujúca offline prístup k súťažným podkladom'</entry>
 <entry key="rule|text|R-W7R-5S9">Atribút 'listName' musí byť prítomný pre 'Skupina uchádzačov, ktorej bude zadaná zákazka, musí mať určitú právnu formu' (BT-761-Lot-List)</entry>
 <entry key="rule|text|R-W8E-8OB">Hlavný uchádzač nemôže konať ako 'Organizácia poskytujúca informácie týkajúce sa všeobecného regulačného rámca pre dane uplatňovaného v mieste plnenia zákazky'</entry>
@@ -3277,7 +3355,9 @@
 <entry key="rule|text|R-WTY-2GL">'URL' (BT-124-Part) nie je povolené</entry>
 <entry key="rule|text|R-WU0-SUR">'Identifikátor časti rámcovej hodnoty skupiny' (BT-556-NoticeResult) nie je povolené</entry>
 <entry key="rule|text|R-WUC-CEM">'Predpokladané príjmy plynúce od kupujúceho, ktorý udelil koncesiu' (BT-160-Tender) je povinné, keď: 'Technické ID ponuky' (OPT-321-Tender) je vyplnený.</entry>
+<entry key="rule|text|R-WUG-3YV"></entry>
 <entry key="rule|text|R-WUI-CVI">'Elektronické predkladanie' (BT-17-Lot) musí obsahovať hodnotu zo zoznamu kódov (esubmission)</entry>
+<entry key="rule|text|R-WV1-9BB">Jeden alebo viac kódov pre 'Povinné označenie zadávania zákaziek subdodávateľom' (BT-651-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-WVK-2NX">'Koncový bod výmeny informácií (URL)' (BT-509-Organization-TouchPoint) nie je povolené, keď: 'Technické ID kontaktného miesta (TPO-XXX)' (OPT-201-Organization-TouchPoint) nie je vyplnený</entry>
 <entry key="rule|text|R-WVW-6J2">'Približná hodnota rámcových dohôd' (BT-1118-NoticeResult) sa nemôže opakovať</entry>
 <entry key="rule|text|R-WW2-LM3">'Odôvodnenie, prečo nie je možné elektronické predkladanie' (BT-19-Lot) nie je povolené</entry>
@@ -3303,6 +3383,7 @@
 <entry key="rule|text|R-X5E-5CA">'Typ kupujúceho podľa právnych predpisov' (BT-11-Procedure-Buyer) nie je povolené</entry>
 <entry key="rule|text|R-X5I-W0F">'Internetová adresa' (BT-505-Organization-Company) nemôže byť dlhší ako 400 znaky(-ov)</entry>
 <entry key="rule|text|R-X5K-F36">'Opis' (BT-745-Lot) nie je povolené</entry>
+<entry key="rule|text|R-X5L-7IK">Jeden alebo viac kódov pre 'Charakter dopravných služieb' (OPP-040-Procedure) sa používa viackrát.</entry>
 <entry key="rule|text|R-X5U-WHH">'Poštová adresa' (BT-5101(c)-Part) nemôže byť dlhší ako 400 znaky(-ov)</entry>
 <entry key="rule|text|R-X5Z-YE6">'Krajina' (BT-514-Organization-Company) musí obsahovať hodnotu zo zoznamu kódov (country)</entry>
 <entry key="rule|text|R-X64-71L">'Podmienky týkajúce sa plnenia zmluvy' (BT-70-Lot) nemôže byť dlhší ako 6 000 znaky(-ov)</entry>
@@ -3324,6 +3405,7 @@
 <entry key="rule|text|R-XCI-08U">'Metóda použitá na výpočet predpokladanej hodnoty koncesie' (BT-163-Tender) môže byť len v jednom z úradných jazykov oznámenia</entry>
 <entry key="rule|text|R-XCS-EPU">'Číslo je typom váhy' (BT-7531-Lot) nie je povolené</entry>
 <entry key="rule|text|R-XCV-Q2O">'Opis' (BT-24-Lot) nie je povolené</entry>
+<entry key="rule|text|R-XCZ-W1A"></entry>
 <entry key="rule|text|R-XDN-62E">Každá zmienka o ponuke z (OPT-320-LotResult) musí zodpovedať jednej z vymedzených ponúk (OPT-321-Tender)</entry>
 <entry key="rule|text|R-XDW-0OS">'Druh zmluvy' (BT-23-Part) nie je povolené</entry>
 <entry key="rule|text|R-XE6-BDE">'Lehota na prijímanie ponúk' (BT-131(d)-Lot) sa nemôže opakovať</entry>
@@ -3340,6 +3422,7 @@
 <entry key="rule|text|R-XIN-QAK">Pre oznámenie o výsledku musí mať každá časť oznámenia bez DPS a rámcovej dohody presne jeden pridružený výsledok časti.</entry>
 <entry key="rule|text|R-XJ1-9AH">'Štítok energetickej efektívnosti' (BT-812-LotResult) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-XJ1-LLY">'Trvanie' (OPA-36-Lot-Number) sa nemôže opakovať</entry>
+<entry key="rule|text|R-XK4-A7C">Jeden alebo viac kódov pre 'Kritériá zeleného verejného obstarávania' (BT-805-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-XKG-C3J">'Skupina nezverejnených informácií' (BT-195-notice) musí obsahovať hodnotu zo zoznamu kódov (undisclosed-data-group)</entry>
 <entry key="rule|text|R-XL0-N2Q">'Verzia oznámenia' (BT-757-notice) musí zodpovedať tomuto vzoru: NoticeVersionID</entry>
 <entry key="rule|text|R-XL4-LC5">'Doplňujúce krytie kupujúceho' (BT-111-Lot-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
@@ -3367,6 +3450,7 @@
 <entry key="rule|text|R-XRY-8CI">'Identifikátor časti predchádzajúceho oznámenia' (BT-1251-Part) nie je povolené</entry>
 <entry key="rule|text|R-XSJ-HJS">'Typ klasifikácie' (BT-26(a)-Lot) nie je povolené</entry>
 <entry key="rule|text|R-XSU-3GA">'Odvetvie činnosti' (OPP-105-Business) nesmie mať na začiatku ani na konci medzery</entry>
+<entry key="rule|text|R-XT2-D3M"></entry>
 <entry key="rule|text|R-XTC-324">'Právny základ postupu' (BT-01-notice) musí obsahovať hodnotu zo zoznamu kódov (legal-basis-12)</entry>
 <entry key="rule|text|R-XTO-IX7">Atribút 'listName' musí byť prítomný pre 'Metrika úspor EED' (OPT-081-LotResult-List)</entry>
 <entry key="rule|text|R-XVA-DRD">'Informácia, či sa požaduje zábezpeka' (BT-751-Lot) musí obsahovať hodnotu zo zoznamu kódov (tender-guarantee-required)</entry>
@@ -3391,6 +3475,7 @@
 <entry key="rule|text|R-Y03-TW0">'Umiestnenie oceneného súťažiteľa' (BT-44-Lot) sa nemôže opakovať</entry>
 <entry key="rule|text|R-Y08-4SY">'Uchádzač' (OPT-300-Tenderer) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-Y18-QDF">'Podmienky týkajúce sa plnenia zmluvy' (BT-70-Lot-Language) musí obsahovať hodnotu zo zoznamu kódov (eu-official-language)</entry>
+<entry key="rule|text|R-Y1J-EJJ">'Identifikátor finančných prostriedkov EÚ' (BT-5010-Lot) nie je povolené, keď: expression|name|933</entry>
 <entry key="rule|text|R-Y1S-RV1">'Číslo kritéria na vyhodnotenie ponúk' (BT-541-LotsGroup-ThresholdNumber) je povinné, keď: 'Opis' - 'Kritérium na vyhodnotenie ponúk' (BT-540-LotsGroup) je prítomný a 'Číslo kritéria na vyhodnotenie ponúk' – 'Číslo je typom váhy' (BT-541-LotsGroup-WeightNumber), 'Číslo kritéria na vyhodnotenie ponúk' – 'Číslo je typom prahovej hodnoty' (BT-541-LotsGroup-ThresholdNumber) &amp; 'Opis metódy, ktorá sa má použiť, keď váhu nemožno vyjadriť pomocou kritérií' (BT-543-LotsGroup) nie sú prítomné</entry>
 <entry key="rule|text|R-Y1T-IX7">Atribút 'listName' musí byť prítomný pre 'Činnosť obstarávateľa' (BT-610-Procedure-Buyer-List)</entry>
 <entry key="rule|text|R-Y2N-9QI">'Druh postupu' (BT-105-Procedure) musí obsahovať hodnotu zo zoznamu kódov (procedure-type-16)</entry>
@@ -3474,6 +3559,7 @@
 <entry key="rule|text|R-YWS-I8K">'Organizácia poskytujúca informácie o daňových predpisoch' (OPT-301-Part-FiscalLegis) sa nemôže opakovať</entry>
 <entry key="rule|text|R-YY1-6NF">Atribút 'listName' musí byť prítomný pre 'Druh zmluvy' (BT-23-Part-List)</entry>
 <entry key="rule|text|R-Z0J-AVA">'Poštová adresa' (BT-5101(b)-Procedure) nemôže byť dlhší ako 400 znaky(-ov)</entry>
+<entry key="rule|text|R-Z0L-43E">Jeden alebo viac kódov pre 'Jazyky, v ktorých možno predložiť ponuky alebo žiadosti o účasť' (BT-97-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-Z0X-7DD">Ak 'Typ oznámenia' (BT-02) je 'Oznámenie o výsledku verejného obstarávania alebo oznámenie o udelení koncesie – zjednodušený režim', potom 'Podtyp oznámenia' (OPP-070) musí byť 33, 34 alebo 35</entry>
 <entry key="rule|text|R-Z10-F9I">'Dátum konca trvania' (BT-537-Part) nie je povolené, keď: 'Dátum začatia' (BT-536-Part) a 'Iné trvanie' (BT-538-Part) sú prítomné, alebo 'Dátum začatia' (BT-536-Part) a 'Trvanie' (BT-36-Part) sú prítomné, alebo 'Iné trvanie' (BT-538-Part) je prítomný a rovná sa 'Neobmedzený'</entry>
 <entry key="rule|text|R-Z16-FZ0">'Identifikátor predchádzajúceho oznámenia' (BT-125(i)-Lot) nie je povolené</entry>
@@ -3499,6 +3585,7 @@
 <entry key="rule|text|R-Z6L-4OI">'Odôvodnenie neuvedenia váhy pri kritériách na vyhodnotenie ponúk' (BT-733-LotsGroup) môže byť len v jednom z úradných jazykov oznámenia</entry>
 <entry key="rule|text|R-Z6N-98M">'Názov preskúmania' (BT-788-Review) nemôže byť dlhší ako 400 znaky(-ov)</entry>
 <entry key="rule|text|R-Z76-WVJ">'Opis' (BT-24-LotsGroup) nie je povolené</entry>
+<entry key="rule|text|R-Z78-71V">Jeden alebo viac kódov pre 'Program súvisiaci s finančnými prostriedkami EÚ' (BT-7220-Lot) sa používa viackrát.</entry>
 <entry key="rule|text|R-Z7F-8J9">'Organizácia alebo konkrétny kontaktný bod' (OPT-301-Lot-TenderEval-Scheme) musí obsahovať hodnotu zo zoznamu kódov (player-type)</entry>
 <entry key="rule|text|R-Z7I-C3B">'Organizácia alebo konkrétny kontaktný bod' (OPT-301-Part-AddInfo-Scheme) musí obsahovať hodnotu zo zoznamu kódov (player-type)</entry>
 <entry key="rule|text|R-Z81-MNC">'Typ' (BT-539-LotsGroup) nie je povolené, keď: Identifikačné číslo časti nie je vyplnené</entry>
@@ -3563,6 +3650,7 @@
 <entry key="rule|text|R-ZRC-29B">'Sprostredkovateľská organizácia' (OPT-301-Lot-Mediator) musí zodpovedať tomuto vzoru: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-ZRL-17B">'Miesto' (BT-133-Lot) nie je povolené, keď: 'Druh postupu' (BT-105-Procedure) nie je 'Verejná súťaž'</entry>
 <entry key="rule|text|R-ZSL-9LA">'Opis finančnej zábezpeky' (BT-75-Lot) môže byť len v jednom z úradných jazykov oznámenia</entry>
+<entry key="rule|text|R-ZSN-03P">Jeden alebo viac kódov pre 'Identifikátor žiadateľa o preskúmanie' (BT-808-Review) sa používa viackrát.</entry>
 <entry key="rule|text|R-ZSO-7ZC">'Minimálny percentuálny podiel hodnoty zákazky, ktorý musí dodávateľ zadať subdodávateľom' (BT-64-Lot) sa nemôže opakovať</entry>
 <entry key="rule|text|R-ZTB-9VZ">'Doplňujúce informácie' (BT-300-Part) sa môže vyskytovať len raz za každý jazyk</entry>
 <entry key="rule|text|R-ZTO-4LO">'Postup je zrýchlený' (BT-106-Procedure) nesmie mať na začiatku ani na konci medzery</entry>

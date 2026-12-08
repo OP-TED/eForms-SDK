@@ -87,6 +87,7 @@
 <entry key="rule|text|R-0G3-D6Y">'Priimtino pasiūlymo, kurio vertė mažiausia, vertė' (BT-710-LotResult) nėra leidžiama</entry>
 <entry key="rule|text|R-0GM-5FO">'Pagrindimas' (BT-755-Lot) privalo būti pateikta visomis oficialiosiomis skelbimo kalbomis</entry>
 <entry key="rule|text|R-0GM-R5N">'Pašto kodas' (OPP-111-Business) nėra leidžiama</entry>
+<entry key="rule|text|R-0H4-QFU"></entry>
 <entry key="rule|text|R-0HL-B80">'Pagrindimas, kodėl ribojama prieiga prie tam tikrų pirkimo dokumentų' (BT-707-Part) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-0HZ-AFS">'Interneto adresas' (BT-505-Organization-Company) turi atitikti šį modelį: URL</entry>
 <entry key="rule|text|R-0IU-8M5">'Keitimų aprašymas' (BT-202-Contract) nėra leidžiama</entry>
@@ -146,6 +147,7 @@
 <entry key="rule|text|R-0Y6-N76">Turi būti nurodyta 'Naudotino metodo aprašymas, jei lyginamasis svoris negali būti išreikštas kriterijais' (BT-543-Lot) kalba</entry>
 <entry key="rule|text|R-0YR-FA4">'Peržiūra: ID' (BT-784-Review) yra privalomas, kai: 'Peržiūra: prašymas arba sprendimas' (BT-783-Review) yra ir tai yra 'Sprendimas' ir prašymas nebuvo atšauktas.</entry>
 <entry key="rule|text|R-0Z2-68K">'Pašto adresas' (BT-510(c)-Business) negalima kartoti</entry>
+<entry key="rule|text|R-0Z4-8N4">Vienas ar daugiau 'Kalbos, kuriomis oficialiai skelbiami pirkimo dokumentai' (BT-708-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-0ZY-V9H">Požymis 'listName' turi būti nurodytas 'Skaičius yra tam tikra vertės riba' (BT-5423-Lot-List)</entry>
 <entry key="rule|text|R-104-8VP">'Išsamesnė informacija apie ES fondus' (BT-6110-Contract) negali būti ilgesnis nei 6 000 ženklai</entry>
 <entry key="rule|text|R-10E-FFV">'Nurodyto esminio turto reikšmingumas viso turto, kurio reikia viešosioms paslaugoms teikti, atžvilgiu' (OPP-022-Contract) nėra leidžiama</entry>
@@ -161,6 +163,7 @@
 <entry key="rule|text|R-14R-QXL">'Pirkimo dokumentai buvo pakeisti' (BT-718-notice) nėra leidžiama</entry>
 <entry key="rule|text|R-14S-7S9">'Pavadinimas' (BT-632-Part) nėra leidžiama</entry>
 <entry key="rule|text|R-14S-N55">'Tarpininkavimo organizacija' (OPT-301-Part-Mediator) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
+<entry key="rule|text|R-153-S0E">Vienas ar daugiau 'Poveikio aplinkai mažinimo metodas' (BT-774-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-158-J5V">'Pasiūlymas: mokėjimų vertė: papildoma informacija' (BT-780-Tender) nėra leidžiama</entry>
 <entry key="rule|text|R-15A-IUM">'EED sąrašas (punktas)' (BT-811(b)-Lot) nėra leidžiama, kai: 'EED taikoma' (BT-810) nėra 'taip'</entry>
 <entry key="rule|text|R-15W-Y6A">'Organizacija arba konkretus kontaktinis taškas' (OPT-301-Part-FiscalLegis-Scheme) turi būti nurodyta vertė iš (player-type) kodų sąrašo</entry>
@@ -233,8 +236,8 @@
 <entry key="rule|text|R-1T6-VI9">Požymis 'listName' turi būti nurodytas 'Būtinas konfidencialumo susitarimas' (BT-801-Lot-List)</entry>
 <entry key="rule|text|R-1U4-4EB">Turi būti nurodyta 'Oficialus pavadinimas' (BT-500-Organization-Company) kalba</entry>
 <entry key="rule|text|R-1V9-T0T">'Aprašymas' (BT-122-Lot) gali būti tik vieną kartą kiekvienai kalbai</entry>
-<entry key="rule|text|R-1VD-2C8">Jei 'Teisinis pagrindas' (BT-01) yra 'Direktyva 2014/24/ES', o 'Skelbimo rūšis' (BT-02) yra 'Skelbimas apie pirkimą arba koncesiją. Įprasta tvarka' ir 'Pirkimo būdas' (BT-105) yra 'Konkurencinis dialogas', tuomet 'Mažiausias į antrąjį procedūros etapą kviečiamų kandidatų skaičius' (BT-50) turi būti daugiau už 2</entry>
 <entry key="rule|text|R-1W7-XBJ">'Pašto adresas' (BT-5101(c)-Procedure) nėra leidžiama</entry>
+<entry key="rule|text|R-1XE-15L">Vienas ar daugiau 'ES finansuojamo projekto arba programos pavadinimas' (BT-722-Contract) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-1XJ-7IU">'Alternatyvūs pasiūlymai' (BT-63-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-1Y2-6KV">Turi būti nurodyta 'Perstumiantys viešojo intereso motyvai' (BT-688-LotResult) kalba</entry>
 <entry key="rule|text|R-1Y2-7ZG">'Pagrindimas' (BT-755-Lot) gali būti tik vieną kartą kiekvienai kalbai</entry>
@@ -258,6 +261,7 @@
 <entry key="rule|text|R-285-4TL">Turi būti nurodyta 'Aprašymas' (BT-24-Part) kalba</entry>
 <entry key="rule|text|R-28H-BDZ">'Pašto adresas' (BT-5101(b)-Lot) negali būti ilgesnis nei 400 ženklai</entry>
 <entry key="rule|text|R-28H-LGE">'Pirkimo dalių grupė' (BT-137-LotsGroup) nėra leidžiama</entry>
+<entry key="rule|text|R-295-V9H">'Pagrindinis klasifikacijos kodas' (BT-262-Part) ir 'Kiti klasifikacijos kodai' (BT-263-Part) turi būti skirtingi</entry>
 <entry key="rule|text|R-29H-VTU">'Nustatyta pasiūlymo vieta vertinimo skalėje' (BT-1711-Tender) negalima kartoti</entry>
 <entry key="rule|text|R-29Q-MU1">'Skaičius yra tam tikra vertės riba' (BT-7532-Lot) nėra leidžiama, kai: 'Kriterijai bus taikomi atrenkant į antrąjį procedūros etapą kviečiamus kandidatus' (BT-40) nėra 'taip' ar 'Skaičius yra tam tikras lyginamasis svoris' (BT-7531) užpildyta</entry>
 <entry key="rule|text|R-29Q-XK8">'Energijos vartojimas kWh/metus' (BT-813-LotResult) nėra leidžiama</entry>
@@ -276,9 +280,11 @@
 <entry key="rule|text|R-2DL-YLF">'Gauto pasiūlymo techninis ID' (OPT-320-LotResult) yra privalomas, kai: 'Pirkimo dalių rezultatai' yra užpildyta ir pasiūlymas dėl partijos, kurią apima 'Procedūra: pirkimo dalies rezultatai', yra užpildytas ir pasiūlymas yra užpildytas ir partija yra nurodyta 'Procedūra: pirkimo dalies rezultatai' ir konkursas nevyksta.</entry>
 <entry key="rule|text|R-2E3-963">'Gauto pasiūlymo techninis ID' (OPT-320-LotResult) nėra leidžiama, kai: Nėra LotResult, arba nėra pasiūlymo dėl LotResult apimamos partijos ir nėra pasiūlymo dėl jokios partijos grupės, kuri apimtų LotResult partiją, arba nėra pasiūlymo ir LotResult nėra nurodyta jokia partija</entry>
 <entry key="rule|text|R-2EH-UCI">'Pirkimui taikoma Europos Parlamento ir Tarybos direktyva 2009/33/EB (Netaršių transporto priemonių direktyva (NTPD))' (BT-717-Lot) negalima kartoti</entry>
+<entry key="rule|text|R-2EK-PWS">Vienas ar daugiau 'Sutarties sąlygos: kodas' (OPP-030-Tender) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-2EZ-KXZ">'Turto, naudojamo viešosioms paslaugoms teikti, sąrašas' (OPP-021-Contract-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-2F3-U3P">'Organizacijos techninis ID (ORG-XXX)' (OPT-200-Organization-Company) yra privalomas</entry>
 <entry key="rule|text|R-2FQ-K21">'Pranešimo URL' (OPP-122-Business) turi atitikti šį modelį: URL</entry>
+<entry key="rule|text|R-2G2-JZV"></entry>
 <entry key="rule|text|R-2GG-ETL">'Dinaminės pirkimo sistemos taikymas nutraukiamas' (BT-119-LotResult) negalima kartoti</entry>
 <entry key="rule|text|R-2GJ-U0Q">'Pavadinimas' (BT-734-LotsGroup) nėra leidžiama, kai: 'Aprašymas' (BT-540-LotsGroup) neužpildyta</entry>
 <entry key="rule|text|R-2GK-01L">'Skyrimo kriterijus: skaičius' (BT-541-Lot-FixedNumber) negalima kartoti</entry>
@@ -311,6 +317,7 @@
 <entry key="rule|text|R-2MU-56X">'Inovacinių sprendimų viešieji pirkimai' (BT-776-Lot) turi būti nurodyta vertė iš (innovative-acquisition) kodų sąrašo</entry>
 <entry key="rule|text|R-2NO-W3R">'Taikoma tarpvalstybinė teisė' (BT-09(a)-Procedure) nėra leidžiama</entry>
 <entry key="rule|text|R-2O2-GZ5">'Priimtino pasiūlymo, kurio vertė mažiausia, vertė' (BT-710-LotResult) turi būti teigiamas.</entry>
+<entry key="rule|text|R-2O7-OSL">Vienas ar daugiau 'Sutartis: pasiūlymas: ID' (BT-3202-Contract) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-2O9-U3M">'Pašto adresas' (BT-5101(a)-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-2OT-STD">'Vertinimo komisijos nariai' (BT-46-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-2OX-PDZ">'Miestas' (BT-513-Organization-TouchPoint) nėra leidžiama, kai: 'Šalis' (BT-514-Organization-TouchPoint) neužpildyta</entry>
@@ -360,6 +367,7 @@
 <entry key="rule|text|R-34C-A09">'Data, kurią buvo pasirinktas laimėtojas' (BT-1451-Contract) yra privalomas, kai: 'Sutarties techninis ID' (OPT-316-Contract) yra užpildytas.</entry>
 <entry key="rule|text|R-34M-B6S">'Galiojimas' (OPA-36-Lot-Number) nėra leidžiama, kai: 'Pradžios data' ir 'Trukmės pabaigos data' (BT-536-Lot, BT-537-Lot) yra pristatyti, arba 'Kitas galiojimas' (BT-538-Lot) yra pristatytas</entry>
 <entry key="rule|text|R-34S-B3C">Požymis 'listName' turi būti nurodytas 'Klasifikatorius: tipas' (BT-26(a)-Part)</entry>
+<entry key="rule|text|R-350-LF0">Vienas ar daugiau 'Socialinis tikslas, kurio raginama siekti' (BT-775-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-35B-HO0">'Laimėtojo vertybiniais popieriais prekiaujama reguliuojamoje rinkoje' (BT-746-Organization) nėra leidžiama, kai: Organizacija nėra pasiūlymų teikėja arba subrangovė</entry>
 <entry key="rule|text|R-35C-UQS">'Visų šiame pranešime suteiktų sutarčių vertė' (BT-161-NoticeResult) nėra leidžiama, kai: Tai preliminarioji sutartis</entry>
 <entry key="rule|text|R-35J-TJD">'Sutarties galiojimo trukmė pratęsiama dėl esminio turto, būtino paslaugai teikti' (OPP-020-Contract) negalima kartoti</entry>
@@ -398,6 +406,7 @@
 <entry key="rule|text|R-3GR-OJ4">'Registracijos data' (OPP-113-Business-European) yra privalomas, kai: 'Registracijos numeris' (BT-501-Business-European) yra užpildytas.</entry>
 <entry key="rule|text|R-3GY-WF2">'Pirkimo dalių grupė: preliminarioji sutartis: vertė: pirkimo dalies ID' (BT-556-NoticeResult) turi atitikti šį modelį: GroupID</entry>
 <entry key="rule|text|R-3I3-VGQ">'Vidaus identifikatorius' (BT-22-Part) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
+<entry key="rule|text|R-3I6-C4A"></entry>
 <entry key="rule|text|R-3I9-81L">'Vertinimo komisijos sprendimas pirkėjui yra privalomas' (BT-42-Lot) yra privalomas</entry>
 <entry key="rule|text|R-3IA-EGN">'Kokybės tikslo aprašymas' (OPT-072-Lot) yra privalomas</entry>
 <entry key="rule|text|R-3IO-5VP">'Procedūros teisinis pagrindas' (BT-01-notice) turi būti nurodyta vertė iš (legal-basis-24) kodų sąrašo</entry>
@@ -408,6 +417,7 @@
 <entry key="rule|text|R-3K4-290">'Pirkimo dalių grupės iš naujo įvertinta vertė pagal preliminariąsias sutartis' (BT-1561-NoticeResult) turi atitikti šį modelį: AmountValue</entry>
 <entry key="rule|text|R-3KK-ZDO">'Pašto adresas' (BT-5101(a)-Part) nėra leidžiama, kai: 'Miestas' (BT-5131) neužpildyta</entry>
 <entry key="rule|text|R-3L8-M5E">'EED sąrašas (punktas)' (BT-811(b)-LotResult) turi būti nurodyta vertė iš (energy-efficiency-item) kodų sąrašo</entry>
+<entry key="rule|text|R-3LC-YYC">Vienas ar daugiau 'Transporto priemonės tipas' (OPT-155-LotResult) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-3LL-3UB"></entry>
 <entry key="rule|text|R-3M1-VOG">'Neatskleidimo pagrindimo kodas' (BT-197-notice) negalima kartoti</entry>
 <entry key="rule|text|R-3M4-NKV">'Pašto adresas' (BT-510(b)-Business) negalima kartoti</entry>
@@ -440,13 +450,13 @@
 <entry key="rule|text|R-3VW-WVH">'Fakso numeris' (BT-739-Business) nėra leidžiama</entry>
 <entry key="rule|text|R-3W3-QW6">'E. paštas' (BT-506-Organization-Company) negalima kartoti</entry>
 <entry key="rule|text|R-3W4-5AQ">'Informaciją apie darbo teisę teikianti organizacija' (OPT-301-Lot-EmployLegis) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
-<entry key="rule|text|R-3W6-9F2">Jei 'Teisinis pagrindas' (BT-01) yra 'Direktyva 2009/81/EB', 'Procedūra pagreitinta' (BT-106) gali būti 'Taip' tik jei 'Pirkimo būdas' (BT-105) yra 'Ribotas' arba 'Derybos su išankstiniu kvietimu dalyvauti konkurse ir (arba) konkursas su derybomis'</entry>
 <entry key="rule|text|R-3WI-XVA">'Aprašymas' (BT-24-LotsGroup) negali būti ilgesnis nei 6 000 ženklai</entry>
 <entry key="rule|text|R-3X8-HHT">'Poveikio aplinkai mažinimo metodas' (BT-774-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-3XL-C0F">'Turto, naudojamo viešosioms paslaugoms teikti, sąrašas' (OPP-021-Contract) yra privalomas, kai: 'Sutarties galiojimo trukmė pratęsiama dėl esminio turto, būtino paslaugai teikti' (OPP-020-Contract) yra 'taip'.</entry>
 <entry key="rule|text|R-3Y1-TWR">'Pasiūlymo reitingas' (BT-171-Tender) negalima kartoti</entry>
 <entry key="rule|text|R-3Y4-YQD">'Skaičius yra tam tikra vertės riba' (BT-7532-Lot) turi būti nurodyta vertė iš (number-threshold) kodų sąrašo</entry>
 <entry key="rule|text|R-3Y4-ZYH">'Centrinė perkančioji organizacija, skirianti viešojo pirkimo sutartis arba sudaranti preliminariąsias sutartis dėl kitiems pirkėjams skirtų darbų, prekių ar paslaugų' (OPP-051-Organization) nėra leidžiama, kai: Organizacija nėra 'Pirkėjas'</entry>
+<entry key="rule|text|R-3Y9-519">Vienas ar daugiau 'Pirkimo dokumentų ID' (OPT-140-Part) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-3YH-YR3">'Rezervuota dalyvavimo teisė' (BT-71-Part) negalima kartoti</entry>
 <entry key="rule|text|R-3YP-47W">Kiekvienas (OPT-301-Lot-EmployLegis) dalies ar (OPT-301-Part-EmployLegis) partijos informacijos apie darbo teisės aktus teikėjas turi atitikti vieną iš (OPT-200-Organization-Company)apibrėžtų organizacijų kitų ryšių centrų (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-3YY-P60">Požymis 'listName' turi būti nurodytas 'Sutartis turi būti vykdoma pagal globojamų darbo grupių užimtumo programas' (BT-736-Part-List)</entry>
@@ -496,6 +506,7 @@
 <entry key="rule|text|R-4ER-YWA">'Informacija apie ribotos prieigos pirkimo dokumentus pateikiama adresu' (BT-615-Lot) negalima kartoti</entry>
 <entry key="rule|text|R-4FB-BWG">Vertė 'Preliminariųjų sutarčių apytikslė vertė' (BT-1118) turi būti lygi 'Preliminariosios sutarties iš naujo įvertinta vertė' (BT-660) sumai</entry>
 <entry key="rule|text|R-4FO-VSV">'Miestas' (BT-513-Business) nėra leidžiama</entry>
+<entry key="rule|text|R-4HG-Z5F">Vienas ar daugiau 'Produkto ar paslaugos kilmės šalis' (BT-191-Tender) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-4HS-L2D">'Papildoma informacija' (BT-728-Procedure-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-4HU-JGJ">Požymis 'listName' turi būti nurodytas 'Privalomas subrangos nurodymas' (BT-651-Lot-List)</entry>
 <entry key="rule|text|R-4HZ-RTR">'Papildoma informacija' (OPP-130-Business) nėra leidžiama</entry>
@@ -544,6 +555,7 @@
 <entry key="rule|text|R-4Z3-VLE">'Organizacija, teikianti neinternetinę prieigą prie pirkimo dokumentų' (OPT-301-Lot-DocProvider) nėra leidžiama</entry>
 <entry key="rule|text|R-4ZM-110">'Preliminariosios sutarties galiojimo pagrindimas' (BT-109-Lot-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-4ZO-KIE">'Papildoma informacija' (OPP-130-Business) privalo būti pateikta visomis oficialiosiomis skelbimo kalbomis</entry>
+<entry key="rule|text|R-4ZT-6BK">Vienas ar daugiau 'Strateginio viešojo pirkimo tikslas' (BT-06-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-4ZU-5UE">Kiekvienas sutartį pasirašęs asmuo (OPT-300) turi atitikti vieną iš apibrėžtų organizacijų (OPT-200)</entry>
 <entry key="rule|text|R-500-PG2">'Peržiūra: skelbimo skirsnio ID' (BT-786-Review) turi atitikti šį modelį: AnySectionIdentifier</entry>
 <entry key="rule|text|R-506-DAW">'Pagrindinė pakeitimo priežastis' (BT-140-notice) negalima kartoti</entry>
@@ -579,6 +591,7 @@
 <entry key="rule|text|R-5CF-VJC">'Pašto adresas' (BT-5101(c)-Part) negalima kartoti</entry>
 <entry key="rule|text|R-5CL-CSZ">Turi būti nurodyta 'Išsamesnė informacija apie ES fondus' (BT-6110-Contract) kalba</entry>
 <entry key="rule|text|R-5DD-4SZ">'Ekonominės veiklos vykdytojo dydis' (BT-165-Organization-Company) nėra leidžiama, kai: Organizacija nėra pasiūlymų teikėja arba subrangovė</entry>
+<entry key="rule|text|R-5DY-WRA">Vienas ar daugiau 'Pirkimo dokumentų ID' (OPT-140-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-5EF-TOW">'Sutarties techninis ID' (OPT-316-Contract) yra privalomas, kai: 'Laimėtojo atrankos būsena' (BT-142-LotResult) yra 'Pasirinktas bent vienas laimėtojas.'.</entry>
 <entry key="rule|text|R-5ES-NF4">'Pasiūlymas: sankcijos' (BT-782-Tender) negalima kartoti</entry>
 <entry key="rule|text|R-5EZ-3OO">'Pirkimo dokumentų pasikeitimo data' (BT-719-notice) nėra leidžiama, kai: Rodiklis 'Pirkimo dokumentai pasikeitė' (BT-718-notice) nėra 'taip'</entry>
@@ -643,6 +656,7 @@
 <entry key="rule|text|R-62V-ADZ">'Papildoma informacija' (BT-728-Lot) nėra leidžiama, kai: 'Atlikimo vieta – Geografinė aprėptis' (BT-727) ir 'Šalis' (BT-5141) neužpildyta</entry>
 <entry key="rule|text|R-63K-USI">Turi būti nurodyta 'Keitimų aprašymas' (BT-202-Contract) kalba</entry>
 <entry key="rule|text|R-640-0AA">'Energijos efektyvumo kiekis' (BT-815-LotResult) nėra leidžiama</entry>
+<entry key="rule|text|R-641-FPR">Vienas ar daugiau 'Organizacija, pasirašanti sutartį' (OPT-300-Contract-Signatory) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-647-E7M">'Pareikšto susidomėjimo priėmimo terminas' (BT-630(t)-Lot) yra privalomas</entry>
 <entry key="rule|text|R-64H-NE2">'Taikoma tarpvalstybinė teisė' (BT-09(a)-Procedure) negalima kartoti</entry>
 <entry key="rule|text|R-658-4VI">'Pirkimo būdas' (BT-105-Procedure) turi būti nurodyta vertė iš (procedure-type-30) kodų sąrašo</entry>
@@ -724,6 +738,7 @@
 <entry key="rule|text|R-6UU-FG6">'Sutartis skiriama pagal preliminariąją sutartį' (BT-768-Contract) negalima kartoti</entry>
 <entry key="rule|text|R-6VL-8OH">'Organizacija, iš kurios biudžeto mokama pagal sutartį' (OPT-301-LotResult-Financing) negalima kartoti</entry>
 <entry key="rule|text|R-6VL-B10">'Vieta' (BT-133-Lot) gali būti tik viena iš oficialių skelbimo kalbų</entry>
+<entry key="rule|text|R-6VN-7BL">Vienas ar daugiau 'Sprendimas dėl peržiūros: rūšis' (BT-790-Review) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-6W0-3H4">'Centrinė perkančioji organizacija, skirianti viešojo pirkimo sutartis arba sudaranti preliminariąsias sutartis dėl kitiems pirkėjams skirtų darbų, prekių ar paslaugų' (OPP-051-Organization) negalima kartoti</entry>
 <entry key="rule|text|R-6X2-5OH">'Ryšių centras' (BT-502-Organization-TouchPoint) negalima kartoti</entry>
 <entry key="rule|text|R-6X3-JH6">'Prieiga prie tam tikrų pirkimo dokumentų yra ribota' (BT-14-Part) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
@@ -744,6 +759,7 @@
 <entry key="rule|text|R-738-QV9">'Procedūros teisinis pagrindas' (BT-01-notice) turi būti nurodyta vertė iš (legal-basis-25) kodų sąrašo</entry>
 <entry key="rule|text|R-73S-7UE">'Trukmės pabaigos data' (BT-537-Part) nėra leidžiama</entry>
 <entry key="rule|text|R-745-0Q8">'Papildoma informacija apie konfidencialumo susitarimą' (BT-802-Lot-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
+<entry key="rule|text|R-74D-21G"></entry>
 <entry key="rule|text|R-74M-HPF">'Papildoma informacija' (BT-45-Lot) gali būti tik vieną kartą kiekvienai kalbai</entry>
 <entry key="rule|text|R-74W-QKQ">'Pagrindimas, kodėl ribojama prieiga prie tam tikrų pirkimo dokumentų' (BT-707-Lot) yra privalomas, kai: 'Prieiga prie tam tikrų pirkimo dokumentų yra ribota' (BT-14-Lot) yra apribotas.</entry>
 <entry key="rule|text|R-759-611">'Pirkimo būdas' (BT-105-Procedure) turi būti nurodyta vertė iš (procedure-type-e3) kodų sąrašo</entry>
@@ -759,12 +775,12 @@
 <entry key="rule|text|R-78U-RA4">Turi būti nurodyta 'Oficialus pavadinimas' (BT-500-Organization-TouchPoint) kalba</entry>
 <entry key="rule|text|R-78W-5KF">'Sprendimas dėl peržiūros: rūšis' (BT-790-Review) turi būti nurodyta vertė iš (review-decision-type) kodų sąrašo</entry>
 <entry key="rule|text|R-799-RVG">'Organizacija, teikianti neinternetinę prieigą prie pirkimo dokumentų' (OPT-301-Part-DocProvider) negalima kartoti</entry>
-<entry key="rule|text|R-79L-GAQ">Jei 'Teisinis pagrindas' (BT-01) yra 'Direktyva 2014/24/ES', o 'Skelbimo rūšis' (BT-02) yra 'Skelbimas apie pirkimą arba koncesiją. Įprasta tvarka' ir 'Pirkimo būdas' (BT-105) yra 'Derybos su išankstiniu kvietimu dalyvauti konkurse ir (arba) konkursas su derybomis', tuomet 'Mažiausias į antrąjį procedūros etapą kviečiamų kandidatų skaičius' (BT-50) turi būti daugiau už 2</entry>
 <entry key="rule|text|R-79N-L1C">'Modifikuoto sutarties identifikatorius' (BT-1501(c)-Contract) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-7A3-68C">'Pirkimo būdas' (BT-105-Procedure) turi būti nurodyta vertė iš (procedure-type-e5) kodų sąrašo</entry>
 <entry key="rule|text|R-7A6-0LY">'Preliminariosios sutarties didžiausia vertė' (BT-709-LotResult) turi būti teigiamas.</entry>
 <entry key="rule|text|R-7AA-KT0">'Pirkimo dalių grupės didžiausia vertė pagal preliminariąją sutartį' (BT-157-LotsGroup-Currency) turi būti nurodyta vertė iš (currency) kodų sąrašo</entry>
 <entry key="rule|text|R-7AV-ICK">'Tiesioginio skyrimo pagrindimas' (BT-136-Procedure) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
+<entry key="rule|text|R-7BG-GRQ"></entry>
 <entry key="rule|text|R-7BI-C5C">'Papildomos informacijos prašymo terminas' (BT-13(d)-Part) negalima kartoti</entry>
 <entry key="rule|text|R-7BN-OH2">'Po konkurso paslaugų pirkimo sutartis bus sudaryta su vienu iš konkurso laimėtojų' (BT-41-Lot) negalima kartoti</entry>
 <entry key="rule|text|R-7C4-XPJ">'Transporto priemonės tipas' (OPT-155-LotResult) nėra leidžiama</entry>
@@ -849,24 +865,27 @@
 <entry key="rule|text|R-82H-T1S">'Skelbimo identifikatorius' (BT-701-notice) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-83Q-579">'Pirkimo būdas' (BT-105-Procedure) turi būti nurodyta vertė iš (procedure-type-13) kodų sąrašo</entry>
 <entry key="rule|text|R-83S-MQM">'Pašto kodas' (BT-5121-Lot) nėra leidžiama</entry>
+<entry key="rule|text|R-83T-R62">'Pagrindinis klasifikacijos kodas' (BT-262-Procedure) ir 'Kiti klasifikacijos kodai' (BT-263-Procedure) turi būti skirtingi</entry>
 <entry key="rule|text|R-84B-NYP">'Pirkimo būdas' (BT-105-Procedure) negalima kartoti</entry>
 <entry key="rule|text|R-84F-J20">'Papildoma informacija' (BT-728-Part) gali būti tik vieną kartą kiekvienai kalbai</entry>
+<entry key="rule|text|R-84J-H6Z">Vienas ar daugiau 'Kalbos, kuriomis neoficialiai skelbiami pirkimo dokumentai (ar jų dalys)' (BT-737-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-84K-WUG">Visi esami 'Kiti ryšių centrai' turi būti susiję bent su viena iš šių funkcijų ar pagalbinių funkcijų: 'Organizacija, teikianti papildomą informaciją apie pirkimo procedūrą'; 'Organizacija, teikianti neinternetinę prieigą prie pirkimo dokumentų'; 'Organizacija, teikianti informaciją apie tos vietos, kurioje bus vykdoma sutartis, bendrąją užimtumo apsaugos ir darbo sąlygų reglamentavimo sistemą'; 'Organizacija, teikianti informaciją apie tos vietos, kurioje bus vykdoma sutartis, bendrąją aplinkosaugos reglamentavimo sistemą'; 'Organizacija, teikianti informaciją apie tos vietos, kurioje bus vykdoma sutartis, bendrąją mokesčių reglamentavimo sistemą'; 'Tarpininkavimo organizacija'; 'Organizacija, teikianti daugiau informacijos apie peržiūros procedūras'; 'Peržiūros organizacija', 'Organizacija, tvarkanti pasiūlymus', 'Organizacija, tvarkanti dalyvavimo prašymus'; 'Peržiūros institucija'; Peržiūros užklausos teikėjas</entry>
 <entry key="rule|text|R-84P-BQY">'Šios pirkimo dalių grupės didžiausioji vertė pagal preliminariąsias sutartis' (BT-156-NoticeResult) nėra leidžiama, kai: 'Pirkimo dalių grupė: preliminarioji sutartis: vertė: pirkimo dalies ID' (BT-557) neužpildyta</entry>
 <entry key="rule|text|R-84V-U4G">'Papildoma informacija' (BT-728-Procedure) gali būti tik viena iš oficialių skelbimo kalbų</entry>
 <entry key="rule|text|R-853-P13">'Organizacija arba konkretus kontaktinis taškas' (OPT-301-Lot-AddInfo-Scheme) turi būti nurodyta vertė iš (player-type) kodų sąrašo</entry>
 <entry key="rule|text|R-85F-07E">Visos 'Skyrimo kriterijus: skaičius' (BT-541) svarbos tvarkos reikšmės turi būti skirtingos</entry>
 <entry key="rule|text|R-85G-XN1">'EED vartotojo metrikas' (OPT-080-LotResult) yra privalomas, kai: 'EED sąrašas' (Pagrindas) (BT-811(a)-LotResult) egzistuoja ir nėra nustatytas į 'Energijos vartojimo efektyvumo etiketė'.</entry>
+<entry key="rule|text|R-85H-DNU">Vienas ar daugiau 'Kiti sutarties objektai' (BT-531-Procedure) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-85N-D68">'Papildoma informacija' (BT-45-Lot) nėra leidžiama, kai: 'Pirkimo būdas' (BT-105) nėra 'Inovacijų partnerystė' arba 'Konkurencinis dialogas'</entry>
 <entry key="rule|text|R-860-JT7">'Kodas bilietų pardavimo pajamų paskirstymui' (OPP-035-Tender) yra privalomas</entry>
 <entry key="rule|text|R-862-4Q8">'Pranešimas, kūręs pagrindinę sutartį' (OPT-100-Contract) negalima kartoti</entry>
 <entry key="rule|text|R-869-ZE9">'Peržiūra: URL' (BT-794-Review) turi atitikti šį modelį: URL</entry>
 <entry key="rule|text|R-86R-H9G">'Pašto adresas' (BT-5101(b)-Procedure) nėra leidžiama</entry>
-<entry key="rule|text|R-875-79B">Jei 'Teisinis pagrindas' (BT-01) yra 'Direktyva 2014/25/ES', 'Procedūra pagreitinta' (BT-106) gali būti 'Taip' tik jei 'Pirkimo būdas' (BT-105) yra 'Atviras', 'Ribotas', 'Derybos su išankstiniu kvietimu dalyvauti konkurse ir (arba) konkursas su derybomis' arba 'Konkurencinis dialogas'</entry>
 <entry key="rule|text|R-87J-1YY">'Sutarties techninis ID' (OPT-316-Contract) yra privalomas, kai: 'Sutarties identifikatorius' (BT-150-Contract) egzistuoja.</entry>
 <entry key="rule|text|R-87T-C2A">Kiekvienas (OPT-301-Lot-TenderReceipt) arba (OPT-301-Part-TenderReceipt) pasiūlymo gavėjas turi atitikti vieną iš apibrėžtų (OPT-200-Organization-Company) organizacijų kitus kontaktinius punktus (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-88C-ZK4">'Informaciją apie mokesčių teisę teikianti organizacija' (OPT-301-Part-FiscalLegis) turi atitikti šį modelį: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-88T-RD6">'Peržiūra: taisomoji priemonė: rūšis' (BT-792-Review) nėra leidžiama, kai: 'Peržiūra: prašymas arba sprendimas' (BT-783-Review) nėra arba yra 'Sprendimas' ir 'Sprendimas dėl peržiūros: rūšis' (BT-790-Review) nėra nei 'Priimtas' nei 'Kita'</entry>
+<entry key="rule|text|R-896-2QY"></entry>
 <entry key="rule|text|R-89L-YUS">'Procedūros identifikatorius' (BT-04-notice) negalima kartoti</entry>
 <entry key="rule|text|R-8AH-0G7">'Peržiūros prašymas: mokestis' (BT-795-Review) negalima kartoti</entry>
 <entry key="rule|text|R-8AP-SSJ">'Papildomos informacijos prašymo terminas' (BT-13(d)-Lot) negalima kartoti</entry>
@@ -896,7 +915,9 @@
 <entry key="rule|text|R-8JD-5LS">'Gauto pasiūlymo techninis ID' (OPT-320-LotResult) negalima kartoti</entry>
 <entry key="rule|text|R-8JJ-Q1A">'Sprendimas dėl peržiūros: rūšis' (BT-790-Review) nėra leidžiama, kai: 'Peržiūra: prašymas arba sprendimas' (BT-783-Review) nėra arba tai nėra 'Sprendimas' arba prašymas buvo atšauktas</entry>
 <entry key="rule|text|R-8JW-OE9">'Kriterijai bus taikomi atrenkant į antrąjį procedūros etapą kviečiamus kandidatus' (BT-40-Lot) turi būti nurodyta vertė iš (indicator) kodų sąrašo</entry>
+<entry key="rule|text|R-8KH-1QO">Vienas ar daugiau 'Organizacija, iš kurios biudžeto mokama pagal sutartį' (OPT-301-LotResult-Financing) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-8KH-I9M">'Aprašymas' (BT-95-Lot-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
+<entry key="rule|text|R-8KP-ERJ"></entry>
 <entry key="rule|text|R-8KU-E0U">'Pagrindinis turto naudojimas' (OPP-023-Contract) nėra leidžiama</entry>
 <entry key="rule|text|R-8KZ-KRB">'Pasiūlymų priėmimo terminas' (BT-131(d)-Lot) turi atitikti šį modelį: Date</entry>
 <entry key="rule|text|R-8LF-NTW">'Šalis' (BT-514-Organization-TouchPoint) nėra leidžiama</entry>
@@ -974,6 +995,7 @@
 <entry key="rule|text|R-9E1-MVH">'Dalis' (BT-137-Part) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-9E5-1EA">'Energijos taupymas kWh/metus' (BT-814-LotResult) nėra leidžiama</entry>
 <entry key="rule|text|R-9F0-Z1E">'Data, kurią buvo pasirinktas laimėtojas' (BT-1451-Contract) negalima kartoti</entry>
+<entry key="rule|text|R-9FQ-A49">Vienas ar daugiau 'Ankstesnio skelbimo identifikatorius' (BT-125(i)-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-9GQ-TQS">'Sutarties objektas' (BT-23-Lot) turi būti nurodyta vertė iš (contract-nature) kodų sąrašo</entry>
 <entry key="rule|text|R-9HD-DIN">'Pašto adresas' (BT-5101(a)-Procedure) nėra leidžiama, kai: 'Miestas' (BT-5131) neužpildyta</entry>
 <entry key="rule|text|R-9HT-GF5">'Pateikimas: rūšys' (BT-760-LotResult) nėra leidžiama, kai: Pasirinkta vertė 'Laimėtojo atrankos būsena' (BT-142-LotResult) yra lygi 'Laimėtojas dar nepasirinktas, tačiau konkursas tebevyksta.', arba pasirinkta vertė 'Laimėtojo atrankos būsena' (BT-142-LotResult) yra lygi 'Nepasirinktas nė vienas laimėtojas ir konkursas baigtas.' ir 'Priežastis, dėl kurios laimėtojas nebuvo pasirinktas' (BT-144-LotResult) yra lygi 'Pasiūlymų, dalyvavimo prašymų ar projektų negauta'</entry>
@@ -985,6 +1007,7 @@
 <entry key="rule|text|R-9KB-RN0">'Kitas pagrindimas' (BT-135-Procedure) nėra leidžiama, kai: 'Tiesioginio skyrimo pagrindimas' (BT-136-Result) užpildyta</entry>
 <entry key="rule|text|R-9KO-YP7">'Pasiūlymo techninis ID' (OPT-321-Tender) yra privalomas, kai: Paskirta bent viena dalis</entry>
 <entry key="rule|text|R-9KT-03L">'Pirkimo paslaugų teikėjas' (OPT-300-Procedure-SProvider) negalima kartoti</entry>
+<entry key="rule|text|R-9KT-CGL"></entry>
 <entry key="rule|text|R-9LD-OGW">Požymis 'listName' turi būti nurodytas 'Užsienio subsidijų priemonės' (BT-682-Tender-List)</entry>
 <entry key="rule|text|R-9LK-RQL">Turi būti nurodyta 'Aprašymas' (BT-122-Lot) kalba</entry>
 <entry key="rule|text|R-9LR-D20">'Priežastis, dėl kurios laimėtojas nebuvo pasirinktas' (BT-144-LotResult) nėra leidžiama, kai: 'Laimėtojo atrankos būsena' (BT-142-LotResult) nėra 'Nepasirinktas nė vienas laimėtojas ir konkursas baigtas.'</entry>
@@ -1047,6 +1070,7 @@
 <entry key="rule|text|R-A6U-WF5">'Pasiūlymo reitingas' (BT-171-Tender) turi atitikti šį modelį: Integer</entry>
 <entry key="rule|text|R-A7Z-PII">'Pranešimo pavadinimas' (OPP-121-Business) nėra leidžiama</entry>
 <entry key="rule|text|R-A80-JR5">'Kalbos, kuriomis oficialiai skelbiami pirkimo dokumentai' (BT-708-Part) nėra leidžiama</entry>
+<entry key="rule|text|R-A81-0D9">Vienas ar daugiau 'Kiti klasifikacijos kodai' (BT-263-Procedure) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-A87-VLI">'Sutarties galiojimo trukmė pratęsiama dėl esminio turto, būtino paslaugai teikti' (OPP-020-Contract) yra privalomas, kai: 'Sutarties techninis ID' (OPT-316-Contract) yra užpildytas.</entry>
 <entry key="rule|text|R-A8E-QZT">'Koncesijos metodas, kuriuo apskaičiuojama numatoma vertė' (BT-163-Tender) negali būti ilgesnis nei 6 000 ženklai</entry>
 <entry key="rule|text|R-A8Q-VDB">'Procedūros identifikatorius' (BT-04-notice) turi atitikti šį modelį: ProcedureOrNoticeID</entry>
@@ -1103,13 +1127,16 @@
 <entry key="rule|text|R-AR0-ASS">'Šalis' (BT-5141-Part) yra privalomas, kai: 'Atlikimo vieta – Geografinė aprėptis' (BT-727-Part) yra 'Bet kur' arba 'Bet kur Europos ekonominės erdvėje'.</entry>
 <entry key="rule|text|R-AR0-OPR">Nenurodytas organizacijos techninis identifikatorius (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-ARR-F5W">Pagrindinis konkurso dalyvis negali veikti kaip 'Organizacija, teikianti neinternetinę prieigą prie pirkimo dokumentų'</entry>
+<entry key="rule|text|R-ARX-ZQK">Vienas ar daugiau 'Nuoroda į sutartį' (OPT-315-LotResult) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-ARZ-PVM">'Laukelio Gautų pasiūlymų ar dalyvavimo prašymų skaičius' (BT-759-LotResult) reikšmė turi būti ne mažesnė kaip 0. 'Laukelio Gautų pasiūlymų ar dalyvavimo prašymų skaičius' (BT-759-LotResult) reikšmė turi būti ne didesnė kaip 9999</entry>
 <entry key="rule|text|R-ASY-HWA">'Pirkimo dokumentų adresas' (BT-15-Part) nėra leidžiama, kai: 'Prieiga prie tam tikrų pirkimo dokumentų yra ribota' (BT-14-Part) yra apribota</entry>
 <entry key="rule|text|R-ATK-LE9">'Didžiausias pirkimo dalių, dėl kurių vienam dalyviui gali būti skirtos sutartys, skaičius' (BT-33-Procedure) turi būti mažesnis arba lygus 'Didžiausias pirkimo dalių, dėl kurių vienas dalyvis gali pateikti pasiūlymus, skaičius' (BT-31-Procedure)</entry>
 <entry key="rule|text|R-ATN-2JG">'Pirkimo būdas' (BT-105-Procedure) turi būti nurodyta vertė iš (procedure-type-28) kodų sąrašo</entry>
 <entry key="rule|text|R-ATO-Z02">Požymis 'listName' turi būti nurodytas 'Šalis' (BT-514-UBO-List)</entry>
+<entry key="rule|text|R-ATR-N27"></entry>
 <entry key="rule|text|R-AU5-1Q3">'Atrankos kriterijai: kvietimas į antrąjį etapą: skaičius' (BT-752-Lot-ThresholdNumber) negalima kartoti</entry>
 <entry key="rule|text|R-AU7-NKG">Požymis 'listName' turi būti nurodytas 'Dalyviui nustatoma subrangos prievolė' (BT-65-Lot-List)</entry>
+<entry key="rule|text|R-AUB-20A"></entry>
 <entry key="rule|text|R-AUI-7B0">'Priežastis, dėl kurios laimėtojas nebuvo pasirinktas' (BT-144-LotResult) nėra leidžiama</entry>
 <entry key="rule|text|R-AUW-11O">'Subrangos procentinė dalis žinoma' (BT-731-Tender) nėra leidžiama</entry>
 <entry key="rule|text|R-AV1-UHQ">'Atrankos kriterijų šaltinis' (BT-821-Lot) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
@@ -1121,6 +1148,7 @@
 <entry key="rule|text|R-AWY-5XJ">'Už kokią vietą skiriamas prizas' (BT-44-Lot) įrašyta automatinė laukelio reikšmė. Jei reikia, nurodykite teisingą vertę.</entry>
 <entry key="rule|text|R-AY8-F36">'Peržiūros prašymas: atsiėmimo priežastys' (BT-798-Review) negali būti ilgesnis nei 6 000 ženklai</entry>
 <entry key="rule|text|R-AY8-GW5">'Didžiausias dalyvių skaičius' (BT-113-Lot) negalima kartoti</entry>
+<entry key="rule|text|R-AYD-85H">Vienas ar daugiau 'Atrankos kriterijų šaltinis' (BT-821-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-AYM-VBT">'Oficialus pavadinimas' (BT-500-UBO) nėra leidžiama, kai: 'Savininko pilietybė' (BT-706) neužpildyta</entry>
 <entry key="rule|text|R-AYU-A97">'Aprašymas' (BT-67(b)-Procedure) negali būti ilgesnis nei 6 000 ženklai</entry>
 <entry key="rule|text|R-AZE-TWJ">'Organizacija, teikianti neinternetinę prieigą prie pirkimo dokumentų' (OPT-301-Part-DocProvider) turi atitikti šį modelį: OrgOrTouchPointID</entry>
@@ -1142,6 +1170,7 @@
 <entry key="rule|text|R-B5U-DBG">'Tiesioginio skyrimo pagrindimas' (BT-136-Procedure) yra privalomas, kai: 'Pirkimo būdas' (BT-105) yra 'Derybos be išankstinio skelbimo apie pirkimą'.</entry>
 <entry key="rule|text|R-B5X-9UN">Požymis 'schemeName' turi būti nurodytas 'Pirkimo dalis' (BT-137-LotsGroup-Scheme)</entry>
 <entry key="rule|text|R-B68-CVW">'Įtrauktos pirkimo dalys' (BT-1375-Procedure) negalima kartoti</entry>
+<entry key="rule|text|R-B6F-SLQ">Vienas ar daugiau 'Kiti sutarties objektai' (BT-531-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-B6S-SAS">'Sutarties sąlygos: aprašymas (išskyrus pajamų paskirstymą)' (OPP-031-Tender-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-B79-7QD">'Šalis' (OPP-112-Business) turi būti nurodyta vertė iš (country) kodų sąrašo</entry>
 <entry key="rule|text|R-B7P-M8J">'Mokesčių teisės interneto adresas' (OPT-110-Lot-FiscalLegis) negalima kartoti</entry>
@@ -1217,13 +1246,16 @@
 <entry key="rule|text|R-BV9-5FL">Pagrindinis konkurso dalyvis negali veikti kaip 'Organizacija, tvarkanti pasiūlymus'</entry>
 <entry key="rule|text|R-BVU-0OO">'Keitimo priežastis' (BT-200-Contract) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-BWE-0QK">'Finansinės garantijos aprašymas' (BT-75-Lot) negali būti ilgesnis nei 6 000 ženklai</entry>
+<entry key="rule|text|R-BXJ-MMD"></entry>
 <entry key="rule|text|R-BXT-YTN">Turite pateikti visus arba nė vieno iš bendro skaičiaus 'Pasiūlymai, kurių priimtinumas ar nepriimtinumas dar nepatikrintas' (BT-760-LotResult = t-no-verif), 'Patikrinti ir priimtini pasiūlymai' (BT-760-LotResult = t-verif-inad) ir 'Patikrinti ir dėl neįprastai mažos kainos ar sąnaudų nepriimtini pasiūlymai' (BT-760-LotResult = t-verif-inad-low) numerių</entry>
 <entry key="rule|text|R-BY9-C49">'Pirkimui taikoma Sutartis dėl viešųjų pirkimų (SVP)' (BT-115-Lot) turi būti nurodyta vertė iš (indicator) kodų sąrašo</entry>
 <entry key="rule|text|R-BYS-RWD">Turi būti nurodyta 'Vieta' (BT-133-Lot) kalba</entry>
 <entry key="rule|text|R-BYY-BZS">'Klasifikatorius: tipas' (BT-26(m)-Procedure) turi būti nurodyta vertė iš (classification-type) kodų sąrašo</entry>
 <entry key="rule|text|R-BZC-RE0">'Pateikimo adresas' (BT-18-Lot) negali būti ilgesnis nei 400 ženklai</entry>
+<entry key="rule|text|R-BZI-D8T"></entry>
 <entry key="rule|text|R-BZX-QUG">Požymis 'listName' turi būti nurodytas 'Įtariamo pažeidimo rūšis' (BT-636-LotResult-List)</entry>
 <entry key="rule|text|R-C0I-53A">'Kriterijai bus taikomi atrenkant į antrąjį procedūros etapą kviečiamus kandidatus' (BT-40-Lot) nėra leidžiama, kai: 'Atrankos kriterijus' (BT-809-Lot) neegzistuoja arba 'Procedūra vyks nuosekliais etapais. Kiekviename etape kai kurie dalyviai gali būti pašalinti' (BT-52-Lot) nėra 'taip' arba 'Pirkimo būdas' (BT-105) nėra 'Konkurencinis dialogas', 'Inovacijų partnerystė', 'Derybos su išankstiniu kvietimu dalyvauti konkurse ir (arba) konkursas su derybomis', 'Kita kelių etapų procedūra' arba 'Ribotas'</entry>
+<entry key="rule|text|R-C19-KO9">Vienas ar daugiau 'Transporto priemonės kategorija' (BT-723-LotResult) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-C1A-QH0">'Pateikimas elektroninėmis priemonėmis' (BT-17-Lot) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-C2N-R12">'Procedūros teisinis pagrindas' (BT-01-notice) turi būti nurodyta vertė iš (legal-basis-33) kodų sąrašo</entry>
 <entry key="rule|text|R-C2T-N1D">'Pašto kodas' (BT-512-Business) negalima kartoti</entry>
@@ -1239,6 +1271,7 @@
 <entry key="rule|text|R-C80-A4I">'Prizo vertė' (BT-644-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-C87-8GT">'Peržiūros organo identifikatorius' (BT-807-Review) nėra leidžiama, kai: 'Peržiūra: prašymas arba sprendimas' (BT-783-Review) nėra</entry>
 <entry key="rule|text|R-C9F-E2I">'Pakeitimų aprašymas' (BT-141(a)-notice) gali būti tik viena iš oficialių skelbimo kalbų</entry>
+<entry key="rule|text|R-C9R-N3P">Vienas ar daugiau 'Inovacinių sprendimų viešieji pirkimai' (BT-776-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-C9R-U66">'Papildoma informacija' (BT-300-LotsGroup-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-CA0-1WZ">'Priežastis, dėl kurios laimėtojas nebuvo pasirinktas' (BT-144-LotResult) yra privalomas, kai: 'Laimėtojo atrankos būsena' (BT-142-LotResult) yra 'Nepasirinktas nė vienas laimėtojas ir konkursas baigtas.'.</entry>
 <entry key="rule|text|R-CA6-XCV">'Peržiūros institucija: rūšis' (BT-799-ReviewBody) yra privalomas, kai: 'Peržiūra: prašymas arba sprendimas' (BT-783-Review) yra ir tai yra 'Sprendimas' ir prašymas nebuvo atšauktas.</entry>
@@ -1262,6 +1295,7 @@
 <entry key="rule|text|R-CGH-LX2">Jeigu 'Rezervuota dalyvavimo teisė' (BT-71) yra 'Dalyvavimas rezervuotas organizacijoms, kurios siekia teikti viešąsias paslaugas ir atitinka kitas teisės aktuose nustatytas taikytinas sąlygas.', tuomet 'Galiojimas' (BT-36) turi būti mažesni arba lygūs 3 metams, arba 'Pradžios data' (BT-536) privalo būti ankstesni nei 'Trukmės pabaigos data' (BT-537) daugiausia 3 metus</entry>
 <entry key="rule|text|R-CGK-ZAT">'Kontaktinio taško techninis ID (TPO-XXX)' (OPT-201-Organization-TouchPoint) negalima kartoti</entry>
 <entry key="rule|text|R-CGP-QUH">'Pirkėjas pasilieka teisę skirti sutartį remdamasis pirminiais pasiūlymais ir be derybų' (BT-120-Lot) nėra leidžiama</entry>
+<entry key="rule|text|R-CH5-Q78">Vienas ar daugiau 'Pagrindinis rangovas subrangovui' (OPT-301-Tenderer-MainCont) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-CHP-9T7">'Pašto adresas' (BT-5101(b)-Procedure) nėra leidžiama, kai: 'Pašto adresas' (BT-5101(a)-Procedure) neužpildyta</entry>
 <entry key="rule|text|R-CHQ-XEL">'Sutarties sudarymo data' (BT-145-Contract) turi atitikti šį modelį: Date</entry>
 <entry key="rule|text|R-CHV-UFF">'Procedūros teisinis pagrindas (aprašas)' (BT-01(d)-Procedure) privalo būti pateikta visomis oficialiosiomis skelbimo kalbomis</entry>
@@ -1326,15 +1360,18 @@
 <entry key="rule|text|R-D6N-X3H">'Pakeitimų aprašymas' (BT-141(a)-notice) privalo būti pateikta visomis oficialiosiomis skelbimo kalbomis</entry>
 <entry key="rule|text|R-D75-CZO">'Skelbimo išsiuntimo data' (BT-05(a)-notice) yra privalomas</entry>
 <entry key="rule|text|R-D7C-U42">'Užsienio subsidijų priemonės' (BT-682-Tender) nėra leidžiama, kai: Pasiūlymas nepateiktas nei partijai, kuriai 'Užsienio subsidijų reglamentas' (BT-681-Lot) nustatytas 'taip', nei partijų grupei, kurioje yra partija, kuriai 'Užsienio subsidijų reglamentas' (BT-681-Lot) nustatytas 'taip'</entry>
+<entry key="rule|text|R-D7Z-16P">Vienas ar daugiau 'Gauto pasiūlymo techninis ID' (OPT-320-LotResult) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-D80-EP9">'Kokybės tikslo aprašymas' (OPT-072-Lot-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-D8A-77K">'Procedūra pagreitinta' (BT-106-Procedure) yra privalomas, kai: 'Pirkimo būdas' (BT-105) yra 'Atviras', 'Ribotas' arba 'Derybos su išankstiniu kvietimu dalyvauti konkurse ir (arba) konkursas su derybomis'.</entry>
 <entry key="rule|text|R-D8A-8PA">'Organizacija, priimanti pasiūlymus' (OPT-301-Part-TenderReceipt) turi atitikti šį modelį: OrgOrTouchPointID</entry>
+<entry key="rule|text|R-D8N-S1D"></entry>
 <entry key="rule|text|R-D92-E3B">'Pavadinimas' (BT-21-LotsGroup-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-D9C-MQY">'Procedūros teisinis pagrindas' (BT-01-notice) turi būti nurodyta vertė iš (legal-basis-1) kodų sąrašo</entry>
 <entry key="rule|text|R-D9W-2Q2">'Kriterijai bus taikomi atrenkant į antrąjį procedūros etapą kviečiamus kandidatus' (BT-40-Lot) negalima kartoti</entry>
 <entry key="rule|text|R-D9Z-AZY">'Šalies administracinis vienetas (NUTS)' (BT-5071-Part) nėra leidžiama</entry>
 <entry key="rule|text|R-DAA-F9E">'Savininko pilietybė' (BT-706-UBO) turi būti nurodyta vertė iš (country) kodų sąrašo</entry>
 <entry key="rule|text|R-DAK-GU1">Požymis 'listName' turi būti nurodytas 'Rūšis' (BT-539-LotsGroup-List)</entry>
+<entry key="rule|text|R-DBF-8XX">Vienas ar daugiau 'Rezervuota dalyvavimo teisė' (BT-71-Part) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-DCI-JBD">'Preliminariųjų sutarčių apytikslė vertė' (BT-1118-NoticeResult) turi būti teigiamas.</entry>
 <entry key="rule|text|R-DCS-FM2">'Informacija apie peržiūros terminus' (BT-99-Lot) privalo būti pateikta visomis oficialiosiomis skelbimo kalbomis</entry>
 <entry key="rule|text|R-DCV-QWD">'Peržiūra: prašymas arba sprendimas' (BT-783-Review) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
@@ -1348,6 +1385,7 @@
 <entry key="rule|text|R-DFE-SV4">'Strateginio viešojo pirkimo tikslas' (BT-06-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-DFX-8SA">'Organizacija, teikianti daugiau informacijos apie peržiūros procedūras' (OPT-301-Lot-ReviewInfo) negalima kartoti</entry>
 <entry key="rule|text|R-DFY-0OU">'Dalyvių grupė, kuriai skiriama sutartis, turi būti tam tikros teisinės formos' (BT-761-Lot) negalima kartoti</entry>
+<entry key="rule|text|R-DGA-09F">Vienas ar daugiau 'ES fondų identifikatorius' (BT-5011-Contract) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-DGG-B2D">'Viešo atplėšimo data' (BT-132(d)-Lot) turi atitikti šį modelį: Date</entry>
 <entry key="rule|text|R-DH7-Q55">'Klasifikatorius: tipas' (BT-26(a)-Lot) turi būti nurodyta vertė iš (classification-type) kodų sąrašo</entry>
 <entry key="rule|text|R-DHB-GD6">'Privalomas subrangos nurodymas' (BT-651-Lot) nėra leidžiama, kai: 'Dalyviui nustatoma subrangos prievolė' (BT-66) neužpildyta</entry>
@@ -1433,7 +1471,6 @@
 <entry key="rule|text|R-EC1-IVM">'Oficialus pavadinimas' (BT-500-Organization-TouchPoint) nėra leidžiama, kai: 'Kontaktinio taško techninis ID (TPO-XXX)' (OPT-201-Organization-TouchPoint) neužpildyta</entry>
 <entry key="rule|text|R-EC2-RC8">'Organizacija, iš kurios biudžeto mokama pagal sutartį' (OPT-301-LotResult-Financing) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-ECG-BGM">'Aprašymas' (BT-67(b)-Procedure) gali būti tik viena iš oficialių skelbimo kalbų</entry>
-<entry key="rule|text|R-ECS-9RO">Visiems skelbimams su tuo pačiu 'Procedūros identifikatorius' (BT-04), jei 'Formos tipas' (BT-03) yra 'Pakeitimas', 'Skelbimo išsiuntimo data' (BT-05) yra vėliau nei: 'Pareikšto susidomėjimo priėmimo terminas' (BT-630), 'Dalyvavimo prašymų priėmimo terminas' (BT-1311) arba 'Pasiūlymų priėmimo terminas' (BT-131), o pakeisto skelbimo 'Formos tipas' (BT-03) yra 'Konkursas', tada 'Pagrindinė pakeitimo priežastis' (BT-140) turi skirtis nuo „Pradinis skelbimas anuliuotas“ ir „Pirkėjas ketina atšaukti pradinį skelbimą“</entry>
 <entry key="rule|text|R-EDA-JIW">'Šalis' (BT-514-Organization-TouchPoint) nėra leidžiama, kai: 'Oficialus pavadinimas' (BT-500-Organization-TouchPoint) neužpildyta</entry>
 <entry key="rule|text|R-EDG-COR">'Pirkėjo profilis' (BT-508-Procedure-Buyer) yra privalomas</entry>
 <entry key="rule|text|R-EDO-Y5P">'Energijos efektyvumo etiketė' (BT-812-LotResult) nėra leidžiama, kai: 'EED sąrašas' (Pagrindas) (BT-811(a)-LotResult) nėra nustatytas 'Energijos vartojimo efektyvumo etiketė'</entry>
@@ -1501,6 +1538,7 @@
 <entry key="rule|text|R-EY9-TNA">'Priimtino pasiūlymo, kurio vertė mažiausia, vertė' (BT-710-LotResult) nėra leidžiama, kai: 'Priimtino pasiūlymo, kurio vertė didžiausia, vertė' (BT-711-LotResult) neužpildyta</entry>
 <entry key="rule|text|R-EYL-YTM">'Kiti sutarties objektai' (BT-531-Part) turi būti nurodyta vertė iš (contract-nature) kodų sąrašo</entry>
 <entry key="rule|text|R-EYM-XDV">'Elektroninės sąskaitos faktūros' (BT-743-Lot) turi būti nurodyta vertė iš (einvoicing) kodų sąrašo</entry>
+<entry key="rule|text|R-EZ4-9BN">Vienas ar daugiau 'Kokybės tikslo kodas' (OPT-071-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-EZE-W7Q">'Pašto adresas' (BT-510(b)-UBO) negalima kartoti</entry>
 <entry key="rule|text|R-EZS-9MF">'Viešojo keleivinio transporto paslaugų kilometrai' (OPP-080-Tender) negalima kartoti</entry>
 <entry key="rule|text|R-F0F-IJI">'Ankstesnės procedūros, kuria pagrindžiamas tiesioginis skyrimas, identifikatorius' (BT-1252-Procedure) nėra leidžiama</entry>
@@ -1556,6 +1594,7 @@
 <entry key="rule|text|R-FIG-XB6">Jei 'Teisinis pagrindas' (BT-01) yra 'Direktyva 2014/25/ES', 'Procedūra pagreitinta' (BT-106) gali būti 'Taip' tik jei 'Pirkimo būdas' (BT-105) yra 'Atviras', 'Ribotas', 'Derybos su išankstiniu kvietimu dalyvauti konkurse ir (arba) konkursas su derybomis' arba 'Konkurencinis dialogas'</entry>
 <entry key="rule|text|R-FII-O9O">'Aprašymas' (BT-762-notice) negali būti ilgesnis nei 6 000 ženklai</entry>
 <entry key="rule|text|R-FIS-JDP">'Galutinis naudingas savininkas' (OPT-160-UBO) nėra leidžiama</entry>
+<entry key="rule|text|R-FJC-YA8">Vienas ar daugiau 'Kiti sutarties objektai' (BT-531-Part) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-FJL-G72">'Pašto adresas' (BT-5101(b)-Part) negali būti ilgesnis nei 400 ženklai</entry>
 <entry key="rule|text|R-FJN-SJW">Jeigu 'Skelbimo rūšis' (BT-02) yra 'Skelbimas apie kvalifikacijos vertinimo sistemą', tuomet 'Skelbimo porūšis' (OPP-070) turi būti 15</entry>
 <entry key="rule|text|R-FKQ-L9Q">Turi būti nurodyta 'Aprašymas' (BT-777-Lot) kalba</entry>
@@ -1571,6 +1610,7 @@
 <entry key="rule|text|R-FN7-Y5E">'Pirkimo dokumentų adresas' (BT-15-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-FO2-OOM">'Pajamų paskirstymas' (OPP-032-Tender) negalima kartoti</entry>
 <entry key="rule|text|R-FO6-V3G">'E. paštas' (BT-506-Organization-Company) turi atitikti šį modelį: Email</entry>
+<entry key="rule|text|R-FOG-SJL"></entry>
 <entry key="rule|text|R-FOQ-UWA">Turi būti nurodyta 'Papildoma informacija' (BT-45-Lot) kalba</entry>
 <entry key="rule|text|R-FPA-DWD">Jeigu 'Skelbimo rūšis' (BT-02) yra 'Skelbimas apie pirkimą arba koncesiją. Įprasta tvarka', tuomet 'Skelbimo porūšis' (OPP-070) turi būti 16, 17, 18, 19 arba E3</entry>
 <entry key="rule|text|R-FQ2-UTZ">'Pasiūlymo techninis ID' (OPT-321-Tender) turi atitikti šį modelį: TenderID</entry>
@@ -1591,6 +1631,7 @@
 <entry key="rule|text|R-FX1-3BK">'Organizacija, teikianti papildomą informaciją apie pirkimo procedūrą' (OPT-301-Part-AddInfo) negalima kartoti</entry>
 <entry key="rule|text|R-FXF-GC1">'Šalis' (BT-5141-Lot) nėra leidžiama, kai: 'Atlikimo vieta – Geografinė aprėptis' (BT-727-Lot) yra 'Bet kur' ar 'Bet kur Europos ekonominės erdvėje'</entry>
 <entry key="rule|text|R-FXL-HEO">'Skyrimo kriterijus: skaičius' (BT-541-LotsGroup-ThresholdNumber) negalima kartoti</entry>
+<entry key="rule|text|R-FXS-FBD">Vienas ar daugiau 'Peržiūra: skelbimo skirsnio ID' (BT-786-Review) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-FXT-O0Z">'Aprašymas' (BT-777-Lot-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-FYY-0NE">'Dalyvis privalo pateikti pasiūlymus dėl visų pirkimo dalių' (BT-763-Procedure) negalima kartoti</entry>
 <entry key="rule|text|R-FZ8-OB8">'Pranešimo paskelbimo data' (OPP-123-Business) yra privalomas</entry>
@@ -1614,6 +1655,7 @@
 <entry key="rule|text|R-G4L-Y99">Požymis 'listName' turi būti nurodytas 'EED sąrašas' (BT-811(a)-LotResult-List)</entry>
 <entry key="rule|text|R-G4U-DH2">'Pašto adresas' (BT-5101(b)-Procedure) negalima kartoti</entry>
 <entry key="rule|text|R-G51-FB4">'Atlikimo vieta – Geografinė aprėptis' (BT-727-Procedure) nėra leidžiama</entry>
+<entry key="rule|text|R-G5B-4D6">Vienas ar daugiau 'Kiti klasifikacijos kodai' (BT-263-Part) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-G6N-V7J">'Skirsnio identifikatorius' (BT-13716-notice) nėra leidžiama</entry>
 <entry key="rule|text|R-G6R-MLP">'Mokesčių teisės dokumento ID' (OPT-111-Lot-FiscalLegis) negalima kartoti</entry>
 <entry key="rule|text|R-G6W-L0L">'Pašalinimo pagrindų šaltinis' (BT-806-Procedure) turi būti nurodyta vertė iš (exclusion-grounds-source) kodų sąrašo</entry>
@@ -1641,6 +1683,7 @@
 <entry key="rule|text|R-GC6-X8V">'Keitimų aprašymas' (BT-202-Contract) privalo būti pateikta visomis oficialiosiomis skelbimo kalbomis</entry>
 <entry key="rule|text|R-GCQ-AYE">'Pasiūlymo teikėjas' (OPT-310-Tender) turi atitikti šį modelį: TenderPartyID</entry>
 <entry key="rule|text|R-GCU-EMY">'Pasiūlymas: mokėjimų vertė' (BT-779-Tender) nėra leidžiama</entry>
+<entry key="rule|text|R-GCW-JSQ">Vienas ar daugiau 'Specifinė IPI priemonė' (BT-685-LotResult) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-GDR-P7A">'Pavadinimas' (BT-632-Lot) negali būti ilgesnis nei 400 ženklai</entry>
 <entry key="rule|text|R-GE6-KC0">'Aprašymas' (BT-745-Lot-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-GFD-SH3">'Aprašymas' (BT-540-Lot) negali būti ilgesnis nei 6 000 ženklai</entry>
@@ -1696,6 +1739,7 @@
 <entry key="rule|text|R-GYM-04B">Turi būti nurodyta 'Dalyvių grupė, kuriai skiriama sutartis, turi būti tam tikros teisinės formos' (BT-76-Lot) kalba</entry>
 <entry key="rule|text|R-GYS-QL9">'Numatoma skelbimo apie viešąjį pirkimą pagal šią procedūrą paskelbimo data' (BT-127-notice) nėra leidžiama</entry>
 <entry key="rule|text|R-H1B-C4O">Požymis 'listName' turi būti nurodytas 'Kodas bilietų pardavimo pajamų paskirstymui' (OPP-035-Tender-List)</entry>
+<entry key="rule|text|R-H1O-WM9">Vienas ar daugiau 'Kalbos, kuriomis neoficialiai skelbiami pirkimo dokumentai (ar jų dalys)' (BT-737-Part) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-H1W-J6T">'Finansinės sąlygos' (BT-77-Lot) gali būti tik viena iš oficialių skelbimo kalbų</entry>
 <entry key="rule|text|R-H1X-510">'Papildomos pirkėjų kategorijos' (BT-111-Lot) negali būti ilgesnis nei 6 000 ženklai</entry>
 <entry key="rule|text|R-H28-5VO">'Peržiūra: ID' (BT-784-Review) negali būti ilgesnis nei 100 ženklai</entry>
@@ -1808,6 +1852,7 @@
 <entry key="rule|text|R-I74-V9N">'Pagrindimas, kodėl neįmanomas pateikimas elektroninėmis priemonėmis' (BT-19-Lot) turi būti nurodyta vertė iš (no-esubmission-justification) kodų sąrašo</entry>
 <entry key="rule|text|R-I7G-1DZ">'Rezultatai: pirkimo dalies ID' (BT-13713-LotResult) turi būti susieta su esamais 'Pirkimo dalis' (BT-137-Tender)</entry>
 <entry key="rule|text|R-I7I-20Q">'Atlikimas yra rezervuotas tam tikrai profesijai. Nuoroda į teisinį pagrindą' (OPT-070-Lot) privalo būti pateikta visomis oficialiosiomis skelbimo kalbomis</entry>
+<entry key="rule|text|R-I7U-HEX"></entry>
 <entry key="rule|text|R-I7U-TJA">'Kalbos, kuriomis neoficialiai skelbiami pirkimo dokumentai (ar jų dalys)' (BT-737-Lot) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-I82-B1Z">Turi būti nurodyta 'Aprašymas' (BT-67(b)-Procedure) kalba</entry>
 <entry key="rule|text|R-I8A-14Q">'ES fondų identifikatorius' (BT-5010-Lot) negalima kartoti</entry>
@@ -1819,6 +1864,7 @@
 <entry key="rule|text|R-I9A-UIE">'Organizacija, tvarkanti pasiūlymus' (OPT-301-Part-TenderEval) turi atitikti šį modelį: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-I9F-1WR">'Išsamesnė informacija apie ES fondus' (BT-6140-Lot-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-I9N-17I">'Reikia pateikti patikimumo pažymėjimą' (BT-578-Lot) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
+<entry key="rule|text|R-IA8-2MI">Vienas ar daugiau 'Savininko pilietybė' (BT-706-UBO) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-IAB-TIB">'Šalies administracinis vienetas (NUTS)' (BT-507-Business) nėra leidžiama</entry>
 <entry key="rule|text|R-IAO-UZA">'Pirkimo dokumentų adresas' (BT-15-Lot) turi atitikti šį modelį: URL</entry>
 <entry key="rule|text|R-IAP-K2Y">Jei 'Sutarties objektas' (BT-23) yra 'Paslaugos' ir 'Klasifikatorius: tipas' (BT-26) yra CPV, tuomet 'Pagrindinis klasifikacijos kodas' (BT-262) privalo prasidėti nuo 49 iki 98</entry>
@@ -1836,6 +1882,7 @@
 <entry key="rule|text|R-IDO-DNT">Organizacija, veikianti kaip pagrindinis rangovas, negali turėti 'Kiti ryšių centrai'</entry>
 <entry key="rule|text|R-IDP-M6E">'Po konkurso paslaugų pirkimo sutartis bus sudaryta su vienu iš konkurso laimėtojų' (BT-41-Lot) yra privalomas</entry>
 <entry key="rule|text|R-IE4-78B">'Ši pirkimo dalis bus skelbiama iš naujo' (BT-634-Lot) turi būti nurodyta vertė iš (indicator) kodų sąrašo</entry>
+<entry key="rule|text|R-IE5-RYC">Vienas ar daugiau 'NTPD teisinis pagrindas, siekiant nustatyti, kuri pirkimo procedūros kategorija taikoma' (BT-735-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-IEQ-Y52">'Išimtis iš IPI priemonės taikymo' (BT-687-LotResult) negalima kartoti</entry>
 <entry key="rule|text|R-IEU-4Q4">'Organizacija arba konkretus kontaktinis taškas' (OPT-301-Lot-ReviewInfo-Scheme) turi būti nurodyta vertė iš (player-type) kodų sąrašo</entry>
 <entry key="rule|text|R-IF7-MO3">'Pagrindinis klasifikacijos kodas' (BT-262-Part) yra privalomas</entry>
@@ -1865,6 +1912,7 @@
 <entry key="rule|text|R-IO8-427">'Pirkėjas pasilieka teisę skirti sutartį remdamasis pirminiais pasiūlymais ir be derybų' (BT-120-Lot) negalima kartoti</entry>
 <entry key="rule|text|R-IOH-BFA">'Kitas pagrindimas' (BT-135-Procedure) gali būti tik vieną kartą kiekvienai kalbai</entry>
 <entry key="rule|text|R-IOS-9NX">'Sankcijos ir apdovanojimai: aprašymas' (OPP-034-Tender) privalo būti pateikta visomis oficialiosiomis skelbimo kalbomis</entry>
+<entry key="rule|text|R-IOZ-EX2">Vienas ar daugiau 'ES fondų identifikatorius' (BT-5010-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-IP8-TT8">'Pagrindimas' (BT-755-Lot) yra privalomas, kai: Prieinamumo kriterijai nėra įtraukti su pagrindimu.</entry>
 <entry key="rule|text|R-IQ0-79Q">'Šalies administracinis vienetas (NUTS)' (BT-5071-Procedure) turi atitikti vieną iš nurodytų 'Šalis' (BT-5141-Procedure) NUTS kodų</entry>
 <entry key="rule|text|R-IQ6-ORT">'Aplinkos teisės interneto adresas' (OPT-120-Part-EnvironLegis) negalima kartoti</entry>
@@ -1918,6 +1966,7 @@
 <entry key="rule|text|R-J61-TQ6">Turi būti nurodyta 'Papildomos pirkėjų kategorijos' (BT-111-Lot) kalba</entry>
 <entry key="rule|text|R-J67-ID9">'Pirkimo būdas' (BT-105-Procedure) turi būti nurodyta vertė iš (procedure-type-22) kodų sąrašo</entry>
 <entry key="rule|text|R-J6A-ZY4">'Aprašymas' (BT-122-Lot) nėra leidžiama</entry>
+<entry key="rule|text|R-J7E-Z3K">Vienas ar daugiau 'Pašalinimo pagrindų šaltinis' (BT-806-Procedure) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-J7T-D1R">'Neatskleidimo pagrindimo kodas' (BT-197-notice) nėra leidžiama, kai: 'Vėliau skelbtinas laukas' (BT-195-notice) tuščia</entry>
 <entry key="rule|text|R-J7W-X4X">'Darbo teisės dokumento ID' (OPT-113-Part-EmployLegis) negalima kartoti</entry>
 <entry key="rule|text|R-J81-2RF">'Pavadinimas' (BT-632-Part) negali būti ilgesnis nei 400 ženklai</entry>
@@ -1950,6 +1999,7 @@
 <entry key="rule|text|R-JHH-8H4">'Pašto adresas' (BT-510(c)-Organization-TouchPoint) nėra leidžiama</entry>
 <entry key="rule|text|R-JHH-W2J">'Sutarties objektas' (BT-23-Lot) yra privalomas</entry>
 <entry key="rule|text|R-JHP-6IR">'Pirkėjas' (OPT-300-Procedure-Buyer) negalima kartoti</entry>
+<entry key="rule|text|R-JI0-FGD">Vienas ar daugiau 'Organizacija, atliekanti mokėjimus' (OPT-301-LotResult-Paying) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-JJ6-NWN">'Registracijos data' (OPP-113-Business-European) nėra leidžiama, kai: Taikoma ES įmonių registracijai</entry>
 <entry key="rule|text|R-JJ9-LJU">'Pateikimas: rūšys' (BT-760-LotResult) yra privalomas, kai: Vertė, pasirinkta 'Laimėtojo atrankos būsena' (BT-142-LotResult), nėra lygi 'Laimėtojas dar nepasirinktas, tačiau konkursas tebevyksta.', ir (vertė, pasirinkta 'Laimėtojo atrankos būsena' (BT-142-LotResult), nėra lygi 'Nepasirinktas nė vienas laimėtojas ir konkursas baigtas.' arba 'Priežastis, dėl kurios laimėtojas nebuvo pasirinktas' (BT-144-LotResult) nėra lygi 'Pasiūlymų, dalyvavimo prašymų ar projektų negauta'), ir (tai nėra sutartis pagal 'Preliminarioji sutartis, neskelbiant naujo konkurso').</entry>
 <entry key="rule|text|R-JJO-Y8P">Požymis 'schemeName' turi būti nurodytas 'Registracijos numeris' (BT-501-Business-National-Scheme)</entry>
@@ -1976,6 +2026,7 @@
 <entry key="rule|text|R-JQM-K79">'Pašto adresas' (BT-5101(a)-Part) negalima kartoti</entry>
 <entry key="rule|text|R-JRA-L3U">'Numatomos pajamos iš koncesiją suteikusio pirkėjo' (BT-160-Tender-Currency) turi būti nurodyta vertė iš (currency) kodų sąrašo</entry>
 <entry key="rule|text|R-JS1-NVO">'Klasifikatorius: tipas' (BT-26(m)-Part) turi būti nurodyta vertė iš (classification-type) kodų sąrašo</entry>
+<entry key="rule|text|R-JS4-9RM">Vienas ar daugiau 'Pirkimo paslaugų teikėjas' (OPT-300-Procedure-SProvider) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-JS4-MVI">Gautų pasiūlymų statistika: 'Gauti pasiūlymai arba dalyvavimo prašymai' (BT-146) negali būti mažesni negali būti mažesnė už gautų nepriimtinų (BT-741) ir nepatikrintų pasiūlymų sumą (BT-742)</entry>
 <entry key="rule|text|R-JSY-DPU">'Procedūra vyks nuosekliais etapais. Po antrojo etapo kai kurie dalyviai gali būti pašalinti kiekviename paskesniame etape.' (BT-52-Lot) negalima kartoti</entry>
 <entry key="rule|text|R-JT4-6G1">'Pašto adresas' (BT-510(c)-Business) nėra leidžiama, kai: 'Pašto adresas' (BT-510(b)-Business) neužpildyta</entry>
@@ -1983,6 +2034,7 @@
 <entry key="rule|text|R-JU1-PZN">'Mažiausias į antrąjį procedūros etapą kviečiamų kandidatų skaičius' (BT-50-Lot) yra privalomas, kai: 'Pirkimo būdas' (BT-105) nėra 'Atviras', 'Kita vieno etapo procedūra' arba 'Derybos be išankstinio skelbimo apie pirkimą'.</entry>
 <entry key="rule|text|R-JU4-93S">'Laikotarpis, per kurį pasiūlymas turi išlikti galiojantis' (BT-98-Lot) yra privalomas, kai: 'Pirkimo būdas' (BT-105-Procedure) yra 'Atviras'</entry>
 <entry key="rule|text|R-JUK-VQC">'Fakso numeris' (BT-739-Business) turi atitikti šį modelį: PhoneNumber</entry>
+<entry key="rule|text|R-JV0-5SU">Vienas ar daugiau 'NTPD teisinis pagrindas, siekiant nustatyti, kuri pirkimo procedūros kategorija taikoma' (BT-735-LotResult) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-JVA-772">'Rezervuota dalyvavimo teisė' (BT-71-Part) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-JVP-HA1">'Aprašymas' (BT-24-Procedure-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-JVS-OT0">'Centrinė perkančioji organizacija, skirianti viešojo pirkimo sutartis arba sudaranti preliminariąsias sutartis dėl kitiems pirkėjams skirtų darbų, prekių ar paslaugų' (OPP-051-Organization) turi būti nurodyta vertė iš (indicator) kodų sąrašo</entry>
@@ -1995,6 +2047,7 @@
 <entry key="rule|text|R-JY1-HQZ">'Prašymų pateikėjų skaičius' (BT-712(a)-LotResult) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-JY3-XUO">'Kalbos, kuriomis neoficialiai skelbiami pirkimo dokumentai (ar jų dalys)' (BT-737-Part) negalima kartoti</entry>
 <entry key="rule|text|R-JY6-ZCA">'Taikoma dinaminė pirkimo sistema' (BT-766-Lot) nėra leidžiama</entry>
+<entry key="rule|text|R-JZ8-LHZ"></entry>
 <entry key="rule|text|R-JZT-ARM">Turi būti nurodyta 'Pagrindimas, kodėl nenurodomas sutarties skyrimo kriterijų lyginamasis svoris' (BT-733-LotsGroup) kalba</entry>
 <entry key="rule|text|R-K2B-HVV">'Papildoma informacija' (BT-772-Lot) gali būti tik vieną kartą kiekvienai kalbai</entry>
 <entry key="rule|text|R-K2D-YUJ">Jeigu 'Skelbimo rūšis' (BT-02) yra 'Skelbimas apie sutarties keitimą', tuomet 'Skelbimo porūšis' (OPP-070) turi būti 38, 39 arba 40</entry>
@@ -2018,6 +2071,7 @@
 <entry key="rule|text|R-K82-PDC">Požymis 'currencyID' turi būti nurodytas 'Preliminariosios sutarties didžiausioji vertė' (BT-271-LotsGroup-Currency)</entry>
 <entry key="rule|text|R-K83-E0W">'Peržiūra: pažeidimo rūšis' (BT-791-Review) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-K8J-Z02">'Sutarties identifikatorius' (BT-150-Contract) negali būti ilgesnis nei 100 ženklai</entry>
+<entry key="rule|text|R-K9C-3NQ">Vienas ar daugiau 'Peržiūra: taisomoji priemonė: rūšis' (BT-792-Review) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-K9C-M9T">'Po konkurso paslaugų pirkimo sutartis bus sudaryta su vienu iš konkurso laimėtojų' (BT-41-Lot) turi būti nurodyta vertė iš (indicator) kodų sąrašo</entry>
 <entry key="rule|text|R-K9F-94S">'Atrankos kriterijaus aprašymas' (BT-750-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-K9N-G9A">'Preliminariosios sutarties galiojimo pagrindimas' (BT-109-Lot) nėra leidžiama, kai: Dalies trukmė turi būti ilgesnė nei 4 metai</entry>
@@ -2035,6 +2089,7 @@
 <entry key="rule|text|R-KCK-FII">'Pakeitimų aprašymas' (BT-141(a)-notice) nėra leidžiama, kai: 'Skirsnio identifikatorius' (BT-13716-notice) neužpildyta</entry>
 <entry key="rule|text|R-KCP-BOB">Požymis 'schemeName' turi būti nurodytas 'Organizacija, atliekanti šį vaidmenį' (OPT-300-Contract-Signatory-Scheme)</entry>
 <entry key="rule|text|R-KDE-3U3">Požymis 'schemeName' turi būti nurodytas 'Peržiūros organo identifikatorius' (BT-807-Review-Scheme)</entry>
+<entry key="rule|text|R-KDN-YQK"></entry>
 <entry key="rule|text|R-KDS-XM8">'Peržiūros organizacija' (OPT-301-Lot-ReviewOrg) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-KDT-87Z">Požymis 'listName' turi būti nurodytas 'Procedūra pagreitinta' (BT-106-Procedure-List)</entry>
 <entry key="rule|text|R-KDY-JH5">'Ekonominės veiklos vykdytojo dydis' (BT-165-Organization-Company) negalima kartoti</entry>
@@ -2154,6 +2209,7 @@
 <entry key="rule|text|R-LRO-7N2">Jeigu 'Skelbimo rūšis' (BT-02) yra 'Skelbimas apie projekto konkurso rezultatus', tuomet 'Skelbimo porūšis' (OPP-070) turi būti 36 arba 37</entry>
 <entry key="rule|text|R-LRR-EKP">'Finansinės sąlygos' (BT-77-Lot) gali būti tik vieną kartą kiekvienai kalbai</entry>
 <entry key="rule|text|R-LS1-XHT">'Aprašymas' (BT-24-Procedure) gali būti tik viena iš oficialių skelbimo kalbų</entry>
+<entry key="rule|text|R-LSI-MIJ">Vienas ar daugiau 'Keitimo priežastis' (BT-200-Contract) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-LSL-GT5">'Telefono numeris' (BT-503-UBO) negalima kartoti</entry>
 <entry key="rule|text|R-LSQ-KB2">'Skyrimo kriterijus: skaičius' (BT-541) svarbos tvarkos reikšmės turi būti sveikieji skaičiai</entry>
 <entry key="rule|text|R-LSR-W0O">'Alternatyvūs pasiūlymai' (BT-63-Lot) turi būti nurodyta vertė iš (permission) kodų sąrašo</entry>
@@ -2175,6 +2231,7 @@
 <entry key="rule|text|R-LWO-QQO">Jeigu 'Rezervuota dalyvavimo teisė' (BT-71) yra 'Dalyvavimas rezervuotas organizacijoms, kurios siekia teikti viešąsias paslaugas ir atitinka kitas teisės aktuose nustatytas taikytinas sąlygas.', tuomet 'Galiojimas' (BT-36) turi būti mažesni arba lygūs 3 metams, arba 'Pradžios data' (BT-536) privalo būti ankstesni nei 'Trukmės pabaigos data' (BT-537) daugiausia 3 metus</entry>
 <entry key="rule|text|R-LX4-GC8">'Procedūra vyks nuosekliais etapais. Po antrojo etapo kai kurie dalyviai gali būti pašalinti kiekviename paskesniame etape.' (BT-52-Lot) nėra leidžiama, kai: 'Pirkimo būdas' (BT-105) yra 'Atviras' arba 'Kita vieno etapo procedūra', arba 'Derybos be išankstinio skelbimo apie pirkimą'</entry>
 <entry key="rule|text|R-LY5-Y08">'Ryšių centras' (BT-502-Organization-Company) negalima kartoti</entry>
+<entry key="rule|text|R-LYL-6W2"></entry>
 <entry key="rule|text|R-LYN-FA4">'Organizacija, priimanti pasiūlymus' (OPT-301-Part-TenderReceipt) nėra leidžiama</entry>
 <entry key="rule|text|R-LYW-6GA">'Papildoma informacija' (BT-728-Part) gali būti tik viena iš oficialių skelbimo kalbų</entry>
 <entry key="rule|text|R-LZZ-5XE">'Fakso numeris' (BT-739-UBO) nėra leidžiama, kai: 'Oficialus pavadinimas' (BT-500-UBO) neužpildyta</entry>
@@ -2182,6 +2239,7 @@
 <entry key="rule|text|R-M0D-1YQ">Požymis 'listName' turi būti nurodytas 'Pagrindimas, kodėl neįmanomas pateikimas elektroninėmis priemonėmis' (BT-19-Lot-List)</entry>
 <entry key="rule|text|R-M0R-60V">'Pašto kodas' (BT-5121-Lot) nėra leidžiama, kai: 'Miestas' (BT-5131) neužpildyta</entry>
 <entry key="rule|text|R-M0S-4UQ">'Peržiūros prašymas: atsiėmimo data' (BT-797-Review) nėra leidžiama, kai: 'Peržiūros prašymas: atsiimtas' (BT-796-Review) nėra nustatytas 'taip'</entry>
+<entry key="rule|text|R-M0W-ZDV">Vienas ar daugiau 'Kalbos, kuriomis oficialiai skelbiami pirkimo dokumentai' (BT-708-Part) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-M0Y-T7P">'Data, kurią buvo pasirinktas laimėtojas' (BT-1451-Contract) nėra leidžiama, kai: 'Sutarties techninis ID' (OPT-316-Contract) neužpildyta</entry>
 <entry key="rule|text|R-M1R-PVG">'Šalies administracinis vienetas (NUTS)' (BT-507-Organization-TouchPoint) yra privalomas, kai: 'Šalis' (BT-514-Organization-TouchPoint) turi NUTS kodus.</entry>
 <entry key="rule|text|R-M1W-HGJ">'Aprašymas' (BT-554-Tender) gali būti tik viena iš oficialių skelbimo kalbų</entry>
@@ -2233,6 +2291,7 @@
 <entry key="rule|text|R-MJ6-YA8">'Laukelio Didžiausias dalyvių skaičius' (BT-113-Lot) reikšmė turi būti ne mažesnė kaip 0. 'Laukelio Didžiausias dalyvių skaičius' (BT-113-Lot) reikšmė turi būti ne didesnė kaip 9999</entry>
 <entry key="rule|text|R-MJS-M95">'Naudotino metodo aprašymas, jei lyginamasis svoris negali būti išreikštas kriterijais' (BT-543-LotsGroup) nėra leidžiama, kai: 'Skyrimo kriterijus: skaičius' (BT-541-LotsGroup) nėra tuščia</entry>
 <entry key="rule|text|R-MKN-TDC">'Perkančiosios organizacijos veiklos sritis' (BT-10-Procedure-Buyer) turi būti nurodyta vertė iš (authority-activity) kodų sąrašo</entry>
+<entry key="rule|text|R-MKU-QPQ">Vienas ar daugiau 'Peržiūra: pažeidimo rūšis' (BT-791-Review) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-MKU-T6V">'Pašto kodas' (OPP-111-Business) yra privalomas, kai: 'Registracijos numeris' (BT-501-Business-European) yra užpildytas.</entry>
 <entry key="rule|text|R-MKV-GB2">'Klasifikatorius: tipas' (BT-26(m)-Lot) nėra leidžiama, kai: 'Pagrindinis klasifikacijos kodas' (BT-262-Lot) neužpildyta</entry>
 <entry key="rule|text|R-MLA-LYX">'Informacijos mainų galinis taškas (URL)' (BT-509-Organization-TouchPoint) negalima kartoti</entry>
@@ -2274,6 +2333,7 @@
 <entry key="rule|text|R-MXP-FJO">'Pateikimo adresas' (BT-18-Lot) turi atitikti šį modelį: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Transporto paslaugų pobūdis' (OPP-040-Procedure) negalima kartoti</entry>
 <entry key="rule|text|R-MY2-0SB">'Sutarties techninis ID' (OPT-316-Contract) turi atitikti šį modelį: ContractID</entry>
+<entry key="rule|text|R-MYC-2V3">'Pagrindinis klasifikacijos kodas' (BT-262-Lot) ir 'Kiti klasifikacijos kodai' (BT-263-Lot) turi būti skirtingi</entry>
 <entry key="rule|text|R-MYZ-6HR">'Taikomos tarptautinių viešųjų pirkimų priemonės' (BT-684-Lot) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-MZJ-ZZT">Požymis 'listName' turi būti nurodytas 'Transporto paslaugų pobūdis' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Preliminariosios sutarties didžiausia vertė' (BT-709-LotResult) nėra leidžiama, kai: Nėra įtrauktas joks pagrindinis susitarimas</entry>
@@ -2302,6 +2362,7 @@
 <entry key="rule|text|R-N84-P14">'Preliminariosios sutarties didžiausioji vertė' (BT-271-Procedure) negalima kartoti</entry>
 <entry key="rule|text|R-N8K-ETT">'Didžiausioji šios skelbimo preliminariųjų sutarčių vertė' (BT-118-NoticeResult) nėra leidžiama</entry>
 <entry key="rule|text|R-N8L-J6D">'Aprašymas' (BT-95-Lot) nėra leidžiama, kai: 'Tai pasikartojantis pirkimas' (BT-94-Lot) nėra 'taip'</entry>
+<entry key="rule|text|R-N8O-ZTD">Vienas ar daugiau 'Rezervuota dalyvavimo teisė' (BT-71-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-N8R-LJM">'Prieinamumo neįgaliems asmenims kriterijų taikymas techninėse specifikacijose' (BT-754-Lot) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-N8Z-537">'Laimėtojo vertybiniais popieriais prekiaujama reguliuojamoje rinkoje' (BT-746-Organization) negalima kartoti</entry>
 <entry key="rule|text|R-N98-U8D">'Neatskleistos informacijos grupė' (BT-195-notice) negalima kartoti</entry>
@@ -2321,6 +2382,7 @@
 <entry key="rule|text|R-NC5-EDU">'Procedūros teisinis pagrindas' (BT-01-notice) turi būti nurodyta vertė iš (legal-basis-4) kodų sąrašo</entry>
 <entry key="rule|text|R-NCJ-HEI">'Nuoroda į sutartį' (OPT-315-LotResult) nėra leidžiama, kai: 'Laimėtojo atrankos būsena' (BT-142-LotResult) nėra 'Pasirinktas bent vienas laimėtojas.'; 'Partijos rezultato techninis ID (RES-XXX)' (OPT-322)neužpildyta</entry>
 <entry key="rule|text|R-ND0-BYD">'Interneto adresas' (BT-505-Organization-Company) negalima kartoti</entry>
+<entry key="rule|text|R-NDT-RX2"></entry>
 <entry key="rule|text|R-NDZ-7WH">'Peržiūros prašytojo identifikatorius' (BT-808-Review) nėra leidžiama, kai: 'Peržiūra: prašymas arba sprendimas' (BT-783-Review) nėra</entry>
 <entry key="rule|text|R-NE3-BFZ">'Kiti sutarties objektai' (BT-531-Procedure) nėra leidžiama, kai: 'Sutarties objektas' (BT-23-Procedure) neužpildyta</entry>
 <entry key="rule|text|R-NEB-QC8">'Pašto adresas' (BT-510(b)-Organization-TouchPoint) nėra leidžiama</entry>
@@ -2335,18 +2397,17 @@
 <entry key="rule|text|R-NGI-VCO">'Teikiamos paslaugos rūšis' (OPT-030-Procedure-SProvider) negalima kartoti</entry>
 <entry key="rule|text|R-NGV-GYI">'Elektroninis aukcionas rengiamas tokiu adresu' (BT-123-Lot) nėra leidžiama, kai: 'Naudojamas elektroninis aukcionas' (BT-767-Lot) nėra 'taip'</entry>
 <entry key="rule|text|R-NGY-CKS">Turi būti nurodyta 'Peržiūra: pavadinimas' (BT-788-Review) kalba</entry>
-<entry key="rule|text|R-NHJ-EEF">Jei 'Teisinis pagrindas' (BT-01) yra 'Direktyva 2014/24/ES' arba 'Reglamentas (ES, Euratomas) 2018/1046', o 'Skelbimo rūšis' (BT-02) yra 'Skelbimas apie pirkimą arba koncesiją. Įprasta tvarka' ir 'Pirkimo būdas' (BT-105) yra 'Ribotas', tuomet 'Mažiausias į antrąjį procedūros etapą kviečiamų kandidatų skaičius' (BT-50) turi būti daugiau už 4</entry>
 <entry key="rule|text|R-NHL-J8N">'Preliminariosios sutarties didžiausioji vertė' (BT-271-Lot) nėra leidžiama, kai: Dėl dalies nėra sudaryta preliminarioji sutartis</entry>
 <entry key="rule|text|R-NHM-QS9">'Pavadinimas' (BT-21-Procedure) nėra leidžiama</entry>
 <entry key="rule|text|R-NHR-1G9">'Taikomos tarptautinių viešųjų pirkimų priemonės' (BT-684-Lot) negalima kartoti</entry>
 <entry key="rule|text|R-NHX-M6G">Turi būti nurodyta 'Aprašymas' (BT-762-notice) kalba</entry>
+<entry key="rule|text|R-NI6-766">Vienas ar daugiau 'Kiti klasifikacijos kodai' (BT-263-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-NIF-YFB">'E. paštas' (BT-506-Organization-TouchPoint) negalima kartoti</entry>
 <entry key="rule|text|R-NII-VGS">'Šios pirkimo dalių grupės didžiausioji vertė pagal preliminariąsias sutartis' (BT-156-NoticeResult) negalima kartoti</entry>
 <entry key="rule|text|R-NIK-TDL">'Kiti sutarties objektai' (BT-531-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-NJ3-HMC">'Leidinio pavadinimas' (OPP-120-Business) yra privalomas</entry>
 <entry key="rule|text|R-NJF-SY5">'Kodas bilietų pardavimo pajamų paskirstymui' (OPP-035-Tender) nėra leidžiama</entry>
 <entry key="rule|text|R-NJK-AW2">'Galimybių aprašymas' (BT-54-Lot) gali būti tik vieną kartą kiekvienai kalbai</entry>
-<entry key="rule|text|R-NK0-YUT">Jei 'Teisinis pagrindas' (BT-01) yra 'Direktyva 2014/24/ES', o 'Skelbimo rūšis' (BT-02) yra 'Skelbimas apie pirkimą arba koncesiją. Įprasta tvarka' ir 'Pirkimo būdas' (BT-105) yra 'Inovacijų partnerystė', tuomet 'Mažiausias į antrąjį procedūros etapą kviečiamų kandidatų skaičius' (BT-50) turi būti daugiau už 2</entry>
 <entry key="rule|text|R-NKJ-0QQ">'Perkančiojo subjekto veiklos sritis' (BT-610-Procedure-Buyer) yra privalomas</entry>
 <entry key="rule|text|R-NLB-1WP">'Laikotarpis, per kurį pasiūlymas turi išlikti galiojantis' (OPA-98-Lot-Number) nėra leidžiama, kai: 'Pirkimo būdas' (BT-105) vertė nelygi 'Atviras' arba 'Kita vieno etapo procedūra'</entry>
 <entry key="rule|text|R-NM6-ZNV">'Inovacinių sprendimų viešieji pirkimai' (BT-776-Lot) negalima kartoti</entry>
@@ -2356,11 +2417,13 @@
 <entry key="rule|text|R-NO4-JU5">'Užsienio subsidijų priemonės' (BT-682-Tender) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-NO5-2UV">'EED sąrašas (pagrindas)' (BT-811(a)-Lot) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-NPA-RR6">'Aprašymas' (BT-732-Lot-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
+<entry key="rule|text|R-NPB-DVC"></entry>
 <entry key="rule|text|R-NQR-1YP">'Procedūros identifikatorius' (BT-04-notice) yra privalomas</entry>
 <entry key="rule|text|R-NQS-0BU">'Centrinė perkančioji organizacija, įsigyjanti kitiems pirkėjams skirtas prekes ir (arba) paslaugas' (OPP-052-Organization) turi būti nurodyta vertė iš (indicator) kodų sąrašo</entry>
 <entry key="rule|text|R-NR2-XSY">'Šiame skelbime pateikiama informacija susijusi su' (OPP-100-Business) negalima kartoti</entry>
 <entry key="rule|text|R-NRA-9OD">'Organizacijos techninis ID (ORG-XXX)' (OPT-200-Organization-Company) turi atitikti šį modelį: OrganizationID</entry>
 <entry key="rule|text|R-NRM-M6T">'Aprašymas' (BT-24-Lot) privalo būti pateikta visomis oficialiosiomis skelbimo kalbomis</entry>
+<entry key="rule|text|R-NRO-EET"></entry>
 <entry key="rule|text|R-NRP-9LX">'Papildoma informacija' (BT-300-Procedure) gali būti tik viena iš oficialių skelbimo kalbų</entry>
 <entry key="rule|text|R-NS6-OYF">'Atlikimo vieta – Geografinė aprėptis' (BT-727-Part) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-NSE-K67">'Išsamesnė informacija apie ES fondus' (BT-6140-Lot) nėra leidžiama</entry>
@@ -2406,7 +2469,9 @@
 <entry key="rule|text|R-O6D-MVO">'Pavadinimas' (BT-21-Procedure-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-O6I-37D">'Atlikimas yra rezervuotas tam tikrai profesijai. Nuoroda į teisinį pagrindą' (OPT-070-Lot) yra privalomas, kai: 'Sutartis turi būti vykdoma pagal globojamų darbo grupių užimtumo programas' (BT-736-Lot) yra 'taip'.</entry>
 <entry key="rule|text|R-O7H-UC3">'Naudotino metodo aprašymas, jei lyginamasis svoris negali būti išreikštas kriterijais' (BT-543-LotsGroup) privalo būti pateikta visomis oficialiosiomis skelbimo kalbomis</entry>
+<entry key="rule|text|R-O7M-33I">Vienas ar daugiau 'Ankstesnio sutarties paskelbimo pranešimo identifikatorius' (BT-1501(n)-Contract) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-O7T-C62">Gautų pasiūlymų statistika: Gautų 'Pasiūlymai' (BT-759-LotResult[BT-760-LotResult = tenders]) skaičius turi būti bent 1, jei partija buvo paskirta ir pasirašyta bent 1 sutartis</entry>
+<entry key="rule|text|R-O7Z-LMR"></entry>
 <entry key="rule|text|R-O8D-DU9">'Galiojimas' (BT-36-Part-Unit) turi būti nurodyta vertė iš (duration-unit) kodų sąrašo</entry>
 <entry key="rule|text|R-O8T-P6S">'Pavadinimas' (BT-734-LotsGroup) gali būti tik vieną kartą kiekvienai kalbai</entry>
 <entry key="rule|text|R-O9X-JA8">'Aprašymas' (BT-540-Lot) nėra leidžiama</entry>
@@ -2452,6 +2517,7 @@
 <entry key="rule|text|R-OO2-8CS">'Pašto kodas' (BT-512-Organization-Company) yra privalomas, kai: Organizacijos šalis (BT-514-Organization-Company) naudoja pašto kodus</entry>
 <entry key="rule|text|R-OO4-S8S">'Peržiūros prašymas: atsiėmimo priežastys' (BT-798-Review-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-OOP-5JO">'Numatoma vertė be PVM' (BT-27-LotsGroup) negalima kartoti</entry>
+<entry key="rule|text|R-OOW-K37">Vienas ar daugiau 'Skirsnio identifikatorius' (BT-13716-notice) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-OP5-SFT">'Pašalinimo pagrindų aprašymas' (BT-67(b)-Procedure-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-OPB-4YL">'Galimybių aprašymas' (BT-54-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-OPL-XZL">'Registracijos data' (OPP-113-Business-European) turi atitikti šį modelį: Date</entry>
@@ -2467,12 +2533,14 @@
 <entry key="rule|text|R-OTN-KIC">'Kitas pagrindimas' (BT-135-Procedure) nėra leidžiama</entry>
 <entry key="rule|text|R-OTT-AB2">'Atsakymai: priėmimo terminas' (BT-800(t)-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-OUJ-1QW">'Patikimumo pažymėjimo gavimo terminas' (BT-78-Lot) negalima kartoti</entry>
+<entry key="rule|text|R-OUU-3K9">Vienas ar daugiau 'Pateikimas: rūšys' (BT-760-LotResult) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-OVA-H2C">Jei 'Skelbimo porūšis' (OPP-070) yra 'T02', tuomet 'Laimėtojo atrankos būsena' (BT-142-LotResult) turi būti 'Pasirinktas bent vienas laimėtojas.'</entry>
 <entry key="rule|text|R-OVA-HI2">'Dalyvių grupė, kuriai skiriama sutartis, turi būti tam tikros teisinės formos' (BT-761-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-OVA-Z75">'ES fondai: programa' (BT-7220-Lot) turi būti nurodyta vertė iš (eu-programme) kodų sąrašo</entry>
 <entry key="rule|text|R-OVZ-GEM">'Aprašymas' (BT-09(b)-Procedure) yra privalomas, kai: 'Taikoma tarpvalstybinė teisė' (BT-09(a)-Procedure) yra užpildytas.</entry>
 <entry key="rule|text|R-OW7-8QY">'Procedūros teisinis pagrindas' (BT-01-notice) turi būti nurodyta vertė iš (legal-basis-26) kodų sąrašo</entry>
 <entry key="rule|text|R-OWD-66B">Požymis 'listName' turi būti nurodytas 'Pirkėjo teisinė forma' (BT-11-Procedure-Buyer-List)</entry>
+<entry key="rule|text|R-OWU-D67">Vienas ar daugiau 'Veiklos sektorius' (OPP-105-Business) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-OWX-IL9">'Gauto pasiūlymo techninis ID' (OPT-320-LotResult) nėra leidžiama</entry>
 <entry key="rule|text|R-OXE-TG2">Papildomas konkurso dalyvis negali veikti kaip 'Organizacija, teikianti daugiau informacijos apie peržiūros procedūras'</entry>
 <entry key="rule|text|R-OXK-VNA">'Pašto adresas' (BT-510(c)-UBO) negalima kartoti</entry>
@@ -2557,6 +2625,8 @@
 <entry key="rule|text|R-PJD-QD1">'Klasifikatorius: tipas' (BT-26(a)-Procedure) turi būti nurodyta vertė iš (classification-type) kodų sąrašo</entry>
 <entry key="rule|text|R-PJF-HTA">'Trukmės pabaigos data' (BT-537-Lot) nėra leidžiama, kai: 'Pradžios data' (BT-536-Lot) ir 'Kitas galiojimas' (BT-538-Lot) yra pristatyti, arba 'Pradžios data' (BT-536-Lot) ir 'Galiojimas' (BT-36-Lot) yra pristatyti, arba 'Kitas galiojimas' (BT-538-Lot) yra pristatytas ir lygus 'Neribotas'</entry>
 <entry key="rule|text|R-PJU-PM5">Požymis 'listName' turi būti nurodytas 'Teikimo reikalavimo kodas' (OPT-060-Lot-List)</entry>
+<entry key="rule|text|R-PJV-Y9S"></entry>
+<entry key="rule|text|R-PJW-Z6O">Vienas ar daugiau 'Organizacija, atliekanti šį vaidmenį' (OPT-302-Organization) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-PJX-WS0">'Skyrimo kriterijus: skaičius' (BT-541) svarbos tvarkos reikšmės turi būti sveikieji skaičiai</entry>
 <entry key="rule|text|R-PK3-69D">Požymis 'listName' turi būti nurodytas 'Kitas galiojimas' (BT-538-Lot-List)</entry>
 <entry key="rule|text|R-PL0-I58">'Teikiamos paslaugos rūšis' (OPT-030-Procedure-SProvider) yra privalomas, kai: Paslaugų teikėjas yra identifikuotas.</entry>
@@ -2571,6 +2641,7 @@
 <entry key="rule|text|R-PPJ-5TI">'Pašto adresas' (BT-5101(c)-Procedure) negalima kartoti</entry>
 <entry key="rule|text|R-PPJ-YHZ">'Procedūros teisinis pagrindas' (BT-01-notice) turi būti nurodyta vertė iš (legal-basis-x02) kodų sąrašo</entry>
 <entry key="rule|text|R-PQ5-GN0">'Kalbos, kuriomis galima pateikti pasiūlymus arba dalyvavimo prašymus' (BT-97-Lot) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
+<entry key="rule|text|R-PQC-1EJ">'ES fondai: programa' (BT-7220-Lot) nėra leidžiama, kai: expression|name|933</entry>
 <entry key="rule|text|R-PQX-OB8">'Dalyvavimo prašymų priėmimo terminas' (BT-1311) turi būti tokie patys kaip 'Trukmės pabaigos data' (BT-537) dinaminėje pirkimo sistemoje</entry>
 <entry key="rule|text|R-PR7-YHL">'Subrangos vertė' (BT-553-Tender-Currency) turi būti nurodyta vertė iš (currency) kodų sąrašo</entry>
 <entry key="rule|text|R-PRU-G8G">'Organizacija, priimanti pasiūlymus' (OPT-301-Lot-TenderReceipt) nėra leidžiama</entry>
@@ -2690,6 +2761,7 @@
 <entry key="rule|text|R-QTW-KPY">'Registracijos numeris' (BT-501-Business-European) nėra leidžiama</entry>
 <entry key="rule|text|R-QU2-JJ2">Papildomas konkurso dalyvis negali veikti kaip 'Organizacija, pasirašanti sutartį'</entry>
 <entry key="rule|text|R-QUR-467">'Pavadinimas' (BT-21-Procedure) yra privalomas</entry>
+<entry key="rule|text|R-QUV-5GN">Vienas ar daugiau 'Įtrauktos pirkimo dalys' (BT-1375-Procedure) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-QV7-V0B">'Preliminariosios sutarties galiojimo pagrindimas' (BT-109-Lot) yra privalomas, kai: Loto trukmė neviršija 7 metų.</entry>
 <entry key="rule|text|R-QVH-SKK">Kiekvienas (OPT-301-Lot-TenderReceipt) arba (OPT-301-Part-TenderReceipt) pasiūlymo gavėjas turi atitikti vieną iš apibrėžtų (OPT-200-Organization-Company) organizacijų kitus kontaktinius punktus (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-QVU-VYH">'Prašymų pateikėjų skaičius' (BT-712(a)-LotResult) nėra leidžiama</entry>
@@ -2704,6 +2776,7 @@
 <entry key="rule|text|R-QZ8-IC0">'Pranešimo paskelbimo data' (OPP-123-Business) turi atitikti šį modelį: Date</entry>
 <entry key="rule|text|R-QZB-ETK">'Prieiga prie tam tikrų pirkimo dokumentų yra ribota' (BT-14-Part) negalima kartoti</entry>
 <entry key="rule|text|R-QZO-2Q1">'Pirkimo dokumentų ID' (OPT-140-Part) nėra leidžiama</entry>
+<entry key="rule|text|R-QZV-MQW">Vienas ar daugiau 'Subrangovas' (OPT-301-Tenderer-SubCont) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-R0C-TRC">'NTPD teisinis pagrindas, siekiant nustatyti, kuri pirkimo procedūros kategorija taikoma' (BT-735-Lot) negalima kartoti</entry>
 <entry key="rule|text|R-R0J-MWK">'Sutarties galiojimo trukmė pratęsiama dėl esminio turto, būtino paslaugai teikti' (OPP-020-Contract) turi būti nurodyta vertė iš (indicator) kodų sąrašo</entry>
 <entry key="rule|text|R-R15-KUU">'Papildoma informacija' (BT-45-Lot-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
@@ -2869,8 +2942,10 @@
 <entry key="rule|text|R-SRL-CUE">Požymis 'currencyID' turi būti nurodytas 'Pasiūlymas: sankcijos' (BT-782-Tender-Currency)</entry>
 <entry key="rule|text|R-SRM-SIE">'Nustatyta pasiūlymo vieta vertinimo skalėje' (BT-1711-Tender) turi būti nurodyta vertė iš (indicator) kodų sąrašo</entry>
 <entry key="rule|text|R-SRT-IVR">'Kitas pagrindimas' (BT-135-Procedure) gali būti tik viena iš oficialių skelbimo kalbų</entry>
+<entry key="rule|text|R-SRW-OX5"></entry>
 <entry key="rule|text|R-SRY-PPE">'Nustatytas didžiausias į antrąjį procedūros etapą kviečiamų kandidatų skaičius' (BT-661-Lot) negalima kartoti</entry>
 <entry key="rule|text|R-SS6-YEM">'Pirkimo dokumentų pasikeitimo data' (BT-719-notice) turi atitikti šį modelį: Date</entry>
+<entry key="rule|text|R-SS8-TXS"></entry>
 <entry key="rule|text|R-SSR-MQA">Visos 'Skyrimo kriterijus: skaičius' (BT-541) svarbos tvarkos reikšmės turi būti mažesnės arba lygios bendram pasikartojimų skaičiui</entry>
 <entry key="rule|text|R-ST8-ZKH">'Kitas galiojimas' (BT-538-Lot) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-STU-Y0J">'Pavadinimas' (BT-21-LotsGroup) nėra leidžiama</entry>
@@ -2945,7 +3020,6 @@
 <entry key="rule|text|R-THI-6J9">'Prieiga prie tam tikrų pirkimo dokumentų yra ribota' (BT-14-Part) nėra leidžiama</entry>
 <entry key="rule|text|R-THN-2EH">'Organizacija, teikianti daugiau informacijos apie peržiūros procedūras' (OPT-301-Lot-ReviewInfo) yra privalomas, kai: 'Informacija apie peržiūros terminus' (BT-99-Lot) nėra užpildytas</entry>
 <entry key="rule|text|R-TI7-MI3">'Šalis' (BT-5141-Lot) turi būti nurodyta vertė iš (country) kodų sąrašo</entry>
-<entry key="rule|text|R-TIF-EJ9">Jei 'Teisinis pagrindas' (BT-01) skiriasi nuo 'Kita', tuomet 'Bus naudojami elektroniniai mokėjimai' (BT-93) turi būti 'Taip'</entry>
 <entry key="rule|text|R-TIJ-YEM">'Papildoma informacija' (BT-45-Lot) gali būti tik viena iš oficialių skelbimo kalbų</entry>
 <entry key="rule|text|R-TIM-FW1">'Kitas pagrindimas' (BT-135-Procedure) yra privalomas, kai: 'Tiesioginio skyrimo pagrindimas' (BT-136-Result) nėra užpildytas.</entry>
 <entry key="rule|text|R-TIX-LG5">'Aprašymas' (BT-732-Lot) negali būti ilgesnis nei 6 000 ženklai</entry>
@@ -3008,6 +3082,7 @@
 <entry key="rule|text|R-U42-PTX">'Dalyvių grupė, kuriai skiriama sutartis, turi būti tam tikros teisinės formos' (BT-76-Lot) privalo būti pateikta visomis oficialiosiomis skelbimo kalbomis</entry>
 <entry key="rule|text|R-U4G-HRO">'Telefono numeris' (BT-503-Organization-TouchPoint) nėra leidžiama</entry>
 <entry key="rule|text|R-U4U-H53">'Kodas' (BT-67(a)-Procedure) turi būti nurodyta vertė iš (exclusion-ground) kodų sąrašo</entry>
+<entry key="rule|text|R-U5C-1IG">Vienas ar daugiau 'Įtariamo pažeidimo rūšis' (BT-636-LotResult) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-U67-LR2">'Sankcijos ir apdovanojimai: kodas' (OPP-033-Tender) negalima kartoti</entry>
 <entry key="rule|text|R-U6R-3XA">'Preliminariosios sutarties didžiausioji vertė' (BT-271-Procedure) nėra leidžiama, kai: Nei vienoje iš dalių nėra preliminariosios sutarties</entry>
 <entry key="rule|text|R-U7F-U45">'Viešo atplėšimo laikas' (BT-132(t)-Lot) turi atitikti šį modelį: Time</entry>
@@ -3075,6 +3150,7 @@
 <entry key="rule|text|R-UW7-5K0">'Peržiūros prašymas: mokestis' (BT-795-Review) turi atitikti šį modelį: AmountValue</entry>
 <entry key="rule|text|R-UX0-FK9">Požymis 'listName' turi būti nurodytas 'Reikalingas pažangusis arba kvalifikuotas elektroninis parašas (kaip apibrėžta Reglamente (ES) Nr. 910/2014)' (BT-744-Lot-List)</entry>
 <entry key="rule|text|R-UX9-G3Z">'Šis pasiūlymas yra alternatyvus' (BT-193-Tender) nėra leidžiama, kai: Procedūra dėl šios dalies yra baigta, tačiau ji dar nepaskirta</entry>
+<entry key="rule|text|R-UXA-3RW"></entry>
 <entry key="rule|text|R-UZN-BY6">'Įtariamo pažeidimo rūšis' (BT-636-LotResult) negalima kartoti</entry>
 <entry key="rule|text|R-UZN-OE3">'Atrankos kriterijų šaltinis' (BT-821-Lot) negalima kartoti</entry>
 <entry key="rule|text|R-V00-H0E">'Ekonominės veiklos vykdytojo dydis' (BT-165-Organization-Company) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
@@ -3207,6 +3283,7 @@
 <entry key="rule|text|R-W4X-DYE">Gautų pasiūlymų statistika: 'Dalyvių, įregistruotų ne Europos ekonominės erdvės šalyse, pasiūlymai' (BT-760-LotResult = t-no-eea) skaičių reikia nurodyti tiksliai vieną kartą</entry>
 <entry key="rule|text|R-W50-182">'Papildoma informacija' (OPP-130-Business-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
 <entry key="rule|text|R-W5D-ELV">Požymis 'listName' turi būti nurodytas 'EED taikoma' (BT-810-Lot-List)</entry>
+<entry key="rule|text|R-W5K-4JH"></entry>
 <entry key="rule|text|R-W5K-89C">'Patikimumo pažymėjimo gavimo terminas' (BT-78-Lot) nėra leidžiama, kai: 'Reikia pateikti patikimumo pažymėjimą' (BT-578) yra 'ne'</entry>
 <entry key="rule|text|R-W5U-HTX">'Procedūra vyks nuosekliais etapais. Po antrojo etapo kai kurie dalyviai gali būti pašalinti kiekviename paskesniame etape.' (BT-52-Lot) yra privalomas, kai: 'Pirkimo būdas' (BT-105) neturi būti vienas iš šių 'Konkurencinis dialogas', 'Inovacijų partnerystė'; 'Derybos su išankstiniu kvietimu dalyvauti konkurse ir (arba) konkursas su derybomis'</entry>
 <entry key="rule|text|R-W5Y-YUF">'Atlikimo vieta – Geografinė aprėptis' (BT-727-Part) turi būti nurodyta vertė iš (other-place-service) kodų sąrašo</entry>
@@ -3214,6 +3291,7 @@
 <entry key="rule|text|R-W67-ZZ1">'Kriterijai bus taikomi atrenkant į antrąjį procedūros etapą kviečiamus kandidatus' (BT-40-Lot) yra privalomas, kai: 'Nustatytas didžiausias į antrąjį procedūros etapą kviečiamų kandidatų skaičius' (BT-661-Lot) yra 'taip' ir pranešimas buvo identifikuotas kaip 'Atrankos kriterijų šaltinis'.</entry>
 <entry key="rule|text|R-W6N-0Q2">Turi būti nurodyta 'Papildoma informacija' (BT-300-Procedure) kalba</entry>
 <entry key="rule|text|R-W70-F9B">'Pasiūlymo techninis ID' (OPT-321-Tender) nėra leidžiama</entry>
+<entry key="rule|text|R-W77-VOF">Vienas ar daugiau 'Ankstesnio skelbimo identifikatorius' (BT-125(i)-Part) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-W79-U40">Papildomas konkurso dalyvis negali veikti kaip 'Organizacija, teikianti neinternetinę prieigą prie pirkimo dokumentų'</entry>
 <entry key="rule|text|R-W7R-5S9">Požymis 'listName' turi būti nurodytas 'Dalyvių grupė, kuriai skiriama sutartis, turi būti tam tikros teisinės formos' (BT-761-Lot-List)</entry>
 <entry key="rule|text|R-W8E-8OB">Pagrindinis konkurso dalyvis negali veikti kaip 'Organizacija, teikianti informaciją apie tos vietos, kurioje bus vykdoma sutartis, bendrąją mokesčių reglamentavimo sistemą'</entry>
@@ -3277,7 +3355,9 @@
 <entry key="rule|text|R-WTY-2GL">'URL' (BT-124-Part) nėra leidžiama</entry>
 <entry key="rule|text|R-WU0-SUR">'Pirkimo dalių grupė: preliminarioji sutartis: vertė: pirkimo dalies ID' (BT-556-NoticeResult) nėra leidžiama</entry>
 <entry key="rule|text|R-WUC-CEM">'Numatomos pajamos iš koncesiją suteikusio pirkėjo' (BT-160-Tender) yra privalomas, kai: 'Pasiūlymo techninis ID' (OPT-321-Tender) yra užpildytas.</entry>
+<entry key="rule|text|R-WUG-3YV"></entry>
 <entry key="rule|text|R-WUI-CVI">'Pateikimas elektroninėmis priemonėmis' (BT-17-Lot) turi būti nurodyta vertė iš (esubmission) kodų sąrašo</entry>
+<entry key="rule|text|R-WV1-9BB">Vienas ar daugiau 'Privalomas subrangos nurodymas' (BT-651-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-WVK-2NX">'Informacijos mainų galinis taškas (URL)' (BT-509-Organization-TouchPoint) nėra leidžiama, kai: 'Kontaktinio taško techninis ID (TPO-XXX)' (OPT-201-Organization-TouchPoint) neužpildyta</entry>
 <entry key="rule|text|R-WVW-6J2">'Preliminariųjų sutarčių apytikslė vertė' (BT-1118-NoticeResult) negalima kartoti</entry>
 <entry key="rule|text|R-WW2-LM3">'Pagrindimas, kodėl neįmanomas pateikimas elektroninėmis priemonėmis' (BT-19-Lot) nėra leidžiama</entry>
@@ -3303,6 +3383,7 @@
 <entry key="rule|text|R-X5E-5CA">'Pirkėjo teisinė forma' (BT-11-Procedure-Buyer) nėra leidžiama</entry>
 <entry key="rule|text|R-X5I-W0F">'Interneto adresas' (BT-505-Organization-Company) negali būti ilgesnis nei 400 ženklai</entry>
 <entry key="rule|text|R-X5K-F36">'Aprašymas' (BT-745-Lot) nėra leidžiama</entry>
+<entry key="rule|text|R-X5L-7IK">Vienas ar daugiau 'Transporto paslaugų pobūdis' (OPP-040-Procedure) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-X5U-WHH">'Pašto adresas' (BT-5101(c)-Part) negali būti ilgesnis nei 400 ženklai</entry>
 <entry key="rule|text|R-X5Z-YE6">'Šalis' (BT-514-Organization-Company) turi būti nurodyta vertė iš (country) kodų sąrašo</entry>
 <entry key="rule|text|R-X64-71L">'Su sutarties vykdymu susijusios sąlygos' (BT-70-Lot) negali būti ilgesnis nei 6 000 ženklai</entry>
@@ -3324,6 +3405,7 @@
 <entry key="rule|text|R-XCI-08U">'Koncesijos metodas, kuriuo apskaičiuojama numatoma vertė' (BT-163-Tender) gali būti tik viena iš oficialių skelbimo kalbų</entry>
 <entry key="rule|text|R-XCS-EPU">'Skaičius yra tam tikras lyginamasis svoris' (BT-7531-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-XCV-Q2O">'Aprašymas' (BT-24-Lot) nėra leidžiama</entry>
+<entry key="rule|text|R-XCZ-W1A"></entry>
 <entry key="rule|text|R-XDN-62E">Kiekviena nuoroda į (OPT-320-LotResult) pateiktą pasiūlymą turi atitikti vieną iš nurodytų pasiūlymų (OPT-321-Tender)</entry>
 <entry key="rule|text|R-XDW-0OS">'Sutarties objektas' (BT-23-Part) nėra leidžiama</entry>
 <entry key="rule|text|R-XE6-BDE">'Pasiūlymų priėmimo terminas' (BT-131(d)-Lot) negalima kartoti</entry>
@@ -3340,6 +3422,7 @@
 <entry key="rule|text|R-XIN-QAK">Rezultatų pranešime bet kuris pranešimo dalis, neturintis DPS ir pagrindinės sutarties, turi turėti tiksliai vieną susijusį dalies rezultatą.</entry>
 <entry key="rule|text|R-XJ1-9AH">'Energijos efektyvumo etiketė' (BT-812-LotResult) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-XJ1-LLY">'Galiojimas' (OPA-36-Lot-Number) negalima kartoti</entry>
+<entry key="rule|text|R-XK4-A7C">Vienas ar daugiau 'Žaliasis viešasis pirkimas: kriterijai' (BT-805-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-XKG-C3J">'Neatskleistos informacijos grupė' (BT-195-notice) turi būti nurodyta vertė iš (undisclosed-data-group) kodų sąrašo</entry>
 <entry key="rule|text|R-XL0-N2Q">'Skelbimas: versija' (BT-757-notice) turi atitikti šį modelį: NoticeVersionID</entry>
 <entry key="rule|text|R-XL4-LC5">'Papildomos pirkėjų kategorijos' (BT-111-Lot-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
@@ -3367,6 +3450,7 @@
 <entry key="rule|text|R-XRY-8CI">'Ankstesnio skelbimo dalies identifikatorius' (BT-1251-Part) nėra leidžiama</entry>
 <entry key="rule|text|R-XSJ-HJS">'Klasifikatorius: tipas' (BT-26(a)-Lot) nėra leidžiama</entry>
 <entry key="rule|text|R-XSU-3GA">'Veiklos sektorius' (OPP-105-Business) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
+<entry key="rule|text|R-XT2-D3M"></entry>
 <entry key="rule|text|R-XTC-324">'Procedūros teisinis pagrindas' (BT-01-notice) turi būti nurodyta vertė iš (legal-basis-12) kodų sąrašo</entry>
 <entry key="rule|text|R-XTO-IX7">Požymis 'listName' turi būti nurodytas 'EED taupymo metrikas' (OPT-081-LotResult-List)</entry>
 <entry key="rule|text|R-XVA-DRD">'Reikalinga garantija' (BT-751-Lot) turi būti nurodyta vertė iš (tender-guarantee-required) kodų sąrašo</entry>
@@ -3391,6 +3475,7 @@
 <entry key="rule|text|R-Y03-TW0">'Už kokią vietą skiriamas prizas' (BT-44-Lot) negalima kartoti</entry>
 <entry key="rule|text|R-Y08-4SY">'Dalyvis' (OPT-300-Tenderer) neturėtų turėti pradinių ar pabaiginių tarpų</entry>
 <entry key="rule|text|R-Y18-QDF">'Su sutarties vykdymu susijusios sąlygos' (BT-70-Lot-Language) turi būti nurodyta vertė iš (eu-official-language) kodų sąrašo</entry>
+<entry key="rule|text|R-Y1J-EJJ">'ES fondų identifikatorius' (BT-5010-Lot) nėra leidžiama, kai: expression|name|933</entry>
 <entry key="rule|text|R-Y1S-RV1">'Skyrimo kriterijus: skaičius' (BT-541-LotsGroup-ThresholdNumber) yra privalomas, kai: 'Aprašymas' - 'Skyrimo kriterijus' (BT-540-LotsGroup) yra ir 'Skyrimo kriterijus: skaičius' – 'Skaičius yra tam tikras lyginamasis svoris' (BT-541-LotsGroup-WeightNumber), 'Skyrimo kriterijus: skaičius' – 'Skaičius yra fiksuotoji vertė' (BT-541-LotsGroup-FixedNumber) &amp; 'Naudotino metodo aprašymas, jei lyginamasis svoris negali būti išreikštas kriterijais' (BT-543-LotsGroup) nėra</entry>
 <entry key="rule|text|R-Y1T-IX7">Požymis 'listName' turi būti nurodytas 'Perkančiojo subjekto veiklos sritis' (BT-610-Procedure-Buyer-List)</entry>
 <entry key="rule|text|R-Y2N-9QI">'Pirkimo būdas' (BT-105-Procedure) turi būti nurodyta vertė iš (procedure-type-16) kodų sąrašo</entry>
@@ -3474,6 +3559,7 @@
 <entry key="rule|text|R-YWS-I8K">'Informaciją apie mokesčių teisę teikianti organizacija' (OPT-301-Part-FiscalLegis) negalima kartoti</entry>
 <entry key="rule|text|R-YY1-6NF">Požymis 'listName' turi būti nurodytas 'Sutarties objektas' (BT-23-Part-List)</entry>
 <entry key="rule|text|R-Z0J-AVA">'Pašto adresas' (BT-5101(b)-Procedure) negali būti ilgesnis nei 400 ženklai</entry>
+<entry key="rule|text|R-Z0L-43E">Vienas ar daugiau 'Kalbos, kuriomis galima pateikti pasiūlymus arba dalyvavimo prašymus' (BT-97-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-Z0X-7DD">Jeigu 'Skelbimo rūšis' (BT-02) yra 'Skelbimas apie sutarties arba koncesijos skyrimą. Paprastesnis režimas', tuomet 'Skelbimo porūšis' (OPP-070) turi būti 33, 34 arba 35</entry>
 <entry key="rule|text|R-Z10-F9I">'Trukmės pabaigos data' (BT-537-Part) nėra leidžiama, kai: 'Pradžios data' (BT-536-Part) ir 'Kitas galiojimas' (BT-538-Part) yra pristatyti, arba 'Pradžios data' (BT-536-Part) ir 'Galiojimas' (BT-36-Part) yra pristatyti, arba 'Kitas galiojimas' (BT-538-Part) yra pristatytas ir lygus 'Neribotas'</entry>
 <entry key="rule|text|R-Z16-FZ0">'Ankstesnio skelbimo identifikatorius' (BT-125(i)-Lot) nėra leidžiama</entry>
@@ -3499,6 +3585,7 @@
 <entry key="rule|text|R-Z6L-4OI">'Pagrindimas, kodėl nenurodomas sutarties skyrimo kriterijų lyginamasis svoris' (BT-733-LotsGroup) gali būti tik viena iš oficialių skelbimo kalbų</entry>
 <entry key="rule|text|R-Z6N-98M">'Peržiūra: pavadinimas' (BT-788-Review) negali būti ilgesnis nei 400 ženklai</entry>
 <entry key="rule|text|R-Z76-WVJ">'Aprašymas' (BT-24-LotsGroup) nėra leidžiama</entry>
+<entry key="rule|text|R-Z78-71V">Vienas ar daugiau 'ES fondai: programa' (BT-7220-Lot) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-Z7F-8J9">'Organizacija arba konkretus kontaktinis taškas' (OPT-301-Lot-TenderEval-Scheme) turi būti nurodyta vertė iš (player-type) kodų sąrašo</entry>
 <entry key="rule|text|R-Z7I-C3B">'Organizacija arba konkretus kontaktinis taškas' (OPT-301-Part-AddInfo-Scheme) turi būti nurodyta vertė iš (player-type) kodų sąrašo</entry>
 <entry key="rule|text|R-Z81-MNC">'Rūšis' (BT-539-LotsGroup) nėra leidžiama, kai: Dalies identifikavimo kodas neužpildytas</entry>
@@ -3563,6 +3650,7 @@
 <entry key="rule|text|R-ZRC-29B">'Tarpininkavimo organizacija' (OPT-301-Lot-Mediator) turi atitikti šį modelį: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-ZRL-17B">'Vieta' (BT-133-Lot) nėra leidžiama, kai: 'Pirkimo būdas' (BT-105-Procedure) nėra 'Atviras'</entry>
 <entry key="rule|text|R-ZSL-9LA">'Finansinės garantijos aprašymas' (BT-75-Lot) gali būti tik viena iš oficialių skelbimo kalbų</entry>
+<entry key="rule|text|R-ZSN-03P">Vienas ar daugiau 'Peržiūros prašytojo identifikatorius' (BT-808-Review) kodų naudojami kelis kartus.</entry>
 <entry key="rule|text|R-ZSO-7ZC">'Mažiausia visos sutarties vertės procentinė dalis, dėl kurios rangovas turi sudaryti subrangos sutartį' (BT-64-Lot) negalima kartoti</entry>
 <entry key="rule|text|R-ZTB-9VZ">'Papildoma informacija' (BT-300-Part) gali būti tik vieną kartą kiekvienai kalbai</entry>
 <entry key="rule|text|R-ZTO-4LO">'Procedūra pagreitinta' (BT-106-Procedure) neturėtų turėti pradinių ar pabaiginių tarpų</entry>

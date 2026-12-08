@@ -87,6 +87,7 @@
 <entry key="rule|text|R-0G3-D6Y">'Valoarea celei mai mici oferte admisibile' (BT-710-LotResult) nu este permis</entry>
 <entry key="rule|text|R-0GM-5FO">'Justificare' (BT-755-Lot) trebuie să fie prezent în toate limbile oficiale ale anunțului</entry>
 <entry key="rule|text|R-0GM-R5N">'Cod poștal' (OPP-111-Business) nu este permis</entry>
+<entry key="rule|text|R-0H4-QFU"></entry>
 <entry key="rule|text|R-0HL-B80">'Justificarea restricționării accesului la anumite documente ale achiziției' (BT-707-Part) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-0HZ-AFS">'Adresa de internet' (BT-505-Organization-Company) trebuie să corespundă următorului model: URL</entry>
 <entry key="rule|text|R-0IU-8M5">'Descrierea modificărilor' (BT-202-Contract) nu este permis</entry>
@@ -146,6 +147,7 @@
 <entry key="rule|text|R-0Y6-N76">Trebuie să se specifice o limbă pentru 'Descrierea metodei care trebuie utilizată dacă ponderarea nu poate fi exprimată prin criterii' (BT-543-Lot)</entry>
 <entry key="rule|text|R-0YR-FA4">'Căile de atac - identificator' (BT-784-Review) este obligatoriu când: 'Căile de atac - cerere sau decizie' (BT-783-Review) este prezent și este 'Decizie' și cererea nu a fost retrasă.</entry>
 <entry key="rule|text|R-0Z2-68K">'Adresă poștală' (BT-510(c)-Business) nu se poate repeta</entry>
+<entry key="rule|text|R-0Z4-8N4">Unul sau mai multe coduri pentru 'Limbile în care documentele achiziției sunt disponibile oficial' (BT-708-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-0ZY-V9H">Atributul 'listName' trebuie să fie prezent pentru 'Numărul este un tip de prag' (BT-5423-Lot-List)</entry>
 <entry key="rule|text|R-104-8VP">'Detalii suplimentare privind fondurile UE' (BT-6110-Contract) nu poate fi mai lung de 6.000 caractere</entry>
 <entry key="rule|text|R-10E-FFV">'Importanța activelor esențiale furnizate în raport cu activele globale necesare pentru furnizarea serviciilor publice' (OPP-022-Contract) nu este permis</entry>
@@ -161,6 +163,7 @@
 <entry key="rule|text|R-14R-QXL">'Documentele achiziției au fost modificate la data de' (BT-718-notice) nu este permis</entry>
 <entry key="rule|text|R-14S-7S9">'Nume' (BT-632-Part) nu este permis</entry>
 <entry key="rule|text|R-14S-N55">'Organizație de mediere' (OPT-301-Part-Mediator) nu trebuie să aibă spații la început sau la sfârșit</entry>
+<entry key="rule|text|R-153-S0E">Unul sau mai multe coduri pentru 'Abordarea pentru reducerea impactului asupra mediului' (BT-774-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-158-J5V">'Informații suplimentare privind valoarea plăților legate de ofertă' (BT-780-Tender) nu este permis</entry>
 <entry key="rule|text|R-15A-IUM">'Lista EED (element)' (BT-811(b)-Lot) nu este permis când: 'EED aplicabilă' (BT-810) nu este 'da'</entry>
 <entry key="rule|text|R-15W-Y6A">'Organizația sau punctul de contact specific' (OPT-301-Part-FiscalLegis-Scheme) trebuie să conțină o valoare din lista de coduri (player-type)</entry>
@@ -233,8 +236,8 @@
 <entry key="rule|text|R-1T6-VI9">Atributul 'listName' trebuie să fie prezent pentru 'Este necesar un acord de confidențialitate' (BT-801-Lot-List)</entry>
 <entry key="rule|text|R-1U4-4EB">Trebuie să se specifice o limbă pentru 'Denumire oficială' (BT-500-Organization-Company)</entry>
 <entry key="rule|text|R-1V9-T0T">'Descriere' (BT-122-Lot) poate fi prezent numai o singură dată pentru fiecare limbă</entry>
-<entry key="rule|text|R-1VD-2C8">Dacă 'Temei juridic' (BT-01) este 'Directiva 2014/24/UE' și 'Tip de anunț' (BT-02) este 'Anunț de participare sau de concesionare - regim standard' și 'Tip de procedură' (BT-105) este 'Dialog competitiv', atunci 'Numărul minim de candidați care urmează să fie invitați în a doua etapă a procedurii' (BT-50) trebuie să fie mai mare de 2</entry>
 <entry key="rule|text|R-1W7-XBJ">'Adresă poștală' (BT-5101(c)-Procedure) nu este permis</entry>
+<entry key="rule|text|R-1XE-15L">Unul sau mai multe coduri pentru 'Denumirea proiectului sau a programului finanțat de UE' (BT-722-Contract) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-1XJ-7IU">'Variante' (BT-63-Lot) nu este permis</entry>
 <entry key="rule|text|R-1Y2-6KV">Trebuie să se specifice o limbă pentru 'Motive preponderente legate de interesul public' (BT-688-LotResult)</entry>
 <entry key="rule|text|R-1Y2-7ZG">'Justificare' (BT-755-Lot) poate fi prezent numai o singură dată pentru fiecare limbă</entry>
@@ -258,6 +261,7 @@
 <entry key="rule|text|R-285-4TL">Trebuie să se specifice o limbă pentru 'Descriere' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Adresă poștală' (BT-5101(b)-Lot) nu poate fi mai lung de 400 caractere</entry>
 <entry key="rule|text|R-28H-LGE">'Grup de loturi' (BT-137-LotsGroup) nu este permis</entry>
+<entry key="rule|text|R-295-V9H">'Clasificarea principală' (BT-262-Part) și 'Clasificare suplimentară' (BT-263-Part) trebuie să fie diferite</entry>
 <entry key="rule|text|R-29H-VTU">'Oferta a fost poziționată în clasament' (BT-1711-Tender) nu se poate repeta</entry>
 <entry key="rule|text|R-29Q-MU1">'Numărul este un tip de prag' (BT-7532-Lot) nu este permis când: 'Criteriile vor fi utilizate pentru a selecta candidații care urmează să fie invitați în a doua etapă a procedurii' (BT-40) nu este 'da' sau 'Numărul este un tip de pondere' (BT-7531) este completat</entry>
 <entry key="rule|text|R-29Q-XK8">'Consumul de energie în kWh/an' (BT-813-LotResult) nu este permis</entry>
@@ -276,9 +280,11 @@
 <entry key="rule|text|R-2DL-YLF">'ID-ul tehnic al unei oferte primite' (OPT-320-LotResult) este obligatoriu când: 'Rezultatele loturilor' este completată și oferta pentru lotul acoperit de 'Rezultatul procedurii' este completată și o ofertă este completată și un lot este specificat pentru 'Rezultatul procedurii' și competiția nu este în desfășurare.</entry>
 <entry key="rule|text|R-2E3-963">'ID-ul tehnic al unei oferte primite' (OPT-320-LotResult) nu este permis când: Nu există LotResult, sau nu există ofertă pentru lotul acoperit de LotResult și nu există ofertă pentru niciun grup de loturi care ar conține lotul LotResult, sau nu există ofertă și niciun lot nu este specificat pentru LotResult</entry>
 <entry key="rule|text|R-2EH-UCI">'Achiziția intră în domeniul de aplicare al Directivei 2009/33/CE a Parlamentului European și a Consiliului (Directiva privind vehiculele nepoluante - CVD).' (BT-717-Lot) nu se poate repeta</entry>
+<entry key="rule|text|R-2EK-PWS">Unul sau mai multe coduri pentru 'Cod condiții contractuale' (OPP-030-Tender) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-2EZ-KXZ">'Lista activelor utilizate pentru furnizarea serviciilor publice' (OPP-021-Contract-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-2F3-U3P">'ID-ul tehnic al organizației (ORG-XXX)' (OPT-200-Organization-Company) este obligatoriu</entry>
 <entry key="rule|text|R-2FQ-K21">'Adresa URL a anunțului' (OPP-122-Business) trebuie să corespundă următorului model: URL</entry>
+<entry key="rule|text|R-2G2-JZV"></entry>
 <entry key="rule|text|R-2GG-ETL">'Sistemul dinamic de achiziții a fost sistat' (BT-119-LotResult) nu se poate repeta</entry>
 <entry key="rule|text|R-2GJ-U0Q">'Denumire' (BT-734-LotsGroup) nu este permis când: 'Descriere' (BT-540-LotsGroup) nu este completat</entry>
 <entry key="rule|text|R-2GK-01L">'Număr legat de criteriul de atribuire' (BT-541-Lot-FixedNumber) nu se poate repeta</entry>
@@ -311,6 +317,7 @@
 <entry key="rule|text|R-2MU-56X">'Achiziții publice pentru inovare' (BT-776-Lot) trebuie să conțină o valoare din lista de coduri (innovative-acquisition)</entry>
 <entry key="rule|text|R-2NO-W3R">'Legislația transfrontalieră aplicabilă' (BT-09(a)-Procedure) nu este permis</entry>
 <entry key="rule|text|R-2O2-GZ5">'Valoarea celei mai mici oferte admisibile' (BT-710-LotResult) trebuie să fie pozitiv.</entry>
+<entry key="rule|text|R-2O7-OSL">Unul sau mai multe coduri pentru 'Contract: identificator lot' (BT-3202-Contract) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-2O9-U3M">'Adresă poștală' (BT-5101(a)-Lot) nu este permis</entry>
 <entry key="rule|text|R-2OT-STD">'Membrii juriului' (BT-46-Lot) nu este permis</entry>
 <entry key="rule|text|R-2OX-PDZ">'Localitate' (BT-513-Organization-TouchPoint) nu este permis când: 'Țara' (BT-514-Organization-TouchPoint) nu este completat</entry>
@@ -360,6 +367,7 @@
 <entry key="rule|text|R-34C-A09">'Data la care a fost ales câștigătorul' (BT-1451-Contract) este obligatoriu când: 'ID-ul tehnic al contractului' (OPT-316-Contract) este completat.</entry>
 <entry key="rule|text|R-34M-B6S">'Durată' (OPA-36-Lot-Number) nu este permis când: 'Data începerii' și 'Data de sfârșit a duratei' (BT-536-Lot, BT-537-Lot) sunt prezente, sau 'Altă durată' (BT-538-Lot) este prezent</entry>
 <entry key="rule|text|R-34S-B3C">Atributul 'listName' trebuie să fie prezent pentru 'Tip de clasificare' (BT-26(a)-Part)</entry>
+<entry key="rule|text|R-350-LF0">Unul sau mai multe coduri pentru 'Obiectiv social promovat' (BT-775-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-35B-HO0">'Câștigătorul este cotat pe o piață reglementată' (BT-746-Organization) nu este permis când: Organizația nu este ofertant sau subcontractant</entry>
 <entry key="rule|text|R-35C-UQS">'Valoarea tuturor contractelor atribuite în această notificare' (BT-161-NoticeResult) nu este permis când: Acesta este un contract-cadru</entry>
 <entry key="rule|text|R-35J-TJD">'Durata contractului este prelungită datorită activelor esențiale necesare pentru prestarea serviciului' (OPP-020-Contract) nu se poate repeta</entry>
@@ -398,6 +406,7 @@
 <entry key="rule|text|R-3GR-OJ4">'Data înregistrării' (OPP-113-Business-European) este obligatoriu când: 'Număr de înregistrare' (BT-501-Business-European) este completat.</entry>
 <entry key="rule|text|R-3GY-WF2">'Valoarea unui grup de loturi dintr-un acord-cadru: identificator lot' (BT-556-NoticeResult) trebuie să corespundă următorului model: GroupID</entry>
 <entry key="rule|text|R-3I3-VGQ">'Identificator intern' (BT-22-Part) nu trebuie să aibă spații la început sau la sfârșit</entry>
+<entry key="rule|text|R-3I6-C4A"></entry>
 <entry key="rule|text|R-3I9-81L">'Decizia juriului este obligatorie pentru achizitor' (BT-42-Lot) este obligatoriu</entry>
 <entry key="rule|text|R-3IA-EGN">'Descriere obiectiv de calitate' (OPT-072-Lot) este obligatoriu</entry>
 <entry key="rule|text|R-3IO-5VP">'Temeiul juridic al procedurii' (BT-01-notice) trebuie să conțină o valoare din lista de coduri (legal-basis-24)</entry>
@@ -408,6 +417,7 @@
 <entry key="rule|text|R-3K4-290">'Valoarea recalculată a acordurilor-cadru pentru un grup de loturi' (BT-1561-NoticeResult) trebuie să corespundă următorului model: AmountValue</entry>
 <entry key="rule|text|R-3KK-ZDO">'Adresă poștală' (BT-5101(a)-Part) nu este permis când: 'Localitate' (BT-5131) nu este completat</entry>
 <entry key="rule|text|R-3L8-M5E">'Lista EED (element)' (BT-811(b)-LotResult) trebuie să conțină o valoare din lista de coduri (energy-efficiency-item)</entry>
+<entry key="rule|text|R-3LC-YYC">Unul sau mai multe coduri pentru 'Tip de vehicul' (OPT-155-LotResult) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-3LL-3UB"></entry>
 <entry key="rule|text|R-3M1-VOG">'Codul justificării nedivulgării' (BT-197-notice) nu se poate repeta</entry>
 <entry key="rule|text|R-3M4-NKV">'Adresă poștală' (BT-510(b)-Business) nu se poate repeta</entry>
@@ -440,13 +450,13 @@
 <entry key="rule|text|R-3VW-WVH">'Fax' (BT-739-Business) nu este permis</entry>
 <entry key="rule|text|R-3W3-QW6">'E-mail' (BT-506-Organization-Company) nu se poate repeta</entry>
 <entry key="rule|text|R-3W4-5AQ">'Organizație care furnizează informații despre legislația muncii' (OPT-301-Lot-EmployLegis) nu trebuie să aibă spații la început sau la sfârșit</entry>
-<entry key="rule|text|R-3W6-9F2">Dacă 'Temei juridic' (BT-01) este 'Directiva 2009/81/CE', 'Procedura este accelerată' (BT-106) poate fi 'Da' doar dacă 'Tip de procedură' (BT-105) este 'Restrânsă' sau 'Negociată cu publicarea prealabilă a unei proceduri concurențiale de ofertare / competitivă cu negociere'</entry>
 <entry key="rule|text|R-3WI-XVA">'Descriere' (BT-24-LotsGroup) nu poate fi mai lung de 6.000 caractere</entry>
 <entry key="rule|text|R-3X8-HHT">'Abordarea pentru reducerea impactului asupra mediului' (BT-774-Lot) nu este permis</entry>
 <entry key="rule|text|R-3XL-C0F">'Lista activelor utilizate pentru furnizarea serviciilor publice' (OPP-021-Contract) este obligatoriu când: 'Durata contractului este prelungită datorită activelor esențiale necesare pentru prestarea serviciului' (OPP-020-Contract) este 'da'.</entry>
 <entry key="rule|text|R-3Y1-TWR">'Clasamentul ofertei' (BT-171-Tender) nu se poate repeta</entry>
 <entry key="rule|text|R-3Y4-YQD">'Numărul este un tip de prag' (BT-7532-Lot) trebuie să conțină o valoare din lista de coduri (number-threshold)</entry>
 <entry key="rule|text|R-3Y4-ZYH">'Organism central de achiziție care atribuie contracte de achiziții publice sau încheie acorduri-cadru pentru lucrări, bunuri sau servicii destinate altor cumpărători' (OPP-051-Organization) nu este permis când: Organizația nu este 'Cumpărător'</entry>
+<entry key="rule|text|R-3Y9-519">Unul sau mai multe coduri pentru 'ID-ul documentelor de achiziție' (OPT-140-Part) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-3YH-YR3">'Participare rezervată' (BT-71-Part) nu se poate repeta</entry>
 <entry key="rule|text|R-3YP-47W">Fiecare furnizor de informații privind legislația muncii pentru un lot (OPT-301-Lot-EmployLegis) sau parte (OPT-301-Part-EmployLegis) trebuie să corespundă uneia dintre organizațiile definite (OPT-200-Organization-Company) alte puncte de contact (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-3YY-P60">Atributul 'listName' trebuie să fie prezent pentru 'Executarea contractului trebuie efectuată în cadrul unor programe de angajare protejată' (BT-736-Part-List)</entry>
@@ -496,6 +506,7 @@
 <entry key="rule|text|R-4ER-YWA">'Unde se găsesc informații despre documentele restricționate' (BT-615-Lot) nu se poate repeta</entry>
 <entry key="rule|text|R-4FB-BWG">Valoarea 'Valoarea aproximativă a acordurilor-cadru' (BT-1118) trebuie să fie egală cu suma 'Valoarea recalculată a acordului-cadru' (BT-660)</entry>
 <entry key="rule|text|R-4FO-VSV">'Localitate' (BT-513-Business) nu este permis</entry>
+<entry key="rule|text|R-4HG-Z5F">Unul sau mai multe coduri pentru 'Țara de origine a produsului sau a serviciului' (BT-191-Tender) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-4HS-L2D">'Informații suplimentare' (BT-728-Procedure-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-4HU-JGJ">Atributul 'listName' trebuie să fie prezent pentru 'Indicarea obligatorie a subcontractării' (BT-651-Lot-List)</entry>
 <entry key="rule|text|R-4HZ-RTR">'Informații suplimentare' (OPP-130-Business) nu este permis</entry>
@@ -544,6 +555,7 @@
 <entry key="rule|text|R-4Z3-VLE">'Organizația care oferă acces offline la documentele achiziției' (OPT-301-Lot-DocProvider) nu este permis</entry>
 <entry key="rule|text|R-4ZM-110">'Justificarea duratei acordului-cadru' (BT-109-Lot-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-4ZO-KIE">'Informații suplimentare' (OPP-130-Business) trebuie să fie prezent în toate limbile oficiale ale anunțului</entry>
+<entry key="rule|text|R-4ZT-6BK">Unul sau mai multe coduri pentru 'Obiectivul achiziției publice strategice' (BT-06-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-4ZU-5UE">Fiecare semnatar al unui contract (OPT-300) trebuie să corespundă uneia dintre organizațiile definite (OPT-200)</entry>
 <entry key="rule|text|R-500-PG2">'Căile de atac - identificatorul secțiunii în anunț' (BT-786-Review) trebuie să corespundă următorului model: AnySectionIdentifier</entry>
 <entry key="rule|text|R-506-DAW">'Principalul motiv al modificării' (BT-140-notice) nu se poate repeta</entry>
@@ -579,6 +591,7 @@
 <entry key="rule|text|R-5CF-VJC">'Adresă poștală' (BT-5101(c)-Part) nu se poate repeta</entry>
 <entry key="rule|text|R-5CL-CSZ">Trebuie să se specifice o limbă pentru 'Detalii suplimentare privind fondurile UE' (BT-6110-Contract)</entry>
 <entry key="rule|text|R-5DD-4SZ">'Dimensiunea operatorului economic' (BT-165-Organization-Company) nu este permis când: Organizația nu este ofertant sau subcontractant</entry>
+<entry key="rule|text|R-5DY-WRA">Unul sau mai multe coduri pentru 'ID-ul documentelor de achiziție' (OPT-140-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-5EF-TOW">'ID-ul tehnic al contractului' (OPT-316-Contract) este obligatoriu când: 'Statutul selecției câștigătorului' (BT-142-LotResult) este 'A fost selecționat cel puțin un câștigător.'.</entry>
 <entry key="rule|text|R-5ES-NF4">'Sancțiuni privind oferta' (BT-782-Tender) nu se poate repeta</entry>
 <entry key="rule|text|R-5EZ-3OO">'Modificarea datei în documentele privind achiziția' (BT-719-notice) nu este permis când: Indicatorul 'Documentele de achiziție s-au modificat' (BT-718-notice) nu este 'da'</entry>
@@ -643,6 +656,7 @@
 <entry key="rule|text|R-62V-ADZ">'Informații suplimentare' (BT-728-Lot) nu este permis când: 'Locul de executare – Domeniul geografic' (BT-727) și 'Țara' (BT-5141) nu sunt completate</entry>
 <entry key="rule|text|R-63K-USI">Trebuie să se specifice o limbă pentru 'Descrierea modificărilor' (BT-202-Contract)</entry>
 <entry key="rule|text|R-640-0AA">'Cantitatea de eficiență energetică' (BT-815-LotResult) nu este permis</entry>
+<entry key="rule|text|R-641-FPR">Unul sau mai multe coduri pentru 'Organizația care semnează contractul' (OPT-300-Contract-Signatory) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-647-E7M">'Termenul-limită pentru primirea cererilor de exprimare a interesului' (BT-630(t)-Lot) este obligatoriu</entry>
 <entry key="rule|text|R-64H-NE2">'Legislația transfrontalieră aplicabilă' (BT-09(a)-Procedure) nu se poate repeta</entry>
 <entry key="rule|text|R-658-4VI">'Tip de procedură' (BT-105-Procedure) trebuie să conțină o valoare din lista de coduri (procedure-type-30)</entry>
@@ -724,6 +738,7 @@
 <entry key="rule|text|R-6UU-FG6">'Contractul este atribuit în baza unui acord-cadru' (BT-768-Contract) nu se poate repeta</entry>
 <entry key="rule|text|R-6VL-8OH">'Organizația al cărei buget este utilizat pentru plata contractului' (OPT-301-LotResult-Financing) nu se poate repeta</entry>
 <entry key="rule|text|R-6VL-B10">'Locul' (BT-133-Lot) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
+<entry key="rule|text|R-6VN-7BL">Unul sau mai multe coduri pentru 'Căile de atac - tip de decizie' (BT-790-Review) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-6W0-3H4">'Organism central de achiziție care atribuie contracte de achiziții publice sau încheie acorduri-cadru pentru lucrări, bunuri sau servicii destinate altor cumpărători' (OPP-051-Organization) nu se poate repeta</entry>
 <entry key="rule|text|R-6X2-5OH">'Punct de contact' (BT-502-Organization-TouchPoint) nu se poate repeta</entry>
 <entry key="rule|text|R-6X3-JH6">'Accesul la anumite documente de achiziție este restricționat.' (BT-14-Part) nu trebuie să aibă spații la început sau la sfârșit</entry>
@@ -744,6 +759,7 @@
 <entry key="rule|text|R-738-QV9">'Temeiul juridic al procedurii' (BT-01-notice) trebuie să conțină o valoare din lista de coduri (legal-basis-25)</entry>
 <entry key="rule|text|R-73S-7UE">'Data de sfârșit a duratei' (BT-537-Part) nu este permis</entry>
 <entry key="rule|text|R-745-0Q8">'Informații suplimentare privind acordul de confidențialitate' (BT-802-Lot-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
+<entry key="rule|text|R-74D-21G"></entry>
 <entry key="rule|text|R-74M-HPF">'Informații suplimentare' (BT-45-Lot) poate fi prezent numai o singură dată pentru fiecare limbă</entry>
 <entry key="rule|text|R-74W-QKQ">'Justificarea restricționării accesului la anumite documente ale achiziției' (BT-707-Lot) este obligatoriu când: 'Accesul la anumite documente de achiziție este restricționat.' (BT-14-Lot) este restricționat.</entry>
 <entry key="rule|text|R-759-611">'Tip de procedură' (BT-105-Procedure) trebuie să conțină o valoare din lista de coduri (procedure-type-e3)</entry>
@@ -759,12 +775,12 @@
 <entry key="rule|text|R-78U-RA4">Trebuie să se specifice o limbă pentru 'Denumire oficială' (BT-500-Organization-TouchPoint)</entry>
 <entry key="rule|text|R-78W-5KF">'Căile de atac - tip de decizie' (BT-790-Review) trebuie să conțină o valoare din lista de coduri (review-decision-type)</entry>
 <entry key="rule|text|R-799-RVG">'Organizația care oferă acces offline la documentele achiziției' (OPT-301-Part-DocProvider) nu se poate repeta</entry>
-<entry key="rule|text|R-79L-GAQ">Dacă 'Temei juridic' (BT-01) este 'Directiva 2014/24/UE' și 'Tip de anunț' (BT-02) este 'Anunț de participare sau de concesionare - regim standard' și 'Tip de procedură' (BT-105) este 'Negociată cu publicarea prealabilă a unei proceduri concurențiale de ofertare / competitivă cu negociere', atunci 'Numărul minim de candidați care urmează să fie invitați în a doua etapă a procedurii' (BT-50) trebuie să fie mai mare de 2</entry>
 <entry key="rule|text|R-79N-L1C">'Identificatorul contractului modificat' (BT-1501(c)-Contract) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-7A3-68C">'Tip de procedură' (BT-105-Procedure) trebuie să conțină o valoare din lista de coduri (procedure-type-e5)</entry>
 <entry key="rule|text|R-7A6-0LY">'Valoarea maximă a acordului-cadru' (BT-709-LotResult) trebuie să fie pozitiv.</entry>
 <entry key="rule|text|R-7AA-KT0">'Valoarea maximă a acordului-cadru pentru grupul de loturi' (BT-157-LotsGroup-Currency) trebuie să conțină o valoare din lista de coduri (currency)</entry>
 <entry key="rule|text|R-7AV-ICK">'Justificarea atribuirii directe' (BT-136-Procedure) nu trebuie să aibă spații la început sau la sfârșit</entry>
+<entry key="rule|text|R-7BG-GRQ"></entry>
 <entry key="rule|text|R-7BI-C5C">'Termenul-limită pentru solicitarea de informații suplimentare' (BT-13(d)-Part) nu se poate repeta</entry>
 <entry key="rule|text|R-7BN-OH2">'Orice contract de servicii care rezultă din concurs va fi atribuit unuia dintre câștigătorii concursului' (BT-41-Lot) nu se poate repeta</entry>
 <entry key="rule|text|R-7C4-XPJ">'Tip de vehicul' (OPT-155-LotResult) nu este permis</entry>
@@ -849,24 +865,27 @@
 <entry key="rule|text|R-82H-T1S">'Identificatorul anunțului' (BT-701-notice) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-83Q-579">'Tip de procedură' (BT-105-Procedure) trebuie să conțină o valoare din lista de coduri (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Cod poștal' (BT-5121-Lot) nu este permis</entry>
+<entry key="rule|text|R-83T-R62">'Clasificarea principală' (BT-262-Procedure) și 'Clasificare suplimentară' (BT-263-Procedure) trebuie să fie diferite</entry>
 <entry key="rule|text|R-84B-NYP">'Tip de procedură' (BT-105-Procedure) nu se poate repeta</entry>
 <entry key="rule|text|R-84F-J20">'Informații suplimentare' (BT-728-Part) poate fi prezent numai o singură dată pentru fiecare limbă</entry>
+<entry key="rule|text|R-84J-H6Z">Unul sau mai multe coduri pentru 'Limbile în care documentele achiziției (sau părți ale acestora) sunt disponibile neoficial' (BT-737-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-84K-WUG">Orice 'Alte puncte de contact' existent trebuie să fie asociat cu cel puțin unul dintre următoarele roluri sau subroluri: 'Organizația care furnizează informații suplimentare cu privire la procedura de achiziții'; 'Organizația care oferă acces offline la documentele achiziției'; 'Organizația care furnizează informații referitoare la cadrul legislativ general privind protecția muncii aplicabil în locul în care urmează să fie executat contractul'; 'Organizația care furnizează informații referitoare la cadrul legislativ general privind protecția mediului aplicabil în locul în care urmează să fie executat contractul'; 'Organizația care furnizează informații referitoare la cadrul legislativ general privind impozitarea aplicabil în locul în care urmează să fie executat contractul'; 'Organizație de mediere'; 'Organizația care furnizează mai multe informații cu privire la căile de atac'; 'Organizația responsabilă cu căile de atac', 'Organizația care prelucrează ofertele', 'Organizația care prelucrează cererile de participare'; 'Organism de soluționare a căilor de atac'; Solicitant de revizuire</entry>
 <entry key="rule|text|R-84P-BQY">'Valoarea maximă a acordurilor-cadru pentru acest grup de loturi' (BT-156-NoticeResult) nu este permis când: 'Valoarea unui grup de loturi dintr-un acord-cadru: identificator lot' (BT-557) nu este completat</entry>
 <entry key="rule|text|R-84V-U4G">'Informații suplimentare' (BT-728-Procedure) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
 <entry key="rule|text|R-853-P13">'Organizația sau punctul de contact specific' (OPT-301-Lot-AddInfo-Scheme) trebuie să conțină o valoare din lista de coduri (player-type)</entry>
 <entry key="rule|text|R-85F-07E">Toate valorile pentru ordinea de importanță în 'Număr legat de criteriul de atribuire' (BT-541) trebuie să fie diferite</entry>
 <entry key="rule|text|R-85G-XN1">'Metrica de consum EED' (OPT-080-LotResult) este obligatoriu când: 'Lista EED' (Bază) (BT-811(a)-LotResult) există și nu este setat la 'Eticheta energetică'.</entry>
+<entry key="rule|text|R-85H-DNU">Unul sau mai multe coduri pentru 'Natura suplimentară a contractului' (BT-531-Procedure) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-85N-D68">'Informații suplimentare' (BT-45-Lot) nu este permis când: 'Tip de procedură' (BT-105) nu este 'Parteneriat pentru inovare' sau 'Dialog competitiv'</entry>
 <entry key="rule|text|R-860-JT7">'Cod pentru alocarea veniturilor din vânzarea biletelor' (OPP-035-Tender) este obligatoriu</entry>
 <entry key="rule|text|R-862-4Q8">'Anunț care a creat acordul-cadru' (OPT-100-Contract) nu se poate repeta</entry>
 <entry key="rule|text|R-869-ZE9">'Căile de atac - URL' (BT-794-Review) trebuie să corespundă următorului model: URL</entry>
 <entry key="rule|text|R-86R-H9G">'Adresă poștală' (BT-5101(b)-Procedure) nu este permis</entry>
-<entry key="rule|text|R-875-79B">Dacă 'Temei juridic' (BT-01) este 'Directiva 2014/25/UE', 'Procedura este accelerată' (BT-106) poate fi 'Da' doar dacă 'Tip de procedură' (BT-105) este 'Deschisă', 'Restrânsă', 'Negociată cu publicarea prealabilă a unei proceduri concurențiale de ofertare / competitivă cu negociere' sau 'Dialog competitiv'</entry>
 <entry key="rule|text|R-87J-1YY">'ID-ul tehnic al contractului' (OPT-316-Contract) este obligatoriu când: 'Identificatorul contractului' (BT-150-Contract) există.</entry>
 <entry key="rule|text|R-87T-C2A">Fiecare destinatar al ofertei (OPT-301-Lot-TenderReceipt) sau (OPT-301-Part-TenderReceipt) trebuie să corespundă uneia dintre organizațiile definite (OPT-200-Organization-Company) alte puncte de contact (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-88C-ZK4">'Organizație care furnizează informații despre legislația fiscală' (OPT-301-Part-FiscalLegis) trebuie să corespundă următorului model: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-88T-RD6">'Căile de atac - tip de măsură corectivă' (BT-792-Review) nu este permis când: 'Căile de atac - cerere sau decizie' (BT-783-Review) nu este prezent sau este 'Decizie' și 'Căile de atac - tip de decizie' (BT-790-Review) nu este nici 'Acceptată' nici 'Altul'</entry>
+<entry key="rule|text|R-896-2QY"></entry>
 <entry key="rule|text|R-89L-YUS">'Identificatorul procedurii' (BT-04-notice) nu se poate repeta</entry>
 <entry key="rule|text|R-8AH-0G7">'Căile de atac - taxă cerere' (BT-795-Review) nu se poate repeta</entry>
 <entry key="rule|text|R-8AP-SSJ">'Termenul-limită pentru solicitarea de informații suplimentare' (BT-13(d)-Lot) nu se poate repeta</entry>
@@ -896,7 +915,9 @@
 <entry key="rule|text|R-8JD-5LS">'ID-ul tehnic al unei oferte primite' (OPT-320-LotResult) nu se poate repeta</entry>
 <entry key="rule|text|R-8JJ-Q1A">'Căile de atac - tip de decizie' (BT-790-Review) nu este permis când: 'Căile de atac - cerere sau decizie' (BT-783-Review) nu este prezent sau nu este 'Decizie' sau cererea a fost retrasă</entry>
 <entry key="rule|text|R-8JW-OE9">'Criteriile vor fi utilizate pentru a selecta candidații care urmează să fie invitați în a doua etapă a procedurii' (BT-40-Lot) trebuie să conțină o valoare din lista de coduri (indicator)</entry>
+<entry key="rule|text|R-8KH-1QO">Unul sau mai multe coduri pentru 'Organizația al cărei buget este utilizat pentru plata contractului' (OPT-301-LotResult-Financing) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-8KH-I9M">'Descriere' (BT-95-Lot-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
+<entry key="rule|text|R-8KP-ERJ"></entry>
 <entry key="rule|text|R-8KU-E0U">'Utilizarea predominantă a activelor' (OPP-023-Contract) nu este permis</entry>
 <entry key="rule|text|R-8KZ-KRB">'Termenul-limită pentru primirea ofertelor' (BT-131(d)-Lot) trebuie să corespundă următorului model: Date</entry>
 <entry key="rule|text|R-8LF-NTW">'Țara' (BT-514-Organization-TouchPoint) nu este permis</entry>
@@ -974,6 +995,7 @@
 <entry key="rule|text|R-9E1-MVH">'Parte' (BT-137-Part) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-9E5-1EA">'Economie de energie în kWh/an' (BT-814-LotResult) nu este permis</entry>
 <entry key="rule|text|R-9F0-Z1E">'Data la care a fost ales câștigătorul' (BT-1451-Contract) nu se poate repeta</entry>
+<entry key="rule|text|R-9FQ-A49">Unul sau mai multe coduri pentru 'Identificatorul anunțului anterior' (BT-125(i)-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-9GQ-TQS">'Natura contractului' (BT-23-Lot) trebuie să conțină o valoare din lista de coduri (contract-nature)</entry>
 <entry key="rule|text|R-9HD-DIN">'Adresă poștală' (BT-5101(a)-Procedure) nu este permis când: 'Localitate' (BT-5131) nu este completat</entry>
 <entry key="rule|text|R-9HT-GF5">'Tip de oferte primite' (BT-760-LotResult) nu este permis când: Valoarea aleasă pentru 'Statutul selecției câștigătorului' (BT-142-LotResult) este egală cu 'Câștigătorul nu a fost selecționat până în prezent, dar procedura concurențială se află încă în curs de desfășurare.', sau valoarea aleasă pentru 'Statutul selecției câștigătorului' (BT-142-LotResult) este egală cu 'Nu a fost ales un câștigător, iar procedura concurențială s-a încheiat.' și 'Motivul pentru care nu a fost ales un câștigător' (BT-144-LotResult) este egală cu 'Nu a fost primit(ă) nicio ofertă, nicio cerere de participare și niciun proiect'</entry>
@@ -985,6 +1007,7 @@
 <entry key="rule|text|R-9KB-RN0">'Altă justificare' (BT-135-Procedure) nu este permis când: 'Justificarea atribuirii directe' (BT-136-Result) este completat</entry>
 <entry key="rule|text|R-9KO-YP7">'ID-ul tehnic al ofertei' (OPT-321-Tender) este obligatoriu când: A fost atribuit cel puțin un lot</entry>
 <entry key="rule|text|R-9KT-03L">'Furnizor de servicii de achiziție' (OPT-300-Procedure-SProvider) nu se poate repeta</entry>
+<entry key="rule|text|R-9KT-CGL"></entry>
 <entry key="rule|text|R-9LD-OGW">Atributul 'listName' trebuie să fie prezent pentru 'Măsuri de subvenții străine' (BT-682-Tender-List)</entry>
 <entry key="rule|text|R-9LK-RQL">Trebuie să se specifice o limbă pentru 'Descriere' (BT-122-Lot)</entry>
 <entry key="rule|text|R-9LR-D20">'Motivul pentru care nu a fost ales un câștigător' (BT-144-LotResult) nu este permis când: 'Statutul selecției câștigătorului' (BT-142-LotResult) nu este 'Nu a fost ales un câștigător, iar procedura concurențială s-a încheiat.'</entry>
@@ -1047,6 +1070,7 @@
 <entry key="rule|text|R-A6U-WF5">'Clasamentul ofertei' (BT-171-Tender) trebuie să corespundă următorului model: Integer</entry>
 <entry key="rule|text|R-A7Z-PII">'Titlul anunțului' (OPP-121-Business) nu este permis</entry>
 <entry key="rule|text|R-A80-JR5">'Limbile în care documentele achiziției sunt disponibile oficial' (BT-708-Part) nu este permis</entry>
+<entry key="rule|text|R-A81-0D9">Unul sau mai multe coduri pentru 'Clasificare suplimentară' (BT-263-Procedure) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-A87-VLI">'Durata contractului este prelungită datorită activelor esențiale necesare pentru prestarea serviciului' (OPP-020-Contract) este obligatoriu când: 'ID-ul tehnic al contractului' (OPT-316-Contract) este completat.</entry>
 <entry key="rule|text|R-A8E-QZT">'Metoda utilizată pentru calcularea valorii estimate a concesiunii' (BT-163-Tender) nu poate fi mai lung de 6.000 caractere</entry>
 <entry key="rule|text|R-A8Q-VDB">'Identificatorul procedurii' (BT-04-notice) trebuie să corespundă următorului model: ProcedureOrNoticeID</entry>
@@ -1103,13 +1127,16 @@
 <entry key="rule|text|R-AR0-ASS">'Țara' (BT-5141-Part) este obligatoriu când: 'Locul de executare – Domeniul geografic' (BT-727-Part) este 'Oriunde' sau 'Oriunde în Spațiul Economic European'.</entry>
 <entry key="rule|text|R-AR0-OPR">Unei organizații îi lipsește identificatorul tehnic (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-ARR-F5W">Ofertantul principal nu poate acționa ca 'Organizația care oferă acces offline la documentele achiziției'</entry>
+<entry key="rule|text|R-ARX-ZQK">Unul sau mai multe coduri pentru 'Referință la contract' (OPT-315-LotResult) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-ARZ-PVM">'Număr de oferte/cereri de participare primite' (BT-759-LotResult) trebuie să fie mai mare sau egal cu 0. 'Număr de oferte/cereri de participare primite' (BT-759-LotResult) trebuie să fie mai mic sau egal cu 9999</entry>
 <entry key="rule|text|R-ASY-HWA">'Unde se găsesc documentele achiziției' (BT-15-Part) nu este permis când: 'Accesul la anumite documente de achiziție este restricționat.' (BT-14-Part) este limitat</entry>
 <entry key="rule|text|R-ATK-LE9">'Numărul maxim de loturi pentru care se pot atribui contracte unui singur ofertant' (BT-33-Procedure) trebuie să fie mai mic sau la fel ca 'Numărul maxim de loturi pentru care un ofertant poate depune oferte' (BT-31-Procedure)</entry>
 <entry key="rule|text|R-ATN-2JG">'Tip de procedură' (BT-105-Procedure) trebuie să conțină o valoare din lista de coduri (procedure-type-28)</entry>
 <entry key="rule|text|R-ATO-Z02">Atributul 'listName' trebuie să fie prezent pentru 'Țara' (BT-514-UBO-List)</entry>
+<entry key="rule|text|R-ATR-N27"></entry>
 <entry key="rule|text|R-AU5-1Q3">'Număr legat de criteriile de selecție pentru invitația la a doua etapă' (BT-752-Lot-ThresholdNumber) nu se poate repeta</entry>
 <entry key="rule|text|R-AU7-NKG">Atributul 'listName' trebuie să fie prezent pentru 'O obligație pe care ofertantul trebuie să o îndeplinească în materie de subcontractare.' (BT-65-Lot-List)</entry>
+<entry key="rule|text|R-AUB-20A"></entry>
 <entry key="rule|text|R-AUI-7B0">'Motivul pentru care nu a fost ales un câștigător' (BT-144-LotResult) nu este permis</entry>
 <entry key="rule|text|R-AUW-11O">'Valoarea procentuală a subcontractării este cunoscută' (BT-731-Tender) nu este permis</entry>
 <entry key="rule|text|R-AV1-UHQ">'Sursa criteriilor de selecție' (BT-821-Lot) nu trebuie să aibă spații la început sau la sfârșit</entry>
@@ -1121,6 +1148,7 @@
 <entry key="rule|text|R-AWY-5XJ">'Locul care primește premiul' (BT-44-Lot) a fost completată cu o valoare de spațiu rezervat automat. Vă rugăm să furnizați o valoare corectă, după caz.</entry>
 <entry key="rule|text|R-AY8-F36">'Căile de atac - motivele retragerii cererii de soluționare' (BT-798-Review) nu poate fi mai lung de 6.000 caractere</entry>
 <entry key="rule|text|R-AY8-GW5">'Numărul maxim de participanți' (BT-113-Lot) nu se poate repeta</entry>
+<entry key="rule|text|R-AYD-85H">Unul sau mai multe coduri pentru 'Sursa criteriilor de selecție' (BT-821-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-AYM-VBT">'Denumire oficială' (BT-500-UBO) nu este permis când: 'Naționalitatea proprietarului' (BT-706) nu este completat</entry>
 <entry key="rule|text|R-AYU-A97">'Descriere' (BT-67(b)-Procedure) nu poate fi mai lung de 6.000 caractere</entry>
 <entry key="rule|text|R-AZE-TWJ">'Organizația care oferă acces offline la documentele achiziției' (OPT-301-Part-DocProvider) trebuie să corespundă următorului model: OrgOrTouchPointID</entry>
@@ -1142,6 +1170,7 @@
 <entry key="rule|text|R-B5U-DBG">'Justificarea atribuirii directe' (BT-136-Procedure) este obligatoriu când: 'Tip de procedură' (BT-105) este 'Negociată fără publicarea unei proceduri concurențiale de ofertare'.</entry>
 <entry key="rule|text|R-B5X-9UN">Atributul 'schemeName' trebuie să fie prezent pentru 'Lot' (BT-137-LotsGroup-Scheme)</entry>
 <entry key="rule|text|R-B68-CVW">'Loturi incluse' (BT-1375-Procedure) nu se poate repeta</entry>
+<entry key="rule|text|R-B6F-SLQ">Unul sau mai multe coduri pentru 'Natura suplimentară a contractului' (BT-531-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-B6S-SAS">'Descriere condiții contractuale (altele decât alocarea veniturilor)' (OPP-031-Tender-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-B79-7QD">'Țara' (OPP-112-Business) trebuie să conțină o valoare din lista de coduri (country)</entry>
 <entry key="rule|text|R-B7P-M8J">'Adresa web a legislației fiscale' (OPT-110-Lot-FiscalLegis) nu se poate repeta</entry>
@@ -1217,13 +1246,16 @@
 <entry key="rule|text|R-BV9-5FL">Ofertantul principal nu poate acționa ca 'Organizația care prelucrează ofertele'</entry>
 <entry key="rule|text|R-BVU-0OO">'Motivul modificării' (BT-200-Contract) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-BWE-0QK">'Descrierea garanției financiare' (BT-75-Lot) nu poate fi mai lung de 6.000 caractere</entry>
+<entry key="rule|text|R-BXJ-MMD"></entry>
 <entry key="rule|text|R-BXT-YTN">Trebuie să furnizați toate sau niciunul dintre numerele numărului total de 'Oferte a căror admisibilitate sau inadmisibilitate nu a fost verificată' (BT-760-LotResult = t-no-verif), 'Oferte verificate și inadmisibile' (BT-760-LotResult = t-verif-inad) și 'Oferte verificate și inadmisibile din cauza prețului sau a costului anormal de scăzut' (BT-760-LotResult = t-verif-inad-low)</entry>
 <entry key="rule|text|R-BY9-C49">'Achiziția face obiectul Acordului privind achizițiile publice (AAP)' (BT-115-Lot) trebuie să conțină o valoare din lista de coduri (indicator)</entry>
 <entry key="rule|text|R-BYS-RWD">Trebuie să se specifice o limbă pentru 'Locul' (BT-133-Lot)</entry>
 <entry key="rule|text|R-BYY-BZS">'Tip de clasificare' (BT-26(m)-Procedure) trebuie să conțină o valoare din lista de coduri (classification-type)</entry>
 <entry key="rule|text|R-BZC-RE0">'Adresa de depunere' (BT-18-Lot) nu poate fi mai lung de 400 caractere</entry>
+<entry key="rule|text|R-BZI-D8T"></entry>
 <entry key="rule|text|R-BZX-QUG">Atributul 'listName' trebuie să fie prezent pentru 'Tipul de presupusă neregulă' (BT-636-LotResult-List)</entry>
 <entry key="rule|text|R-C0I-53A">'Criteriile vor fi utilizate pentru a selecta candidații care urmează să fie invitați în a doua etapă a procedurii' (BT-40-Lot) nu este permis când: 'Criteriu de selecție' (BT-809-Lot) nu există sau 'Procedura se va desfășura în mai multe etape. În fiecare etapă, unii participanți pot fi eliminați' (BT-52-Lot) nu este 'da' sau 'Tip de procedură' (BT-105) nu este 'Dialog competitiv', 'Parteneriat pentru inovare', 'Negociată cu publicarea prealabilă a unei proceduri concurențiale de ofertare / competitivă cu negociere', 'Altă procedură cu mai multe etape' sau 'Restrânsă'</entry>
+<entry key="rule|text|R-C19-KO9">Unul sau mai multe coduri pentru 'Categoria de vehicul' (BT-723-LotResult) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-C1A-QH0">'Depunere electronică' (BT-17-Lot) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-C2N-R12">'Temeiul juridic al procedurii' (BT-01-notice) trebuie să conțină o valoare din lista de coduri (legal-basis-33)</entry>
 <entry key="rule|text|R-C2T-N1D">'Cod poștal' (BT-512-Business) nu se poate repeta</entry>
@@ -1239,6 +1271,7 @@
 <entry key="rule|text|R-C80-A4I">'Valoarea premiului' (BT-644-Lot) nu este permis</entry>
 <entry key="rule|text|R-C87-8GT">'Identificatorul organismului de revizuire' (BT-807-Review) nu este permis când: 'Căile de atac - cerere sau decizie' (BT-783-Review) nu este prezent</entry>
 <entry key="rule|text|R-C9F-E2I">'Descrierea modificărilor' (BT-141(a)-notice) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
+<entry key="rule|text|R-C9R-N3P">Unul sau mai multe coduri pentru 'Achiziții publice pentru inovare' (BT-776-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-C9R-U66">'Informații suplimentare' (BT-300-LotsGroup-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-CA0-1WZ">'Motivul pentru care nu a fost ales un câștigător' (BT-144-LotResult) este obligatoriu când: 'Statutul selecției câștigătorului' (BT-142-LotResult) este 'Nu a fost ales un câștigător, iar procedura concurențială s-a încheiat.'.</entry>
 <entry key="rule|text|R-CA6-XCV">'Căile de atac - tipul de organism' (BT-799-ReviewBody) este obligatoriu când: 'Căile de atac - cerere sau decizie' (BT-783-Review) este prezent și este 'Decizie' și cererea nu a fost retrasă.</entry>
@@ -1262,6 +1295,7 @@
 <entry key="rule|text|R-CGH-LX2">Dacă 'Participare rezervată' (BT-71) este 'Participarea este rezervată organizațiilor care desfășoară o misiune de serviciu public și care îndeplinesc alte condiții relevante prevăzute în legislație.', atunci 'Durată' (BT-36) trebuie să fie mai mic sau identic cu 3 ani, sau 'Data începerii' (BT-536) trebuie să fie mai devreme de 'Data de sfârșit a duratei' (BT-537) cu maximum 3 ani</entry>
 <entry key="rule|text|R-CGK-ZAT">'ID-ul tehnic al punctului de contact (TPO-XXX)' (OPT-201-Organization-TouchPoint) nu se poate repeta</entry>
 <entry key="rule|text|R-CGP-QUH">'Achizitorul își rezervă dreptul de a atribui contractul pe baza ofertelor inițiale, fără alte negocieri' (BT-120-Lot) nu este permis</entry>
+<entry key="rule|text|R-CH5-Q78">Unul sau mai multe coduri pentru 'Contractant principal către subcontractant' (OPT-301-Tenderer-MainCont) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-CHP-9T7">'Adresă poștală' (BT-5101(b)-Procedure) nu este permis când: 'Adresă poștală' (BT-5101(a)-Procedure) nu este completat</entry>
 <entry key="rule|text|R-CHQ-XEL">'Data încheierii contractului' (BT-145-Contract) trebuie să corespundă următorului model: Date</entry>
 <entry key="rule|text|R-CHV-UFF">'Temeiul juridic al procedurii (descriere)' (BT-01(d)-Procedure) trebuie să fie prezent în toate limbile oficiale ale anunțului</entry>
@@ -1326,15 +1360,18 @@
 <entry key="rule|text|R-D6N-X3H">'Descrierea modificărilor' (BT-141(a)-notice) trebuie să fie prezent în toate limbile oficiale ale anunțului</entry>
 <entry key="rule|text|R-D75-CZO">'Data notificării expedierii' (BT-05(a)-notice) este obligatoriu</entry>
 <entry key="rule|text|R-D7C-U42">'Măsuri de subvenții străine' (BT-682-Tender) nu este permis când: Oferta nu a fost depusă nici pentru un lot pentru care 'Regulamentul privind subvențiile străine' (BT-681-Lot) este setat la 'da', nici pentru un grup de loturi care conține un lot pentru care 'Regulamentul privind subvențiile străine' (BT-681-Lot) este setat la 'da'</entry>
+<entry key="rule|text|R-D7Z-16P">Unul sau mai multe coduri pentru 'ID-ul tehnic al unei oferte primite' (OPT-320-LotResult) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-D80-EP9">'Descriere obiectiv de calitate' (OPT-072-Lot-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-D8A-77K">'Procedura este accelerată' (BT-106-Procedure) este obligatoriu când: 'Tip de procedură' (BT-105) este 'Deschisă', 'Restrânsă' sau 'Negociată cu publicarea prealabilă a unei proceduri concurențiale de ofertare / competitivă cu negociere'.</entry>
 <entry key="rule|text|R-D8A-8PA">'Organizația care primește ofertele' (OPT-301-Part-TenderReceipt) trebuie să corespundă următorului model: OrgOrTouchPointID</entry>
+<entry key="rule|text|R-D8N-S1D"></entry>
 <entry key="rule|text|R-D92-E3B">'Titlu' (BT-21-LotsGroup-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-D9C-MQY">'Temeiul juridic al procedurii' (BT-01-notice) trebuie să conțină o valoare din lista de coduri (legal-basis-1)</entry>
 <entry key="rule|text|R-D9W-2Q2">'Criteriile vor fi utilizate pentru a selecta candidații care urmează să fie invitați în a doua etapă a procedurii' (BT-40-Lot) nu se poate repeta</entry>
 <entry key="rule|text|R-D9Z-AZY">'Subdiviziunea țării (NUTS)' (BT-5071-Part) nu este permis</entry>
 <entry key="rule|text|R-DAA-F9E">'Naționalitatea proprietarului' (BT-706-UBO) trebuie să conțină o valoare din lista de coduri (country)</entry>
 <entry key="rule|text|R-DAK-GU1">Atributul 'listName' trebuie să fie prezent pentru 'Tip' (BT-539-LotsGroup-List)</entry>
+<entry key="rule|text|R-DBF-8XX">Unul sau mai multe coduri pentru 'Participare rezervată' (BT-71-Part) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-DCI-JBD">'Valoarea aproximativă a acordurilor-cadru' (BT-1118-NoticeResult) trebuie să fie pozitiv.</entry>
 <entry key="rule|text|R-DCS-FM2">'Informații privind termenele-limită pentru reexaminare' (BT-99-Lot) trebuie să fie prezent în toate limbile oficiale ale anunțului</entry>
 <entry key="rule|text|R-DCV-QWD">'Căile de atac - cerere sau decizie' (BT-783-Review) nu trebuie să aibă spații la început sau la sfârșit</entry>
@@ -1348,6 +1385,7 @@
 <entry key="rule|text|R-DFE-SV4">'Obiectivul achiziției publice strategice' (BT-06-Lot) nu este permis</entry>
 <entry key="rule|text|R-DFX-8SA">'Organizația care furnizează mai multe informații cu privire la căile de atac' (OPT-301-Lot-ReviewInfo) nu se poate repeta</entry>
 <entry key="rule|text|R-DFY-0OU">'Un grup de ofertanți căruia i se atribuie un contract trebuie să adopte o anumită formă juridică' (BT-761-Lot) nu se poate repeta</entry>
+<entry key="rule|text|R-DGA-09F">Unul sau mai multe coduri pentru 'Identificatorul fondurilor UE' (BT-5011-Contract) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-DGG-B2D">'Data deschiderii publice' (BT-132(d)-Lot) trebuie să corespundă următorului model: Date</entry>
 <entry key="rule|text|R-DH7-Q55">'Tip de clasificare' (BT-26(a)-Lot) trebuie să conțină o valoare din lista de coduri (classification-type)</entry>
 <entry key="rule|text|R-DHB-GD6">'Indicarea obligatorie a subcontractării' (BT-651-Lot) nu este permis când: 'O obligație pe care ofertantul trebuie să o îndeplinească în materie de subcontractare.' (BT-66) nu este completat</entry>
@@ -1433,7 +1471,6 @@
 <entry key="rule|text|R-EC1-IVM">'Denumire oficială' (BT-500-Organization-TouchPoint) nu este permis când: 'ID-ul tehnic al punctului de contact (TPO-XXX)' (OPT-201-Organization-TouchPoint) nu este completat</entry>
 <entry key="rule|text|R-EC2-RC8">'Organizația al cărei buget este utilizat pentru plata contractului' (OPT-301-LotResult-Financing) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-ECG-BGM">'Descriere' (BT-67(b)-Procedure) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
-<entry key="rule|text|R-ECS-9RO">Pentru toate anunțurile cu același 'Identificatorul procedurii' (BT-04), dacă 'Tip de formular' (BT-03) este 'Schimbare', 'Data notificării expedierii' (BT-05) este mai târziu de: 'Termenul-limită pentru primirea cererilor de exprimare a interesului' (BT-630), 'Termenul-limită pentru primirea cererilor de participare' (BT-1311)sau 'Termenul-limită pentru primirea ofertelor' (BT-131) și 'Tip de formular' (BT-03) al anunțului modificat este 'Procedură concurențială', atunci 'Principalul motiv al modificării' (BT-140) trebuie să fie diferit de „Anunțul inițial este anulat” și „Cumpărătorul intenționează să anuleze anunțul inițial”</entry>
 <entry key="rule|text|R-EDA-JIW">'Țara' (BT-514-Organization-TouchPoint) nu este permis când: 'Denumire oficială' (BT-500-Organization-TouchPoint) nu este completat</entry>
 <entry key="rule|text|R-EDG-COR">'Profilul achizitorului' (BT-508-Procedure-Buyer) este obligatoriu</entry>
 <entry key="rule|text|R-EDO-Y5P">'Eticheta de eficiență energetică' (BT-812-LotResult) nu este permis când: 'Lista EED' (Baza) (BT-811(a)-LotResult) nu este setat pe 'Eticheta energetică'</entry>
@@ -1501,6 +1538,7 @@
 <entry key="rule|text|R-EY9-TNA">'Valoarea celei mai mici oferte admisibile' (BT-710-LotResult) nu este permis când: 'Valoarea celei mai mari oferte admisibile' (BT-711-LotResult) nu este completat</entry>
 <entry key="rule|text|R-EYL-YTM">'Natura suplimentară a contractului' (BT-531-Part) trebuie să conțină o valoare din lista de coduri (contract-nature)</entry>
 <entry key="rule|text|R-EYM-XDV">'Facturare electronică' (BT-743-Lot) trebuie să conțină o valoare din lista de coduri (einvoicing)</entry>
+<entry key="rule|text|R-EZ4-9BN">Unul sau mai multe coduri pentru 'Cod obiectiv de calitate' (OPT-071-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-EZE-W7Q">'Adresă poștală' (BT-510(b)-UBO) nu se poate repeta</entry>
 <entry key="rule|text|R-EZS-9MF">'Numărul de kilometri de servicii publice de transport de călători' (OPP-080-Tender) nu se poate repeta</entry>
 <entry key="rule|text|R-F0F-IJI">'Identificatorul procedurii anterioare care justifică atribuirea directă' (BT-1252-Procedure) nu este permis</entry>
@@ -1556,6 +1594,7 @@
 <entry key="rule|text|R-FIG-XB6">Dacă 'Temei juridic' (BT-01) este 'Directiva 2014/25/UE', 'Procedura este accelerată' (BT-106) poate fi 'Da' doar dacă 'Tip de procedură' (BT-105) este 'Deschisă', 'Restrânsă', 'Negociată cu publicarea prealabilă a unei proceduri concurențiale de ofertare / competitivă cu negociere' sau 'Dialog competitiv'</entry>
 <entry key="rule|text|R-FII-O9O">'Descriere' (BT-762-notice) nu poate fi mai lung de 6.000 caractere</entry>
 <entry key="rule|text|R-FIS-JDP">'Beneficiarul final efectiv' (OPT-160-UBO) nu este permis</entry>
+<entry key="rule|text|R-FJC-YA8">Unul sau mai multe coduri pentru 'Natura suplimentară a contractului' (BT-531-Part) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-FJL-G72">'Adresă poștală' (BT-5101(b)-Part) nu poate fi mai lung de 400 caractere</entry>
 <entry key="rule|text|R-FJN-SJW">Dacă 'Tip de anunț' (BT-02) este 'Anunț privind existența unui sistem de calificare', atunci 'Subtipul anunțului' (OPP-070) trebuie să fie 15</entry>
 <entry key="rule|text|R-FKQ-L9Q">Trebuie să se specifice o limbă pentru 'Descriere' (BT-777-Lot)</entry>
@@ -1571,6 +1610,7 @@
 <entry key="rule|text|R-FN7-Y5E">'Unde se găsesc documentele achiziției' (BT-15-Lot) nu este permis</entry>
 <entry key="rule|text|R-FO2-OOM">'Alocarea veniturilor' (OPP-032-Tender) nu se poate repeta</entry>
 <entry key="rule|text|R-FO6-V3G">'E-mail' (BT-506-Organization-Company) trebuie să corespundă următorului model: Email</entry>
+<entry key="rule|text|R-FOG-SJL"></entry>
 <entry key="rule|text|R-FOQ-UWA">Trebuie să se specifice o limbă pentru 'Informații suplimentare' (BT-45-Lot)</entry>
 <entry key="rule|text|R-FPA-DWD">Dacă 'Tip de anunț' (BT-02) este 'Anunț de participare sau de concesionare - regim standard', atunci 'Subtipul anunțului' (OPP-070) trebuie să fie 16, 17, 18, 19 sau E3</entry>
 <entry key="rule|text|R-FQ2-UTZ">'ID-ul tehnic al ofertei' (OPT-321-Tender) trebuie să corespundă următorului model: TenderID</entry>
@@ -1591,6 +1631,7 @@
 <entry key="rule|text|R-FX1-3BK">'Organizația care furnizează informații suplimentare cu privire la procedura de achiziții' (OPT-301-Part-AddInfo) nu se poate repeta</entry>
 <entry key="rule|text|R-FXF-GC1">'Țara' (BT-5141-Lot) nu este permis când: 'Locul de executare – Domeniul geografic' (BT-727-Lot) este 'Oriunde' sau 'Oriunde în Spațiul Economic European'</entry>
 <entry key="rule|text|R-FXL-HEO">'Număr legat de criteriul de atribuire' (BT-541-LotsGroup-ThresholdNumber) nu se poate repeta</entry>
+<entry key="rule|text|R-FXS-FBD">Unul sau mai multe coduri pentru 'Căile de atac - identificatorul secțiunii în anunț' (BT-786-Review) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-FXT-O0Z">'Descriere' (BT-777-Lot-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-FYY-0NE">'Ofertantul trebuie să prezinte oferte pentru toate loturile' (BT-763-Procedure) nu se poate repeta</entry>
 <entry key="rule|text|R-FZ8-OB8">'Data publicării anunțului' (OPP-123-Business) este obligatoriu</entry>
@@ -1614,6 +1655,7 @@
 <entry key="rule|text|R-G4L-Y99">Atributul 'listName' trebuie să fie prezent pentru 'Lista EED' (BT-811(a)-LotResult-List)</entry>
 <entry key="rule|text|R-G4U-DH2">'Adresă poștală' (BT-5101(b)-Procedure) nu se poate repeta</entry>
 <entry key="rule|text|R-G51-FB4">'Locul de executare – Domeniul geografic' (BT-727-Procedure) nu este permis</entry>
+<entry key="rule|text|R-G5B-4D6">Unul sau mai multe coduri pentru 'Clasificare suplimentară' (BT-263-Part) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-G6N-V7J">'Identificator secțiune' (BT-13716-notice) nu este permis</entry>
 <entry key="rule|text|R-G6R-MLP">'ID-ul documentului de legislație fiscală' (OPT-111-Lot-FiscalLegis) nu se poate repeta</entry>
 <entry key="rule|text|R-G6W-L0L">'Sursa motivelor de excludere' (BT-806-Procedure) trebuie să conțină o valoare din lista de coduri (exclusion-grounds-source)</entry>
@@ -1641,6 +1683,7 @@
 <entry key="rule|text|R-GC6-X8V">'Descrierea modificărilor' (BT-202-Contract) trebuie să fie prezent în toate limbile oficiale ale anunțului</entry>
 <entry key="rule|text|R-GCQ-AYE">'Partea ofertantă' (OPT-310-Tender) trebuie să corespundă următorului model: TenderPartyID</entry>
 <entry key="rule|text|R-GCU-EMY">'Valoarea plăților legate de ofertă' (BT-779-Tender) nu este permis</entry>
+<entry key="rule|text|R-GCW-JSQ">Unul sau mai multe coduri pentru 'Măsură IPI specifică' (BT-685-LotResult) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-GDR-P7A">'Nume' (BT-632-Lot) nu poate fi mai lung de 400 caractere</entry>
 <entry key="rule|text|R-GE6-KC0">'Descriere' (BT-745-Lot-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-GFD-SH3">'Descriere' (BT-540-Lot) nu poate fi mai lung de 6.000 caractere</entry>
@@ -1696,6 +1739,7 @@
 <entry key="rule|text|R-GYM-04B">Trebuie să se specifice o limbă pentru 'Forma juridică pe care trebuie să o adopte un grup de ofertanți căruia i se atribuie un contract' (BT-76-Lot)</entry>
 <entry key="rule|text|R-GYS-QL9">'Data estimată a publicării unui anunț de participare în cadrul acestei proceduri' (BT-127-notice) nu este permis</entry>
 <entry key="rule|text|R-H1B-C4O">Atributul 'listName' trebuie să fie prezent pentru 'Cod pentru alocarea veniturilor din vânzarea biletelor' (OPP-035-Tender-List)</entry>
+<entry key="rule|text|R-H1O-WM9">Unul sau mai multe coduri pentru 'Limbile în care documentele achiziției (sau părți ale acestora) sunt disponibile neoficial' (BT-737-Part) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-H1W-J6T">'Acord financiar' (BT-77-Lot) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
 <entry key="rule|text|R-H1X-510">'Alte categorii de achizitori' (BT-111-Lot) nu poate fi mai lung de 6.000 caractere</entry>
 <entry key="rule|text|R-H28-5VO">'Căile de atac - identificator' (BT-784-Review) nu poate fi mai lung de 100 caractere</entry>
@@ -1808,6 +1852,7 @@
 <entry key="rule|text|R-I74-V9N">'Justificarea faptului că depunerea electronică nu este posibilă' (BT-19-Lot) trebuie să conțină o valoare din lista de coduri (no-esubmission-justification)</entry>
 <entry key="rule|text|R-I7G-1DZ">'Rezultate: identificator lot' (BT-13713-LotResult) trebuie să fie asociat cu un 'Lot' (BT-137-Tender) existent</entry>
 <entry key="rule|text|R-I7I-20Q">'Execuția este rezervată unei anumite profesii. Referință la baza legală' (OPT-070-Lot) trebuie să fie prezent în toate limbile oficiale ale anunțului</entry>
+<entry key="rule|text|R-I7U-HEX"></entry>
 <entry key="rule|text|R-I7U-TJA">'Limbile în care documentele achiziției (sau părți ale acestora) sunt disponibile neoficial' (BT-737-Lot) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-I82-B1Z">Trebuie să se specifice o limbă pentru 'Descriere' (BT-67(b)-Procedure)</entry>
 <entry key="rule|text|R-I8A-14Q">'Identificator fonduri UE' (BT-5010-Lot) nu se poate repeta</entry>
@@ -1819,6 +1864,7 @@
 <entry key="rule|text|R-I9A-UIE">'Organizația care prelucrează ofertele' (OPT-301-Part-TenderEval) trebuie să corespundă următorului model: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-I9F-1WR">'Detalii suplimentare privind fondurile UE' (BT-6140-Lot-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-I9N-17I">'Este necesară autorizarea de securitate' (BT-578-Lot) nu trebuie să aibă spații la început sau la sfârșit</entry>
+<entry key="rule|text|R-IA8-2MI">Unul sau mai multe coduri pentru 'Naționalitatea proprietarului' (BT-706-UBO) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-IAB-TIB">'Subdiviziunea țării (NUTS)' (BT-507-Business) nu este permis</entry>
 <entry key="rule|text|R-IAO-UZA">'Unde se găsesc documentele achiziției' (BT-15-Lot) trebuie să corespundă următorului model: URL</entry>
 <entry key="rule|text|R-IAP-K2Y">Dacă 'Natura contractului' (BT-23) este 'Servicii' și 'Tip de clasificare' (BT-26) este CPV, atunci 'Clasificarea principală' (BT-262) trebuie să înceapă cu 49 până la 98</entry>
@@ -1836,6 +1882,7 @@
 <entry key="rule|text|R-IDO-DNT">O organizație care acționează ca antreprenor principal nu poate avea 'Alte puncte de contact'</entry>
 <entry key="rule|text|R-IDP-M6E">'Orice contract de servicii care rezultă din concurs va fi atribuit unuia dintre câștigătorii concursului' (BT-41-Lot) este obligatoriu</entry>
 <entry key="rule|text|R-IE4-78B">'Acest lot va fi relansat' (BT-634-Lot) trebuie să conțină o valoare din lista de coduri (indicator)</entry>
+<entry key="rule|text|R-IE5-RYC">Unul sau mai multe coduri pentru 'Temeiul juridic al CVD pentru a stabili ce categorie de proceduri de achiziții se aplică' (BT-735-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-IEQ-Y52">'Excepție la aplicarea măsurii IPI' (BT-687-LotResult) nu se poate repeta</entry>
 <entry key="rule|text|R-IEU-4Q4">'Organizația sau punctul de contact specific' (OPT-301-Lot-ReviewInfo-Scheme) trebuie să conțină o valoare din lista de coduri (player-type)</entry>
 <entry key="rule|text|R-IF7-MO3">'Clasificarea principală' (BT-262-Part) este obligatoriu</entry>
@@ -1865,6 +1912,7 @@
 <entry key="rule|text|R-IO8-427">'Achizitorul își rezervă dreptul de a atribui contractul pe baza ofertelor inițiale, fără alte negocieri' (BT-120-Lot) nu se poate repeta</entry>
 <entry key="rule|text|R-IOH-BFA">'Altă justificare' (BT-135-Procedure) poate fi prezent numai o singură dată pentru fiecare limbă</entry>
 <entry key="rule|text|R-IOS-9NX">'Descriere sancțiuni și recompense' (OPP-034-Tender) trebuie să fie prezent în toate limbile oficiale ale anunțului</entry>
+<entry key="rule|text|R-IOZ-EX2">Unul sau mai multe coduri pentru 'Identificator fonduri UE' (BT-5010-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-IP8-TT8">'Justificare' (BT-755-Lot) este obligatoriu când: Criteriile de accesibilitate nu sunt incluse cu o justificare.</entry>
 <entry key="rule|text|R-IQ0-79Q">'Subdiviziunea țării (NUTS)' (BT-5071-Procedure) trebuie să corespundă unuia dintre codurile NUTS pentru specificatul 'Țara' (BT-5141-Procedure)</entry>
 <entry key="rule|text|R-IQ6-ORT">'Adresa web a legislației de mediu' (OPT-120-Part-EnvironLegis) nu se poate repeta</entry>
@@ -1918,6 +1966,7 @@
 <entry key="rule|text|R-J61-TQ6">Trebuie să se specifice o limbă pentru 'Alte categorii de achizitori' (BT-111-Lot)</entry>
 <entry key="rule|text|R-J67-ID9">'Tip de procedură' (BT-105-Procedure) trebuie să conțină o valoare din lista de coduri (procedure-type-22)</entry>
 <entry key="rule|text|R-J6A-ZY4">'Descriere' (BT-122-Lot) nu este permis</entry>
+<entry key="rule|text|R-J7E-Z3K">Unul sau mai multe coduri pentru 'Sursa motivelor de excludere' (BT-806-Procedure) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-J7T-D1R">'Codul justificării nedivulgării' (BT-197-notice) nu este permis când: 'Câmp de publicat ulterior' (BT-195-notice) este gol</entry>
 <entry key="rule|text|R-J7W-X4X">'ID-ul documentului de legislație a muncii' (OPT-113-Part-EmployLegis) nu se poate repeta</entry>
 <entry key="rule|text|R-J81-2RF">'Nume' (BT-632-Part) nu poate fi mai lung de 400 caractere</entry>
@@ -1950,6 +1999,7 @@
 <entry key="rule|text|R-JHH-8H4">'Adresă poștală' (BT-510(c)-Organization-TouchPoint) nu este permis</entry>
 <entry key="rule|text|R-JHH-W2J">'Natura contractului' (BT-23-Lot) este obligatoriu</entry>
 <entry key="rule|text|R-JHP-6IR">'Cumpărător' (OPT-300-Procedure-Buyer) nu se poate repeta</entry>
+<entry key="rule|text|R-JI0-FGD">Unul sau mai multe coduri pentru 'Organizația care execută plata' (OPT-301-LotResult-Paying) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-JJ6-NWN">'Data înregistrării' (OPP-113-Business-European) nu este permis când: Se aplică înregistrării în UE a companiilor</entry>
 <entry key="rule|text|R-JJ9-LJU">'Tip de oferte primite' (BT-760-LotResult) este obligatoriu când: Valoarea aleasă pentru 'Statutul selecției câștigătorului' (BT-142-LotResult) nu este egală cu 'Câștigătorul nu a fost selecționat până în prezent, dar procedura concurențială se află încă în curs de desfășurare.', și (valoarea aleasă pentru 'Statutul selecției câștigătorului' (BT-142-LotResult) nu este egală cu 'Nu a fost ales un câștigător, iar procedura concurențială s-a încheiat.' sau 'Motivul pentru care nu a fost ales un câștigător' (BT-144-LotResult) nu este egală cu 'Nu a fost primit(ă) nicio ofertă, nicio cerere de participare și niciun proiect'), și (nu este vorba despre un contract în cadrul unui 'Acord-cadru, fără reluarea procedurii concurențiale').</entry>
 <entry key="rule|text|R-JJO-Y8P">Atributul 'schemeName' trebuie să fie prezent pentru 'Număr de înregistrare' (BT-501-Business-National-Scheme)</entry>
@@ -1976,6 +2026,7 @@
 <entry key="rule|text|R-JQM-K79">'Adresă poștală' (BT-5101(a)-Part) nu se poate repeta</entry>
 <entry key="rule|text|R-JRA-L3U">'Venituri estimate provenite de la achizitorul care a atribuit concesiunea' (BT-160-Tender-Currency) trebuie să conțină o valoare din lista de coduri (currency)</entry>
 <entry key="rule|text|R-JS1-NVO">'Tip de clasificare' (BT-26(m)-Part) trebuie să conțină o valoare din lista de coduri (classification-type)</entry>
+<entry key="rule|text|R-JS4-9RM">Unul sau mai multe coduri pentru 'Furnizor de servicii de achiziție' (OPT-300-Procedure-SProvider) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-JS4-MVI">Statistici privind ofertele primite: 'Oferte/ cereri de participare primite' (BT-146) nu trebuie să fie mai mic decât suma ofertelor primite inadmisibile (BT-741) și ofertelor primite neverificate (BT-742)</entry>
 <entry key="rule|text|R-JSY-DPU">'Procedura se va desfășura în etape succesive. După a doua etapă, unii participanți pot fi eliminați în fiecare etapă următoare.' (BT-52-Lot) nu se poate repeta</entry>
 <entry key="rule|text|R-JT4-6G1">'Adresă poștală' (BT-510(c)-Business) nu este permis când: 'Adresă poștală' (BT-510(b)-Business) nu este completat</entry>
@@ -1983,6 +2034,7 @@
 <entry key="rule|text|R-JU1-PZN">'Numărul minim de candidați care urmează să fie invitați în a doua etapă a procedurii' (BT-50-Lot) este obligatoriu când: 'Tip de procedură' (BT-105) nu este 'Deschisă', 'Altă procedură cu o singură etapă' sau 'Negociată fără publicarea unei proceduri concurențiale de ofertare'.</entry>
 <entry key="rule|text|R-JU4-93S">'Durata în care oferta trebuie să rămână valabilă' (BT-98-Lot) este obligatoriu când: 'Tip de procedură' (BT-105-Procedure) este 'Deschisă'</entry>
 <entry key="rule|text|R-JUK-VQC">'Fax' (BT-739-Business) trebuie să corespundă următorului model: PhoneNumber</entry>
+<entry key="rule|text|R-JV0-5SU">Unul sau mai multe coduri pentru 'Temeiul juridic al CVD pentru a stabili ce categorie de proceduri de achiziții se aplică' (BT-735-LotResult) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-JVA-772">'Participare rezervată' (BT-71-Part) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-JVP-HA1">'Descriere' (BT-24-Procedure-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-JVS-OT0">'Organism central de achiziție care atribuie contracte de achiziții publice sau încheie acorduri-cadru pentru lucrări, bunuri sau servicii destinate altor cumpărători' (OPP-051-Organization) trebuie să conțină o valoare din lista de coduri (indicator)</entry>
@@ -1995,6 +2047,7 @@
 <entry key="rule|text|R-JY1-HQZ">'Număr de reclamanți' (BT-712(a)-LotResult) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-JY3-XUO">'Limbile în care documentele achiziției (sau părți ale acestora) sunt disponibile neoficial' (BT-737-Part) nu se poate repeta</entry>
 <entry key="rule|text|R-JY6-ZCA">'Se aplică un sistem dinamic de achiziții' (BT-766-Lot) nu este permis</entry>
+<entry key="rule|text|R-JZ8-LHZ"></entry>
 <entry key="rule|text|R-JZT-ARM">Trebuie să se specifice o limbă pentru 'Justificare pentru neindicarea ponderii criteriilor de atribuire' (BT-733-LotsGroup)</entry>
 <entry key="rule|text|R-K2B-HVV">'Informații suplimentare' (BT-772-Lot) poate fi prezent numai o singură dată pentru fiecare limbă</entry>
 <entry key="rule|text|R-K2D-YUJ">Dacă 'Tip de anunț' (BT-02) este 'Anunț de modificare a contractului', atunci 'Subtipul anunțului' (OPP-070) trebuie să fie 38, 39 sau 40</entry>
@@ -2018,6 +2071,7 @@
 <entry key="rule|text|R-K82-PDC">Atributul 'currencyID' trebuie să fie prezent pentru 'Valoarea maximă a acordului-cadru' (BT-271-LotsGroup-Currency)</entry>
 <entry key="rule|text|R-K83-E0W">'Căile de atac - tip de neregulă' (BT-791-Review) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-K8J-Z02">'Identificatorul contractului' (BT-150-Contract) nu poate fi mai lung de 100 caractere</entry>
+<entry key="rule|text|R-K9C-3NQ">Unul sau mai multe coduri pentru 'Căile de atac - tip de măsură corectivă' (BT-792-Review) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-K9C-M9T">'Orice contract de servicii care rezultă din concurs va fi atribuit unuia dintre câștigătorii concursului' (BT-41-Lot) trebuie să conțină o valoare din lista de coduri (indicator)</entry>
 <entry key="rule|text|R-K9F-94S">'Descrierea criteriului de selecție' (BT-750-Lot) nu este permis</entry>
 <entry key="rule|text|R-K9N-G9A">'Justificarea duratei acordului-cadru' (BT-109-Lot) nu este permis când: Durata lotului trebuie să fie mai mare de 4 ani</entry>
@@ -2035,6 +2089,7 @@
 <entry key="rule|text|R-KCK-FII">'Descrierea modificărilor' (BT-141(a)-notice) nu este permis când: 'Identificator secțiune' (BT-13716-notice) nu este completat</entry>
 <entry key="rule|text|R-KCP-BOB">Atributul 'schemeName' trebuie să fie prezent pentru 'Organizația care îndeplinește acest rol' (OPT-300-Contract-Signatory-Scheme)</entry>
 <entry key="rule|text|R-KDE-3U3">Atributul 'schemeName' trebuie să fie prezent pentru 'Identificatorul organismului de revizuire' (BT-807-Review-Scheme)</entry>
+<entry key="rule|text|R-KDN-YQK"></entry>
 <entry key="rule|text|R-KDS-XM8">'Organizația responsabilă cu căile de atac' (OPT-301-Lot-ReviewOrg) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-KDT-87Z">Atributul 'listName' trebuie să fie prezent pentru 'Procedura este accelerată' (BT-106-Procedure-List)</entry>
 <entry key="rule|text|R-KDY-JH5">'Dimensiunea operatorului economic' (BT-165-Organization-Company) nu se poate repeta</entry>
@@ -2154,6 +2209,7 @@
 <entry key="rule|text|R-LRO-7N2">Dacă 'Tip de anunț' (BT-02) este 'Anunț privind rezultatul concursului de proiecte', atunci 'Subtipul anunțului' (OPP-070) trebuie să fie 36 sau 37</entry>
 <entry key="rule|text|R-LRR-EKP">'Acord financiar' (BT-77-Lot) poate fi prezent numai o singură dată pentru fiecare limbă</entry>
 <entry key="rule|text|R-LS1-XHT">'Descriere' (BT-24-Procedure) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
+<entry key="rule|text|R-LSI-MIJ">Unul sau mai multe coduri pentru 'Motivul modificării' (BT-200-Contract) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-LSL-GT5">'Telefon' (BT-503-UBO) nu se poate repeta</entry>
 <entry key="rule|text|R-LSQ-KB2">Valorile pentru ordinea de importanță în 'Număr legat de criteriul de atribuire' (BT-541) trebuie să fie numere întregi</entry>
 <entry key="rule|text|R-LSR-W0O">'Variante' (BT-63-Lot) trebuie să conțină o valoare din lista de coduri (permission)</entry>
@@ -2175,6 +2231,7 @@
 <entry key="rule|text|R-LWO-QQO">Dacă 'Participare rezervată' (BT-71) este 'Participarea este rezervată organizațiilor care desfășoară o misiune de serviciu public și care îndeplinesc alte condiții relevante prevăzute în legislație.', atunci 'Durată' (BT-36) trebuie să fie mai mic sau identic cu 3 ani, sau 'Data începerii' (BT-536) trebuie să fie mai devreme de 'Data de sfârșit a duratei' (BT-537) cu maximum 3 ani</entry>
 <entry key="rule|text|R-LX4-GC8">'Procedura se va desfășura în etape succesive. După a doua etapă, unii participanți pot fi eliminați în fiecare etapă următoare.' (BT-52-Lot) nu este permis când: 'Tip de procedură' (BT-105) este 'Deschisă' sau 'Altă procedură cu o singură etapă' sau 'Negociată fără publicarea unei proceduri concurențiale de ofertare'</entry>
 <entry key="rule|text|R-LY5-Y08">'Punct de contact' (BT-502-Organization-Company) nu se poate repeta</entry>
+<entry key="rule|text|R-LYL-6W2"></entry>
 <entry key="rule|text|R-LYN-FA4">'Organizația care primește ofertele' (OPT-301-Part-TenderReceipt) nu este permis</entry>
 <entry key="rule|text|R-LYW-6GA">'Informații suplimentare' (BT-728-Part) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
 <entry key="rule|text|R-LZZ-5XE">'Fax' (BT-739-UBO) nu este permis când: 'Denumire oficială' (BT-500-UBO) nu este completat</entry>
@@ -2182,6 +2239,7 @@
 <entry key="rule|text|R-M0D-1YQ">Atributul 'listName' trebuie să fie prezent pentru 'Justificarea faptului că depunerea electronică nu este posibilă' (BT-19-Lot-List)</entry>
 <entry key="rule|text|R-M0R-60V">'Cod poștal' (BT-5121-Lot) nu este permis când: 'Localitate' (BT-5131) nu este completat</entry>
 <entry key="rule|text|R-M0S-4UQ">'Căile de atac - data retragerii cererii' (BT-797-Review) nu este permis când: 'Căile de atac - retragerea cererii' (BT-796-Review) nu este setat la 'da'</entry>
+<entry key="rule|text|R-M0W-ZDV">Unul sau mai multe coduri pentru 'Limbile în care documentele achiziției sunt disponibile oficial' (BT-708-Part) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-M0Y-T7P">'Data la care a fost ales câștigătorul' (BT-1451-Contract) nu este permis când: 'ID-ul tehnic al contractului' (OPT-316-Contract) nu este completat</entry>
 <entry key="rule|text|R-M1R-PVG">'Subdiviziunea țării (NUTS)' (BT-507-Organization-TouchPoint) este obligatoriu când: 'Țara' (BT-514-Organization-TouchPoint) are coduri NUTS.</entry>
 <entry key="rule|text|R-M1W-HGJ">'Descriere' (BT-554-Tender) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
@@ -2233,6 +2291,7 @@
 <entry key="rule|text|R-MJ6-YA8">'Numărul maxim de participanți' (BT-113-Lot) trebuie să fie mai mare sau egal cu 0. 'Numărul maxim de participanți' (BT-113-Lot) trebuie să fie mai mic sau egal cu 9999</entry>
 <entry key="rule|text|R-MJS-M95">'Descrierea metodei care trebuie utilizată dacă ponderarea nu poate fi exprimată prin criterii' (BT-543-LotsGroup) nu este permis când: 'Număr legat de criteriul de atribuire' (BT-541-LotsGroup) nu este gol</entry>
 <entry key="rule|text|R-MKN-TDC">'Activitatea autorității contractante' (BT-10-Procedure-Buyer) trebuie să conțină o valoare din lista de coduri (authority-activity)</entry>
+<entry key="rule|text|R-MKU-QPQ">Unul sau mai multe coduri pentru 'Căile de atac - tip de neregulă' (BT-791-Review) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-MKU-T6V">'Cod poștal' (OPP-111-Business) este obligatoriu când: 'Număr de înregistrare' (BT-501-Business-European) este completat.</entry>
 <entry key="rule|text|R-MKV-GB2">'Tip de clasificare' (BT-26(m)-Lot) nu este permis când: 'Clasificarea principală' (BT-262-Lot) nu este completat</entry>
 <entry key="rule|text|R-MLA-LYX">'Punctul final de schimb de informații (URL)' (BT-509-Organization-TouchPoint) nu se poate repeta</entry>
@@ -2274,6 +2333,7 @@
 <entry key="rule|text|R-MXP-FJO">'Adresa de depunere' (BT-18-Lot) trebuie să corespundă următorului model: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Natura serviciilor de transport' (OPP-040-Procedure) nu se poate repeta</entry>
 <entry key="rule|text|R-MY2-0SB">'ID-ul tehnic al contractului' (OPT-316-Contract) trebuie să corespundă următorului model: ContractID</entry>
+<entry key="rule|text|R-MYC-2V3">'Clasificarea principală' (BT-262-Lot) și 'Clasificare suplimentară' (BT-263-Lot) trebuie să fie diferite</entry>
 <entry key="rule|text|R-MYZ-6HR">'Se aplică măsurile din cadrul Instrumentului pentru achiziții publice internaționale' (BT-684-Lot) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-MZJ-ZZT">Atributul 'listName' trebuie să fie prezent pentru 'Natura serviciilor de transport' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Valoarea maximă a acordului-cadru' (BT-709-LotResult) nu este permis când: Nu este implicat niciun acord-cadru</entry>
@@ -2302,6 +2362,7 @@
 <entry key="rule|text|R-N84-P14">'Valoarea maximă a acordului-cadru' (BT-271-Procedure) nu se poate repeta</entry>
 <entry key="rule|text|R-N8K-ETT">'Valoarea maximă a acordurilor-cadru referitoare la acest anunț' (BT-118-NoticeResult) nu este permis</entry>
 <entry key="rule|text|R-N8L-J6D">'Descriere' (BT-95-Lot) nu este permis când: 'Aceasta este o achiziție recurentă' (BT-94-Lot) nu este 'da'</entry>
+<entry key="rule|text|R-N8O-ZTD">Unul sau mai multe coduri pentru 'Participare rezervată' (BT-71-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-N8R-LJM">'Utilizarea în specificațiile tehnice a criteriilor de accesibilitate pentru persoanele cu handicap.' (BT-754-Lot) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-N8Z-537">'Câștigătorul este cotat pe o piață reglementată' (BT-746-Organization) nu se poate repeta</entry>
 <entry key="rule|text|R-N98-U8D">'Grup de informații nedivulgate' (BT-195-notice) nu se poate repeta</entry>
@@ -2321,6 +2382,7 @@
 <entry key="rule|text|R-NC5-EDU">'Temeiul juridic al procedurii' (BT-01-notice) trebuie să conțină o valoare din lista de coduri (legal-basis-4)</entry>
 <entry key="rule|text|R-NCJ-HEI">'Referință la contract' (OPT-315-LotResult) nu este permis când: 'Statutul selecției câștigătorului' (BT-142-LotResult) nu este 'A fost selecționat cel puțin un câștigător.'; 'ID-ul tehnic al rezultatului lotului (RES-XXX)' (OPT-322) nu este completat</entry>
 <entry key="rule|text|R-ND0-BYD">'Adresa de internet' (BT-505-Organization-Company) nu se poate repeta</entry>
+<entry key="rule|text|R-NDT-RX2"></entry>
 <entry key="rule|text|R-NDZ-7WH">'Identificatorul solicitantului de revizuire' (BT-808-Review) nu este permis când: 'Căile de atac - cerere sau decizie' (BT-783-Review) nu este prezent</entry>
 <entry key="rule|text|R-NE3-BFZ">'Natura suplimentară a contractului' (BT-531-Procedure) nu este permis când: 'Natura contractului' (BT-23-Procedure) nu este completat</entry>
 <entry key="rule|text|R-NEB-QC8">'Adresă poștală' (BT-510(b)-Organization-TouchPoint) nu este permis</entry>
@@ -2335,18 +2397,17 @@
 <entry key="rule|text|R-NGI-VCO">'Tip de serviciu furnizat' (OPT-030-Procedure-SProvider) nu se poate repeta</entry>
 <entry key="rule|text|R-NGV-GYI">'Licitația electronică se desfășoară la adresa' (BT-123-Lot) nu este permis când: 'Se utilizează o licitație electronică' (BT-767-Lot) nu este 'da'</entry>
 <entry key="rule|text|R-NGY-CKS">Trebuie să se specifice o limbă pentru 'Căile de atac - titlu' (BT-788-Review)</entry>
-<entry key="rule|text|R-NHJ-EEF">Dacă 'Temei juridic' (BT-01) este 'Directiva 2014/24/UE' sau 'Regulamentul (UE, Euratom) 2018/1046' și 'Tip de anunț' (BT-02) este 'Anunț de participare sau de concesionare - regim standard' și 'Tip de procedură' (BT-105) este 'Restrânsă', atunci 'Numărul minim de candidați care urmează să fie invitați în a doua etapă a procedurii' (BT-50) trebuie să fie mai mare de 4</entry>
 <entry key="rule|text|R-NHL-J8N">'Valoarea maximă a acordului-cadru' (BT-271-Lot) nu este permis când: Nu există niciun acord-cadru în cadrul lotului</entry>
 <entry key="rule|text|R-NHM-QS9">'Titlu' (BT-21-Procedure) nu este permis</entry>
 <entry key="rule|text|R-NHR-1G9">'Se aplică măsurile din cadrul Instrumentului pentru achiziții publice internaționale' (BT-684-Lot) nu se poate repeta</entry>
 <entry key="rule|text|R-NHX-M6G">Trebuie să se specifice o limbă pentru 'Descriere' (BT-762-notice)</entry>
+<entry key="rule|text|R-NI6-766">Unul sau mai multe coduri pentru 'Clasificare suplimentară' (BT-263-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-NIF-YFB">'E-mail' (BT-506-Organization-TouchPoint) nu se poate repeta</entry>
 <entry key="rule|text|R-NII-VGS">'Valoarea maximă a acordurilor-cadru pentru acest grup de loturi' (BT-156-NoticeResult) nu se poate repeta</entry>
 <entry key="rule|text|R-NIK-TDL">'Natura suplimentară a contractului' (BT-531-Lot) nu este permis</entry>
 <entry key="rule|text|R-NJ3-HMC">'Numele publicației' (OPP-120-Business) este obligatoriu</entry>
 <entry key="rule|text|R-NJF-SY5">'Cod pentru alocarea veniturilor din vânzarea biletelor' (OPP-035-Tender) nu este permis</entry>
 <entry key="rule|text|R-NJK-AW2">'Descrierea opțiunilor' (BT-54-Lot) poate fi prezent numai o singură dată pentru fiecare limbă</entry>
-<entry key="rule|text|R-NK0-YUT">Dacă 'Temei juridic' (BT-01) este 'Directiva 2014/24/UE' și 'Tip de anunț' (BT-02) este 'Anunț de participare sau de concesionare - regim standard' și 'Tip de procedură' (BT-105) este 'Parteneriat pentru inovare', atunci 'Numărul minim de candidați care urmează să fie invitați în a doua etapă a procedurii' (BT-50) trebuie să fie mai mare de 2</entry>
 <entry key="rule|text|R-NKJ-0QQ">'Activitatea entității contractante' (BT-610-Procedure-Buyer) este obligatoriu</entry>
 <entry key="rule|text|R-NLB-1WP">'Durata în care oferta trebuie să rămână valabilă' (OPA-98-Lot-Number) nu este permis când: Valoarea 'Tip de procedură' (BT-105) nu este egală cu 'Deschisă' sau 'Altă procedură cu o singură etapă'</entry>
 <entry key="rule|text|R-NM6-ZNV">'Achiziții publice pentru inovare' (BT-776-Lot) nu se poate repeta</entry>
@@ -2356,11 +2417,13 @@
 <entry key="rule|text|R-NO4-JU5">'Măsuri de subvenții străine' (BT-682-Tender) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-NO5-2UV">'Lista EED (Bază)' (BT-811(a)-Lot) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-NPA-RR6">'Descriere' (BT-732-Lot-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
+<entry key="rule|text|R-NPB-DVC"></entry>
 <entry key="rule|text|R-NQR-1YP">'Identificatorul procedurii' (BT-04-notice) este obligatoriu</entry>
 <entry key="rule|text|R-NQS-0BU">'Organism central de achiziție care achiziționează bunuri și/sau servicii destinate altor cumpărători' (OPP-052-Organization) trebuie să conțină o valoare din lista de coduri (indicator)</entry>
 <entry key="rule|text|R-NR2-XSY">'Acest anunț conține informații relevante pentru' (OPP-100-Business) nu se poate repeta</entry>
 <entry key="rule|text|R-NRA-9OD">'ID-ul tehnic al organizației (ORG-XXX)' (OPT-200-Organization-Company) trebuie să corespundă următorului model: OrganizationID</entry>
 <entry key="rule|text|R-NRM-M6T">'Descriere' (BT-24-Lot) trebuie să fie prezent în toate limbile oficiale ale anunțului</entry>
+<entry key="rule|text|R-NRO-EET"></entry>
 <entry key="rule|text|R-NRP-9LX">'Informații suplimentare' (BT-300-Procedure) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
 <entry key="rule|text|R-NS6-OYF">'Locul de executare – Domeniul geografic' (BT-727-Part) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-NSE-K67">'Detalii suplimentare privind fondurile UE' (BT-6140-Lot) nu este permis</entry>
@@ -2406,7 +2469,9 @@
 <entry key="rule|text|R-O6D-MVO">'Titlu' (BT-21-Procedure-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-O6I-37D">'Execuția este rezervată unei anumite profesii. Referință la baza legală' (OPT-070-Lot) este obligatoriu când: 'Executarea contractului trebuie efectuată în cadrul unor programe de angajare protejată' (BT-736-Lot) este 'da'.</entry>
 <entry key="rule|text|R-O7H-UC3">'Descrierea metodei care trebuie utilizată dacă ponderarea nu poate fi exprimată prin criterii' (BT-543-LotsGroup) trebuie să fie prezent în toate limbile oficiale ale anunțului</entry>
+<entry key="rule|text|R-O7M-33I">Unul sau mai multe coduri pentru 'Identificatorul anunțului anterior de atribuire a contractului' (BT-1501(n)-Contract) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-O7T-C62">Statistici privind ofertele primite: Numărul total de 'Oferte' primite (BT-759-LotResult[BT-760-LotResult = tenders]) trebuie să fie de cel puțin 1 dacă lotul a fost atribuit și cel puțin 1 contract a fost semnat</entry>
+<entry key="rule|text|R-O7Z-LMR"></entry>
 <entry key="rule|text|R-O8D-DU9">'Durată' (BT-36-Part-Unit) trebuie să conțină o valoare din lista de coduri (duration-unit)</entry>
 <entry key="rule|text|R-O8T-P6S">'Denumire' (BT-734-LotsGroup) poate fi prezent numai o singură dată pentru fiecare limbă</entry>
 <entry key="rule|text|R-O9X-JA8">'Descriere' (BT-540-Lot) nu este permis</entry>
@@ -2452,6 +2517,7 @@
 <entry key="rule|text|R-OO2-8CS">'Cod poștal' (BT-512-Organization-Company) este obligatoriu când: Țara organizației (BT-514-Organization-Company) utilizează coduri poștale</entry>
 <entry key="rule|text|R-OO4-S8S">'Căile de atac - motivele retragerii cererii de soluționare' (BT-798-Review-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-OOP-5JO">'Valoarea estimată fără TVA' (BT-27-LotsGroup) nu se poate repeta</entry>
+<entry key="rule|text|R-OOW-K37">Unul sau mai multe coduri pentru 'Identificator secțiune' (BT-13716-notice) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-OP5-SFT">'Descrierea motivelor de excludere' (BT-67(b)-Procedure-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-OPB-4YL">'Descrierea opțiunilor' (BT-54-Lot) nu este permis</entry>
 <entry key="rule|text|R-OPL-XZL">'Data înregistrării' (OPP-113-Business-European) trebuie să corespundă următorului model: Date</entry>
@@ -2467,12 +2533,14 @@
 <entry key="rule|text|R-OTN-KIC">'Altă justificare' (BT-135-Procedure) nu este permis</entry>
 <entry key="rule|text|R-OTT-AB2">'Termenul de primire a răspunsurilor' (BT-800(t)-Lot) nu este permis</entry>
 <entry key="rule|text|R-OUJ-1QW">'Termenul-limită pentru obținerea autorizării de securitate' (BT-78-Lot) nu se poate repeta</entry>
+<entry key="rule|text|R-OUU-3K9">Unul sau mai multe coduri pentru 'Tip de oferte primite' (BT-760-LotResult) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-OVA-H2C">Dacă 'Subtipul anunțului' (OPP-070) este 'T02', atunci 'Statutul selecției câștigătorului' (BT-142-LotResult) trebuie să fie 'A fost selecționat cel puțin un câștigător.'</entry>
 <entry key="rule|text|R-OVA-HI2">'Un grup de ofertanți căruia i se atribuie un contract trebuie să adopte o anumită formă juridică' (BT-761-Lot) nu este permis</entry>
 <entry key="rule|text|R-OVA-Z75">'Program fonduri UE' (BT-7220-Lot) trebuie să conțină o valoare din lista de coduri (eu-programme)</entry>
 <entry key="rule|text|R-OVZ-GEM">'Descriere' (BT-09(b)-Procedure) este obligatoriu când: 'Drept transnațional aplicabil' (BT-09(a)-Procedure) este completat.</entry>
 <entry key="rule|text|R-OW7-8QY">'Temeiul juridic al procedurii' (BT-01-notice) trebuie să conțină o valoare din lista de coduri (legal-basis-26)</entry>
 <entry key="rule|text|R-OWD-66B">Atributul 'listName' trebuie să fie prezent pentru 'Forma juridică a achizitorului' (BT-11-Procedure-Buyer-List)</entry>
+<entry key="rule|text|R-OWU-D67">Unul sau mai multe coduri pentru 'Sector de activitate' (OPP-105-Business) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-OWX-IL9">'ID-ul tehnic al unei oferte primite' (OPT-320-LotResult) nu este permis</entry>
 <entry key="rule|text|R-OXE-TG2">Subofertantul nu poate acționa ca 'Organizația care furnizează mai multe informații cu privire la căile de atac'</entry>
 <entry key="rule|text|R-OXK-VNA">'Adresă poștală' (BT-510(c)-UBO) nu se poate repeta</entry>
@@ -2557,6 +2625,8 @@
 <entry key="rule|text|R-PJD-QD1">'Tip de clasificare' (BT-26(a)-Procedure) trebuie să conțină o valoare din lista de coduri (classification-type)</entry>
 <entry key="rule|text|R-PJF-HTA">'Data de sfârșit a duratei' (BT-537-Lot) nu este permis când: 'Data începerii' (BT-536-Lot) și 'Altă durată' (BT-538-Lot) sunt prezente, sau 'Data începerii' (BT-536-Lot) și 'Durată' (BT-36-Lot) sunt prezente, sau 'Altă durată' (BT-538-Lot) este prezent și egal cu 'Nelimitat'</entry>
 <entry key="rule|text|R-PJU-PM5">Atributul 'listName' trebuie să fie prezent pentru 'Codul cerinței de executare' (OPT-060-Lot-List)</entry>
+<entry key="rule|text|R-PJV-Y9S"></entry>
+<entry key="rule|text|R-PJW-Z6O">Unul sau mai multe coduri pentru 'Organizația care îndeplinește acest rol' (OPT-302-Organization) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-PJX-WS0">Valorile pentru ordinea de importanță în 'Număr legat de criteriul de atribuire' (BT-541) trebuie să fie numere întregi</entry>
 <entry key="rule|text|R-PK3-69D">Atributul 'listName' trebuie să fie prezent pentru 'Altă durată' (BT-538-Lot-List)</entry>
 <entry key="rule|text|R-PL0-I58">'Tip de serviciu furnizat' (OPT-030-Procedure-SProvider) este obligatoriu când: Furnizorul de servicii este identificat.</entry>
@@ -2571,6 +2641,7 @@
 <entry key="rule|text|R-PPJ-5TI">'Adresă poștală' (BT-5101(c)-Procedure) nu se poate repeta</entry>
 <entry key="rule|text|R-PPJ-YHZ">'Temeiul juridic al procedurii' (BT-01-notice) trebuie să conțină o valoare din lista de coduri (legal-basis-x02)</entry>
 <entry key="rule|text|R-PQ5-GN0">'Limbile în care pot fi depuse ofertele sau cererile de participare' (BT-97-Lot) nu trebuie să aibă spații la început sau la sfârșit</entry>
+<entry key="rule|text|R-PQC-1EJ">'Program fonduri UE' (BT-7220-Lot) nu este permis când: expression|name|933</entry>
 <entry key="rule|text|R-PQX-OB8">'Termenul-limită pentru primirea cererilor de participare' (BT-1311) trebuie să fie identic cu 'Data de sfârșit a duratei' (BT-537), pentru un sistem dinamic de achiziții</entry>
 <entry key="rule|text|R-PR7-YHL">'Valoarea subcontractării' (BT-553-Tender-Currency) trebuie să conțină o valoare din lista de coduri (currency)</entry>
 <entry key="rule|text|R-PRU-G8G">'Organizația care primește ofertele' (OPT-301-Lot-TenderReceipt) nu este permis</entry>
@@ -2690,6 +2761,7 @@
 <entry key="rule|text|R-QTW-KPY">'Număr de înregistrare' (BT-501-Business-European) nu este permis</entry>
 <entry key="rule|text|R-QU2-JJ2">Subofertantul nu poate acționa ca 'Organizația care semnează contractul'</entry>
 <entry key="rule|text|R-QUR-467">'Titlu' (BT-21-Procedure) este obligatoriu</entry>
+<entry key="rule|text|R-QUV-5GN">Unul sau mai multe coduri pentru 'Loturi incluse' (BT-1375-Procedure) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-QV7-V0B">'Justificarea duratei acordului-cadru' (BT-109-Lot) este obligatoriu când: Durata lotului nu depășește 7 ani.</entry>
 <entry key="rule|text|R-QVH-SKK">Fiecare destinatar al ofertei (OPT-301-Lot-TenderReceipt) sau (OPT-301-Part-TenderReceipt) trebuie să corespundă uneia dintre organizațiile definite (OPT-200-Organization-Company) alte puncte de contact (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-QVU-VYH">'Număr de reclamanți' (BT-712(a)-LotResult) nu este permis</entry>
@@ -2704,6 +2776,7 @@
 <entry key="rule|text|R-QZ8-IC0">'Data publicării anunțului' (OPP-123-Business) trebuie să corespundă următorului model: Date</entry>
 <entry key="rule|text|R-QZB-ETK">'Accesul la anumite documente de achiziție este restricționat.' (BT-14-Part) nu se poate repeta</entry>
 <entry key="rule|text|R-QZO-2Q1">'ID-ul documentelor de achiziție' (OPT-140-Part) nu este permis</entry>
+<entry key="rule|text|R-QZV-MQW">Unul sau mai multe coduri pentru 'Subcontractant' (OPT-301-Tenderer-SubCont) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-R0C-TRC">'Temeiul juridic al CVD pentru a stabili ce categorie de proceduri de achiziții se aplică' (BT-735-Lot) nu se poate repeta</entry>
 <entry key="rule|text|R-R0J-MWK">'Durata contractului este prelungită datorită activelor esențiale necesare pentru prestarea serviciului' (OPP-020-Contract) trebuie să conțină o valoare din lista de coduri (indicator)</entry>
 <entry key="rule|text|R-R15-KUU">'Informații suplimentare' (BT-45-Lot-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
@@ -2869,8 +2942,10 @@
 <entry key="rule|text|R-SRL-CUE">Atributul 'currencyID' trebuie să fie prezent pentru 'Sancțiuni privind oferta' (BT-782-Tender-Currency)</entry>
 <entry key="rule|text|R-SRM-SIE">'Oferta a fost poziționată în clasament' (BT-1711-Tender) trebuie să conțină o valoare din lista de coduri (indicator)</entry>
 <entry key="rule|text|R-SRT-IVR">'Altă justificare' (BT-135-Procedure) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
+<entry key="rule|text|R-SRW-OX5"></entry>
 <entry key="rule|text|R-SRY-PPE">'Există un număr maxim de candidați care urmează să fie invitați pentru a doua etapă a procedurii.' (BT-661-Lot) nu se poate repeta</entry>
 <entry key="rule|text|R-SS6-YEM">'Modificarea datei în documentele privind achiziția' (BT-719-notice) trebuie să corespundă următorului model: Date</entry>
+<entry key="rule|text|R-SS8-TXS"></entry>
 <entry key="rule|text|R-SSR-MQA">Toate valorile pentru ordinea de importanță în 'Număr legat de criteriul de atribuire' (BT-541) trebuie să fie mai mici sau egale cu numărul total de apariții</entry>
 <entry key="rule|text|R-ST8-ZKH">'Altă durată' (BT-538-Lot) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-STU-Y0J">'Titlu' (BT-21-LotsGroup) nu este permis</entry>
@@ -2945,7 +3020,6 @@
 <entry key="rule|text|R-THI-6J9">'Accesul la anumite documente de achiziție este restricționat.' (BT-14-Part) nu este permis</entry>
 <entry key="rule|text|R-THN-2EH">'Organizația care furnizează mai multe informații cu privire la căile de atac' (OPT-301-Lot-ReviewInfo) este obligatoriu când: 'Informații privind termenele-limită pentru reexaminare' (BT-99-Lot) nu este completat</entry>
 <entry key="rule|text|R-TI7-MI3">'Țara' (BT-5141-Lot) trebuie să conțină o valoare din lista de coduri (country)</entry>
-<entry key="rule|text|R-TIF-EJ9">Dacă 'Temei juridic' (BT-01) este diferit de 'Altele', atunci 'Se va utiliza plata electronică' (BT-93) trebuie să fie 'Da'</entry>
 <entry key="rule|text|R-TIJ-YEM">'Informații suplimentare' (BT-45-Lot) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
 <entry key="rule|text|R-TIM-FW1">'Altă justificare' (BT-135-Procedure) este obligatoriu când: 'Justificarea atribuirii directe' (BT-136-Result) nu este completat.</entry>
 <entry key="rule|text|R-TIX-LG5">'Descriere' (BT-732-Lot) nu poate fi mai lung de 6.000 caractere</entry>
@@ -3008,6 +3082,7 @@
 <entry key="rule|text|R-U42-PTX">'Forma juridică pe care trebuie să o adopte un grup de ofertanți căruia i se atribuie un contract' (BT-76-Lot) trebuie să fie prezent în toate limbile oficiale ale anunțului</entry>
 <entry key="rule|text|R-U4G-HRO">'Telefon' (BT-503-Organization-TouchPoint) nu este permis</entry>
 <entry key="rule|text|R-U4U-H53">'Cod' (BT-67(a)-Procedure) trebuie să conțină o valoare din lista de coduri (exclusion-ground)</entry>
+<entry key="rule|text|R-U5C-1IG">Unul sau mai multe coduri pentru 'Tipul de presupusă neregulă' (BT-636-LotResult) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-U67-LR2">'Cod sancțiuni și recompense' (OPP-033-Tender) nu se poate repeta</entry>
 <entry key="rule|text|R-U6R-3XA">'Valoarea maximă a acordului-cadru' (BT-271-Procedure) nu este permis când: Nu există niciun acord-cadru pentru niciunul dintre loturi</entry>
 <entry key="rule|text|R-U7F-U45">'Ora deschiderii publice' (BT-132(t)-Lot) trebuie să corespundă următorului model: Time</entry>
@@ -3075,6 +3150,7 @@
 <entry key="rule|text|R-UW7-5K0">'Căile de atac - taxă cerere' (BT-795-Review) trebuie să corespundă următorului model: AmountValue</entry>
 <entry key="rule|text|R-UX0-FK9">Atributul 'listName' trebuie să fie prezent pentru 'Este nevoie de semnătura sau sigiliul electronic(ă) avansat(ă) sau calificat(ă) [conform definiției din Regulamentul (UE) nr. 910/2014]' (BT-744-Lot-List)</entry>
 <entry key="rule|text|R-UX9-G3Z">'Oferta este o variantă' (BT-193-Tender) nu este permis când: Procedura pentru lot este finalizată și nu a fost atribuită</entry>
+<entry key="rule|text|R-UXA-3RW"></entry>
 <entry key="rule|text|R-UZN-BY6">'Tipul de presupusă neregulă' (BT-636-LotResult) nu se poate repeta</entry>
 <entry key="rule|text|R-UZN-OE3">'Sursa criteriilor de selecție' (BT-821-Lot) nu se poate repeta</entry>
 <entry key="rule|text|R-V00-H0E">'Dimensiunea operatorului economic' (BT-165-Organization-Company) nu trebuie să aibă spații la început sau la sfârșit</entry>
@@ -3207,6 +3283,7 @@
 <entry key="rule|text|R-W4X-DYE">Statistici privind ofertele primite: Numărul total de 'Oferte depuse de ofertanți înregistrați în țări din afara Spațiului Economic European' (BT-760-LotResult = t-no-eea) trebuie specificat exact o singură dată</entry>
 <entry key="rule|text|R-W50-182">'Informații suplimentare' (OPP-130-Business-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
 <entry key="rule|text|R-W5D-ELV">Atributul 'listName' trebuie să fie prezent pentru 'EED aplicabilă' (BT-810-Lot-List)</entry>
+<entry key="rule|text|R-W5K-4JH"></entry>
 <entry key="rule|text|R-W5K-89C">'Termenul-limită pentru obținerea autorizării de securitate' (BT-78-Lot) nu este permis când: 'Este necesară autorizarea de securitate' (BT-578) este 'nu'</entry>
 <entry key="rule|text|R-W5U-HTX">'Procedura se va desfășura în etape succesive. După a doua etapă, unii participanți pot fi eliminați în fiecare etapă următoare.' (BT-52-Lot) este obligatoriu când: 'Tip de procedură' (BT-105) nu poate fi niciuna dintre 'Dialog competitiv', 'Parteneriat pentru inovare'; 'Negociată cu publicarea prealabilă a unei proceduri concurențiale de ofertare / competitivă cu negociere'</entry>
 <entry key="rule|text|R-W5Y-YUF">'Locul de executare – Domeniul geografic' (BT-727-Part) trebuie să conțină o valoare din lista de coduri (other-place-service)</entry>
@@ -3214,6 +3291,7 @@
 <entry key="rule|text|R-W67-ZZ1">'Criteriile vor fi utilizate pentru a selecta candidații care urmează să fie invitați în a doua etapă a procedurii' (BT-40-Lot) este obligatoriu când: 'Există un număr maxim de candidați care urmează să fie invitați pentru a doua etapă a procedurii.' (BT-661-Lot) este 'da' și anunțul a fost identificat ca 'Sursa criteriilor de selecție'.</entry>
 <entry key="rule|text|R-W6N-0Q2">Trebuie să se specifice o limbă pentru 'Informații suplimentare' (BT-300-Procedure)</entry>
 <entry key="rule|text|R-W70-F9B">'ID-ul tehnic al ofertei' (OPT-321-Tender) nu este permis</entry>
+<entry key="rule|text|R-W77-VOF">Unul sau mai multe coduri pentru 'Identificatorul anunțului anterior' (BT-125(i)-Part) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-W79-U40">Subofertantul nu poate acționa ca 'Organizația care oferă acces offline la documentele achiziției'</entry>
 <entry key="rule|text|R-W7R-5S9">Atributul 'listName' trebuie să fie prezent pentru 'Un grup de ofertanți căruia i se atribuie un contract trebuie să adopte o anumită formă juridică' (BT-761-Lot-List)</entry>
 <entry key="rule|text|R-W8E-8OB">Ofertantul principal nu poate acționa ca 'Organizația care furnizează informații referitoare la cadrul legislativ general privind impozitarea aplicabil în locul în care urmează să fie executat contractul'</entry>
@@ -3277,7 +3355,9 @@
 <entry key="rule|text|R-WTY-2GL">'URL' (BT-124-Part) nu este permis</entry>
 <entry key="rule|text|R-WU0-SUR">'Valoarea unui grup de loturi dintr-un acord-cadru: identificator lot' (BT-556-NoticeResult) nu este permis</entry>
 <entry key="rule|text|R-WUC-CEM">'Venituri estimate provenite de la achizitorul care a atribuit concesiunea' (BT-160-Tender) este obligatoriu când: 'ID-ul tehnic al ofertei' (OPT-321-Tender) este completat.</entry>
+<entry key="rule|text|R-WUG-3YV"></entry>
 <entry key="rule|text|R-WUI-CVI">'Depunere electronică' (BT-17-Lot) trebuie să conțină o valoare din lista de coduri (esubmission)</entry>
+<entry key="rule|text|R-WV1-9BB">Unul sau mai multe coduri pentru 'Indicarea obligatorie a subcontractării' (BT-651-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-WVK-2NX">'Punctul final de schimb de informații (URL)' (BT-509-Organization-TouchPoint) nu este permis când: 'ID-ul tehnic al punctului de contact (TPO-XXX)' (OPT-201-Organization-TouchPoint) nu este completat</entry>
 <entry key="rule|text|R-WVW-6J2">'Valoarea aproximativă a acordurilor-cadru' (BT-1118-NoticeResult) nu se poate repeta</entry>
 <entry key="rule|text|R-WW2-LM3">'Justificarea faptului că depunerea electronică nu este posibilă' (BT-19-Lot) nu este permis</entry>
@@ -3303,6 +3383,7 @@
 <entry key="rule|text|R-X5E-5CA">'Forma juridică a achizitorului' (BT-11-Procedure-Buyer) nu este permis</entry>
 <entry key="rule|text|R-X5I-W0F">'Adresa de internet' (BT-505-Organization-Company) nu poate fi mai lung de 400 caractere</entry>
 <entry key="rule|text|R-X5K-F36">'Descriere' (BT-745-Lot) nu este permis</entry>
+<entry key="rule|text|R-X5L-7IK">Unul sau mai multe coduri pentru 'Natura serviciilor de transport' (OPP-040-Procedure) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-X5U-WHH">'Adresă poștală' (BT-5101(c)-Part) nu poate fi mai lung de 400 caractere</entry>
 <entry key="rule|text|R-X5Z-YE6">'Țara' (BT-514-Organization-Company) trebuie să conțină o valoare din lista de coduri (country)</entry>
 <entry key="rule|text|R-X64-71L">'Condiții privind executarea contractului' (BT-70-Lot) nu poate fi mai lung de 6.000 caractere</entry>
@@ -3324,6 +3405,7 @@
 <entry key="rule|text|R-XCI-08U">'Metoda utilizată pentru calcularea valorii estimate a concesiunii' (BT-163-Tender) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
 <entry key="rule|text|R-XCS-EPU">'Numărul este un tip de pondere' (BT-7531-Lot) nu este permis</entry>
 <entry key="rule|text|R-XCV-Q2O">'Descriere' (BT-24-Lot) nu este permis</entry>
+<entry key="rule|text|R-XCZ-W1A"></entry>
 <entry key="rule|text|R-XDN-62E">Fiecare referire la o ofertă de la (OPT-320-LotResult) trebuie să corespundă uneia dintre ofertele definite (OPT-321-Tender)</entry>
 <entry key="rule|text|R-XDW-0OS">'Natura contractului' (BT-23-Part) nu este permis</entry>
 <entry key="rule|text|R-XE6-BDE">'Termenul-limită pentru primirea ofertelor' (BT-131(d)-Lot) nu se poate repeta</entry>
@@ -3340,6 +3422,7 @@
 <entry key="rule|text|R-XIN-QAK">Pentru un Anunț de Rezultat, orice Lot din anunț fără DPS și Acord Cadru trebuie să aibă exact un Rezultat Lot asociat.</entry>
 <entry key="rule|text|R-XJ1-9AH">'Eticheta de eficiență energetică' (BT-812-LotResult) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-XJ1-LLY">'Durată' (OPA-36-Lot-Number) nu se poate repeta</entry>
+<entry key="rule|text|R-XK4-A7C">Unul sau mai multe coduri pentru 'Criterii privind achizițiile ecologice' (BT-805-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-XKG-C3J">'Grup de informații nedivulgate' (BT-195-notice) trebuie să conțină o valoare din lista de coduri (undisclosed-data-group)</entry>
 <entry key="rule|text|R-XL0-N2Q">'Versiunea anunțului' (BT-757-notice) trebuie să corespundă următorului model: NoticeVersionID</entry>
 <entry key="rule|text|R-XL4-LC5">'Alte categorii de achizitori' (BT-111-Lot-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
@@ -3367,6 +3450,7 @@
 <entry key="rule|text|R-XRY-8CI">'Identificatorul părții din anunțul anterior' (BT-1251-Part) nu este permis</entry>
 <entry key="rule|text|R-XSJ-HJS">'Tip de clasificare' (BT-26(a)-Lot) nu este permis</entry>
 <entry key="rule|text|R-XSU-3GA">'Sector de activitate' (OPP-105-Business) nu trebuie să aibă spații la început sau la sfârșit</entry>
+<entry key="rule|text|R-XT2-D3M"></entry>
 <entry key="rule|text|R-XTC-324">'Temeiul juridic al procedurii' (BT-01-notice) trebuie să conțină o valoare din lista de coduri (legal-basis-12)</entry>
 <entry key="rule|text|R-XTO-IX7">Atributul 'listName' trebuie să fie prezent pentru 'Metrica de economie EED' (OPT-081-LotResult-List)</entry>
 <entry key="rule|text|R-XVA-DRD">'Este necesară o garanție.' (BT-751-Lot) trebuie să conțină o valoare din lista de coduri (tender-guarantee-required)</entry>
@@ -3391,6 +3475,7 @@
 <entry key="rule|text|R-Y03-TW0">'Locul care primește premiul' (BT-44-Lot) nu se poate repeta</entry>
 <entry key="rule|text|R-Y08-4SY">'Ofertant' (OPT-300-Tenderer) nu trebuie să aibă spații la început sau la sfârșit</entry>
 <entry key="rule|text|R-Y18-QDF">'Condiții privind executarea contractului' (BT-70-Lot-Language) trebuie să conțină o valoare din lista de coduri (eu-official-language)</entry>
+<entry key="rule|text|R-Y1J-EJJ">'Identificator fonduri UE' (BT-5010-Lot) nu este permis când: expression|name|933</entry>
 <entry key="rule|text|R-Y1S-RV1">'Număr legat de criteriul de atribuire' (BT-541-LotsGroup-ThresholdNumber) este obligatoriu când: 'Descriere' - 'Criteriu de atribuire' (BT-540-LotsGroup) este prezent și 'Număr legat de criteriul de atribuire' – 'Numărul este un tip de pondere' (BT-541-LotsGroup-WeightNumber), 'Număr legat de criteriul de atribuire' – 'Numărul este un tip de prag' (BT-541-LotsGroup-ThresholdNumber) &amp; 'Descrierea metodei care trebuie utilizată dacă ponderarea nu poate fi exprimată prin criterii' (BT-543-LotsGroup) nu sunt prezente</entry>
 <entry key="rule|text|R-Y1T-IX7">Atributul 'listName' trebuie să fie prezent pentru 'Activitatea entității contractante' (BT-610-Procedure-Buyer-List)</entry>
 <entry key="rule|text|R-Y2N-9QI">'Tip de procedură' (BT-105-Procedure) trebuie să conțină o valoare din lista de coduri (procedure-type-16)</entry>
@@ -3474,6 +3559,7 @@
 <entry key="rule|text|R-YWS-I8K">'Organizație care furnizează informații despre legislația fiscală' (OPT-301-Part-FiscalLegis) nu se poate repeta</entry>
 <entry key="rule|text|R-YY1-6NF">Atributul 'listName' trebuie să fie prezent pentru 'Natura contractului' (BT-23-Part-List)</entry>
 <entry key="rule|text|R-Z0J-AVA">'Adresă poștală' (BT-5101(b)-Procedure) nu poate fi mai lung de 400 caractere</entry>
+<entry key="rule|text|R-Z0L-43E">Unul sau mai multe coduri pentru 'Limbile în care pot fi depuse ofertele sau cererile de participare' (BT-97-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-Z0X-7DD">Dacă 'Tip de anunț' (BT-02) este 'Anunț de atribuire a contractului sau a concesiunii - regim simplificat', atunci 'Subtipul anunțului' (OPP-070) trebuie să fie 33, 34 sau 35</entry>
 <entry key="rule|text|R-Z10-F9I">'Data de sfârșit a duratei' (BT-537-Part) nu este permis când: 'Data începerii' (BT-536-Part) și 'Altă durată' (BT-538-Part) sunt prezente, sau 'Data începerii' (BT-536-Part) și 'Durată' (BT-36-Part) sunt prezente, sau 'Altă durată' (BT-538-Part) este prezent și egal cu 'Nelimitat'</entry>
 <entry key="rule|text|R-Z16-FZ0">'Identificatorul anunțului anterior' (BT-125(i)-Lot) nu este permis</entry>
@@ -3499,6 +3585,7 @@
 <entry key="rule|text|R-Z6L-4OI">'Justificare pentru neindicarea ponderii criteriilor de atribuire' (BT-733-LotsGroup) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
 <entry key="rule|text|R-Z6N-98M">'Căile de atac - titlu' (BT-788-Review) nu poate fi mai lung de 400 caractere</entry>
 <entry key="rule|text|R-Z76-WVJ">'Descriere' (BT-24-LotsGroup) nu este permis</entry>
+<entry key="rule|text|R-Z78-71V">Unul sau mai multe coduri pentru 'Program fonduri UE' (BT-7220-Lot) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-Z7F-8J9">'Organizația sau punctul de contact specific' (OPT-301-Lot-TenderEval-Scheme) trebuie să conțină o valoare din lista de coduri (player-type)</entry>
 <entry key="rule|text|R-Z7I-C3B">'Organizația sau punctul de contact specific' (OPT-301-Part-AddInfo-Scheme) trebuie să conțină o valoare din lista de coduri (player-type)</entry>
 <entry key="rule|text|R-Z81-MNC">'Tip' (BT-539-LotsGroup) nu este permis când: Codul de identificare al lotului nu este completat</entry>
@@ -3563,6 +3650,7 @@
 <entry key="rule|text|R-ZRC-29B">'Organizație de mediere' (OPT-301-Lot-Mediator) trebuie să corespundă următorului model: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-ZRL-17B">'Locul' (BT-133-Lot) nu este permis când: 'Tip de procedură' (BT-105-Procedure) nu este 'Deschisă'</entry>
 <entry key="rule|text|R-ZSL-9LA">'Descrierea garanției financiare' (BT-75-Lot) poate fi numai în una dintre limbile oficiale ale anunțului</entry>
+<entry key="rule|text|R-ZSN-03P">Unul sau mai multe coduri pentru 'Identificatorul solicitantului de revizuire' (BT-808-Review) sunt utilizate de mai multe ori.</entry>
 <entry key="rule|text|R-ZSO-7ZC">'Procentul minim din valoarea contractului pe care contractantul trebuie să îl subcontracteze' (BT-64-Lot) nu se poate repeta</entry>
 <entry key="rule|text|R-ZTB-9VZ">'Informații suplimentare' (BT-300-Part) poate fi prezent numai o singură dată pentru fiecare limbă</entry>
 <entry key="rule|text|R-ZTO-4LO">'Procedura este accelerată' (BT-106-Procedure) nu trebuie să aibă spații la început sau la sfârșit</entry>

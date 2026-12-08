@@ -87,6 +87,7 @@
 <entry key="rule|text|R-0G3-D6Y">'Värdet för anbudet med det lägsta värdet som också var godtagbart' (BT-710-LotResult) är inte tillåtet</entry>
 <entry key="rule|text|R-0GM-5FO">'Motivering' (BT-755-Lot) ska finnas på meddelandets alla officiella språk</entry>
 <entry key="rule|text|R-0GM-R5N">'Postnummer' (OPP-111-Business) är inte tillåtet</entry>
+<entry key="rule|text|R-0H4-QFU"></entry>
 <entry key="rule|text|R-0HL-B80">'Motivering för att begränsa åtkomsten till vissa upphandlingsdokument' (BT-707-Part) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-0HZ-AFS">'Webbadress' (BT-505-Organization-Company) skall motsvara följande mönster: URL</entry>
 <entry key="rule|text|R-0IU-8M5">'Beskrivning av ändringarna' (BT-202-Contract) är inte tillåtet</entry>
@@ -146,6 +147,7 @@
 <entry key="rule|text|R-0Y6-N76">Ett språk måste anges för 'Beskrivning av den metod som ska användas om viktning inte kan uttryckas med kriterierna' (BT-543-Lot)</entry>
 <entry key="rule|text|R-0YR-FA4">'Prövningens id' (BT-784-Review) är obligatoriskt när: 'Ansökningar om prövning eller beslut' (BT-783-Review) är närvarande och det är 'Beslut' och begäran har inte återkallats.</entry>
 <entry key="rule|text|R-0Z2-68K">'Postadress' (BT-510(c)-Business) får inte upprepas</entry>
+<entry key="rule|text|R-0Z4-8N4">En eller flera koder för 'Språk som upphandlingsdokumenten är officiellt tillgängliga på' (BT-708-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-0ZY-V9H">Attribut 'listName' måste finnas for 'Sifferangivelsen är en typ av tröskel' (BT-5423-Lot-List)</entry>
 <entry key="rule|text|R-104-8VP">'Ytterligare uppgifter om EU-medel' (BT-6110-Contract) får inte vara längre än 6 000 tecken</entry>
 <entry key="rule|text|R-10E-FFV">'Betydelsen av de levererade väsentliga tillgångarna i förhållande till de totala tillgångar som krävs för att utföra de offentliga tjänsterna' (OPP-022-Contract) är inte tillåtet</entry>
@@ -161,6 +163,7 @@
 <entry key="rule|text|R-14R-QXL">'Upphandlingsdokumenten ändrades den' (BT-718-notice) är inte tillåtet</entry>
 <entry key="rule|text|R-14S-7S9">'Namn' (BT-632-Part) är inte tillåtet</entry>
 <entry key="rule|text|R-14S-N55">'Medlingsorganisation' (OPT-301-Part-Mediator) får inte ha inledande eller avslutande blanksteg</entry>
+<entry key="rule|text|R-153-S0E">En eller flera koder för 'Metod som ska minska miljöpåverkan' (BT-774-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-158-J5V">'Kompletterande information om värdet på anbudets betalningar' (BT-780-Tender) är inte tillåtet</entry>
 <entry key="rule|text|R-15A-IUM">'EED lista (objekt)' (BT-811(b)-Lot) är inte tillåtet när: 'EED tillämplig' (BT-810) är inte 'ja'</entry>
 <entry key="rule|text|R-15W-Y6A">'Organisation eller specifik kontakt' (OPT-301-Part-FiscalLegis-Scheme) måste innehålla ett värde från kodlistan (player-type)</entry>
@@ -233,8 +236,8 @@
 <entry key="rule|text|R-1T6-VI9">Attribut 'listName' måste finnas for 'Sekretessavtal krävs' (BT-801-Lot-List)</entry>
 <entry key="rule|text|R-1U4-4EB">Ett språk måste anges för 'Officiellt namn' (BT-500-Organization-Company)</entry>
 <entry key="rule|text|R-1V9-T0T">'Beskrivning' (BT-122-Lot) får endast förekomma en gång för varje språk</entry>
-<entry key="rule|text|R-1VD-2C8">Om 'Rättslig grund' (BT-01) är 'Direktiv 2014/24/EU' och 'Meddelandetyp' (BT-02) är 'Meddelande om upphandling eller koncession – standardsystem' och 'Typ av förfarande' (BT-105) är 'Konkurrenspräglad dialog', då måste 'Minsta antalet anbudssökande som inbjuds att delta i andra steget i förfarandet' (BT-50) vara större än 2</entry>
 <entry key="rule|text|R-1W7-XBJ">'Postadress' (BT-5101(c)-Procedure) är inte tillåtet</entry>
+<entry key="rule|text|R-1XE-15L">En eller flera koder för 'Namnet på det EU-finansierade projektet eller programmet' (BT-722-Contract) används flera gånger.</entry>
 <entry key="rule|text|R-1XJ-7IU">'Alternativa anbud' (BT-63-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-1Y2-6KV">Ett språk måste anges för 'Tvingande skäl relaterade till allmänintresset' (BT-688-LotResult)</entry>
 <entry key="rule|text|R-1Y2-7ZG">'Motivering' (BT-755-Lot) får endast förekomma en gång för varje språk</entry>
@@ -258,6 +261,7 @@
 <entry key="rule|text|R-285-4TL">Ett språk måste anges för 'Beskrivning' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Postadress' (BT-5101(b)-Lot) får inte vara längre än 400 tecken</entry>
 <entry key="rule|text|R-28H-LGE">'Grupp av delar' (BT-137-LotsGroup) är inte tillåtet</entry>
+<entry key="rule|text|R-295-V9H">'Huvudklassificering' (BT-262-Part) och 'Ytterligare klassificering' (BT-263-Part) måste vara olika</entry>
 <entry key="rule|text|R-29H-VTU">'Anbudet rangordnades' (BT-1711-Tender) får inte upprepas</entry>
 <entry key="rule|text|R-29Q-MU1">'Sifferangivelsen är en typ av tröskel' (BT-7532-Lot) är inte tillåtet när: 'Kriterierna kommer att användas för att välja anbudssökande som bjuds in att delta i det andra steget i förfarandet' (BT-40) fylls inte i 'ja' eller 'Sifferangivelsen är en typ av viktning' (BT-7531) fylls i</entry>
 <entry key="rule|text|R-29Q-XK8">'Energianvändning i kWh/år' (BT-813-LotResult) är inte tillåtet</entry>
@@ -276,9 +280,11 @@
 <entry key="rule|text|R-2DL-YLF">'Tekniskt ID för mottaget anbud' (OPT-320-LotResult) är obligatoriskt när: 'Delkontraktens resultat' är ifylld och anbudet för den del som omfattas av 'Resultat per delkontrakt' är ifylld och ett anbud är ifyllt och en del är specificerad för 'Resultat per delkontrakt' och tävlingen pågår inte.</entry>
 <entry key="rule|text|R-2E3-963">'Tekniskt ID för mottaget anbud' (OPT-320-LotResult) är inte tillåtet när: Det finns inget LotResult, eller det finns inget anbud för partiet som täcks av LotResult och inget anbud för någon grupp av partier som skulle innehålla partiet för LotResult, eller det finns inget anbud och inget parti är specificerat för LotResult</entry>
 <entry key="rule|text|R-2EH-UCI">'Upphandlingen omfattas av tillämpningsområdet för Europaparlamentets och rådets direktiv 2009/33/EG (direktivet om rena fordon)' (BT-717-Lot) får inte upprepas</entry>
+<entry key="rule|text|R-2EK-PWS">En eller flera koder för 'Kod för kontraktsvillkoren' (OPP-030-Tender) används flera gånger.</entry>
 <entry key="rule|text|R-2EZ-KXZ">'Lista över tillgångar som används för att utföra de offentliga tjänsterna' (OPP-021-Contract-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-2F3-U3P">'Tekniskt ID för organisationen (ORG-XXX)' (OPT-200-Organization-Company) är obligatoriskt</entry>
 <entry key="rule|text|R-2FQ-K21">'URL till tillkännagivandet' (OPP-122-Business) skall motsvara följande mönster: URL</entry>
+<entry key="rule|text|R-2G2-JZV"></entry>
 <entry key="rule|text|R-2GG-ETL">'Det dynamiska inköpssystemet har avvecklats' (BT-119-LotResult) får inte upprepas</entry>
 <entry key="rule|text|R-2GJ-U0Q">'Namn' (BT-734-LotsGroup) är inte tillåtet när: 'Beskrivning' (BT-540-LotsGroup) fylls inte i</entry>
 <entry key="rule|text|R-2GK-01L">'Sifferangivelse för tilldelningskriterium' (BT-541-Lot-FixedNumber) får inte upprepas</entry>
@@ -311,6 +317,7 @@
 <entry key="rule|text|R-2MU-56X">'Innovationsupphandling' (BT-776-Lot) måste innehålla ett värde från kodlistan (innovative-acquisition)</entry>
 <entry key="rule|text|R-2NO-W3R">'Tillämplig gränsöverskridande lagstiftning' (BT-09(a)-Procedure) är inte tillåtet</entry>
 <entry key="rule|text|R-2O2-GZ5">'Värdet för anbudet med det lägsta värdet som också var godtagbart' (BT-710-LotResult) måste vara positiv.</entry>
+<entry key="rule|text|R-2O7-OSL">En eller flera koder för 'Id: Vinnande anbud för kontraktet' (BT-3202-Contract) används flera gånger.</entry>
 <entry key="rule|text|R-2O9-U3M">'Postadress' (BT-5101(a)-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-2OT-STD">'Jurymedlemmar' (BT-46-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-2OX-PDZ">'Ort' (BT-513-Organization-TouchPoint) är inte tillåtet när: 'Land' (BT-514-Organization-TouchPoint) fylls inte i</entry>
@@ -360,6 +367,7 @@
 <entry key="rule|text|R-34C-A09">'Datum då vinnaren utsågs' (BT-1451-Contract) är obligatoriskt när: 'Tekniskt ID för kontraktet' (OPT-316-Contract) är ifylld.</entry>
 <entry key="rule|text|R-34M-B6S">'Varaktighet' (OPA-36-Lot-Number) är inte tillåtet när: 'Startdatum' och 'Slutdatum för varaktighet' (BT-536-Lot, BT-537-Lot) är närvarande, eller 'Varaktighet – annat' (BT-538-Lot) är närvarande</entry>
 <entry key="rule|text|R-34S-B3C">Attribut 'listName' måste finnas for 'Klassificeringstyp' (BT-26(a)-Part)</entry>
+<entry key="rule|text|R-350-LF0">En eller flera koder för 'Socialt mål som främjas' (BT-775-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-35B-HO0">'Vinnaren är noterad på en reglerad marknad' (BT-746-Organization) är inte tillåtet när: Organisationen är inte en anbudsgivare eller underleverantör</entry>
 <entry key="rule|text|R-35C-UQS">'Värdet av alla de kontrakt som tilldelas i det här förfarandet' (BT-161-NoticeResult) är inte tillåtet när: Det är ett ramavtal</entry>
 <entry key="rule|text|R-35J-TJD">'Kontraktets löptid förlängs på grund av de väsentliga tillgångar som krävs för att utföra tjänsten' (OPP-020-Contract) får inte upprepas</entry>
@@ -398,6 +406,7 @@
 <entry key="rule|text|R-3GR-OJ4">'Datum för registrering' (OPP-113-Business-European) är obligatoriskt när: 'Registreringsnummer' (BT-501-Business-European) är ifylld.</entry>
 <entry key="rule|text|R-3GY-WF2">'Värde för ett ramavtal inom en grupp – delkontraktets id' (BT-556-NoticeResult) skall motsvara följande mönster: GroupID</entry>
 <entry key="rule|text|R-3I3-VGQ">'Intern identifierare' (BT-22-Part) får inte ha inledande eller avslutande blanksteg</entry>
+<entry key="rule|text|R-3I6-C4A"></entry>
 <entry key="rule|text|R-3I9-81L">'Juryns beslut är bindande för köparen' (BT-42-Lot) är obligatoriskt</entry>
 <entry key="rule|text|R-3IA-EGN">'Beskrivning av kvalitetsmål' (OPT-072-Lot) är obligatoriskt</entry>
 <entry key="rule|text|R-3IO-5VP">'Rättslig grund för förfarandet' (BT-01-notice) måste innehålla ett värde från kodlistan (legal-basis-24)</entry>
@@ -408,6 +417,7 @@
 <entry key="rule|text|R-3K4-290">'Nytt beräknat värde på ramavtalen inom den här gruppen av delkontrakt' (BT-1561-NoticeResult) skall motsvara följande mönster: AmountValue</entry>
 <entry key="rule|text|R-3KK-ZDO">'Postadress' (BT-5101(a)-Part) är inte tillåtet när: 'Ort' (BT-5131) fylls inte i</entry>
 <entry key="rule|text|R-3L8-M5E">'EED lista (objekt)' (BT-811(b)-LotResult) måste innehålla ett värde från kodlistan (energy-efficiency-item)</entry>
+<entry key="rule|text|R-3LC-YYC">En eller flera koder för 'Fordonstyp' (OPT-155-LotResult) används flera gånger.</entry>
 <entry key="rule|text|R-3LL-3UB"></entry>
 <entry key="rule|text|R-3M1-VOG">'Kod för motivering till att uppgifter inte offentliggörs' (BT-197-notice) får inte upprepas</entry>
 <entry key="rule|text|R-3M4-NKV">'Postadress' (BT-510(b)-Business) får inte upprepas</entry>
@@ -440,13 +450,13 @@
 <entry key="rule|text|R-3VW-WVH">'Fax' (BT-739-Business) är inte tillåtet</entry>
 <entry key="rule|text|R-3W3-QW6">'E-postadress' (BT-506-Organization-Company) får inte upprepas</entry>
 <entry key="rule|text|R-3W4-5AQ">'Organisation som tillhandahåller information om arbetsrätt' (OPT-301-Lot-EmployLegis) får inte ha inledande eller avslutande blanksteg</entry>
-<entry key="rule|text|R-3W6-9F2">Om 'Rättslig grund' (BT-01) är 'Direktiv 2009/81/EG', kan 'Förfarandet är påskyndat' (BT-106) endast vara 'Ja' om 'Typ av förfarande' (BT-105) är 'Selektivt' eller 'Förhandlat förfarande med föregående meddelande om upphandling/under konkurrens'</entry>
 <entry key="rule|text|R-3WI-XVA">'Beskrivning' (BT-24-LotsGroup) får inte vara längre än 6 000 tecken</entry>
 <entry key="rule|text|R-3X8-HHT">'Metod som ska minska miljöpåverkan' (BT-774-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-3XL-C0F">'Lista över tillgångar som används för att utföra de offentliga tjänsterna' (OPP-021-Contract) är obligatoriskt när: 'Kontraktets löptid förlängs på grund av de väsentliga tillgångar som krävs för att utföra tjänsten' (OPP-020-Contract) är 'ja'.</entry>
 <entry key="rule|text|R-3Y1-TWR">'Anbudets rang' (BT-171-Tender) får inte upprepas</entry>
 <entry key="rule|text|R-3Y4-YQD">'Sifferangivelsen är en typ av tröskel' (BT-7532-Lot) måste innehålla ett värde från kodlistan (number-threshold)</entry>
 <entry key="rule|text|R-3Y4-ZYH">'Inköpscentral som tilldelar offentliga kontrakt eller ingår ramavtal om byggentreprenader, varor eller tjänster som är avsedda för andra upphandlare' (OPP-051-Organization) är inte tillåtet när: Organisationen är inte en 'Köpare'</entry>
+<entry key="rule|text|R-3Y9-519">En eller flera koder för 'ID för upphandlingsdokument' (OPT-140-Part) används flera gånger.</entry>
 <entry key="rule|text|R-3YH-YR3">'Reserverad upphandling' (BT-71-Part) får inte upprepas</entry>
 <entry key="rule|text|R-3YP-47W">Varje tillhandahållare av information om arbetslagstiftning för en del (OPT-301-Lot-EmployLegis) eller del av(OPT-301-Part-EmployLegis) måste matcha en av de definierade organisationerna (OPT-200-Organization-Company) andra kontaktpunkter (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-3YY-P60">Attribut 'listName' måste finnas for 'Kontraktet måste genomföras inom ramen för program för skyddad anställning' (BT-736-Part-List)</entry>
@@ -496,6 +506,7 @@
 <entry key="rule|text|R-4ER-YWA">'Information om begränsade dokument finns på' (BT-615-Lot) får inte upprepas</entry>
 <entry key="rule|text|R-4FB-BWG">Värdet 'Ungefärligt värde på ramavtalen' (BT-1118) måste vara lika med summan av 'Nytt beräknat värde på ramavtalet' (BT-660)</entry>
 <entry key="rule|text|R-4FO-VSV">'Ort' (BT-513-Business) är inte tillåtet</entry>
+<entry key="rule|text|R-4HG-Z5F">En eller flera koder för 'Produktens eller tjänstens ursprungsland' (BT-191-Tender) används flera gånger.</entry>
 <entry key="rule|text|R-4HS-L2D">'Kompletterande information' (BT-728-Procedure-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-4HU-JGJ">Attribut 'listName' måste finnas for 'Obligatorisk information om underleverantörer' (BT-651-Lot-List)</entry>
 <entry key="rule|text|R-4HZ-RTR">'Kompletterande information' (OPP-130-Business) är inte tillåtet</entry>
@@ -544,6 +555,7 @@
 <entry key="rule|text|R-4Z3-VLE">'Organisation som ger offlineåtkomst till upphandlingsdokumenten' (OPT-301-Lot-DocProvider) är inte tillåtet</entry>
 <entry key="rule|text|R-4ZM-110">'Motivering för ramavtalets löptid' (BT-109-Lot-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-4ZO-KIE">'Kompletterande information' (OPP-130-Business) ska finnas på meddelandets alla officiella språk</entry>
+<entry key="rule|text|R-4ZT-6BK">En eller flera koder för 'Syftet med strategisk upphandling' (BT-06-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-4ZU-5UE">Alla som undertecknar ett kontrakt (OPT-300) måste matcha en av de definierade organisationerna (OPT-200)</entry>
 <entry key="rule|text|R-500-PG2">'Id för meddelandeavsnitt om prövning' (BT-786-Review) skall motsvara följande mönster: AnySectionIdentifier</entry>
 <entry key="rule|text|R-506-DAW">'Huvudskälet till ändringen' (BT-140-notice) får inte upprepas</entry>
@@ -579,6 +591,7 @@
 <entry key="rule|text|R-5CF-VJC">'Postadress' (BT-5101(c)-Part) får inte upprepas</entry>
 <entry key="rule|text|R-5CL-CSZ">Ett språk måste anges för 'Ytterligare uppgifter om EU-medel' (BT-6110-Contract)</entry>
 <entry key="rule|text|R-5DD-4SZ">'Storlek på den ekonomiska aktören' (BT-165-Organization-Company) är inte tillåtet när: Organisationen är inte en anbudsgivare eller underleverantör</entry>
+<entry key="rule|text|R-5DY-WRA">En eller flera koder för 'ID för upphandlingsdokument' (OPT-140-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-5EF-TOW">'Tekniskt ID för kontraktet' (OPT-316-Contract) är obligatoriskt när: 'Status på val av vinnare' (BT-142-LotResult) är 'Minst en vinnare har valts ut.'.</entry>
 <entry key="rule|text|R-5ES-NF4">'Anbudssanktioner' (BT-782-Tender) får inte upprepas</entry>
 <entry key="rule|text|R-5EZ-3OO">'Datum för ändring av upphandlingsdokument' (BT-719-notice) är inte tillåtet när: Indikatorn 'Upphandlingsdokumenten har ändrats' (BT-718-notice) är inte 'ja'</entry>
@@ -643,6 +656,7 @@
 <entry key="rule|text|R-62V-ADZ">'Kompletterande information' (BT-728-Lot) är inte tillåtet när: 'Plats för utförande – Geografiskt område' (BT-727) och 'Land' (BT-5141) fylls inte i</entry>
 <entry key="rule|text|R-63K-USI">Ett språk måste anges för 'Beskrivning av ändringarna' (BT-202-Contract)</entry>
 <entry key="rule|text|R-640-0AA">'Mängd energieffektivitet' (BT-815-LotResult) är inte tillåtet</entry>
+<entry key="rule|text|R-641-FPR">En eller flera koder för 'Organisation som undertecknar kontraktet' (OPT-300-Contract-Signatory) används flera gånger.</entry>
 <entry key="rule|text|R-647-E7M">'Tidsfrist för mottagande av intresseanmälningar' (BT-630(t)-Lot) är obligatoriskt</entry>
 <entry key="rule|text|R-64H-NE2">'Tillämplig gränsöverskridande lagstiftning' (BT-09(a)-Procedure) får inte upprepas</entry>
 <entry key="rule|text|R-658-4VI">'Typ av förfarande' (BT-105-Procedure) måste innehålla ett värde från kodlistan (procedure-type-30)</entry>
@@ -724,6 +738,7 @@
 <entry key="rule|text|R-6UU-FG6">'Kontraktet tilldelas inom ett ramavtal' (BT-768-Contract) får inte upprepas</entry>
 <entry key="rule|text|R-6VL-8OH">'Organisation vars budget används för att betala för kontraktet' (OPT-301-LotResult-Financing) får inte upprepas</entry>
 <entry key="rule|text|R-6VL-B10">'Plats' (BT-133-Lot) får endast vara på ett av meddelandets officiella språk</entry>
+<entry key="rule|text|R-6VN-7BL">En eller flera koder för 'Typ av beslut om prövning' (BT-790-Review) används flera gånger.</entry>
 <entry key="rule|text|R-6W0-3H4">'Inköpscentral som tilldelar offentliga kontrakt eller ingår ramavtal om byggentreprenader, varor eller tjänster som är avsedda för andra upphandlare' (OPP-051-Organization) får inte upprepas</entry>
 <entry key="rule|text|R-6X2-5OH">'Kontaktpunkt' (BT-502-Organization-TouchPoint) får inte upprepas</entry>
 <entry key="rule|text|R-6X3-JH6">'Åtkomsten till vissa upphandlingsdokument är begränsad' (BT-14-Part) får inte ha inledande eller avslutande blanksteg</entry>
@@ -744,6 +759,7 @@
 <entry key="rule|text|R-738-QV9">'Rättslig grund för förfarandet' (BT-01-notice) måste innehålla ett värde från kodlistan (legal-basis-25)</entry>
 <entry key="rule|text|R-73S-7UE">'Slutdatum för varaktighet' (BT-537-Part) är inte tillåtet</entry>
 <entry key="rule|text|R-745-0Q8">'Kompletterande information om sekretessavtalet' (BT-802-Lot-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
+<entry key="rule|text|R-74D-21G"></entry>
 <entry key="rule|text|R-74M-HPF">'Kompletterande information' (BT-45-Lot) får endast förekomma en gång för varje språk</entry>
 <entry key="rule|text|R-74W-QKQ">'Motivering för att begränsa åtkomsten till vissa upphandlingsdokument' (BT-707-Lot) är obligatoriskt när: 'Åtkomsten till vissa upphandlingsdokument är begränsad' (BT-14-Lot) är begränsad.</entry>
 <entry key="rule|text|R-759-611">'Typ av förfarande' (BT-105-Procedure) måste innehålla ett värde från kodlistan (procedure-type-e3)</entry>
@@ -759,12 +775,12 @@
 <entry key="rule|text|R-78U-RA4">Ett språk måste anges för 'Officiellt namn' (BT-500-Organization-TouchPoint)</entry>
 <entry key="rule|text|R-78W-5KF">'Typ av beslut om prövning' (BT-790-Review) måste innehålla ett värde från kodlistan (review-decision-type)</entry>
 <entry key="rule|text|R-799-RVG">'Organisation som ger offlineåtkomst till upphandlingsdokumenten' (OPT-301-Part-DocProvider) får inte upprepas</entry>
-<entry key="rule|text|R-79L-GAQ">Om 'Rättslig grund' (BT-01) är 'Direktiv 2014/24/EU' och 'Meddelandetyp' (BT-02) är 'Meddelande om upphandling eller koncession – standardsystem' och 'Typ av förfarande'(BT-105) är 'Förhandlat förfarande med föregående meddelande om upphandling/under konkurrens',då måste 'Minsta antalet anbudssökande som inbjuds att delta i andra steget i förfarandet' (BT-50) vara större än 2</entry>
 <entry key="rule|text|R-79N-L1C">'Identifier för det ändrade avtalet' (BT-1501(c)-Contract) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-7A3-68C">'Typ av förfarande' (BT-105-Procedure) måste innehålla ett värde från kodlistan (procedure-type-e5)</entry>
 <entry key="rule|text|R-7A6-0LY">'Högsta värde på ramavtalet' (BT-709-LotResult) måste vara positivt.</entry>
 <entry key="rule|text|R-7AA-KT0">'Högsta värdet för den grupp delar som avser ramavtalet' (BT-157-LotsGroup-Currency) måste innehålla ett värde från kodlistan (currency)</entry>
 <entry key="rule|text|R-7AV-ICK">'Motivering av direkttilldelning' (BT-136-Procedure) får inte ha inledande eller avslutande blanksteg</entry>
+<entry key="rule|text|R-7BG-GRQ"></entry>
 <entry key="rule|text|R-7BI-C5C">'Sista dag för att begära kompletterande information' (BT-13(d)-Part) får inte upprepas</entry>
 <entry key="rule|text|R-7BN-OH2">'Ett eventuellt tjänstekontrakt efter projekttävlingen kommer att tilldelas en av vinnarna i projekttävlingen' (BT-41-Lot) får inte upprepas</entry>
 <entry key="rule|text|R-7C4-XPJ">'Fordonstyp' (OPT-155-LotResult) är inte tillåtet</entry>
@@ -849,24 +865,27 @@
 <entry key="rule|text|R-82H-T1S">'Identifierare för meddelandet' (BT-701-notice) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-83Q-579">'Typ av förfarande' (BT-105-Procedure) måste innehålla ett värde från kodlistan (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Postnummer' (BT-5121-Lot) är inte tillåtet</entry>
+<entry key="rule|text|R-83T-R62">'Huvudklassificering' (BT-262-Procedure) och 'Ytterligare klassificering' (BT-263-Procedure) måste vara olika</entry>
 <entry key="rule|text|R-84B-NYP">'Typ av förfarande' (BT-105-Procedure) får inte upprepas</entry>
 <entry key="rule|text|R-84F-J20">'Kompletterande information' (BT-728-Part) får endast förekomma en gång för varje språk</entry>
+<entry key="rule|text|R-84J-H6Z">En eller flera koder för 'Språk som upphandlingsdokumenten (eller delar av dem) är inofficiellt tillgängliga på' (BT-737-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-84K-WUG">Varje befintlig 'Andra kontaktpunkter' ska ha anknytning till minst en av följande funktioner eller underordnade funktioner: 'Organisation som ger kompletterande information om upphandlingsförfarandet'; 'Organisation som ger offlineåtkomst till upphandlingsdokumenten'; 'Organisation som tillhandahåller information om det allmänna regelverk för anställningsskydd och arbetsvillkor som ska tillämpas på den plats där kontraktet ska genomföras'; 'Organisation som tillhandahåller information om det allmänna regelverk för miljöskydd som ska tillämpas på den plats där kontraktet ska genomföras'; 'Organisation som tillhandahåller information om det allmänna regelverk för skatter som ska tillämpas på den plats där kontraktet ska genomföras'; 'Medlingsorganisation'; 'Organisation som ger mer information om prövningsförfaranden'; 'Prövningsorganisation', 'Organisation som behandlar anbud', 'Organisation som behandlar anbudsansökningar'; 'Prövningsorgan'; Granskningsbegäran</entry>
 <entry key="rule|text|R-84P-BQY">'Högsta värdet på ramavtalen inom den här gruppen av delkontrakt' (BT-156-NoticeResult) är inte tillåtet när: 'Värde för ett ramavtal inom en grupp – delkontraktets id' (BT-557) fylls inte i</entry>
 <entry key="rule|text|R-84V-U4G">'Kompletterande information' (BT-728-Procedure) får endast vara på ett av meddelandets officiella språk</entry>
 <entry key="rule|text|R-853-P13">'Organisation eller specifik kontakt' (OPT-301-Lot-AddInfo-Scheme) måste innehålla ett värde från kodlistan (player-type)</entry>
 <entry key="rule|text|R-85F-07E">Alla värden för ordningen av betydelse i 'Sifferangivelse för tilldelningskriterium' (BT-541) måste vara olika</entry>
 <entry key="rule|text|R-85G-XN1">'EED förbrukningsmetrik' (OPT-080-LotResult) är obligatoriskt när: 'EED lista' (Grund) (BT-811(a)-LotResult) existerar och är inte inställt på 'Energimärkning'.</entry>
+<entry key="rule|text|R-85H-DNU">En eller flera koder för 'Ytterligare om kontraktets art' (BT-531-Procedure) används flera gånger.</entry>
 <entry key="rule|text|R-85N-D68">'Kompletterande information' (BT-45-Lot) är inte tillåtet när: 'Typ av förfarande' (BT-105) är inte 'Innovationspartnerskap' eller 'Konkurrenspräglad dialog'</entry>
 <entry key="rule|text|R-860-JT7">'Kod för fördelning av intäkter från biljettförsäljning' (OPP-035-Tender) är obligatoriskt</entry>
 <entry key="rule|text|R-862-4Q8">'Meddelande som skapade ramavtalet' (OPT-100-Contract) får inte upprepas</entry>
 <entry key="rule|text|R-869-ZE9">'Prövningens URL' (BT-794-Review) skall motsvara följande mönster: URL</entry>
 <entry key="rule|text|R-86R-H9G">'Postadress' (BT-5101(b)-Procedure) är inte tillåtet</entry>
-<entry key="rule|text|R-875-79B">Om 'Rättslig grund' (BT-01) är 'Direktiv 2014/25/EU', kan 'Förfarandet är påskyndat' (BT-106) endast vara 'Ja' om 'Typ av förfarande' (BT-105) är 'Öppet', 'Selektivt', 'Förhandlat förfarande med föregående meddelande om upphandling/under konkurrens' eller 'Konkurrenspräglad dialog'</entry>
 <entry key="rule|text|R-87J-1YY">'Tekniskt ID för kontraktet' (OPT-316-Contract) är obligatoriskt när: 'Identifierare för kontraktet' (BT-150-Contract) existerar.</entry>
 <entry key="rule|text|R-87T-C2A">Varje anbudsmottagare (OPT-301-Lot-TenderReceipt) eller (OPT-301-Part-TenderReceipt) måste matcha en av de definierade organisationerna (OPT-200-Organization-Company) andra kontaktpunkter (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-88C-ZK4">'Organisation som tillhandahåller information om skattelagstiftning' (OPT-301-Part-FiscalLegis) skall motsvara följande mönster: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-88T-RD6">'Prövningens typ av rättsmedel' (BT-792-Review) är inte tillåtet när: 'Ansökningar om prövning eller beslut' (BT-783-Review) finns inte eller är 'Beslut' och 'Typ av beslut om prövning' (BT-790-Review) är varken 'Bifall' eller 'Annat'</entry>
+<entry key="rule|text|R-896-2QY"></entry>
 <entry key="rule|text|R-89L-YUS">'Förfarandets identifierare' (BT-04-notice) får inte upprepas</entry>
 <entry key="rule|text|R-8AH-0G7">'Avgift för prövningsansökan' (BT-795-Review) får inte upprepas</entry>
 <entry key="rule|text|R-8AP-SSJ">'Sista dag för att begära kompletterande information' (BT-13(d)-Lot) får inte upprepas</entry>
@@ -896,7 +915,9 @@
 <entry key="rule|text|R-8JD-5LS">'Tekniskt ID för mottaget anbud' (OPT-320-LotResult) får inte upprepas</entry>
 <entry key="rule|text|R-8JJ-Q1A">'Typ av beslut om prövning' (BT-790-Review) är inte tillåtet när: 'Ansökningar om prövning eller beslut' (BT-783-Review) är inte närvarande eller är inte 'Beslut' eller begäran har dragits tillbaka</entry>
 <entry key="rule|text|R-8JW-OE9">'Kriterierna kommer att användas för att välja anbudssökande som bjuds in att delta i det andra steget i förfarandet' (BT-40-Lot) måste innehålla ett värde från kodlistan (indicator)</entry>
+<entry key="rule|text|R-8KH-1QO">En eller flera koder för 'Organisation vars budget används för att betala för kontraktet' (OPT-301-LotResult-Financing) används flera gånger.</entry>
 <entry key="rule|text|R-8KH-I9M">'Beskrivning' (BT-95-Lot-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
+<entry key="rule|text|R-8KP-ERJ"></entry>
 <entry key="rule|text|R-8KU-E0U">'Dominerande användning av tillgångar' (OPP-023-Contract) är inte tillåtet</entry>
 <entry key="rule|text|R-8KZ-KRB">'Tidsfrist för mottagande av anbud' (BT-131(d)-Lot) skall motsvara följande mönster: Date</entry>
 <entry key="rule|text|R-8LF-NTW">'Land' (BT-514-Organization-TouchPoint) är inte tillåtet</entry>
@@ -974,6 +995,7 @@
 <entry key="rule|text|R-9E1-MVH">'Del' (BT-137-Part) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-9E5-1EA">'Energibesparing i kWh/år' (BT-814-LotResult) är inte tillåtet</entry>
 <entry key="rule|text|R-9F0-Z1E">'Datum då vinnaren utsågs' (BT-1451-Contract) får inte upprepas</entry>
+<entry key="rule|text|R-9FQ-A49">En eller flera koder för 'Identifierare för tidigare meddelande' (BT-125(i)-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-9GQ-TQS">'Kontraktets art' (BT-23-Lot) måste innehålla ett värde från kodlistan (contract-nature)</entry>
 <entry key="rule|text|R-9HD-DIN">'Postadress' (BT-5101(a)-Procedure) är inte tillåtet när: 'Ort' (BT-5131) fylls inte i</entry>
 <entry key="rule|text|R-9HT-GF5">'Typ av inlämningar' (BT-760-LotResult) är inte tillåtet när: Det valda värdet för 'Status på val av vinnare' (BT-142-LotResult) är lika med 'Vinnaren har ännu inte valts ut, men upphandlingen eller tävlingen pågår fortfarande.', eller det valda värdet för 'Status på val av vinnare' (BT-142-LotResult) är lika med 'Ingen vinnare har valts ut och upphandlingen, anbudsområdet eller tävlingen har avslutats eller avbrutits.' och 'Skälet till att en vinnare inte utsågs' (BT-144-LotResult) är lika med 'Skäl för utebliven tilldelning'</entry>
@@ -985,6 +1007,7 @@
 <entry key="rule|text|R-9KB-RN0">'Annan motivering' (BT-135-Procedure) är inte tillåtet när: 'Motivering av direkttilldelning' (BT-136-Result) fylls i</entry>
 <entry key="rule|text|R-9KO-YP7">'Tekniskt ID för anbudet' (OPT-321-Tender) är obligatoriskt när: Minst 1 del har tilldelats</entry>
 <entry key="rule|text|R-9KT-03L">'Upphandlingstjänsteleverantör' (OPT-300-Procedure-SProvider) får inte upprepas</entry>
+<entry key="rule|text|R-9KT-CGL"></entry>
 <entry key="rule|text|R-9LD-OGW">Attribut 'listName' måste finnas for 'Utländska subventionsåtgärder' (BT-682-Tender-List)</entry>
 <entry key="rule|text|R-9LK-RQL">Ett språk måste anges för 'Beskrivning' (BT-122-Lot)</entry>
 <entry key="rule|text|R-9LR-D20">'Skälet till att en vinnare inte utsågs' (BT-144-LotResult) är inte tillåtet när: 'Status på val av vinnare' (BT-142-LotResult) är inte 'Ingen vinnare har valts ut och upphandlingen, anbudsområdet eller tävlingen har avslutats eller avbrutits.'</entry>
@@ -1047,6 +1070,7 @@
 <entry key="rule|text|R-A6U-WF5">'Anbudets rang' (BT-171-Tender) skall motsvara följande mönster: Integer</entry>
 <entry key="rule|text|R-A7Z-PII">'Titel på tillkännagivandet' (OPP-121-Business) är inte tillåtet</entry>
 <entry key="rule|text|R-A80-JR5">'Språk som upphandlingsdokumenten är officiellt tillgängliga på' (BT-708-Part) är inte tillåtet</entry>
+<entry key="rule|text|R-A81-0D9">En eller flera koder för 'Ytterligare klassificering' (BT-263-Procedure) används flera gånger.</entry>
 <entry key="rule|text|R-A87-VLI">'Kontraktets löptid förlängs på grund av de väsentliga tillgångar som krävs för att utföra tjänsten' (OPP-020-Contract) är obligatoriskt när: 'Tekniskt ID för kontraktet' (OPT-316-Contract) är ifylld.</entry>
 <entry key="rule|text|R-A8E-QZT">'Metod som används för att få fram det beräknade värdet för koncessionen' (BT-163-Tender) får inte vara längre än 6 000 tecken</entry>
 <entry key="rule|text|R-A8Q-VDB">'Förfarandets identifierare' (BT-04-notice) skall motsvara följande mönster: ProcedureOrNoticeID</entry>
@@ -1103,13 +1127,16 @@
 <entry key="rule|text|R-AR0-ASS">'Land' (BT-5141-Part) är obligatoriskt när: 'Plats för utförande – Geografiskt område' (BT-727-Part) är 'Var som helst' eller 'Var som helst inom Europeiska ekonomiska samarbetsområdet'.</entry>
 <entry key="rule|text|R-AR0-OPR">En organisation saknar sin tekniska identifierare (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-ARR-F5W">Huvudanbudsgivaren kan inte agera som 'Organisation som ger offlineåtkomst till upphandlingsdokumenten'</entry>
+<entry key="rule|text|R-ARX-ZQK">En eller flera koder för 'Referens till kontraktet' (OPT-315-LotResult) används flera gånger.</entry>
 <entry key="rule|text|R-ARZ-PVM">'Antal anbud, anbudsansökningar och intresseanmälningar som inkommit' (BT-759-LotResult) måste vara större än eller lika med 0. 'Vrednost Antal anbud, anbudsansökningar och intresseanmälningar som inkommit' (BT-759-LotResult) mora biti manjša od ali enaka 9999</entry>
 <entry key="rule|text|R-ASY-HWA">'Adress till upphandlingsdokumenten' (BT-15-Part) är inte tillåtet när: 'Åtkomsten till vissa upphandlingsdokument är begränsad' (BT-14-Part) begränsas</entry>
 <entry key="rule|text|R-ATK-LE9">'Högst antal delar för vilka kontrakt kan tilldelas en anbudsgivare' (BT-33-Procedure) måste vara lägre än eller lika med 'Högst antal delar som en anbudsgivare kan lämna anbud för' (BT-31-Procedure)</entry>
 <entry key="rule|text|R-ATN-2JG">'Typ av förfarande' (BT-105-Procedure) måste innehålla ett värde från kodlistan (procedure-type-28)</entry>
 <entry key="rule|text|R-ATO-Z02">Attribut 'listName' måste finnas for 'Land' (BT-514-UBO-List)</entry>
+<entry key="rule|text|R-ATR-N27"></entry>
 <entry key="rule|text|R-AU5-1Q3">'Sifferangivelse för urvalskriterier för andra steget i anbudsansökan' (BT-752-Lot-ThresholdNumber) får inte upprepas</entry>
 <entry key="rule|text|R-AU7-NKG">Attribut 'listName' måste finnas for 'En skyldighet som anbudsgivaren ska fullgöra vid underentreprenad' (BT-65-Lot-List)</entry>
+<entry key="rule|text|R-AUB-20A"></entry>
 <entry key="rule|text|R-AUI-7B0">'Skälet till att en vinnare inte utsågs' (BT-144-LotResult) är inte tillåtet</entry>
 <entry key="rule|text|R-AUW-11O">'Andelen som ska läggas ut på underentreprenad är känd' (BT-731-Tender) är inte tillåtet</entry>
 <entry key="rule|text|R-AV1-UHQ">'Källa till urvalskriterier' (BT-821-Lot) får inte ha inledande eller avslutande blanksteg</entry>
@@ -1121,6 +1148,7 @@
 <entry key="rule|text|R-AWY-5XJ">'Placering som får pris (BT-44-Lot) har fyllts i med ett automatiskt platshållarvärde. Ange ett korrekt värde vid behov.</entry>
 <entry key="rule|text|R-AY8-F36">'Skäl för att återkalla ansökan om prövning' (BT-798-Review) får inte vara längre än 6 000 tecken</entry>
 <entry key="rule|text|R-AY8-GW5">'Högst antal deltagare' (BT-113-Lot) får inte upprepas</entry>
+<entry key="rule|text|R-AYD-85H">En eller flera koder för 'Källa till urvalskriterier' (BT-821-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-AYM-VBT">'Officiellt namn' (BT-500-UBO) är inte tillåtet när: 'Nationalitet på verklig huvudman' (BT-706) fylls inte i</entry>
 <entry key="rule|text|R-AYU-A97">'Beskrivning' (BT-67(b)-Procedure) får inte vara längre än 6 000 tecken</entry>
 <entry key="rule|text|R-AZE-TWJ">'Organisation som ger offlineåtkomst till upphandlingsdokumenten' (OPT-301-Part-DocProvider) skall motsvara följande mönster: OrgOrTouchPointID</entry>
@@ -1142,6 +1170,7 @@
 <entry key="rule|text|R-B5U-DBG">'Motivering av direkttilldelning' (BT-136-Procedure) är obligatoriskt när: 'Typ av förfarande' (BT-105) är 'Förhandlat förfarande utan föregående meddelande om upphandling'.</entry>
 <entry key="rule|text|R-B5X-9UN">Attribut 'schemeName' måste finnas for 'Del (anbudsområde)' (BT-137-LotsGroup-Scheme)</entry>
 <entry key="rule|text|R-B68-CVW">'Delar inkluderade' (BT-1375-Procedure) får inte upprepas</entry>
+<entry key="rule|text|R-B6F-SLQ">En eller flera koder för 'Ytterligare om kontraktets art' (BT-531-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-B6S-SAS">'Beskrivning av kontraktsvillkoren (annat än inkomstfördelning)' (OPP-031-Tender-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-B79-7QD">'Land' (OPP-112-Business) måste innehålla ett värde från kodlistan (country)</entry>
 <entry key="rule|text|R-B7P-M8J">'Webbadress för skattelagstiftning' (OPT-110-Lot-FiscalLegis) får inte upprepas</entry>
@@ -1217,13 +1246,16 @@
 <entry key="rule|text|R-BV9-5FL">Huvudanbudsgivaren kan inte agera som 'Organisation som behandlar anbud'</entry>
 <entry key="rule|text|R-BVU-0OO">'Skäl till ändringen' (BT-200-Contract) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-BWE-0QK">'Beskrivning av den finansiella garantin' (BT-75-Lot) får inte vara längre än 6 000 tecken</entry>
+<entry key="rule|text|R-BXJ-MMD"></entry>
 <entry key="rule|text|R-BXT-YTN">Du måste ange alla eller inga av numren för det totala antalet 'Anbud för vilka det inte har kontrollerats om de är godtagbara eller icke-godtagbara' (BT-760-LotResult = t-no-verif), 'Anbud som har kontrollerats och som inte är godtagbara' (BT-760-LotResult = t-verif-inad) och 'Anbud som har kontrollerats och som inte är godtagbara på grund av ett onormalt lågt pris eller en onormalt låg kostnad' (BT-760-LotResult = t-verif-inad-low)</entry>
 <entry key="rule|text|R-BY9-C49">'Upphandlingen omfattas av Världshandelsorganisationens avtal om offentlig upphandling, GPA' (BT-115-Lot) måste innehålla ett värde från kodlistan (indicator)</entry>
 <entry key="rule|text|R-BYS-RWD">Ett språk måste anges för 'Plats' (BT-133-Lot)</entry>
 <entry key="rule|text|R-BYY-BZS">'Klassificeringstyp' (BT-26(m)-Procedure) måste innehålla ett värde från kodlistan (classification-type)</entry>
 <entry key="rule|text|R-BZC-RE0">'Adress för inlämning' (BT-18-Lot) får inte vara längre än 400 tecken</entry>
+<entry key="rule|text|R-BZI-D8T"></entry>
 <entry key="rule|text|R-BZX-QUG">Attribut 'listName' måste finnas for 'Typ av oriktighetstyp' (BT-636-LotResult-List)</entry>
 <entry key="rule|text|R-C0I-53A">'Kriterierna kommer att användas för att välja anbudssökande som bjuds in att delta i det andra steget i förfarandet' (BT-40-Lot) är inte tillåtet när: 'Urvalskriterium' (BT-809-Lot) finns inte eller 'Förfarandet kommer att äga rum i på varandra följande steg. I varje steg kan några deltagare komma att uteslutas' (BT-52-Lot) är inte 'ja' eller 'Typ av förfarande' (BT-105) är inte 'Konkurrenspräglad dialog', 'Innovationspartnerskap', 'Förhandlat förfarande med föregående meddelande om upphandling/under konkurrens', 'Annat förfarande i flera steg' eller 'Selektivt'</entry>
+<entry key="rule|text|R-C19-KO9">En eller flera koder för 'Fordonetskategori' (BT-723-LotResult) används flera gånger.</entry>
 <entry key="rule|text|R-C1A-QH0">'Elektronisk inlämning' (BT-17-Lot) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-C2N-R12">'Rättslig grund för förfarandet' (BT-01-notice) måste innehålla ett värde från kodlistan (legal-basis-33)</entry>
 <entry key="rule|text|R-C2T-N1D">'Postnummer' (BT-512-Business) får inte upprepas</entry>
@@ -1239,6 +1271,7 @@
 <entry key="rule|text|R-C80-A4I">'Värde av priset' (BT-644-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-C87-8GT">'Identifierare för granskningsorganet' (BT-807-Review) är inte tillåtet när: 'Ansökningar om prövning eller beslut' (BT-783-Review) finns inte</entry>
 <entry key="rule|text|R-C9F-E2I">'Beskrivning av ändringar' (BT-141(a)-notice) får endast vara på ett av meddelandets officiella språk</entry>
+<entry key="rule|text|R-C9R-N3P">En eller flera koder för 'Innovationsupphandling' (BT-776-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-C9R-U66">'Kompletterande information' (BT-300-LotsGroup-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-CA0-1WZ">'Skälet till att en vinnare inte utsågs' (BT-144-LotResult) är obligatoriskt när: 'Status på val av vinnare' (BT-142-LotResult) är 'Ingen vinnare har valts ut och upphandlingen, anbudsområdet eller tävlingen har avslutats eller avbrutits.'.</entry>
 <entry key="rule|text|R-CA6-XCV">'Typ av prövningsorgan' (BT-799-ReviewBody) är obligatoriskt när: 'Ansökningar om prövning eller beslut' (BT-783-Review) är närvarande och det är 'Beslut' och begäran har inte återkallats.</entry>
@@ -1262,6 +1295,7 @@
 <entry key="rule|text|R-CGH-LX2">Om 'Reserverad upphandling' (BT-71) är 'Deltagande förbehålls organisationer som anförtrotts offentliga förvaltningsuppgifter och som uppfyller andra relevanta villkor i lagstiftningen.', då måste 'Varaktighet' (BT-36) vara lägre eller lika med 3 år, eller 'Startdatum' (BT-536) måste vara tidigare än 'Slutdatum för varaktighet' (BT-537) med högst 3 år</entry>
 <entry key="rule|text|R-CGK-ZAT">'Tekniskt ID för kontaktpunkten (TPO-XXX)' (OPT-201-Organization-TouchPoint) får inte upprepas</entry>
 <entry key="rule|text|R-CGP-QUH">'Köparen förbehåller sig rätten att tilldela kontraktet på grundval av de ursprungliga anbuden utan ytterligare förhandlingar' (BT-120-Lot) är inte tillåtet</entry>
+<entry key="rule|text|R-CH5-Q78">En eller flera koder för 'Huvudentreprenör till underleverantör' (OPT-301-Tenderer-MainCont) används flera gånger.</entry>
 <entry key="rule|text|R-CHP-9T7">'Postadress' (BT-5101(b)-Procedure) är inte tillåtet när: 'Postadress' (BT-5101(a)-Procedure) fylls inte i</entry>
 <entry key="rule|text|R-CHQ-XEL">'Datum för ingående av kontraktet' (BT-145-Contract) skall motsvara följande mönster: Date</entry>
 <entry key="rule|text|R-CHV-UFF">'Rättslig grund för förfarandet (beskrivning)' (BT-01(d)-Procedure) ska finnas på meddelandets alla officiella språk</entry>
@@ -1326,15 +1360,18 @@
 <entry key="rule|text|R-D6N-X3H">'Beskrivning av ändringar' (BT-141(a)-notice) ska finnas på meddelandets alla officiella språk</entry>
 <entry key="rule|text|R-D75-CZO">'Avsändningsdatum för meddelandet' (BT-05(a)-notice) är obligatoriskt</entry>
 <entry key="rule|text|R-D7C-U42">'Utländska subventionsåtgärder' (BT-682-Tender) är inte tillåtet när: Anbudet har inte lämnats in för ett parti där 'Förordningen om utländska bidrag' (BT-681-Lot) är inställt på 'ja', eller för en grupp partier som innehåller ett parti där 'Förordningen om utländska bidrag' (BT-681-Lot) är inställt på 'ja'</entry>
+<entry key="rule|text|R-D7Z-16P">En eller flera koder för 'Tekniskt ID för mottaget anbud' (OPT-320-LotResult) används flera gånger.</entry>
 <entry key="rule|text|R-D80-EP9">'Beskrivning av kvalitetsmål' (OPT-072-Lot-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-D8A-77K">'Förfarandet är påskyndat' (BT-106-Procedure) är obligatoriskt när: 'Typ av förfarande' (BT-105) är 'Öppet', 'Selektivt' eller 'Förhandlat förfarande med föregående meddelande om upphandling/under konkurrens'.</entry>
 <entry key="rule|text|R-D8A-8PA">'Organisation som mottar anbud' (OPT-301-Part-TenderReceipt) skall motsvara följande mönster: OrgOrTouchPointID</entry>
+<entry key="rule|text|R-D8N-S1D"></entry>
 <entry key="rule|text|R-D92-E3B">'Titel' (BT-21-LotsGroup-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-D9C-MQY">'Rättslig grund för förfarandet' (BT-01-notice) måste innehålla ett värde från kodlistan (legal-basis-1)</entry>
 <entry key="rule|text|R-D9W-2Q2">'Kriterierna kommer att användas för att välja anbudssökande som bjuds in att delta i det andra steget i förfarandet' (BT-40-Lot) får inte upprepas</entry>
 <entry key="rule|text|R-D9Z-AZY">'Del av land (NUTS)' (BT-5071-Part) är inte tillåtet</entry>
 <entry key="rule|text|R-DAA-F9E">'Nationalitet på verklig huvudman' (BT-706-UBO) måste innehålla ett värde från kodlistan (country)</entry>
 <entry key="rule|text|R-DAK-GU1">Attribut 'listName' måste finnas for 'Typ' (BT-539-LotsGroup-List)</entry>
+<entry key="rule|text|R-DBF-8XX">En eller flera koder för 'Reserverad upphandling' (BT-71-Part) används flera gånger.</entry>
 <entry key="rule|text|R-DCI-JBD">'Ungefärligt värde på ramavtalen' (BT-1118-NoticeResult) måste vara positiv.</entry>
 <entry key="rule|text|R-DCS-FM2">'Information om tidsfrist för prövning' (BT-99-Lot) ska finnas på meddelandets alla officiella språk</entry>
 <entry key="rule|text|R-DCV-QWD">'Ansökningar om prövning eller beslut' (BT-783-Review) får inte ha inledande eller avslutande blanksteg</entry>
@@ -1348,6 +1385,7 @@
 <entry key="rule|text|R-DFE-SV4">'Syftet med strategisk upphandling' (BT-06-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-DFX-8SA">'Organisation som ger mer information om prövningsförfaranden' (OPT-301-Lot-ReviewInfo) får inte upprepas</entry>
 <entry key="rule|text|R-DFY-0OU">'En grupp av anbudsgivare som tilldelas ett kontrakt ska anta en viss juridisk form' (BT-761-Lot) får inte upprepas</entry>
+<entry key="rule|text|R-DGA-09F">En eller flera koder för 'Identifierare för EU-medel' (BT-5011-Contract) används flera gånger.</entry>
 <entry key="rule|text|R-DGG-B2D">'Datum för offentlig öppning' (BT-132(d)-Lot) skall motsvara följande mönster: Date</entry>
 <entry key="rule|text|R-DH7-Q55">'Klassificeringstyp' (BT-26(a)-Lot) måste innehålla ett värde från kodlistan (classification-type)</entry>
 <entry key="rule|text|R-DHB-GD6">'Obligatorisk information om underleverantörer' (BT-651-Lot) är inte tillåtet när: 'En skyldighet som anbudsgivaren ska fullgöra vid underentreprenad' (BT-66) fylls inte i</entry>
@@ -1433,7 +1471,6 @@
 <entry key="rule|text|R-EC1-IVM">'Officiellt namn' (BT-500-Organization-TouchPoint) är inte tillåtet när: 'Tekniskt ID för kontaktpunkten (TPO-XXX)' (OPT-201-Organization-TouchPoint) fylls inte i</entry>
 <entry key="rule|text|R-EC2-RC8">'Organisation vars budget används för att betala för kontraktet' (OPT-301-LotResult-Financing) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-ECG-BGM">'Beskrivning' (BT-67(b)-Procedure) får endast vara på ett av meddelandets officiella språk</entry>
-<entry key="rule|text|R-ECS-9RO">För alla meddelanden med samma 'Förfarandets identifierare' (BT-04), om 'Formulärtyp' (BT-03) är 'Ändring', 'Avsändningsdatum för meddelandet' (BT-05) ska vara senare än: 'Tidsfrist för mottagande av intresseanmälningar' (BT-630), 'Tidsfrist för mottagande av anbudsansökningar' (BT-1311) eller 'Tidsfrist för mottagande av anbud' (BT-131) och 'Formulärtyp' (BT-03) av det ändrade meddelandet ska vara 'Konkurrensvillkor', måste 'Huvudskälet till ändringen' (BT-140) vara annorlunda än ”Det ursprungliga meddelandet annulleras” och ”Köparen avser att annullera det ursprungliga meddelandet”</entry>
 <entry key="rule|text|R-EDA-JIW">'Land' (BT-514-Organization-TouchPoint) är inte tillåtet när: 'Officiellt namn' (BT-500-Organization-TouchPoint) fylls inte i</entry>
 <entry key="rule|text|R-EDG-COR">'Köparprofil' (BT-508-Procedure-Buyer) är obligatoriskt</entry>
 <entry key="rule|text|R-EDO-Y5P">'Energieffektivitetsmärkning' (BT-812-LotResult) är inte tillåtet när: 'EED lista' (Grund) (BT-811(a)-LotResult) är inte inställd på 'Energimärkning'</entry>
@@ -1501,6 +1538,7 @@
 <entry key="rule|text|R-EY9-TNA">'Värdet för anbudet med det lägsta värdet som också var godtagbart' (BT-710-LotResult) är inte tillåtet när: 'Värdet för anbudet med det högsta värdet som också var godtagbart' (BT-711-LotResult) fylls inte i</entry>
 <entry key="rule|text|R-EYL-YTM">'Ytterligare om kontraktets art' (BT-531-Part) måste innehålla ett värde från kodlistan (contract-nature)</entry>
 <entry key="rule|text|R-EYM-XDV">'Elektronisk fakturering' (BT-743-Lot) måste innehålla ett värde från kodlistan (einvoicing)</entry>
+<entry key="rule|text|R-EZ4-9BN">En eller flera koder för 'Kod för kvalitetsmål' (OPT-071-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-EZE-W7Q">'Postadress' (BT-510(b)-UBO) får inte upprepas</entry>
 <entry key="rule|text|R-EZS-9MF">'Kilometer kollektivtrafik' (OPP-080-Tender) får inte upprepas</entry>
 <entry key="rule|text|R-F0F-IJI">'Identifierare av ett tidigare förfarande som motiverar direkttilldelning' (BT-1252-Procedure) är inte tillåtet</entry>
@@ -1556,6 +1594,7 @@
 <entry key="rule|text|R-FIG-XB6">Om 'Rättslig grund' (BT-01) är 'Direktiv 2014/25/EU', kan 'Förfarandet är påskyndat' (BT-106) endast vara 'Ja' om 'Typ av förfarande' (BT-105) är 'Öppet', 'Selektivt', 'Förhandlat förfarande med föregående meddelande om upphandling/under konkurrens' eller 'Konkurrenspräglad dialog'</entry>
 <entry key="rule|text|R-FII-O9O">'Beskrivning' (BT-762-notice) får inte vara längre än 6 000 tecken</entry>
 <entry key="rule|text|R-FIS-JDP">'Slutlig förmånstagare' (OPT-160-UBO) är inte tillåtet</entry>
+<entry key="rule|text|R-FJC-YA8">En eller flera koder för 'Ytterligare om kontraktets art' (BT-531-Part) används flera gånger.</entry>
 <entry key="rule|text|R-FJL-G72">'Postadress' (BT-5101(b)-Part) får inte vara längre än 400 tecken</entry>
 <entry key="rule|text|R-FJN-SJW">Om 'Meddelandetyp' (BT-02) är 'Meddelande om att det finns ett kvalificeringssystem', måste 'Meddelandets undertyp' (OPP-070) vara 15</entry>
 <entry key="rule|text|R-FKQ-L9Q">Ett språk måste anges för 'Beskrivning' (BT-777-Lot)</entry>
@@ -1571,6 +1610,7 @@
 <entry key="rule|text|R-FN7-Y5E">'Adress till upphandlingsdokumenten' (BT-15-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-FO2-OOM">'Inkomstfördelning' (OPP-032-Tender) får inte upprepas</entry>
 <entry key="rule|text|R-FO6-V3G">'E-postadress' (BT-506-Organization-Company) skall motsvara följande mönster: Email</entry>
+<entry key="rule|text|R-FOG-SJL"></entry>
 <entry key="rule|text|R-FOQ-UWA">Ett språk måste anges för 'Kompletterande information' (BT-45-Lot)</entry>
 <entry key="rule|text|R-FPA-DWD">Om 'Meddelandetyp' (BT-02) är 'Meddelande om upphandling eller koncession – standardsystem', måste 'Meddelandets undertyp' (OPP-070) vara 16, 17, 18, 19 eller E3</entry>
 <entry key="rule|text|R-FQ2-UTZ">'Tekniskt ID för anbudet' (OPT-321-Tender) skall motsvara följande mönster: TenderID</entry>
@@ -1591,6 +1631,7 @@
 <entry key="rule|text|R-FX1-3BK">'Organisation som ger kompletterande information om upphandlingsförfarandet' (OPT-301-Part-AddInfo) får inte upprepas</entry>
 <entry key="rule|text|R-FXF-GC1">'Land' (BT-5141-Lot) är inte tillåtet när: 'Plats för utförande – Geografiskt område' (BT-727-Lot) är 'Var som helst' eller 'Var som helst inom Europeiska ekonomiska samarbetsområdet'</entry>
 <entry key="rule|text|R-FXL-HEO">'Sifferangivelse för tilldelningskriterium' (BT-541-LotsGroup-ThresholdNumber) får inte upprepas</entry>
+<entry key="rule|text|R-FXS-FBD">En eller flera koder för 'Id för meddelandeavsnitt om prövning' (BT-786-Review) används flera gånger.</entry>
 <entry key="rule|text|R-FXT-O0Z">'Beskrivning' (BT-777-Lot-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-FYY-0NE">'Anbudsgivaren ska lämna in anbud för alla delar (anbudsområden)' (BT-763-Procedure) får inte upprepas</entry>
 <entry key="rule|text|R-FZ8-OB8">'Datum för offentliggörandet av tillkännagivandet' (OPP-123-Business) är obligatoriskt</entry>
@@ -1614,6 +1655,7 @@
 <entry key="rule|text|R-G4L-Y99">Attribut 'listName' måste finnas for 'EED lista' (BT-811(a)-LotResult-List)</entry>
 <entry key="rule|text|R-G4U-DH2">'Postadress' (BT-5101(b)-Procedure) får inte upprepas</entry>
 <entry key="rule|text|R-G51-FB4">'Plats för utförande – Geografiskt område' (BT-727-Procedure) är inte tillåtet</entry>
+<entry key="rule|text|R-G5B-4D6">En eller flera koder för 'Ytterligare klassificering' (BT-263-Part) används flera gånger.</entry>
 <entry key="rule|text|R-G6N-V7J">'Identifierare för avsnitt' (BT-13716-notice) är inte tillåtet</entry>
 <entry key="rule|text|R-G6R-MLP">'ID för skattelagstiftningsdokument' (OPT-111-Lot-FiscalLegis) får inte upprepas</entry>
 <entry key="rule|text|R-G6W-L0L">'Källa till uteslutningsgrunder' (BT-806-Procedure) måste innehålla ett värde från kodlistan (exclusion-grounds-source)</entry>
@@ -1641,6 +1683,7 @@
 <entry key="rule|text|R-GC6-X8V">'Beskrivning av ändringarna' (BT-202-Contract) ska finnas på meddelandets alla officiella språk</entry>
 <entry key="rule|text|R-GCQ-AYE">'Anbudsgivare' (OPT-310-Tender) skall motsvara följande mönster: TenderPartyID</entry>
 <entry key="rule|text|R-GCU-EMY">'Värdet på anbudets betalningar' (BT-779-Tender) är inte tillåtet</entry>
+<entry key="rule|text|R-GCW-JSQ">En eller flera koder för 'Specifik IPI-åtgärd' (BT-685-LotResult) används flera gånger.</entry>
 <entry key="rule|text|R-GDR-P7A">'Namn' (BT-632-Lot) får inte vara längre än 400 tecken</entry>
 <entry key="rule|text|R-GE6-KC0">'Beskrivning' (BT-745-Lot-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-GFD-SH3">'Beskrivning' (BT-540-Lot) får inte vara längre än 6 000 tecken</entry>
@@ -1696,6 +1739,7 @@
 <entry key="rule|text|R-GYM-04B">Ett språk måste anges för 'Den juridiska form som en grupp av anbudsgivare som tilldelas ett kontrakt ska anta' (BT-76-Lot)</entry>
 <entry key="rule|text|R-GYS-QL9">'Beräknat datum för offentliggörande av ett meddelande om upphandling inom det här förfarandet' (BT-127-notice) är inte tillåtet</entry>
 <entry key="rule|text|R-H1B-C4O">Attribut 'listName' måste finnas for 'Kod för fördelning av intäkter från biljettförsäljning' (OPP-035-Tender-List)</entry>
+<entry key="rule|text|R-H1O-WM9">En eller flera koder för 'Språk som upphandlingsdokumenten (eller delar av dem) är inofficiellt tillgängliga på' (BT-737-Part) används flera gånger.</entry>
 <entry key="rule|text|R-H1W-J6T">'Ekonomiska arrangemang' (BT-77-Lot) får endast vara på ett av meddelandets officiella språk</entry>
 <entry key="rule|text|R-H1X-510">'Ytterligare köparkategorier' (BT-111-Lot) får inte vara längre än 6 000 tecken</entry>
 <entry key="rule|text|R-H28-5VO">'Prövningens id' (BT-784-Review) får inte vara längre än 100 tecken</entry>
@@ -1808,6 +1852,7 @@
 <entry key="rule|text|R-I74-V9N">'Motivering till varför elektronisk inlämning inte är möjlig' (BT-19-Lot) måste innehålla ett värde från kodlistan (no-esubmission-justification)</entry>
 <entry key="rule|text|R-I7G-1DZ">'Resultat – delkontraktets id' (BT-13713-LotResult) måste ha anknytning till ett befintligt 'Del (anbudsområde)' (BT-137-Tender)</entry>
 <entry key="rule|text|R-I7I-20Q">'Utförandet är reserverat för ett visst yrke. Referens till den rättsliga grunden' (OPT-070-Lot) ska finnas på meddelandets alla officiella språk</entry>
+<entry key="rule|text|R-I7U-HEX"></entry>
 <entry key="rule|text|R-I7U-TJA">'Språk som upphandlingsdokumenten (eller delar av dem) är inofficiellt tillgängliga på' (BT-737-Lot) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-I82-B1Z">Ett språk måste anges för 'Beskrivning' (BT-67(b)-Procedure)</entry>
 <entry key="rule|text|R-I8A-14Q">'Identifierare: EU-medel' (BT-5010-Lot) får inte upprepas</entry>
@@ -1819,6 +1864,7 @@
 <entry key="rule|text|R-I9A-UIE">'Organisation som behandlar anbud' (OPT-301-Part-TenderEval) skall motsvara följande mönster: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-I9F-1WR">'Ytterligare uppgifter om EU-medel' (BT-6140-Lot-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-I9N-17I">'Säkerhetsprövning krävs' (BT-578-Lot) får inte ha inledande eller avslutande blanksteg</entry>
+<entry key="rule|text|R-IA8-2MI">En eller flera koder för 'Nationalitet på verklig huvudman' (BT-706-UBO) används flera gånger.</entry>
 <entry key="rule|text|R-IAB-TIB">'Del av land (NUTS)' (BT-507-Business) är inte tillåtet</entry>
 <entry key="rule|text|R-IAO-UZA">'Adress till upphandlingsdokumenten' (BT-15-Lot) skall motsvara följande mönster: URL</entry>
 <entry key="rule|text|R-IAP-K2Y">Om 'Kontraktets art' (BT-23) är 'Tjänster' och 'Klassificeringstyp' (BT-26) är CPV, då måste 'Huvudklassificering' (BT-262) börja med 49 till 98</entry>
@@ -1836,6 +1882,7 @@
 <entry key="rule|text|R-IDO-DNT">En organisation som agerar som huvudentreprenör kan inte ha 'Andra kontaktpunkter'</entry>
 <entry key="rule|text|R-IDP-M6E">'Ett eventuellt tjänstekontrakt efter projekttävlingen kommer att tilldelas en av vinnarna i projekttävlingen' (BT-41-Lot) är obligatoriskt</entry>
 <entry key="rule|text|R-IE4-78B">'Den här delen kommer att utlysas på nytt' (BT-634-Lot) måste innehålla ett värde från kodlistan (indicator)</entry>
+<entry key="rule|text|R-IE5-RYC">En eller flera koder för 'Rättslig grund enligt direktivet om rena fordon för att fastställa vilken kategori av avtalstyp som är tillämplig' (BT-735-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-IEQ-Y52">'Undantag från tillämpningen av IPI-åtgärden' (BT-687-LotResult) får inte upprepas</entry>
 <entry key="rule|text|R-IEU-4Q4">'Organisation eller specifik kontakt' (OPT-301-Lot-ReviewInfo-Scheme) måste innehålla ett värde från kodlistan (player-type)</entry>
 <entry key="rule|text|R-IF7-MO3">'Huvudklassificering' (BT-262-Part) är obligatoriskt</entry>
@@ -1865,6 +1912,7 @@
 <entry key="rule|text|R-IO8-427">'Köparen förbehåller sig rätten att tilldela kontraktet på grundval av de ursprungliga anbuden utan ytterligare förhandlingar' (BT-120-Lot) får inte upprepas</entry>
 <entry key="rule|text|R-IOH-BFA">'Annan motivering' (BT-135-Procedure) får endast förekomma en gång för varje språk</entry>
 <entry key="rule|text|R-IOS-9NX">'Beskrivning av böter och priser' (OPP-034-Tender) ska finnas på meddelandets alla officiella språk</entry>
+<entry key="rule|text|R-IOZ-EX2">En eller flera koder för 'Identifierare: EU-medel' (BT-5010-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-IP8-TT8">'Motivering' (BT-755-Lot) är obligatoriskt när: Tillgänglighetskriterier är inte inkluderade med en motivering.</entry>
 <entry key="rule|text|R-IQ0-79Q">'Del av land (NUTS)' (BT-5071-Procedure) måste matcha en av NUTS-koderna för den specificerade 'Land' (BT-5141-Procedure)</entry>
 <entry key="rule|text|R-IQ6-ORT">'Webbadress för miljölagstiftning' (OPT-120-Part-EnvironLegis) får inte upprepas</entry>
@@ -1918,6 +1966,7 @@
 <entry key="rule|text|R-J61-TQ6">Ett språk måste anges för 'Ytterligare köparkategorier' (BT-111-Lot)</entry>
 <entry key="rule|text|R-J67-ID9">'Typ av förfarande' (BT-105-Procedure) måste innehålla ett värde från kodlistan (procedure-type-22)</entry>
 <entry key="rule|text|R-J6A-ZY4">'Beskrivning' (BT-122-Lot) är inte tillåtet</entry>
+<entry key="rule|text|R-J7E-Z3K">En eller flera koder för 'Källa till uteslutningsgrunder' (BT-806-Procedure) används flera gånger.</entry>
 <entry key="rule|text|R-J7T-D1R">'Kod för motivering till att uppgifter inte offentliggörs' (BT-197-notice) är inte tillåtet när: 'Fält som ska publiceras senare' (BT-195-notice) är tomt</entry>
 <entry key="rule|text|R-J7W-X4X">'ID för arbetsrättsdokument' (OPT-113-Part-EmployLegis) får inte upprepas</entry>
 <entry key="rule|text|R-J81-2RF">'Namn' (BT-632-Part) får inte vara längre än 400 tecken</entry>
@@ -1950,6 +1999,7 @@
 <entry key="rule|text|R-JHH-8H4">'Postadress' (BT-510(c)-Organization-TouchPoint) är inte tillåtet</entry>
 <entry key="rule|text|R-JHH-W2J">'Kontraktets art' (BT-23-Lot) är obligatoriskt</entry>
 <entry key="rule|text|R-JHP-6IR">'Upphandlare' (OPT-300-Procedure-Buyer) får inte upprepas</entry>
+<entry key="rule|text|R-JI0-FGD">En eller flera koder för 'Organisation som verkställer betalningen' (OPT-301-LotResult-Paying) används flera gånger.</entry>
 <entry key="rule|text|R-JJ6-NWN">'Datum för registrering' (OPP-113-Business-European) är inte tillåtet när: Det gäller för företagsregistrering i EU</entry>
 <entry key="rule|text|R-JJ9-LJU">'Typ av inlämningar' (BT-760-LotResult) är obligatoriskt när: Värdet som valts för 'Status på val av vinnare' (BT-142-LotResult) är inte lika med 'Vinnaren har ännu inte valts ut, men upphandlingen eller tävlingen pågår fortfarande.', och (värdet som valts för 'Status på val av vinnare' (BT-142-LotResult) är inte lika med 'Ingen vinnare har valts ut och upphandlingen, anbudsområdet eller tävlingen har avslutats eller avbrutits.' eller 'Skälet till att en vinnare inte utsågs' (BT-144-LotResult) är inte lika med 'Skäl för utebliven tilldelning'), och (det handlar inte om ett kontrakt inom ett 'Ramavtal utan förnyad konkurrensutsättning').</entry>
 <entry key="rule|text|R-JJO-Y8P">Attribut 'schemeName' måste finnas for 'Registreringsnummer' (BT-501-Business-National-Scheme)</entry>
@@ -1976,6 +2026,7 @@
 <entry key="rule|text|R-JQM-K79">'Postadress' (BT-5101(a)-Part) får inte upprepas</entry>
 <entry key="rule|text|R-JRA-L3U">'Beräknade inkomster som kommer från köparen som meddelade koncessionen' (BT-160-Tender-Currency) måste innehålla ett värde från kodlistan (currency)</entry>
 <entry key="rule|text|R-JS1-NVO">'Klassificeringstyp' (BT-26(m)-Part) måste innehålla ett värde från kodlistan (classification-type)</entry>
+<entry key="rule|text|R-JS4-9RM">En eller flera koder för 'Upphandlingstjänsteleverantör' (OPT-300-Procedure-SProvider) används flera gånger.</entry>
 <entry key="rule|text|R-JS4-MVI">Statistik över mottagna anbud: 'Inkomna anbud eller intresseanmälningar' (BT-146) får inte vara lägre än summan av mottagna anbud som avvisats (BT-741) och mottagna anbud som inte kontrollerats (BT-742)</entry>
 <entry key="rule|text|R-JSY-DPU">'Förfarandet kommer att äga rum i successiva steg. Efter det andra steget kan vissa deltagare elimineras i varje följande steg.' (BT-52-Lot) får inte upprepas</entry>
 <entry key="rule|text|R-JT4-6G1">'Postadress' (BT-510(c)-Business) är inte tillåtet när: 'Postadress' (BT-510(b)-Business) fylls inte i</entry>
@@ -1983,6 +2034,7 @@
 <entry key="rule|text|R-JU1-PZN">'Minsta antalet anbudssökande som inbjuds att delta i andra steget i förfarandet' (BT-50-Lot) är obligatoriskt när: 'Typ av förfarande' (BT-105) är inte 'Öppet', 'Annat förfarande i ett steg' eller 'Förhandlat förfarande utan föregående meddelande om upphandling'.</entry>
 <entry key="rule|text|R-JU4-93S">'Varaktighet under vilken anbudet måste förbli giltigt' (BT-98-Lot) är obligatoriskt när: 'Typ av förfarande' (BT-105-Procedure) är 'Öppet'</entry>
 <entry key="rule|text|R-JUK-VQC">'Fax' (BT-739-Business) skall motsvara följande mönster: PhoneNumber</entry>
+<entry key="rule|text|R-JV0-5SU">En eller flera koder för 'Rättslig grund enligt direktivet om rena fordon för att fastställa vilken kategori av avtalstyp som är tillämplig' (BT-735-LotResult) används flera gånger.</entry>
 <entry key="rule|text|R-JVA-772">'Reserverad upphandling' (BT-71-Part) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-JVP-HA1">'Beskrivning' (BT-24-Procedure-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-JVS-OT0">'Inköpscentral som tilldelar offentliga kontrakt eller ingår ramavtal om byggentreprenader, varor eller tjänster som är avsedda för andra upphandlare' (OPP-051-Organization) måste innehålla ett värde från kodlistan (indicator)</entry>
@@ -1995,6 +2047,7 @@
 <entry key="rule|text|R-JY1-HQZ">'Antal klagomål' (BT-712(a)-LotResult) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-JY3-XUO">'Språk som upphandlingsdokumenten (eller delar av dem) är inofficiellt tillgängliga på' (BT-737-Part) får inte upprepas</entry>
 <entry key="rule|text|R-JY6-ZCA">'Det gäller ett dynamiskt inköpssystem' (BT-766-Lot) är inte tillåtet</entry>
+<entry key="rule|text|R-JZ8-LHZ"></entry>
 <entry key="rule|text|R-JZT-ARM">Ett språk måste anges för 'Motivering varför viktningen av tilldelningskriterierna inte har uppgetts' (BT-733-LotsGroup)</entry>
 <entry key="rule|text|R-K2B-HVV">'Kompletterande information' (BT-772-Lot) får endast förekomma en gång för varje språk</entry>
 <entry key="rule|text|R-K2D-YUJ">Om 'Meddelandetyp' (BT-02) är 'Meddelande om ändring av kontrakt', måste 'Meddelandets undertyp' (OPP-070) vara 38, 39 eller 40</entry>
@@ -2018,6 +2071,7 @@
 <entry key="rule|text|R-K82-PDC">Attribut 'currencyID' måste finnas for 'Högsta värde för ramavtalet' (BT-271-LotsGroup-Currency)</entry>
 <entry key="rule|text|R-K83-E0W">'Prövningens oriktighetstyp' (BT-791-Review) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-K8J-Z02">'Identifierare för kontraktet' (BT-150-Contract) får inte vara längre än 100 tecken</entry>
+<entry key="rule|text|R-K9C-3NQ">En eller flera koder för 'Prövningens typ av rättsmedel' (BT-792-Review) används flera gånger.</entry>
 <entry key="rule|text|R-K9C-M9T">'Ett eventuellt tjänstekontrakt efter projekttävlingen kommer att tilldelas en av vinnarna i projekttävlingen' (BT-41-Lot) måste innehålla ett värde från kodlistan (indicator)</entry>
 <entry key="rule|text|R-K9F-94S">'Beskrivning av urvalskriterium' (BT-750-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-K9N-G9A">'Motivering för ramavtalets löptid' (BT-109-Lot) är inte tillåtet när: Delens löptid ska vara längre än 4 år</entry>
@@ -2035,6 +2089,7 @@
 <entry key="rule|text|R-KCK-FII">'Beskrivning av ändringar' (BT-141(a)-notice) är inte tillåtet när: 'Identifierare för avsnitt' (BT-13716-notice) fylls inte i</entry>
 <entry key="rule|text|R-KCP-BOB">Attribut 'schemeName' måste finnas for 'Organisationen som utför denna roll' (OPT-300-Contract-Signatory-Scheme)</entry>
 <entry key="rule|text|R-KDE-3U3">Attribut 'schemeName' måste finnas for 'Identifierare för granskningsorganet' (BT-807-Review-Scheme)</entry>
+<entry key="rule|text|R-KDN-YQK"></entry>
 <entry key="rule|text|R-KDS-XM8">'Prövningsorganisation' (OPT-301-Lot-ReviewOrg) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-KDT-87Z">Attribut 'listName' måste finnas for 'Förfarandet är påskyndat' (BT-106-Procedure-List)</entry>
 <entry key="rule|text|R-KDY-JH5">'Storlek på den ekonomiska aktören' (BT-165-Organization-Company) får inte upprepas</entry>
@@ -2154,6 +2209,7 @@
 <entry key="rule|text|R-LRO-7N2">Om 'Meddelandetyp' (BT-02) är 'Meddelande om resultat av projekttävling', måste 'Meddelandets undertyp' (OPP-070) vara 36 eller 37</entry>
 <entry key="rule|text|R-LRR-EKP">'Ekonomiska arrangemang' (BT-77-Lot) får endast förekomma en gång för varje språk</entry>
 <entry key="rule|text|R-LS1-XHT">'Beskrivning' (BT-24-Procedure) får endast vara på ett av meddelandets officiella språk</entry>
+<entry key="rule|text|R-LSI-MIJ">En eller flera koder för 'Skäl till ändringen' (BT-200-Contract) används flera gånger.</entry>
 <entry key="rule|text|R-LSL-GT5">'Tfn' (BT-503-UBO) får inte upprepas</entry>
 <entry key="rule|text|R-LSQ-KB2">Värdena för ordningen av betydelse i 'Sifferangivelse för tilldelningskriterium' (BT-541) måste vara hela tal</entry>
 <entry key="rule|text|R-LSR-W0O">'Alternativa anbud' (BT-63-Lot) måste innehålla ett värde från kodlistan (permission)</entry>
@@ -2175,6 +2231,7 @@
 <entry key="rule|text|R-LWO-QQO">Om 'Reserverad upphandling' (BT-71) är 'Deltagande förbehålls organisationer som anförtrotts offentliga förvaltningsuppgifter och som uppfyller andra relevanta villkor i lagstiftningen.', då måste 'Varaktighet' (BT-36) vara lägre eller lika med 3 år, eller 'Startdatum' (BT-536) måste vara tidigare än 'Slutdatum för varaktighet' (BT-537) med högst 3 år</entry>
 <entry key="rule|text|R-LX4-GC8">'Förfarandet kommer att äga rum i successiva steg. Efter det andra steget kan vissa deltagare elimineras i varje följande steg.' (BT-52-Lot) är inte tillåtet när: 'Typ av förfarande' (BT-105) är 'Öppet' eller 'Annat förfarande i ett steg' eller 'Förhandlat förfarande utan föregående meddelande om upphandling'</entry>
 <entry key="rule|text|R-LY5-Y08">'Kontaktpunkt' (BT-502-Organization-Company) får inte upprepas</entry>
+<entry key="rule|text|R-LYL-6W2"></entry>
 <entry key="rule|text|R-LYN-FA4">'Organisation som mottar anbud' (OPT-301-Part-TenderReceipt) är inte tillåtet</entry>
 <entry key="rule|text|R-LYW-6GA">'Kompletterande information' (BT-728-Part) får endast vara på ett av meddelandets officiella språk</entry>
 <entry key="rule|text|R-LZZ-5XE">'Fax' (BT-739-UBO) är inte tillåtet när: 'Officiellt namn' (BT-500-UBO) fylls inte i</entry>
@@ -2182,6 +2239,7 @@
 <entry key="rule|text|R-M0D-1YQ">Attribut 'listName' måste finnas for 'Motivering till varför elektronisk inlämning inte är möjlig' (BT-19-Lot-List)</entry>
 <entry key="rule|text|R-M0R-60V">'Postnummer' (BT-5121-Lot) är inte tillåtet när: 'Ort' (BT-5131) fylls inte i</entry>
 <entry key="rule|text|R-M0S-4UQ">'Återkallandedatum för ansökan om prövning' (BT-797-Review) är inte tillåtet när: 'Ansökan om prövning återkallad' (BT-796-Review) är inte inställd på 'ja'</entry>
+<entry key="rule|text|R-M0W-ZDV">En eller flera koder för 'Språk som upphandlingsdokumenten är officiellt tillgängliga på' (BT-708-Part) används flera gånger.</entry>
 <entry key="rule|text|R-M0Y-T7P">'Datum då vinnaren utsågs' (BT-1451-Contract) är inte tillåtet när: 'Tekniskt ID för kontraktet' (OPT-316-Contract) fylls inte i</entry>
 <entry key="rule|text|R-M1R-PVG">'Del av land (NUTS)' (BT-507-Organization-TouchPoint) är obligatoriskt när: 'Land' (BT-514-Organization-TouchPoint) har NUTS-koder.</entry>
 <entry key="rule|text|R-M1W-HGJ">'Beskrivning' (BT-554-Tender) får endast vara på ett av meddelandets officiella språk</entry>
@@ -2233,6 +2291,7 @@
 <entry key="rule|text|R-MJ6-YA8">'Högst antal deltagare' (BT-113-Lot) måste vara större än eller lika med 0. 'Vrednost Högst antal deltagare' (BT-113-Lot) mora biti manjša od ali enaka 9999</entry>
 <entry key="rule|text|R-MJS-M95">'Beskrivning av den metod som ska användas om viktning inte kan uttryckas med kriterierna' (BT-543-LotsGroup) är inte tillåtet när: 'Sifferangivelse för tilldelningskriterium' (BT-541-LotsGroup) är inte tomt</entry>
 <entry key="rule|text|R-MKN-TDC">'Den upphandlande myndighetens verksamhet' (BT-10-Procedure-Buyer) måste innehålla ett värde från kodlistan (authority-activity)</entry>
+<entry key="rule|text|R-MKU-QPQ">En eller flera koder för 'Prövningens oriktighetstyp' (BT-791-Review) används flera gånger.</entry>
 <entry key="rule|text|R-MKU-T6V">'Postnummer' (OPP-111-Business) är obligatoriskt när: 'Registreringsnummer' (BT-501-Business-European) är ifylld.</entry>
 <entry key="rule|text|R-MKV-GB2">'Klassificeringstyp' (BT-26(m)-Lot) är inte tillåtet när: 'Huvudklassificering' (BT-262-Lot) fylls inte i</entry>
 <entry key="rule|text|R-MLA-LYX">'Ändpunkt för meddelandeutväxling (URL)' (BT-509-Organization-TouchPoint) får inte upprepas</entry>
@@ -2274,6 +2333,7 @@
 <entry key="rule|text|R-MXP-FJO">'Adress för inlämning' (BT-18-Lot) skall motsvara följande mönster: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Karaktär på transporttjänster' (OPP-040-Procedure) får inte upprepas</entry>
 <entry key="rule|text|R-MY2-0SB">'Tekniskt ID för kontraktet' (OPT-316-Contract) skall motsvara följande mönster: ContractID</entry>
+<entry key="rule|text|R-MYC-2V3">'Huvudklassificering' (BT-262-Lot) och 'Ytterligare klassificering' (BT-263-Lot) måste vara olika</entry>
 <entry key="rule|text|R-MYZ-6HR">'Åtgärder enligt instrumentet för internationell upphandling är tillämpliga' (BT-684-Lot) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-MZJ-ZZT">Attribut 'listName' måste finnas for 'Karaktär på transporttjänster' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Högsta värde på ramavtalet' (BT-709-LotResult) är inte tillåtet när: Inget ramavtal är inblandat</entry>
@@ -2302,6 +2362,7 @@
 <entry key="rule|text|R-N84-P14">'Högsta värde för ramavtalet' (BT-271-Procedure) får inte upprepas</entry>
 <entry key="rule|text|R-N8K-ETT">'Högsta värdet på ramavtalen i det här meddelandet' (BT-118-NoticeResult) är inte tillåtet</entry>
 <entry key="rule|text|R-N8L-J6D">'Beskrivning' (BT-95-Lot) är inte tillåtet när: 'Det här är en återkommande upphandling' (BT-94-Lot) är inte 'ja'</entry>
+<entry key="rule|text|R-N8O-ZTD">En eller flera koder för 'Reserverad upphandling' (BT-71-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-N8R-LJM">'De tekniska specifikationerna har bestämts med beaktande av tillgänglighet för personer med funktionsnedsättning' (BT-754-Lot) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-N8Z-537">'Vinnaren är noterad på en reglerad marknad' (BT-746-Organization) får inte upprepas</entry>
 <entry key="rule|text|R-N98-U8D">'Grupp med ej offentliggjorda uppgifter' (BT-195-notice) får inte upprepas</entry>
@@ -2321,6 +2382,7 @@
 <entry key="rule|text|R-NC5-EDU">'Rättslig grund för förfarandet' (BT-01-notice) måste innehålla ett värde från kodlistan (legal-basis-4)</entry>
 <entry key="rule|text|R-NCJ-HEI">'Referens till kontraktet' (OPT-315-LotResult) är inte tillåtet när: 'Status på val av vinnare' (BT-142-LotResult) är inte 'Minst en vinnare har valts ut.'; 'Tekniskt ID för partiresultatet (RES-XXX)' (OPT-322) fylls inte i</entry>
 <entry key="rule|text|R-ND0-BYD">'Webbadress' (BT-505-Organization-Company) får inte upprepas</entry>
+<entry key="rule|text|R-NDT-RX2"></entry>
 <entry key="rule|text|R-NDZ-7WH">'Identifierare för granskningsansökaren' (BT-808-Review) är inte tillåtet när: 'Ansökningar om prövning eller beslut' (BT-783-Review) finns inte</entry>
 <entry key="rule|text|R-NE3-BFZ">'Ytterligare om kontraktets art' (BT-531-Procedure) är inte tillåtet när: 'Kontraktets art' (BT-23-Procedure) fylls inte i</entry>
 <entry key="rule|text|R-NEB-QC8">'Postadress' (BT-510(b)-Organization-TouchPoint) är inte tillåtet</entry>
@@ -2335,18 +2397,17 @@
 <entry key="rule|text|R-NGI-VCO">'Typ av tillhandahållen tjänst' (OPT-030-Procedure-SProvider) får inte upprepas</entry>
 <entry key="rule|text|R-NGV-GYI">'En elektronisk auktion hålls på följande adress' (BT-123-Lot) är inte tillåtet när: 'En elektronisk auktion används' (BT-767-Lot) är inte 'ja'</entry>
 <entry key="rule|text|R-NGY-CKS">Ett språk måste anges för 'Titel på prövningen' (BT-788-Review)</entry>
-<entry key="rule|text|R-NHJ-EEF">Om 'Rättslig grund' (BT-01) är 'Direktiv 2014/24/EU' eller 'Förordning (EU, Euratom) 2018/1046' och 'Meddelandetyp' (BT-02) är 'Meddelande om upphandling eller koncession – standardsystem' och 'Typ av förfarande' (BT-105) är 'Selektivt', måste 'Minsta antalet anbudssökande som inbjuds att delta i andra steget i förfarandet' (BT-50) vara större än 4</entry>
 <entry key="rule|text|R-NHL-J8N">'Högsta värde för ramavtalet' (BT-271-Lot) är inte tillåtet när: Det finns inget ramavtal i delen</entry>
 <entry key="rule|text|R-NHM-QS9">'Titel' (BT-21-Procedure) är inte tillåtet</entry>
 <entry key="rule|text|R-NHR-1G9">'Åtgärder enligt instrumentet för internationell upphandling är tillämpliga' (BT-684-Lot) får inte upprepas</entry>
 <entry key="rule|text|R-NHX-M6G">Ett språk måste anges för 'Beskrivning' (BT-762-notice)</entry>
+<entry key="rule|text|R-NI6-766">En eller flera koder för 'Ytterligare klassificering' (BT-263-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-NIF-YFB">'E-postadress' (BT-506-Organization-TouchPoint) får inte upprepas</entry>
 <entry key="rule|text|R-NII-VGS">'Högsta värdet på ramavtalen inom den här gruppen av delkontrakt' (BT-156-NoticeResult) får inte upprepas</entry>
 <entry key="rule|text|R-NIK-TDL">'Ytterligare om kontraktets art' (BT-531-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-NJ3-HMC">'Publikationens namn' (OPP-120-Business) är obligatoriskt</entry>
 <entry key="rule|text|R-NJF-SY5">'Kod för fördelning av intäkter från biljettförsäljning' (OPP-035-Tender) är inte tillåtet</entry>
 <entry key="rule|text|R-NJK-AW2">'Beskrivning av alternativen' (BT-54-Lot) får endast förekomma en gång för varje språk</entry>
-<entry key="rule|text|R-NK0-YUT">Om 'Rättslig grund' (BT-01) är 'Direktiv 2014/24/EU' och 'Meddelandetyp' (BT-02) är 'Meddelande om upphandling eller koncession – standardsystem' och 'Typ av förfarande' (BT-105) är 'Innovationspartnerskap', då måste 'Minsta antalet anbudssökande som inbjuds att delta i andra steget i förfarandet' (BT-50) vara större än 2</entry>
 <entry key="rule|text|R-NKJ-0QQ">'Den upphandlande enhetens verksamhet' (BT-610-Procedure-Buyer) är obligatoriskt</entry>
 <entry key="rule|text|R-NLB-1WP">'Varaktighet under vilken anbudet måste förbli giltigt' (OPA-98-Lot-Number) är inte tillåtet när: Värdet på 'Typ av förfarande' (BT-105) är inte lika med 'Öppet' eller 'Annat förfarande i ett steg'</entry>
 <entry key="rule|text|R-NM6-ZNV">'Innovationsupphandling' (BT-776-Lot) får inte upprepas</entry>
@@ -2356,11 +2417,13 @@
 <entry key="rule|text|R-NO4-JU5">'Utländska subventionsåtgärder' (BT-682-Tender) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-NO5-2UV">'EED lista (grund)' (BT-811(a)-Lot) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-NPA-RR6">'Beskrivning' (BT-732-Lot-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
+<entry key="rule|text|R-NPB-DVC"></entry>
 <entry key="rule|text|R-NQR-1YP">'Förfarandets identifierare' (BT-04-notice) är obligatoriskt</entry>
 <entry key="rule|text|R-NQS-0BU">'Inköpscentral som förvärvar varor och/eller tjänster som är avsedda för andra upphandlare' (OPP-052-Organization) måste innehålla ett värde från kodlistan (indicator)</entry>
 <entry key="rule|text|R-NR2-XSY">'Meddelandet innehåller information som är relevant för' (OPP-100-Business) får inte upprepas</entry>
 <entry key="rule|text|R-NRA-9OD">'Tekniskt ID för organisationen (ORG-XXX)' (OPT-200-Organization-Company) skall motsvara följande mönster: OrganizationID</entry>
 <entry key="rule|text|R-NRM-M6T">'Beskrivning' (BT-24-Lot) ska finnas på meddelandets alla officiella språk</entry>
+<entry key="rule|text|R-NRO-EET"></entry>
 <entry key="rule|text|R-NRP-9LX">'Kompletterande information' (BT-300-Procedure) får endast vara på ett av meddelandets officiella språk</entry>
 <entry key="rule|text|R-NS6-OYF">'Plats för utförande – Geografiskt område' (BT-727-Part) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-NSE-K67">'Ytterligare uppgifter om EU-medel' (BT-6140-Lot) är inte tillåtet</entry>
@@ -2406,7 +2469,9 @@
 <entry key="rule|text|R-O6D-MVO">'Titel' (BT-21-Procedure-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-O6I-37D">'Utförandet är reserverat för ett visst yrke. Referens till den rättsliga grunden' (OPT-070-Lot) är obligatoriskt när: 'Kontraktet måste genomföras inom ramen för program för skyddad anställning' (BT-736-Lot) är 'ja'.</entry>
 <entry key="rule|text|R-O7H-UC3">'Beskrivning av den metod som ska användas om viktning inte kan uttryckas med kriterierna' (BT-543-LotsGroup) ska finnas på meddelandets alla officiella språk</entry>
+<entry key="rule|text|R-O7M-33I">En eller flera koder för 'Identifierare för tidigare kontraktstilldelningsmeddelande' (BT-1501(n)-Contract) används flera gånger.</entry>
 <entry key="rule|text|R-O7T-C62">Statistik över mottagna anbud: Det totala antalet mottagna 'Anbud' (BT-759-LotResult[BT-760-LotResult = tenders]) måste vara minst 1 om partiet har tilldelats och minst 1 kontrakt har undertecknats</entry>
+<entry key="rule|text|R-O7Z-LMR"></entry>
 <entry key="rule|text|R-O8D-DU9">'Varaktighet' (BT-36-Part-Unit) måste innehålla ett värde från kodlistan (duration-unit)</entry>
 <entry key="rule|text|R-O8T-P6S">'Namn' (BT-734-LotsGroup) får endast förekomma en gång för varje språk</entry>
 <entry key="rule|text|R-O9X-JA8">'Beskrivning' (BT-540-Lot) är inte tillåtet</entry>
@@ -2452,6 +2517,7 @@
 <entry key="rule|text|R-OO2-8CS">'Postnummer' (BT-512-Organization-Company) är obligatoriskt när: Landet för organisationen (BT-514-Organization-Company) använder postnummer</entry>
 <entry key="rule|text|R-OO4-S8S">'Skäl för att återkalla ansökan om prövning' (BT-798-Review-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-OOP-5JO">'Beräknat värde exklusive moms' (BT-27-LotsGroup) får inte upprepas</entry>
+<entry key="rule|text|R-OOW-K37">En eller flera koder för 'Identifierare för avsnitt' (BT-13716-notice) används flera gånger.</entry>
 <entry key="rule|text|R-OP5-SFT">'Beskrivning av uteslutningsgrunder' (BT-67(b)-Procedure-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-OPB-4YL">'Beskrivning av alternativen' (BT-54-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-OPL-XZL">'Datum för registrering' (OPP-113-Business-European) skall motsvara följande mönster: Date</entry>
@@ -2467,12 +2533,14 @@
 <entry key="rule|text|R-OTN-KIC">'Annan motivering' (BT-135-Procedure) är inte tillåtet</entry>
 <entry key="rule|text|R-OTT-AB2">'Tidsfrist för mottagande av svar' (BT-800(t)-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-OUJ-1QW">'Tidsfrist för säkerhetsprövning' (BT-78-Lot) får inte upprepas</entry>
+<entry key="rule|text|R-OUU-3K9">En eller flera koder för 'Typ av inlämningar' (BT-760-LotResult) används flera gånger.</entry>
 <entry key="rule|text|R-OVA-H2C">Om 'Meddelandets undertyp' (OPP-070) är 'T02', då måste 'Status på val av vinnare' (BT-142-LotResult) vara 'Minst en vinnare valdes.'</entry>
 <entry key="rule|text|R-OVA-HI2">'En grupp av anbudsgivare som tilldelas ett kontrakt ska anta en viss juridisk form' (BT-761-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-OVA-Z75">'Program för EU-medel' (BT-7220-Lot) måste innehålla ett värde från kodlistan (eu-programme)</entry>
 <entry key="rule|text|R-OVZ-GEM">'Beskrivning' (BT-09(b)-Procedure) är obligatoriskt när: 'Tillämplig gränsöverskridande lagstiftning' (BT-09(a)-Procedure) är ifyllt.</entry>
 <entry key="rule|text|R-OW7-8QY">'Rättslig grund för förfarandet' (BT-01-notice) måste innehålla ett värde från kodlistan (legal-basis-26)</entry>
 <entry key="rule|text|R-OWD-66B">Attribut 'listName' måste finnas for 'Köparens rättsliga status' (BT-11-Procedure-Buyer-List)</entry>
+<entry key="rule|text|R-OWU-D67">En eller flera koder för 'Verksamhetssektor' (OPP-105-Business) används flera gånger.</entry>
 <entry key="rule|text|R-OWX-IL9">'Tekniskt ID för mottaget anbud' (OPT-320-LotResult) är inte tillåtet</entry>
 <entry key="rule|text|R-OXE-TG2">Delanbudsgivare kan inte agera som 'Organisation som ger mer information om prövningsförfaranden'</entry>
 <entry key="rule|text|R-OXK-VNA">'Postadress' (BT-510(c)-UBO) får inte upprepas</entry>
@@ -2557,6 +2625,8 @@
 <entry key="rule|text|R-PJD-QD1">'Klassificeringstyp' (BT-26(a)-Procedure) måste innehålla ett värde från kodlistan (classification-type)</entry>
 <entry key="rule|text|R-PJF-HTA">'Slutdatum för varaktighet' (BT-537-Lot) är inte tillåtet när: 'Startdatum' (BT-536-Lot) och 'Varaktighet – annat' (BT-538-Lot) är närvarande, eller 'Startdatum' (BT-536-Lot) och 'Varaktighet' (BT-36-Lot) är närvarande, eller 'Varaktighet – annat' (BT-538-Lot) är närvarande och lika med 'Obegränsat'</entry>
 <entry key="rule|text|R-PJU-PM5">Attribut 'listName' måste finnas for 'Kod för genomförande' (OPT-060-Lot-List)</entry>
+<entry key="rule|text|R-PJV-Y9S"></entry>
+<entry key="rule|text|R-PJW-Z6O">En eller flera koder för 'Organisationen som utför denna roll' (OPT-302-Organization) används flera gånger.</entry>
 <entry key="rule|text|R-PJX-WS0">Värdena för ordningen av betydelse i 'Sifferangivelse för tilldelningskriterium' (BT-541) måste vara hela tal</entry>
 <entry key="rule|text|R-PK3-69D">Attribut 'listName' måste finnas for 'Varaktighet – annat' (BT-538-Lot-List)</entry>
 <entry key="rule|text|R-PL0-I58">'Typ av tillhandahållen tjänst' (OPT-030-Procedure-SProvider) är obligatoriskt när: Tjänsteleverantören är identifierad.</entry>
@@ -2571,6 +2641,7 @@
 <entry key="rule|text|R-PPJ-5TI">'Postadress' (BT-5101(c)-Procedure) får inte upprepas</entry>
 <entry key="rule|text|R-PPJ-YHZ">'Rättslig grund för förfarandet' (BT-01-notice) måste innehålla ett värde från kodlistan (legal-basis-x02)</entry>
 <entry key="rule|text|R-PQ5-GN0">'De språk som kan användas i anbuden eller anbudsansökningarna' (BT-97-Lot) får inte ha inledande eller avslutande blanksteg</entry>
+<entry key="rule|text|R-PQC-1EJ">'Program för EU-medel' (BT-7220-Lot) är inte tillåtet när: expression|name|933</entry>
 <entry key="rule|text|R-PQX-OB8">'Tidsfrist för mottagande av anbudsansökningar' (BT-1311) måste vara samma som 'Slutdatum för varaktighet' (BT-537), för ett dynamiskt inköpssystem</entry>
 <entry key="rule|text|R-PR7-YHL">'Värde för underentreprenad' (BT-553-Tender-Currency) måste innehålla ett värde från kodlistan (currency)</entry>
 <entry key="rule|text|R-PRU-G8G">'Organisation som mottar anbud' (OPT-301-Lot-TenderReceipt) är inte tillåtet</entry>
@@ -2690,6 +2761,7 @@
 <entry key="rule|text|R-QTW-KPY">'Registreringsnummer' (BT-501-Business-European) är inte tillåtet</entry>
 <entry key="rule|text|R-QU2-JJ2">Delanbudsgivare kan inte agera som 'Organisation som undertecknar kontraktet'</entry>
 <entry key="rule|text|R-QUR-467">'Titel' (BT-21-Procedure) är obligatoriskt</entry>
+<entry key="rule|text|R-QUV-5GN">En eller flera koder för 'Delar inkluderade' (BT-1375-Procedure) används flera gånger.</entry>
 <entry key="rule|text|R-QV7-V0B">'Motivering för ramavtalets löptid' (BT-109-Lot) är obligatoriskt när: Partiets varaktighet är inte längre än 7 år.</entry>
 <entry key="rule|text|R-QVH-SKK">Varje anbudsmottagare (OPT-301-Lot-TenderReceipt) eller (OPT-301-Part-TenderReceipt) måste matcha en av de definierade organisationerna (OPT-200-Organization-Company) andra kontaktpunkter (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-QVU-VYH">'Antal klagomål' (BT-712(a)-LotResult) är inte tillåtet</entry>
@@ -2704,6 +2776,7 @@
 <entry key="rule|text|R-QZ8-IC0">'Datum för offentliggörandet av tillkännagivandet' (OPP-123-Business) skall motsvara följande mönster: Date</entry>
 <entry key="rule|text|R-QZB-ETK">'Åtkomsten till vissa upphandlingsdokument är begränsad' (BT-14-Part) får inte upprepas</entry>
 <entry key="rule|text|R-QZO-2Q1">'ID för upphandlingsdokument' (OPT-140-Part) är inte tillåtet</entry>
+<entry key="rule|text|R-QZV-MQW">En eller flera koder för 'Underentreprenör' (OPT-301-Tenderer-SubCont) används flera gånger.</entry>
 <entry key="rule|text|R-R0C-TRC">'Rättslig grund enligt direktivet om rena fordon för att fastställa vilken kategori av avtalstyp som är tillämplig' (BT-735-Lot) får inte upprepas</entry>
 <entry key="rule|text|R-R0J-MWK">'Kontraktets löptid förlängs på grund av de väsentliga tillgångar som krävs för att utföra tjänsten' (OPP-020-Contract) måste innehålla ett värde från kodlistan (indicator)</entry>
 <entry key="rule|text|R-R15-KUU">'Kompletterande information' (BT-45-Lot-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
@@ -2869,8 +2942,10 @@
 <entry key="rule|text|R-SRL-CUE">Attribut 'currencyID' måste finnas for 'Anbudssanktioner' (BT-782-Tender-Currency)</entry>
 <entry key="rule|text|R-SRM-SIE">'Anbudet rangordnades' (BT-1711-Tender) måste innehålla ett värde från kodlistan (indicator)</entry>
 <entry key="rule|text|R-SRT-IVR">'Annan motivering' (BT-135-Procedure) får endast vara på ett av meddelandets officiella språk</entry>
+<entry key="rule|text|R-SRW-OX5"></entry>
 <entry key="rule|text|R-SRY-PPE">'Det finns ett högsta antal anbudssökande som inbjuds att delta i det andra steget i förfarandet' (BT-661-Lot) får inte upprepas</entry>
 <entry key="rule|text|R-SS6-YEM">'Datum för ändring av upphandlingsdokument' (BT-719-notice) skall motsvara följande mönster: Date</entry>
+<entry key="rule|text|R-SS8-TXS"></entry>
 <entry key="rule|text|R-SSR-MQA">Alla värden för ordningen av betydelse i 'Sifferangivelse för tilldelningskriterium' (BT-541) måste vara mindre än eller lika med det totala antalet förekomster</entry>
 <entry key="rule|text|R-ST8-ZKH">'Varaktighet – annat' (BT-538-Lot) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-STU-Y0J">'Titel' (BT-21-LotsGroup) är inte tillåtet</entry>
@@ -2945,7 +3020,6 @@
 <entry key="rule|text|R-THI-6J9">'Åtkomsten till vissa upphandlingsdokument är begränsad' (BT-14-Part) är inte tillåtet</entry>
 <entry key="rule|text|R-THN-2EH">'Organisation som ger mer information om prövningsförfaranden' (OPT-301-Lot-ReviewInfo) är obligatoriskt när: 'Information om tidsfrist för prövning' (BT-99-Lot) är inte ifylld</entry>
 <entry key="rule|text|R-TI7-MI3">'Land' (BT-5141-Lot) måste innehålla ett värde från kodlistan (country)</entry>
-<entry key="rule|text|R-TIF-EJ9">Om 'Rättslig grund' (BT-01) är annorlunda än 'Annat', då måste 'Elektronisk betalning kommer att användas' (BT-93) vara 'Ja'</entry>
 <entry key="rule|text|R-TIJ-YEM">'Kompletterande information' (BT-45-Lot) får endast vara på ett av meddelandets officiella språk</entry>
 <entry key="rule|text|R-TIM-FW1">'Annan motivering' (BT-135-Procedure) är obligatoriskt när: 'Motivering av direkttilldelning' (BT-136-Result) är inte ifylld.</entry>
 <entry key="rule|text|R-TIX-LG5">'Beskrivning' (BT-732-Lot) får inte vara längre än 6 000 tecken</entry>
@@ -3008,6 +3082,7 @@
 <entry key="rule|text|R-U42-PTX">'Den juridiska form som en grupp av anbudsgivare som tilldelas ett kontrakt ska anta' (BT-76-Lot) ska finnas på meddelandets alla officiella språk</entry>
 <entry key="rule|text|R-U4G-HRO">'Tfn' (BT-503-Organization-TouchPoint) är inte tillåtet</entry>
 <entry key="rule|text|R-U4U-H53">'Kod' (BT-67(a)-Procedure) måste innehålla ett värde från kodlistan (exclusion-ground)</entry>
+<entry key="rule|text|R-U5C-1IG">En eller flera koder för 'Typ av oriktighetstyp' (BT-636-LotResult) används flera gånger.</entry>
 <entry key="rule|text|R-U67-LR2">'Kod för böter och priser' (OPP-033-Tender) får inte upprepas</entry>
 <entry key="rule|text|R-U6R-3XA">'Högsta värde för ramavtalet' (BT-271-Procedure) är inte tillåtet när: Det finns inget ramavtal i någon av delarna</entry>
 <entry key="rule|text|R-U7F-U45">'Tid för offentlig öppning' (BT-132(t)-Lot) skall motsvara följande mönster: Time</entry>
@@ -3075,6 +3150,7 @@
 <entry key="rule|text|R-UW7-5K0">'Avgift för prövningsansökan' (BT-795-Review) skall motsvara följande mönster: AmountValue</entry>
 <entry key="rule|text|R-UX0-FK9">Attribut 'listName' måste finnas for 'Avancerad eller kvalificerad elektronisk underskrift eller stämpel (enligt definitionen i förordning (EU) nr 910/2014) krävs' (BT-744-Lot-List)</entry>
 <entry key="rule|text|R-UX9-G3Z">'Anbudet är ett alternativt anbud' (BT-193-Tender) är inte tillåtet när: Förfarandet för delen är avslutat och har inte tilldelats</entry>
+<entry key="rule|text|R-UXA-3RW"></entry>
 <entry key="rule|text|R-UZN-BY6">'Typ av oriktighetstyp' (BT-636-LotResult) får inte upprepas</entry>
 <entry key="rule|text|R-UZN-OE3">'Källa till urvalskriterier' (BT-821-Lot) får inte upprepas</entry>
 <entry key="rule|text|R-V00-H0E">'Storlek på den ekonomiska aktören' (BT-165-Organization-Company) får inte ha inledande eller avslutande blanksteg</entry>
@@ -3207,6 +3283,7 @@
 <entry key="rule|text|R-W4X-DYE">Statistik över mottagna anbud: Det totala antalet 'Anbud från anbudsgivare som är registrerade i länder utanför Europeiska ekonomiska samarbetsområdet' (BT-760-LotResult = t-no-eea) måste anges exakt en gång</entry>
 <entry key="rule|text|R-W50-182">'Kompletterande information' (OPP-130-Business-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
 <entry key="rule|text|R-W5D-ELV">Attribut 'listName' måste finnas for 'EED tillämplig' (BT-810-Lot-List)</entry>
+<entry key="rule|text|R-W5K-4JH"></entry>
 <entry key="rule|text|R-W5K-89C">'Tidsfrist för säkerhetsprövning' (BT-78-Lot) är inte tillåtet när: 'Säkerhetsprövning krävs' (BT-578) är 'nej'</entry>
 <entry key="rule|text|R-W5U-HTX">'Förfarandet kommer att äga rum i successiva steg. Efter det andra steget kan vissa deltagare elimineras i varje följande steg.' (BT-52-Lot) är obligatoriskt när: 'Typ av förfarande' (BT-105) får inte heller vara 'Konkurrenspräglad dialog', 'Innovationspartnerskap'; 'Förhandlat förfarande med föregående meddelande om upphandling/under konkurrens'</entry>
 <entry key="rule|text|R-W5Y-YUF">'Plats för utförande – Geografiskt område' (BT-727-Part) måste innehålla ett värde från kodlistan (other-place-service)</entry>
@@ -3214,6 +3291,7 @@
 <entry key="rule|text|R-W67-ZZ1">'Kriterierna kommer att användas för att välja anbudssökande som bjuds in att delta i det andra steget i förfarandet' (BT-40-Lot) är obligatoriskt när: 'Det finns ett högsta antal anbudssökande som inbjuds att delta i det andra steget i förfarandet' (BT-661-Del) är 'ja' och meddelandet har identifierats som 'Källa till urvalskriterier'.</entry>
 <entry key="rule|text|R-W6N-0Q2">Ett språk måste anges för 'Kompletterande information' (BT-300-Procedure)</entry>
 <entry key="rule|text|R-W70-F9B">'Tekniskt ID för anbudet' (OPT-321-Tender) är inte tillåtet</entry>
+<entry key="rule|text|R-W77-VOF">En eller flera koder för 'Identifierare för tidigare meddelande' (BT-125(i)-Part) används flera gånger.</entry>
 <entry key="rule|text|R-W79-U40">Delanbudsgivare kan inte agera som 'Organisation som ger offlineåtkomst till upphandlingsdokumenten'</entry>
 <entry key="rule|text|R-W7R-5S9">Attribut 'listName' måste finnas for 'En grupp av anbudsgivare som tilldelas ett kontrakt ska anta en viss juridisk form' (BT-761-Lot-List)</entry>
 <entry key="rule|text|R-W8E-8OB">Huvudanbudsgivaren kan inte agera som 'Organisation som tillhandahåller information om det allmänna regelverk för skatter som ska tillämpas på den plats där kontraktet ska genomföras'</entry>
@@ -3277,7 +3355,9 @@
 <entry key="rule|text|R-WTY-2GL">'URL' (BT-124-Part) är inte tillåtet</entry>
 <entry key="rule|text|R-WU0-SUR">'Värde för ett ramavtal inom en grupp – delkontraktets id' (BT-556-NoticeResult) är inte tillåtet</entry>
 <entry key="rule|text|R-WUC-CEM">'Beräknade inkomster som kommer från köparen som meddelade koncessionen' (BT-160-Tender) är obligatoriskt när: 'Tekniskt ID för anbudet' (OPT-321-Tender) är ifylld.</entry>
+<entry key="rule|text|R-WUG-3YV"></entry>
 <entry key="rule|text|R-WUI-CVI">'Elektronisk inlämning' (BT-17-Lot) måste innehålla ett värde från kodlistan (esubmission)</entry>
+<entry key="rule|text|R-WV1-9BB">En eller flera koder för 'Obligatorisk information om underleverantörer' (BT-651-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-WVK-2NX">'Ändpunkt för meddelandeutväxling (URL)' (BT-509-Organization-TouchPoint) är inte tillåtet när: 'Tekniskt ID för kontaktpunkten (TPO-XXX)' (OPT-201-Organization-TouchPoint) fylls inte i</entry>
 <entry key="rule|text|R-WVW-6J2">'Ungefärligt värde på ramavtalen' (BT-1118-NoticeResult) får inte upprepas</entry>
 <entry key="rule|text|R-WW2-LM3">'Motivering till varför elektronisk inlämning inte är möjlig' (BT-19-Lot) är inte tillåtet</entry>
@@ -3303,6 +3383,7 @@
 <entry key="rule|text|R-X5E-5CA">'Köparens rättsliga status' (BT-11-Procedure-Buyer) är inte tillåtet</entry>
 <entry key="rule|text|R-X5I-W0F">'Webbadress' (BT-505-Organization-Company) får inte vara längre än 400 tecken</entry>
 <entry key="rule|text|R-X5K-F36">'Beskrivning' (BT-745-Lot) är inte tillåtet</entry>
+<entry key="rule|text|R-X5L-7IK">En eller flera koder för 'Karaktär på transporttjänster' (OPP-040-Procedure) används flera gånger.</entry>
 <entry key="rule|text|R-X5U-WHH">'Postadress' (BT-5101(c)-Part) får inte vara längre än 400 tecken</entry>
 <entry key="rule|text|R-X5Z-YE6">'Land' (BT-514-Organization-Company) måste innehålla ett värde från kodlistan (country)</entry>
 <entry key="rule|text|R-X64-71L">'Villkor som gäller genomförandet av kontraktet' (BT-70-Lot) får inte vara längre än 6 000 tecken</entry>
@@ -3324,6 +3405,7 @@
 <entry key="rule|text|R-XCI-08U">'Metod som används för att få fram det beräknade värdet för koncessionen' (BT-163-Tender) får endast vara på ett av meddelandets officiella språk</entry>
 <entry key="rule|text|R-XCS-EPU">'Sifferangivelsen är en typ av viktning' (BT-7531-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-XCV-Q2O">'Beskrivning' (BT-24-Lot) är inte tillåtet</entry>
+<entry key="rule|text|R-XCZ-W1A"></entry>
 <entry key="rule|text|R-XDN-62E">Varje hänvisning till ett anbud från (OPT-320-LotResult) måste motsvara ett av de angivna anbuden (OPT-321-Tender)</entry>
 <entry key="rule|text|R-XDW-0OS">'Kontraktets art' (BT-23-Part) är inte tillåtet</entry>
 <entry key="rule|text|R-XE6-BDE">'Tidsfrist för mottagande av anbud' (BT-131(d)-Lot) får inte upprepas</entry>
@@ -3340,6 +3422,7 @@
 <entry key="rule|text|R-XIN-QAK">För ett Resultatmeddelande måste varje Del i meddelandet utan DPS och Ramavtal ha exakt ett tillhörande Delresultat.</entry>
 <entry key="rule|text|R-XJ1-9AH">'Energieffektivitetsmärkning' (BT-812-LotResult) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-XJ1-LLY">'Varaktighet' (OPA-36-Lot-Number) får inte upprepas</entry>
+<entry key="rule|text|R-XK4-A7C">En eller flera koder för 'Kriterier för grön upphandling' (BT-805-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-XKG-C3J">'Grupp med ej offentliggjorda uppgifter' (BT-195-notice) måste innehålla ett värde från kodlistan (undisclosed-data-group)</entry>
 <entry key="rule|text|R-XL0-N2Q">'Meddelandeversion' (BT-757-notice) skall motsvara följande mönster: NoticeVersionID</entry>
 <entry key="rule|text|R-XL4-LC5">'Ytterligare köparkategorier' (BT-111-Lot-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
@@ -3367,6 +3450,7 @@
 <entry key="rule|text|R-XRY-8CI">'Identifierare för en del av det tidigare meddelandet' (BT-1251-Part) är inte tillåtet</entry>
 <entry key="rule|text|R-XSJ-HJS">'Klassificeringstyp' (BT-26(a)-Lot) är inte tillåtet</entry>
 <entry key="rule|text|R-XSU-3GA">'Verksamhetssektor' (OPP-105-Business) får inte ha inledande eller avslutande blanksteg</entry>
+<entry key="rule|text|R-XT2-D3M"></entry>
 <entry key="rule|text|R-XTC-324">'Rättslig grund för förfarandet' (BT-01-notice) måste innehålla ett värde från kodlistan (legal-basis-12)</entry>
 <entry key="rule|text|R-XTO-IX7">Attribut 'listName' måste finnas for 'EED besparingsmetrik' (OPT-081-LotResult-List)</entry>
 <entry key="rule|text|R-XVA-DRD">'En garanti krävs' (BT-751-Lot) måste innehålla ett värde från kodlistan (tender-guarantee-required)</entry>
@@ -3391,6 +3475,7 @@
 <entry key="rule|text|R-Y03-TW0">'Placering som får pris' (BT-44-Lot) får inte upprepas</entry>
 <entry key="rule|text|R-Y08-4SY">'Anbudsgivare' (OPT-300-Tenderer) får inte ha inledande eller avslutande blanksteg</entry>
 <entry key="rule|text|R-Y18-QDF">'Villkor som gäller genomförandet av kontraktet' (BT-70-Lot-Language) måste innehålla ett värde från kodlistan (eu-official-language)</entry>
+<entry key="rule|text|R-Y1J-EJJ">'Identifierare: EU-medel' (BT-5010-Lot) är inte tillåtet när: expression|name|933</entry>
 <entry key="rule|text|R-Y1S-RV1">'Sifferangivelse för tilldelningskriterium' (BT-541-LotsGroup-ThresholdNumber) är obligatoriskt när: 'Beskrivning' - 'Tilldelningskriterium' (BT-540-LotsGroup) är närvarande och 'Sifferangivelse för tilldelningskriterium' – 'Sifferangivelsen är en typ av viktning' (BT-541-LotsGroup-WeightNumber), 'Sifferangivelse för tilldelningskriterium' – 'Sifferangivelsen är en typ av tröskel' (BT-541-LotsGroup-ThresholdNumber) &amp; 'Beskrivning av den metod som ska användas om viktning inte kan uttryckas med kriterierna' (BT-543-LotsGroup) är inte närvarande</entry>
 <entry key="rule|text|R-Y1T-IX7">Attribut 'listName' måste finnas for 'Den upphandlande enhetens verksamhet' (BT-610-Procedure-Buyer-List)</entry>
 <entry key="rule|text|R-Y2N-9QI">'Typ av förfarande' (BT-105-Procedure) måste innehålla ett värde från kodlistan (procedure-type-16)</entry>
@@ -3474,6 +3559,7 @@
 <entry key="rule|text|R-YWS-I8K">'Organisation som tillhandahåller information om skattelagstiftning' (OPT-301-Part-FiscalLegis) får inte upprepas</entry>
 <entry key="rule|text|R-YY1-6NF">Attribut 'listName' måste finnas for 'Kontraktets art' (BT-23-Part-List)</entry>
 <entry key="rule|text|R-Z0J-AVA">'Postadress' (BT-5101(b)-Procedure) får inte vara längre än 400 tecken</entry>
+<entry key="rule|text|R-Z0L-43E">En eller flera koder för 'De språk som kan användas i anbuden eller anbudsansökningarna' (BT-97-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-Z0X-7DD">Om 'Meddelandetyp' (BT-02) är 'Meddelande om upphandlings- eller koncessionstilldelning – förenklat system', måste 'Meddelandets undertyp' (OPP-070) vara 33, 34 eller 35</entry>
 <entry key="rule|text|R-Z10-F9I">'Slutdatum för varaktighet' (BT-537-Part) är inte tillåtet när: 'Startdatum' (BT-536-Part) och 'Varaktighet – annat' (BT-538-Part) är närvarande, eller 'Startdatum' (BT-536-Part) och 'Varaktighet' (BT-36-Part) är närvarande, eller 'Varaktighet – annat' (BT-538-Part) är närvarande och lika med 'Obegränsat'</entry>
 <entry key="rule|text|R-Z16-FZ0">'Identifierare för tidigare meddelande' (BT-125(i)-Lot) är inte tillåtet</entry>
@@ -3499,6 +3585,7 @@
 <entry key="rule|text|R-Z6L-4OI">'Motivering varför viktningen av tilldelningskriterierna inte har uppgetts' (BT-733-LotsGroup) får endast vara på ett av meddelandets officiella språk</entry>
 <entry key="rule|text|R-Z6N-98M">'Titel på prövningen' (BT-788-Review) får inte vara längre än 400 tecken</entry>
 <entry key="rule|text|R-Z76-WVJ">'Beskrivning' (BT-24-LotsGroup) är inte tillåtet</entry>
+<entry key="rule|text|R-Z78-71V">En eller flera koder för 'Program för EU-medel' (BT-7220-Lot) används flera gånger.</entry>
 <entry key="rule|text|R-Z7F-8J9">'Organisation eller specifik kontakt' (OPT-301-Lot-TenderEval-Scheme) måste innehålla ett värde från kodlistan (player-type)</entry>
 <entry key="rule|text|R-Z7I-C3B">'Organisation eller specifik kontakt' (OPT-301-Part-AddInfo-Scheme) måste innehålla ett värde från kodlistan (player-type)</entry>
 <entry key="rule|text|R-Z81-MNC">'Typ' (BT-539-LotsGroup) är inte tillåtet när: Del ID fylls inte i</entry>
@@ -3563,6 +3650,7 @@
 <entry key="rule|text|R-ZRC-29B">'Medlingsorganisation' (OPT-301-Lot-Mediator) skall motsvara följande mönster: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-ZRL-17B">'Plats' (BT-133-Lot) är inte tillåtet när: 'Typ av förfarande' (BT-105-Procedure) är inte 'Öppet'</entry>
 <entry key="rule|text|R-ZSL-9LA">'Beskrivning av den finansiella garantin' (BT-75-Lot) får endast vara på ett av meddelandets officiella språk</entry>
+<entry key="rule|text|R-ZSN-03P">En eller flera koder för 'Identifierare för granskningsansökaren' (BT-808-Review) används flera gånger.</entry>
 <entry key="rule|text|R-ZSO-7ZC">'Den lägsta procentandel av kontraktets värde som leverantören måste lägga ut på underleverantörer' (BT-64-Lot) får inte upprepas</entry>
 <entry key="rule|text|R-ZTB-9VZ">'Kompletterande information' (BT-300-Part) får endast förekomma en gång för varje språk</entry>
 <entry key="rule|text|R-ZTO-4LO">'Förfarandet är påskyndat' (BT-106-Procedure) får inte ha inledande eller avslutande blanksteg</entry>

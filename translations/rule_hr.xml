@@ -87,6 +87,7 @@
 <entry key="rule|text|R-0G3-D6Y">'Vrijednost najniže prihvatljive ponude' (BT-710-LotResult) nije dopušten</entry>
 <entry key="rule|text|R-0GM-5FO">'Obrazloženje' (BT-755-Lot) mora biti prisutno na svim službenim jezicima obavijesti</entry>
 <entry key="rule|text|R-0GM-R5N">'Poštanski broj' (OPP-111-Business) nije dopušten</entry>
+<entry key="rule|text|R-0H4-QFU"></entry>
 <entry key="rule|text|R-0HL-B80">'Obrazloženje ograničavanja pristupa određenoj dokumentaciji o nabavi' (BT-707-Part) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-0HZ-AFS">'Internet' (BT-505-Organization-Company) mora biti u skladu sa sljedećim uzorkom: URL</entry>
 <entry key="rule|text|R-0IU-8M5">'Opis izmjena' (BT-202-Contract) nije dopušten</entry>
@@ -146,6 +147,7 @@
 <entry key="rule|text|R-0Y6-N76">Jezik mora biti određen za 'Opis metode koja se primjenjuje ako se ponderiranje ne može izraziti na temelju kriterija' (BT-543-Lot)</entry>
 <entry key="rule|text|R-0YR-FA4">'Identifikator postupka pravne zaštite (preispitivanja)' (BT-784-Review) je obvezan, kada: 'Zahtjev za pravnu zaštitu (preispitivanje) ili s tim povezana odluka' (BT-783-Review) je prisutno i je 'Odluka' i zahtjev nije povučen.</entry>
 <entry key="rule|text|R-0Z2-68K">'Poštanska adresa' (BT-510(c)-Business) ne može se ponoviti</entry>
+<entry key="rule|text|R-0Z4-8N4">Jedan ili više kodova za 'Jezici na kojima je dokumentacija o nabavi službeno dostupna' (BT-708-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-0ZY-V9H">Atribut 'listName' treba biti prisutan za 'Broj je granična vrijednost' (BT-5423-Lot-List)</entry>
 <entry key="rule|text|R-104-8VP">'Dodatne pojedinosti o financijskim sredstvima EU-a' (BT-6110-Contract) ne smije biti duže od 6.000 znakova</entry>
 <entry key="rule|text|R-10E-FFV">'Važnost ključne imovine na raspolaganju u odnosu na ukupnu imovinu potrebnu za pružanje javnih usluga' (OPP-022-Contract) nije dopušten</entry>
@@ -161,6 +163,7 @@
 <entry key="rule|text|R-14R-QXL">'Datum izmjene dokumentacije o nabavi' (BT-718-notice) nije dopušten</entry>
 <entry key="rule|text|R-14S-7S9">'Naziv' (BT-632-Part) nije dopušten</entry>
 <entry key="rule|text|R-14S-N55">'Organizacija za postupke mirenja' (OPT-301-Part-Mediator) ne smije imati vodeće ili završne praznine</entry>
+<entry key="rule|text|R-153-S0E">Jedan ili više kodova za 'Pristup smanjenju utjecaja na okoliš' (BT-774-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-158-J5V">'Dodatne informacije o visini isplata u okviru ponude' (BT-780-Tender) nije dopušten</entry>
 <entry key="rule|text|R-15A-IUM">'EED popis (stavka)' (BT-811(b)-Lot) nije dopušten, kada: 'EED primjenjivo' (BT-810) nije 'da'</entry>
 <entry key="rule|text|R-15W-Y6A">'Organizacija ili specifična kontaktna točka' (OPT-301-Part-FiscalLegis-Scheme) mora sadržavati vrijednost iz popisa oznaka (player-type)</entry>
@@ -233,8 +236,8 @@
 <entry key="rule|text|R-1T6-VI9">Atribut 'listName' treba biti prisutan za 'Potreban je sporazum o povjerljivosti podataka' (BT-801-Lot-List)</entry>
 <entry key="rule|text|R-1U4-4EB">Jezik mora biti određen za 'Službeno ime' (BT-500-Organization-Company)</entry>
 <entry key="rule|text|R-1V9-T0T">'Opis' (BT-122-Lot) može biti prisutno samo jednom za svaki jezik</entry>
-<entry key="rule|text|R-1VD-2C8">Ako je 'Pravna osnova' (BT-01) 'Direktiva 2014/24/EU', a 'Vrsta obavijesti' (BT-02) je 'Obavijest o nadmetanju ili koncesiji – standardni režim' i 'Vrsta postupka' (BT-105) je 'Natjecateljski dijalog', onda 'Minimalan broj natjecatelja koji će biti pozvani u drugu fazu postupka' (BT-50) mora biti veće od dva</entry>
 <entry key="rule|text|R-1W7-XBJ">'Poštanska adresa' (BT-5101(c)-Procedure) nije dopušten</entry>
+<entry key="rule|text|R-1XE-15L">Jedan ili više kodova za 'Naziv projekta ili programa koji financira EU' (BT-722-Contract) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-1XJ-7IU">'Varijante' (BT-63-Lot) nije dopušten</entry>
 <entry key="rule|text|R-1Y2-6KV">Jezik mora biti određen za 'Pretežiti razlozi koji se odnose na javni interes' (BT-688-LotResult)</entry>
 <entry key="rule|text|R-1Y2-7ZG">'Obrazloženje' (BT-755-Lot) može biti prisutno samo jednom za svaki jezik</entry>
@@ -258,6 +261,7 @@
 <entry key="rule|text|R-285-4TL">Jezik mora biti određen za 'Opis' (BT-24-Part)</entry>
 <entry key="rule|text|R-28H-BDZ">'Poštanska adresa' (BT-5101(b)-Lot) ne smije biti duže od 400 znakova</entry>
 <entry key="rule|text|R-28H-LGE">'Skupina grupâ' (BT-137-LotsGroup) nije dopušten</entry>
+<entry key="rule|text|R-295-V9H">'Glavna klasifikacija' (BT-262-Part) i 'Dodatna klasifikacija' (BT-263-Part) moraju biti različiti</entry>
 <entry key="rule|text|R-29H-VTU">'Ponude su rangirane' (BT-1711-Tender) ne može se ponoviti</entry>
 <entry key="rule|text|R-29Q-MU1">'Broj je granična vrijednost' (BT-7532-Lot) nije dopušten, kada: 'Na kriterijima će se temeljiti odabir natjecatelja koji će biti pozvani u drugu fazu postupka' (BT-40) nije 'da' ili 'Broj je ponder' (BT-7531) je popunjeno</entry>
 <entry key="rule|text|R-29Q-XK8">'Potrošnja energije u kWh/godini' (BT-813-LotResult) nije dopušten</entry>
@@ -276,9 +280,11 @@
 <entry key="rule|text|R-2DL-YLF">'Tehnički ID primljene ponude' (OPT-320-LotResult) je obvezan, kada: 'Rezultati grupa' je popunjen i ponuda za grupu pokrivenu 'Rezultati postupka za grupe' je popunjena i ponuda je popunjena i grupa je specificirana za 'Rezultati postupka za grupe' i natjecanje nije u tijeku.</entry>
 <entry key="rule|text|R-2E3-963">'Tehnički ID primljene ponude' (OPT-320-LotResult) nije dopušten, kada: Nema LotResult, ili nema natječaja za partiju pokrivenu LotResultom i nema natječaja za nijednu grupu partija koja bi sadržavala partiju LotResulta, ili nema natječaja i nijedna partija nije specificirana za LotResult</entry>
 <entry key="rule|text|R-2EH-UCI">'Javna nabava obuhvaćena je područjem primjene Direktive 2009/33/EZ Europskog parlamenta i Vijeća (Direktiva o čistim vozilima)' (BT-717-Lot) ne može se ponoviti</entry>
+<entry key="rule|text|R-2EK-PWS">Jedan ili više kodova za 'Oznaka uvjeta ugovora' (OPP-030-Tender) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-2EZ-KXZ">'Popis imovine koja se koristi za pružanje javnih usluga' (OPP-021-Contract-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-2F3-U3P">'Tehnički ID organizacije (ORG-XXX)' (OPT-200-Organization-Company) je obvezan</entry>
 <entry key="rule|text|R-2FQ-K21">'URL obavijesti' (OPP-122-Business) mora biti u skladu sa sljedećim uzorkom: URL</entry>
+<entry key="rule|text|R-2G2-JZV"></entry>
 <entry key="rule|text|R-2GG-ETL">'Dinamički sustav nabave je obustavljen' (BT-119-LotResult) ne može se ponoviti</entry>
 <entry key="rule|text|R-2GJ-U0Q">'Naziv' (BT-734-LotsGroup) nije dopušten, kada: 'Opis' (BT-540-LotsGroup) nije popunjeno</entry>
 <entry key="rule|text|R-2GK-01L">'Broj kriterija za dodjelu' (BT-541-Lot-FixedNumber) ne može se ponoviti</entry>
@@ -311,6 +317,7 @@
 <entry key="rule|text|R-2MU-56X">'Javna nabava inovativnih rješenja' (BT-776-Lot) mora sadržavati vrijednost iz popisa oznaka (innovative-acquisition)</entry>
 <entry key="rule|text|R-2NO-W3R">'Primjenjivo prekogranično pravo' (BT-09(a)-Procedure) nije dopušten</entry>
 <entry key="rule|text|R-2O2-GZ5">'Vrijednost najniže prihvatljive ponude' (BT-710-LotResult) mora biti pozitivan.</entry>
+<entry key="rule|text|R-2O7-OSL">Jedan ili više kodova za 'Identifikator ponude za ugovor' (BT-3202-Contract) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-2O9-U3M">'Poštanska adresa' (BT-5101(a)-Lot) nije dopušten</entry>
 <entry key="rule|text|R-2OT-STD">'Članovi ocjenjivačkog suda' (BT-46-Lot) nije dopušten</entry>
 <entry key="rule|text|R-2OX-PDZ">'Grad' (BT-513-Organization-TouchPoint) nije dopušten, kada: 'Zemlja' (BT-514-Organization-TouchPoint) nije popunjeno</entry>
@@ -360,6 +367,7 @@
 <entry key="rule|text|R-34C-A09">'Datum odabira pobjednika' (BT-1451-Contract) je obvezan, kada: 'Tehnički ID ugovora' (OPT-316-Contract) je popunjen.</entry>
 <entry key="rule|text|R-34M-B6S">'Trajanje' (OPA-36-Lot-Number) nije dopušten, kada: 'Datum početka' i 'Datum završetka trajanja' (BT-536-Lot, BT-537-Lot) su prisutni, ili 'Trajanje – ostalo' (BT-538-Lot) je prisutan</entry>
 <entry key="rule|text|R-34S-B3C">Atribut 'listName' treba biti prisutan za 'Vrsta klasifikacije' (BT-26(a)-Part)</entry>
+<entry key="rule|text|R-350-LF0">Jedan ili više kodova za 'Socijalni cilj koji se promiče' (BT-775-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-35B-HO0">'Pobjednik je uvršten na uređeno tržište' (BT-746-Organization) nije dopušten, kada: Organizacija nije ponuditelj niti podugovaratelj</entry>
 <entry key="rule|text|R-35C-UQS">'Vrijednost svih ugovora dodijeljenih u ovoj obavijesti' (BT-161-NoticeResult) nije dopušten, kada: Ovo je okvirni ugovor</entry>
 <entry key="rule|text|R-35J-TJD">'Trajanje ugovora produljuje se zbog ključne imovine potrebne za pružanje usluge' (OPP-020-Contract) ne može se ponoviti</entry>
@@ -398,6 +406,7 @@
 <entry key="rule|text|R-3GR-OJ4">'Datum registracije' (OPP-113-Business-European) je obvezan, kada: 'Registracijski broj' (BT-501-Business-European) je popunjen.</entry>
 <entry key="rule|text|R-3GY-WF2">'Vrijednost za skupinu u okvirnom sporazumu – identifikatori grupa' (BT-556-NoticeResult) mora biti u skladu sa sljedećim uzorkom: GroupID</entry>
 <entry key="rule|text|R-3I3-VGQ">'Interna identifikacijska oznaka' (BT-22-Part) ne smije imati vodeće ili završne praznine</entry>
+<entry key="rule|text|R-3I6-C4A"></entry>
 <entry key="rule|text|R-3I9-81L">'Odluka ocjenjivačkog suda obvezujuća je za kupca' (BT-42-Lot) je obvezan</entry>
 <entry key="rule|text|R-3IA-EGN">'Opis cilja u pogledu kvalitete' (OPT-072-Lot) je obvezan</entry>
 <entry key="rule|text|R-3IO-5VP">'Pravna osnova postupka' (BT-01-notice) mora sadržavati vrijednost iz popisa oznaka (legal-basis-24)</entry>
@@ -408,6 +417,7 @@
 <entry key="rule|text|R-3K4-290">'Ponovno procijenjena vrijednost okvirnih sporazuma unutar skupine grupa' (BT-1561-NoticeResult) mora biti u skladu sa sljedećim uzorkom: AmountValue</entry>
 <entry key="rule|text|R-3KK-ZDO">'Poštanska adresa' (BT-5101(a)-Part) nije dopušten, kada: 'Grad' (BT-5131) nije popunjeno</entry>
 <entry key="rule|text|R-3L8-M5E">'EED popis (stavka)' (BT-811(b)-LotResult) mora sadržavati vrijednost iz popisa oznaka (energy-efficiency-item)</entry>
+<entry key="rule|text|R-3LC-YYC">Jedan ili više kodova za 'Tip vozila:' (OPT-155-LotResult) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-3LL-3UB"></entry>
 <entry key="rule|text|R-3M1-VOG">'Oznaka obrazloženja neobjavljivanja' (BT-197-notice) ne može se ponoviti</entry>
 <entry key="rule|text|R-3M4-NKV">'Poštanska adresa' (BT-510(b)-Business) ne može se ponoviti</entry>
@@ -440,13 +450,13 @@
 <entry key="rule|text|R-3VW-WVH">'Faks' (BT-739-Business) nije dopušten</entry>
 <entry key="rule|text|R-3W3-QW6">'E-pošta' (BT-506-Organization-Company) ne može se ponoviti</entry>
 <entry key="rule|text|R-3W4-5AQ">'Organizacija koja pruža informacije o radnom zakonodavstvu' (OPT-301-Lot-EmployLegis) ne smije imati vodeće ili završne praznine</entry>
-<entry key="rule|text|R-3W6-9F2">Ako je 'Pravna osnova' (BT-01) 'Direktiva 2009/81/EZ', 'Postupak je ubrzan' (BT-106) može biti 'Da' samo ako je 'Vrsta postupka' (BT-105) 'Ograničen' ili 'Pregovarački s prethodnom objavom poziva na nadmetanje / natjecateljski uz pregovore'</entry>
 <entry key="rule|text|R-3WI-XVA">'Opis' (BT-24-LotsGroup) ne smije biti duže od 6.000 znakova</entry>
 <entry key="rule|text|R-3X8-HHT">'Pristup smanjenju utjecaja na okoliš' (BT-774-Lot) nije dopušten</entry>
 <entry key="rule|text|R-3XL-C0F">'Popis imovine koja se koristi za pružanje javnih usluga' (OPP-021-Contract) je obvezan, kada: 'Trajanje ugovora produljuje se zbog ključne imovine potrebne za pružanje usluge' (OPP-020-Contract) je 'da'.</entry>
 <entry key="rule|text|R-3Y1-TWR">'Rang ponude' (BT-171-Tender) ne može se ponoviti</entry>
 <entry key="rule|text|R-3Y4-YQD">'Broj je granična vrijednost' (BT-7532-Lot) mora sadržavati vrijednost iz popisa oznaka (number-threshold)</entry>
 <entry key="rule|text|R-3Y4-ZYH">'Središnje tijelo za nabavu koje dodjeljuje javne ugovore ili sklapa okvirne sporazume za radove, robu ili usluge namijenjene drugim kupcima' (OPP-051-Organization) nije dopušten, kada: Organizacija nije 'Kupac'</entry>
+<entry key="rule|text|R-3Y9-519">Jedan ili više kodova za 'ID dokumenta nabave' (OPT-140-Part) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-3YH-YR3">'Rezervirano sudjelovanje' (BT-71-Part) ne može se ponoviti</entry>
 <entry key="rule|text|R-3YP-47W">Svaki pružatelj informacija o zakonodavstvu o zapošljavanju za grupu (OPT-301-Lot-EmployLegis) ili dio (OPT-301-Part-EmployLegis)mora odgovarati jednoj od definiranih organizacija (OPT-200-Organization-Company), druge kontaktne točke (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-3YY-P60">Atribut 'listName' treba biti prisutan za 'Ugovor se mora izvršiti u okviru programa zaštićenih radnih mjesta' (BT-736-Part-List)</entry>
@@ -496,6 +506,7 @@
 <entry key="rule|text|R-4ER-YWA">'Informacije o dokumentima s ograničenim pristupom dostupne su ovdje' (BT-615-Lot) ne može se ponoviti</entry>
 <entry key="rule|text|R-4FB-BWG">Vrijednost 'Približna vrijednost okvirnih sporazuma' (BT-1118) mora biti jednaka zbroju vrijednosti 'Ponovno procijenjena vrijednost okvirnog sporazuma' (BT-660)</entry>
 <entry key="rule|text|R-4FO-VSV">'Grad' (BT-513-Business) nije dopušten</entry>
+<entry key="rule|text|R-4HG-Z5F">Jedan ili više kodova za 'Zemlja podrijetla proizvoda ili usluge' (BT-191-Tender) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-4HS-L2D">'Dodatne informacije' (BT-728-Procedure-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-4HU-JGJ">Atribut 'listName' treba biti prisutan za 'Obvezno navođenje podugovaranja' (BT-651-Lot-List)</entry>
 <entry key="rule|text|R-4HZ-RTR">'Dodatne informacije' (OPP-130-Business) nije dopušten</entry>
@@ -544,6 +555,7 @@
 <entry key="rule|text|R-4Z3-VLE">'Organizacija koja osigurava izvanmrežni pristup dokumentaciji o nabavi' (OPT-301-Lot-DocProvider) nije dopušten</entry>
 <entry key="rule|text|R-4ZM-110">'Obrazloženje trajanja okvirnog sporazuma' (BT-109-Lot-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-4ZO-KIE">'Dodatne informacije' (OPP-130-Business) mora biti prisutno na svim službenim jezicima obavijesti</entry>
+<entry key="rule|text|R-4ZT-6BK">Jedan ili više kodova za 'Cilj strateške nabave' (BT-06-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-4ZU-5UE">Svaki potpisnik ugovora (OPT-300) mora odgovarati jednoj od definiranih organizacija (OPT-200)</entry>
 <entry key="rule|text|R-500-PG2">'Identifikator odjeljka obavijesti o pravnoj zaštiti (preispitivanju)' (BT-786-Review) mora biti u skladu sa sljedećim uzorkom: AnySectionIdentifier</entry>
 <entry key="rule|text|R-506-DAW">'Glavni razlog promjene' (BT-140-notice) ne može se ponoviti</entry>
@@ -579,6 +591,7 @@
 <entry key="rule|text|R-5CF-VJC">'Poštanska adresa' (BT-5101(c)-Part) ne može se ponoviti</entry>
 <entry key="rule|text|R-5CL-CSZ">Jezik mora biti određen za 'Dodatne pojedinosti o financijskim sredstvima EU-a' (BT-6110-Contract)</entry>
 <entry key="rule|text|R-5DD-4SZ">'Veličina gospodarskog subjekta' (BT-165-Organization-Company) nije dopušten, kada: Organizacija nije ponuditelj niti podugovaratelj</entry>
+<entry key="rule|text|R-5DY-WRA">Jedan ili više kodova za 'ID dokumenta nabave' (OPT-140-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-5EF-TOW">'Tehnički ID ugovora' (OPT-316-Contract) je obvezan, kada: 'Status odabira pobjednika' (BT-142-LotResult) je 'Odabran je najmanje jedan pobjednik.'.</entry>
 <entry key="rule|text|R-5ES-NF4">'Kazne zbog manjkavosti u provedbi ponude' (BT-782-Tender) ne može se ponoviti</entry>
 <entry key="rule|text|R-5EZ-3OO">'Datum promjene dokumentacije javne nabave' (BT-719-notice) nije dopušten, kada: Indikator 'Dokumenti o nabavi su promijenjeni' (BT-718-notice) nije 'da'</entry>
@@ -643,6 +656,7 @@
 <entry key="rule|text|R-62V-ADZ">'Dodatne informacije' (BT-728-Lot) nije dopušten, kada: 'Mjesto izvršenja – Geografski opseg' (BT-727) i 'Zemlja' (BT-5141) nisu popunjeni</entry>
 <entry key="rule|text|R-63K-USI">Jezik mora biti određen za 'Opis izmjena' (BT-202-Contract)</entry>
 <entry key="rule|text|R-640-0AA">'Količina energetske učinkovitosti' (BT-815-LotResult) nije dopušten</entry>
+<entry key="rule|text|R-641-FPR">Jedan ili više kodova za 'Organizacija koja potpisuje ugovor' (OPT-300-Contract-Signatory) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-647-E7M">'Rok za primitak iskaza interesa' (BT-630(t)-Lot) je obvezan</entry>
 <entry key="rule|text|R-64H-NE2">'Primjenjivo prekogranično pravo' (BT-09(a)-Procedure) ne može se ponoviti</entry>
 <entry key="rule|text|R-658-4VI">'Vrsta postupka' (BT-105-Procedure) mora sadržavati vrijednost iz popisa oznaka (procedure-type-30)</entry>
@@ -724,6 +738,7 @@
 <entry key="rule|text|R-6UU-FG6">'Ugovor se dodjeljuje u sklopu okvirnog sporazuma' (BT-768-Contract) ne može se ponoviti</entry>
 <entry key="rule|text|R-6VL-8OH">'Organizacija iz čijih se proračunskih sredstava plaća ugovor' (OPT-301-LotResult-Financing) ne može se ponoviti</entry>
 <entry key="rule|text|R-6VL-B10">'Mjesto' (BT-133-Lot) može biti samo na jednom od službenih jezika obavijesti</entry>
+<entry key="rule|text|R-6VN-7BL">Jedan ili više kodova za 'Vrsta odluke o pravnoj zaštiti (preispitivanju)' (BT-790-Review) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-6W0-3H4">'Središnje tijelo za nabavu koje dodjeljuje javne ugovore ili sklapa okvirne sporazume za radove, robu ili usluge namijenjene drugim kupcima' (OPP-051-Organization) ne može se ponoviti</entry>
 <entry key="rule|text|R-6X2-5OH">'Kontaktna točka' (BT-502-Organization-TouchPoint) ne može se ponoviti</entry>
 <entry key="rule|text|R-6X3-JH6">'Pristup nekim dokumentima javne nabave je ograničen' (BT-14-Part) ne smije imati vodeće ili završne praznine</entry>
@@ -744,6 +759,7 @@
 <entry key="rule|text|R-738-QV9">'Pravna osnova postupka' (BT-01-notice) mora sadržavati vrijednost iz popisa oznaka (legal-basis-25)</entry>
 <entry key="rule|text|R-73S-7UE">'Datum završetka trajanja' (BT-537-Part) nije dopušten</entry>
 <entry key="rule|text|R-745-0Q8">'Dodatne informacije o sporazumu o povjerljivosti podataka' (BT-802-Lot-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
+<entry key="rule|text|R-74D-21G"></entry>
 <entry key="rule|text|R-74M-HPF">'Dodatne informacije' (BT-45-Lot) može biti prisutno samo jednom za svaki jezik</entry>
 <entry key="rule|text|R-74W-QKQ">'Obrazloženje ograničavanja pristupa određenoj dokumentaciji o nabavi' (BT-707-Lot) je obvezan, kada: 'Pristup nekim dokumentima javne nabave je ograničen' (BT-14-Lot) je ograničeno.</entry>
 <entry key="rule|text|R-759-611">'Vrsta postupka' (BT-105-Procedure) mora sadržavati vrijednost iz popisa oznaka (procedure-type-e3)</entry>
@@ -759,12 +775,12 @@
 <entry key="rule|text|R-78U-RA4">Jezik mora biti određen za 'Službeno ime' (BT-500-Organization-TouchPoint)</entry>
 <entry key="rule|text|R-78W-5KF">'Vrsta odluke o pravnoj zaštiti (preispitivanju)' (BT-790-Review) mora sadržavati vrijednost iz popisa oznaka (review-decision-type)</entry>
 <entry key="rule|text|R-799-RVG">'Organizacija koja osigurava izvanmrežni pristup dokumentaciji o nabavi' (OPT-301-Part-DocProvider) ne može se ponoviti</entry>
-<entry key="rule|text|R-79L-GAQ">Ako je 'Pravna osnova' (BT-01) 'Direktiva 2014/24/EU', a 'Vrsta obavijesti' (BT-02) je 'Obavijest o nadmetanju ili koncesiji – standardni režim' i 'Vrsta postupka' (BT-105) je 'Pregovarački s prethodnom objavom poziva na nadmetanje / natjecateljski uz pregovore', onda 'Minimalan broj natjecatelja koji će biti pozvani u drugu fazu postupka' (BT-50) mora biti veće od dva</entry>
 <entry key="rule|text|R-79N-L1C">'Identifikator izmijenjenog ugovora' (BT-1501(c)-Contract) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-7A3-68C">'Vrsta postupka' (BT-105-Procedure) mora sadržavati vrijednost iz popisa oznaka (procedure-type-e5)</entry>
 <entry key="rule|text|R-7A6-0LY">'Maksimalna vrijednost okvirnog sporazuma' (BT-709-LotResult) mora biti pozitivan.</entry>
 <entry key="rule|text|R-7AA-KT0">'Maksimalna vrijednost okvirnog sporazuma unutar skupine grupâ' (BT-157-LotsGroup-Currency) mora sadržavati vrijednost iz popisa oznaka (currency)</entry>
 <entry key="rule|text|R-7AV-ICK">'Obrazloženje izravne dodjele ugovora' (BT-136-Procedure) ne smije imati vodeće ili završne praznine</entry>
+<entry key="rule|text|R-7BG-GRQ"></entry>
 <entry key="rule|text|R-7BI-C5C">'Rok za podnošenje zahtjeva za dodatne informacije' (BT-13(d)-Part) ne može se ponoviti</entry>
 <entry key="rule|text|R-7BN-OH2">'Svaki ugovor o uslugama nakon natječaja bit će dodijeljan jednom od pobjednika natječaja' (BT-41-Lot) ne može se ponoviti</entry>
 <entry key="rule|text|R-7C4-XPJ">'Tip vozila:' (OPT-155-LotResult) nije dopušten</entry>
@@ -849,24 +865,27 @@
 <entry key="rule|text|R-82H-T1S">'Identifikacijska oznaka obavijesti' (BT-701-notice) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-83Q-579">'Vrsta postupka' (BT-105-Procedure) mora sadržavati vrijednost iz popisa oznaka (procedure-type-13)</entry>
 <entry key="rule|text|R-83S-MQM">'Poštanski broj' (BT-5121-Lot) nije dopušten</entry>
+<entry key="rule|text|R-83T-R62">'Glavna klasifikacija' (BT-262-Procedure) i 'Dodatna klasifikacija' (BT-263-Procedure) moraju biti različiti</entry>
 <entry key="rule|text|R-84B-NYP">'Vrsta postupka' (BT-105-Procedure) ne može se ponoviti</entry>
 <entry key="rule|text|R-84F-J20">'Dodatne informacije' (BT-728-Part) može biti prisutno samo jednom za svaki jezik</entry>
+<entry key="rule|text|R-84J-H6Z">Jedan ili više kodova za 'Jezici na kojima je dokumentacija o nabavi (ili njezin dio) neslužbeno dostupna' (BT-737-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-84K-WUG">Sve postojeće 'Ostale kontaktne točke' moraju biti povezane s barem jednom od sljedećih uloga ili poduloga: 'Organizacija koja pruža dodatne informacije o postupku javne nabave'; 'Organizacija koja osigurava izvanmrežni pristup dokumentaciji o nabavi'; 'Organizacija koja pruža informacije o općem regulatornom okviru u vezi sa zaštitom radnog mjesta i radnih uvjeta primjenjivom u mjestu u kojem se ugovor treba izvršiti'; 'Organizacija koja pruža informacije o općem regulatornom okviru u vezi sa zaštitom okoliša primjenjivom u mjestu u kojem se ugovor treba izvršiti'; 'Organizacija koja pruža informacije o općem regulatornom okviru u vezi s porezima primjenjivom u mjestu u kojem se ugovor treba izvršiti'; 'Organizacija za postupke mirenja'; 'Organizacija koja pruža više informacija o postupcima preispitivanja (pravne zaštite)'; 'Organizacija za preispitivanje (pravnu zaštitu)', 'Organizacija koja obrađuje ponude', 'Organizacija koja obrađuje zahtjeve za sudjelovanje'; 'Tijelo za pravnu zaštitu (preispitivanje)'; podnositelj zahtjeva za reviziju</entry>
 <entry key="rule|text|R-84P-BQY">'Maksimalna vrijednost okvirnih sporazuma unutar te skupine grupa' (BT-156-NoticeResult) nije dopušten, kada: 'Vrijednost za skupinu u okvirnom sporazumu – identifikatori grupa' (BT-557) nije popunjeno</entry>
 <entry key="rule|text|R-84V-U4G">'Dodatne informacije' (BT-728-Procedure) može biti samo na jednom od službenih jezika obavijesti</entry>
 <entry key="rule|text|R-853-P13">'Organizacija ili specifična kontaktna točka' (OPT-301-Lot-AddInfo-Scheme) mora sadržavati vrijednost iz popisa oznaka (player-type)</entry>
 <entry key="rule|text|R-85F-07E">Sve vrijednosti redoslijeda važnosti u 'Broj kriterija za dodjelu' (BT-541) moraju biti različite</entry>
 <entry key="rule|text|R-85G-XN1">'EED mjera potrošnje' (OPT-080-LotResult) je obvezan, kada: 'EED popis' (Osnova) (BT-811(a)-LotResult) postoji i nije postavljeno na 'Oznaka energetske učinkovitosti'.</entry>
+<entry key="rule|text|R-85H-DNU">Jedan ili više kodova za 'Dodatna priroda ugovora' (BT-531-Procedure) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-85N-D68">'Dodatne informacije' (BT-45-Lot) nije dopušten, kada: 'Vrsta postupka' (BT-105) nije 'Partnerstvo za inovacije' ili 'Natjecateljski dijalog'</entry>
 <entry key="rule|text|R-860-JT7">'Šifra za raspodjelu prihoda od prodaje ulaznica' (OPP-035-Tender) je obvezan</entry>
 <entry key="rule|text|R-862-4Q8">'Obavijest koja je stvorila okvirni sporazum' (OPT-100-Contract) ne može se ponoviti</entry>
 <entry key="rule|text|R-869-ZE9">'URL postupka pravne zaštite (preispitivanja)' (BT-794-Review) mora biti u skladu sa sljedećim uzorkom: URL</entry>
 <entry key="rule|text|R-86R-H9G">'Poštanska adresa' (BT-5101(b)-Procedure) nije dopušten</entry>
-<entry key="rule|text|R-875-79B">Ako je 'Pravna osnova' (BT-01) 'Direktiva 2014/25/EU', 'Postupak je ubrzan' (BT-106) može biti 'Da' samo ako je 'Vrsta postupka' (BT-105) 'Otvoren', 'Ograničen', 'Pregovarački s prethodnom objavom poziva na nadmetanje / natjecateljski uz pregovore' ili 'Natjecateljski dijalog'</entry>
 <entry key="rule|text|R-87J-1YY">'Tehnički ID ugovora' (OPT-316-Contract) je obvezan, kada: 'Identifikacijska oznaka ugovora' (BT-150-Contract) postoji.</entry>
 <entry key="rule|text|R-87T-C2A">Svaki primatelj ponude (OPT-301-Lot-TenderReceipt) ili (OPT-301-Part-TenderReceipt)mora odgovarati jednoj od definiranih organizacija(OPT-200-Organization-Company), druge kontaktne točke (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-88C-ZK4">'Organizacija koja pruža informacije o poreznom zakonodavstvu' (OPT-301-Part-FiscalLegis) mora biti u skladu sa sljedećim uzorkom: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-88T-RD6">'Vrsta pravnog lijeka zatraženog u postupku pravne zaštite (preispitivanja)' (BT-792-Review) nije dopušten, kada: 'Zahtjev za pravnu zaštitu (preispitivanje) ili s tim povezana odluka' (BT-783-Review) nije prisutan ili je 'Odluka' i 'Vrsta odluke o pravnoj zaštiti (preispitivanju)' (BT-790-Review) nije ni 'Prihvaćeno' ni 'Ostalo'</entry>
+<entry key="rule|text|R-896-2QY"></entry>
 <entry key="rule|text|R-89L-YUS">'Identifikacijska oznaka postupka' (BT-04-notice) ne može se ponoviti</entry>
 <entry key="rule|text|R-8AH-0G7">'Naknada za podnošenje zahtjeva za pravnu zaštitu (preispitivanje)' (BT-795-Review) ne može se ponoviti</entry>
 <entry key="rule|text|R-8AP-SSJ">'Rok za podnošenje zahtjeva za dodatne informacije' (BT-13(d)-Lot) ne može se ponoviti</entry>
@@ -896,7 +915,9 @@
 <entry key="rule|text|R-8JD-5LS">'Tehnički ID primljene ponude' (OPT-320-LotResult) ne može se ponoviti</entry>
 <entry key="rule|text|R-8JJ-Q1A">'Vrsta odluke o pravnoj zaštiti (preispitivanju)' (BT-790-Review) nije dopušten, kada: 'Zahtjev za pravnu zaštitu (preispitivanje) ili s tim povezana odluka' (BT-783-Review) nije prisutan ili nije 'Odluka' ili je zahtjev povučen</entry>
 <entry key="rule|text|R-8JW-OE9">'Na kriterijima će se temeljiti odabir natjecatelja koji će biti pozvani u drugu fazu postupka' (BT-40-Lot) mora sadržavati vrijednost iz popisa oznaka (indicator)</entry>
+<entry key="rule|text|R-8KH-1QO">Jedan ili više kodova za 'Organizacija iz čijih se proračunskih sredstava plaća ugovor' (OPT-301-LotResult-Financing) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-8KH-I9M">'Opis' (BT-95-Lot-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
+<entry key="rule|text|R-8KP-ERJ"></entry>
 <entry key="rule|text|R-8KU-E0U">'Prevladavajuća uporaba imovine' (OPP-023-Contract) nije dopušten</entry>
 <entry key="rule|text|R-8KZ-KRB">'Rok za zaprimanje ponuda' (BT-131(d)-Lot) mora biti u skladu sa sljedećim uzorkom: Date</entry>
 <entry key="rule|text|R-8LF-NTW">'Zemlja' (BT-514-Organization-TouchPoint) nije dopušten</entry>
@@ -974,6 +995,7 @@
 <entry key="rule|text|R-9E1-MVH">'Dio' (BT-137-Part) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-9E5-1EA">'Ušteda energije u kWh/godini' (BT-814-LotResult) nije dopušten</entry>
 <entry key="rule|text|R-9F0-Z1E">'Datum odabira pobjednika' (BT-1451-Contract) ne može se ponoviti</entry>
+<entry key="rule|text|R-9FQ-A49">Jedan ili više kodova za 'Identifikacijska oznaka prethodne obavijesti' (BT-125(i)-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-9GQ-TQS">'Priroda ugovora' (BT-23-Lot) mora sadržavati vrijednost iz popisa oznaka (contract-nature)</entry>
 <entry key="rule|text|R-9HD-DIN">'Poštanska adresa' (BT-5101(a)-Procedure) nije dopušten, kada: 'Grad' (BT-5131) nije popunjeno</entry>
 <entry key="rule|text|R-9HT-GF5">'Vrsta zaprimljenih ponuda ili zahtjeva' (BT-760-LotResult) nije dopušten, kada: Vrijednost odabrana za 'Status odabira pobjednika' (BT-142-LotResult) jednaka je 'Pobjednik još nije odabran, ali natječaj je još uvijek u tijeku.', ili vrijednost odabrana za 'Status odabira pobjednika' (BT-142-LotResult) jednaka je 'Pobjednik nije odabran i natječaj je zatvoren.' i 'Razlog zbog kojeg nije odabran pobjednik' (BT-144-LotResult) jednaka je 'Nisu zaprimljene ponude, zahtjevi za sudjelovanje ili projekti'</entry>
@@ -985,6 +1007,7 @@
 <entry key="rule|text|R-9KB-RN0">'Drugo obrazloženje' (BT-135-Procedure) nije dopušten, kada: 'Obrazloženje izravne dodjele ugovora' (BT-136-Result) je popunjeno</entry>
 <entry key="rule|text|R-9KO-YP7">'Tehnički ID ponude' (OPT-321-Tender) je obvezan, kada: Za barem jednu je grupu sklopljen ugovor</entry>
 <entry key="rule|text|R-9KT-03L">'Pružatelj usluga javne nabave' (OPT-300-Procedure-SProvider) ne može se ponoviti</entry>
+<entry key="rule|text|R-9KT-CGL"></entry>
 <entry key="rule|text|R-9LD-OGW">Atribut 'listName' treba biti prisutan za 'Mjere stranih subvencija' (BT-682-Tender-List)</entry>
 <entry key="rule|text|R-9LK-RQL">Jezik mora biti određen za 'Opis' (BT-122-Lot)</entry>
 <entry key="rule|text|R-9LR-D20">'Razlog zbog kojeg nije odabran pobjednik' (BT-144-LotResult) nije dopušten, kada: 'Status odabira pobjednika' (BT-142-LotResult) nije 'Pobjednik nije odabran i natječaj je zatvoren.'</entry>
@@ -1047,6 +1070,7 @@
 <entry key="rule|text|R-A6U-WF5">'Rang ponude' (BT-171-Tender) mora biti u skladu sa sljedećim uzorkom: Integer</entry>
 <entry key="rule|text|R-A7Z-PII">'Naslov obavijesti' (OPP-121-Business) nije dopušten</entry>
 <entry key="rule|text|R-A80-JR5">'Jezici na kojima je dokumentacija o nabavi službeno dostupna' (BT-708-Part) nije dopušten</entry>
+<entry key="rule|text|R-A81-0D9">Jedan ili više kodova za 'Dodatna klasifikacija' (BT-263-Procedure) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-A87-VLI">'Trajanje ugovora produljuje se zbog ključne imovine potrebne za pružanje usluge' (OPP-020-Contract) je obvezan, kada: 'Tehnički ID ugovora' (OPT-316-Contract) je popunjen.</entry>
 <entry key="rule|text|R-A8E-QZT">'Metoda za izračun procijenjene vrijednosti koncesije' (BT-163-Tender) ne smije biti duže od 6.000 znakova</entry>
 <entry key="rule|text|R-A8Q-VDB">'Identifikacijska oznaka postupka' (BT-04-notice) mora biti u skladu sa sljedećim uzorkom: ProcedureOrNoticeID</entry>
@@ -1103,13 +1127,16 @@
 <entry key="rule|text|R-AR0-ASS">'Zemlja' (BT-5141-Part) je obvezan, kada: 'Mjesto izvršenja – Geografski opseg' (BT-727-Part) je 'Bilo gdje' ili 'Bilo gdje u Europskom gospodarskom prostoru'.</entry>
 <entry key="rule|text|R-AR0-OPR">Organizacija nema svoju tehničku identifikacijsku oznaku (OPT-200-Organization-Company)</entry>
 <entry key="rule|text|R-ARR-F5W">Glavni ponuditelj ne može djelovati kao 'Organizacija koja osigurava izvanmrežni pristup dokumentaciji o nabavi'</entry>
+<entry key="rule|text|R-ARX-ZQK">Jedan ili više kodova za 'Referenca na ugovor' (OPT-315-LotResult) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-ARZ-PVM">'Vrijednost Broj primljenih ponuda ili zahtjeva za sudjelovanje' (BT-759-LotResult) mora biti viša od ili jednaka 0. 'Vrijednost Broj primljenih ponuda ili zahtjeva za sudjelovanje' (BT-759-LotResult) mora biti niža od ili jednaka 9999</entry>
 <entry key="rule|text|R-ASY-HWA">'Adresa dokumentacije o nabavi' (BT-15-Part) nije dopušten, kada: 'Pristup nekim dokumentima javne nabave je ograničen' (BT-14-Part) ograničeno</entry>
 <entry key="rule|text|R-ATK-LE9">'Maksimalan broj grupa za koje se ugovori mogu dodijeliti jednom ponuditelju' (BT-33-Procedure) mora biti manje od ili jednako 'Maksimalan broj grupa za koje jedan ponuditelj može dostaviti ponude' (BT-31-Procedure)</entry>
 <entry key="rule|text|R-ATN-2JG">'Vrsta postupka' (BT-105-Procedure) mora sadržavati vrijednost iz popisa oznaka (procedure-type-28)</entry>
 <entry key="rule|text|R-ATO-Z02">Atribut 'listName' treba biti prisutan za 'Zemlja' (BT-514-UBO-List)</entry>
+<entry key="rule|text|R-ATR-N27"></entry>
 <entry key="rule|text|R-AU5-1Q3">'Kriteriji za odabir – poziv u drugu fazu, broj' (BT-752-Lot-ThresholdNumber) ne može se ponoviti</entry>
 <entry key="rule|text|R-AU7-NKG">Atribut 'listName' treba biti prisutan za 'Obveza koju ponuditelj mora ispuniti u vezi s podugovaranjem' (BT-65-Lot-List)</entry>
+<entry key="rule|text|R-AUB-20A"></entry>
 <entry key="rule|text|R-AUI-7B0">'Razlog zbog kojeg nije odabran pobjednik' (BT-144-LotResult) nije dopušten</entry>
 <entry key="rule|text|R-AUW-11O">'Postotak podugovaranja poznat' (BT-731-Tender) nije dopušten</entry>
 <entry key="rule|text|R-AV1-UHQ">'Izvor kriterija za odabir' (BT-821-Lot) ne smije imati vodeće ili završne praznine</entry>
@@ -1121,6 +1148,7 @@
 <entry key="rule|text|R-AWY-5XJ">unesena je vrijednost za mjesto za automatsko popunjavanje 'Rang za koji se dodjeljuje nagrada' (BT-44-Lot). Prema potrebi navedite točnu vrijednost.</entry>
 <entry key="rule|text|R-AY8-F36">'Razlozi povlačenja zahtjeva za pravnu zaštitu (preispitivanje)' (BT-798-Review) ne smije biti duže od 6.000 znakova</entry>
 <entry key="rule|text|R-AY8-GW5">'Maksimalan broj sudionika' (BT-113-Lot) ne može se ponoviti</entry>
+<entry key="rule|text|R-AYD-85H">Jedan ili više kodova za 'Izvor kriterija za odabir' (BT-821-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-AYM-VBT">'Službeno ime' (BT-500-UBO) nije dopušten, kada: 'Državljanstvo vlasnika' (BT-706) nije popunjeno</entry>
 <entry key="rule|text|R-AYU-A97">'Opis' (BT-67(b)-Procedure) ne smije biti duže od 6.000 znakova</entry>
 <entry key="rule|text|R-AZE-TWJ">'Organizacija koja osigurava izvanmrežni pristup dokumentaciji o nabavi' (OPT-301-Part-DocProvider) mora biti u skladu sa sljedećim uzorkom: OrgOrTouchPointID</entry>
@@ -1142,6 +1170,7 @@
 <entry key="rule|text|R-B5U-DBG">'Obrazloženje izravne dodjele ugovora' (BT-136-Procedure) je obvezan, kada: 'Vrsta postupka' (BT-105) je 'Pregovarački bez prethodnog poziva na nadmetanje'.</entry>
 <entry key="rule|text|R-B5X-9UN">Atribut 'schemeName' treba biti prisutan za 'Grupa' (BT-137-LotsGroup-Scheme)</entry>
 <entry key="rule|text|R-B68-CVW">'Uključene grupe' (BT-1375-Procedure) ne može se ponoviti</entry>
+<entry key="rule|text|R-B6F-SLQ">Jedan ili više kodova za 'Dodatna priroda ugovora' (BT-531-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-B6S-SAS">'Opis uvjeta ugovora (osim raspodjele prihoda)' (OPP-031-Tender-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-B79-7QD">'Zemlja' (OPP-112-Business) mora sadržavati vrijednost iz popisa oznaka (country)</entry>
 <entry key="rule|text|R-B7P-M8J">'Web adresa poreznog zakonodavstva' (OPT-110-Lot-FiscalLegis) ne može se ponoviti</entry>
@@ -1217,13 +1246,16 @@
 <entry key="rule|text|R-BV9-5FL">Glavni ponuditelj ne može djelovati kao 'Organizacija koja obrađuje ponude'</entry>
 <entry key="rule|text|R-BVU-0OO">'Razlog za izmjenu' (BT-200-Contract) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-BWE-0QK">'Opis financijskog jamstva' (BT-75-Lot) ne smije biti duže od 6.000 znakova</entry>
+<entry key="rule|text|R-BXJ-MMD"></entry>
 <entry key="rule|text|R-BXT-YTN">Morate navesti sve ili nijedan od brojeva ukupnog broja 'Ponude za koje nije provjereno jesu li prihvatljive ili neprihvatljive' (BT-760-LotResult = t-no-verif), 'Provjerene i neprihvatljive ponude' (BT-760-LotResult = t-verif-inad) i 'Ponude koje su provjerene i neprihvatljive zbog neobično niske cijene ili troškova' (BT-760-LotResult = t-verif-inad-low)</entry>
 <entry key="rule|text|R-BY9-C49">'Javna nabava obuhvaćena je Sporazumom o javnoj nabavi (GPA)' (BT-115-Lot) mora sadržavati vrijednost iz popisa oznaka (indicator)</entry>
 <entry key="rule|text|R-BYS-RWD">Jezik mora biti određen za 'Mjesto' (BT-133-Lot)</entry>
 <entry key="rule|text|R-BYY-BZS">'Vrsta klasifikacije' (BT-26(m)-Procedure) mora sadržavati vrijednost iz popisa oznaka (classification-type)</entry>
 <entry key="rule|text|R-BZC-RE0">'Adresa za podnošenje' (BT-18-Lot) ne smije biti duže od 400 znakova</entry>
+<entry key="rule|text|R-BZI-D8T"></entry>
 <entry key="rule|text|R-BZX-QUG">Atribut 'listName' treba biti prisutan za 'Vrsta navodne nepravilnosti' (BT-636-LotResult-List)</entry>
 <entry key="rule|text|R-C0I-53A">'Na kriterijima će se temeljiti odabir natjecatelja koji će biti pozvani u drugu fazu postupka' (BT-40-Lot) nije dopušten, kada: 'Kriterij za odabir' (BT-809-Lot) ne postoji ili 'Postupak će se odvijati u uzastopnim fazama. U svakoj fazi neki sudionici mogu biti isključeni' (BT-52-Lot) nije 'da' ili 'Vrsta postupka' (BT-105) nije 'Natjecateljski dijalog', 'Partnerstvo za inovacije', 'Pregovarački s prethodnom objavom poziva na nadmetanje / natjecateljski uz pregovore', 'Ostali postupci u više faza' ili 'Ograničen'</entry>
+<entry key="rule|text|R-C19-KO9">Jedan ili više kodova za 'Kategorija vozila' (BT-723-LotResult) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-C1A-QH0">'Elektroničko podnošenje' (BT-17-Lot) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-C2N-R12">'Pravna osnova postupka' (BT-01-notice) mora sadržavati vrijednost iz popisa oznaka (legal-basis-33)</entry>
 <entry key="rule|text|R-C2T-N1D">'Poštanski broj' (BT-512-Business) ne može se ponoviti</entry>
@@ -1239,6 +1271,7 @@
 <entry key="rule|text|R-C80-A4I">'Vrijednost nagrade' (BT-644-Lot) nije dopušten</entry>
 <entry key="rule|text|R-C87-8GT">'Identifikator tijela za pregled' (BT-807-Review) nije dopušten, kada: 'Zahtjev za pravnu zaštitu (preispitivanje) ili s tim povezana odluka' (BT-783-Review) nije prisutan</entry>
 <entry key="rule|text|R-C9F-E2I">'Opis promjena' (BT-141(a)-notice) može biti samo na jednom od službenih jezika obavijesti</entry>
+<entry key="rule|text|R-C9R-N3P">Jedan ili više kodova za 'Javna nabava inovativnih rješenja' (BT-776-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-C9R-U66">'Dodatne informacije' (BT-300-LotsGroup-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-CA0-1WZ">'Razlog zbog kojeg nije odabran pobjednik' (BT-144-LotResult) je obvezan, kada: 'Status odabira pobjednika' (BT-142-LotResult) je 'Pobjednik nije odabran i natječaj je zatvoren.'.</entry>
 <entry key="rule|text|R-CA6-XCV">'Vrsta tijela za pravnu zaštitu (preispitivanje)' (BT-799-ReviewBody) je obvezan, kada: 'Zahtjev za pravnu zaštitu (preispitivanje) ili s tim povezana odluka' (BT-783-Review) je prisutno i je 'Odluka' i zahtjev nije povučen.</entry>
@@ -1262,6 +1295,7 @@
 <entry key="rule|text|R-CGH-LX2">Ako je 'Rezervirano sudjelovanje' (BT-71) 'Sudjelovanje je rezervirano za organizacije koje pružaju javne usluge i ispunjavaju druge relevantne uvjete prema zakonodavstvu.', tada 'Trajanje' (BT-36) mora biti manje od ili jednako tri godine ili 'Datum početka' (BT-536) mora biti prije 'Datum završetka trajanja' (BT-537) za najviše tri godine</entry>
 <entry key="rule|text|R-CGK-ZAT">'Tehnički ID kontaktnog mjesta (TPO-XXX)' (OPT-201-Organization-TouchPoint) ne može se ponoviti</entry>
 <entry key="rule|text|R-CGP-QUH">'Kupac zadržava pravo dodjele ugovora na temelju početnih ponuda bez daljnjih pregovora' (BT-120-Lot) nije dopušten</entry>
+<entry key="rule|text|R-CH5-Q78">Jedan ili više kodova za 'Glavni izvođač prema podizvođaču' (OPT-301-Tenderer-MainCont) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-CHP-9T7">'Poštanska adresa' (BT-5101(b)-Procedure) nije dopušten, kada: 'Poštanska adresa' (BT-5101(a)-Procedure) nije popunjeno</entry>
 <entry key="rule|text|R-CHQ-XEL">'Datum sklapanja ugovora' (BT-145-Contract) mora biti u skladu sa sljedećim uzorkom: Date</entry>
 <entry key="rule|text|R-CHV-UFF">'Pravna osnova postupka (opis)' (BT-01(d)-Procedure) mora biti prisutno na svim službenim jezicima obavijesti</entry>
@@ -1326,15 +1360,18 @@
 <entry key="rule|text|R-D6N-X3H">'Opis promjena' (BT-141(a)-notice) mora biti prisutno na svim službenim jezicima obavijesti</entry>
 <entry key="rule|text|R-D75-CZO">'Datum slanja obavijesti' (BT-05(a)-notice) je obvezan</entry>
 <entry key="rule|text|R-D7C-U42">'Mjere stranih subvencija' (BT-682-Tender) nije dopušten, kada: Ponuda nije podnesena ni za lot za koji je 'Uredba o stranim subvencijama' (BT-681-Lot) postavljen na 'da', niti za grupu lotova koja sadrži lot za koji je 'Uredba o stranim subvencijama' (BT-681-Lot) postavljen na 'da'</entry>
+<entry key="rule|text|R-D7Z-16P">Jedan ili više kodova za 'Tehnički ID primljene ponude' (OPT-320-LotResult) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-D80-EP9">'Opis cilja u pogledu kvalitete' (OPT-072-Lot-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-D8A-77K">'Postupak je ubrzan' (BT-106-Procedure) je obvezan, kada: 'Vrsta postupka' (BT-105) je 'Otvoren', 'Ograničen' ili 'Pregovarački s prethodnom objavom poziva na nadmetanje / natjecateljski uz pregovore'.</entry>
 <entry key="rule|text|R-D8A-8PA">'Organizacija koja prima ponude' (OPT-301-Part-TenderReceipt) mora biti u skladu sa sljedećim uzorkom: OrgOrTouchPointID</entry>
+<entry key="rule|text|R-D8N-S1D"></entry>
 <entry key="rule|text|R-D92-E3B">'Naslov' (BT-21-LotsGroup-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-D9C-MQY">'Pravna osnova postupka' (BT-01-notice) mora sadržavati vrijednost iz popisa oznaka (legal-basis-1)</entry>
 <entry key="rule|text|R-D9W-2Q2">'Na kriterijima će se temeljiti odabir natjecatelja koji će biti pozvani u drugu fazu postupka' (BT-40-Lot) ne može se ponoviti</entry>
 <entry key="rule|text|R-D9Z-AZY">'Zemlja – podregija (NUTS)' (BT-5071-Part) nije dopušten</entry>
 <entry key="rule|text|R-DAA-F9E">'Državljanstvo vlasnika' (BT-706-UBO) mora sadržavati vrijednost iz popisa oznaka (country)</entry>
 <entry key="rule|text|R-DAK-GU1">Atribut 'listName' treba biti prisutan za 'Vrsta' (BT-539-LotsGroup-List)</entry>
+<entry key="rule|text|R-DBF-8XX">Jedan ili više kodova za 'Rezervirano sudjelovanje' (BT-71-Part) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-DCI-JBD">'Približna vrijednost okvirnih sporazuma' (BT-1118-NoticeResult) mora biti pozitivan.</entry>
 <entry key="rule|text|R-DCS-FM2">'Informacije o rokovima za preispitivanje' (BT-99-Lot) mora biti prisutno na svim službenim jezicima obavijesti</entry>
 <entry key="rule|text|R-DCV-QWD">'Zahtjev za pravnu zaštitu (preispitivanje) ili s tim povezana odluka' (BT-783-Review) ne smije imati vodeće ili završne praznine</entry>
@@ -1348,6 +1385,7 @@
 <entry key="rule|text|R-DFE-SV4">'Cilj strateške nabave' (BT-06-Lot) nije dopušten</entry>
 <entry key="rule|text|R-DFX-8SA">'Organizacija koja pruža više informacija o postupcima preispitivanja (pravne zaštite)' (OPT-301-Lot-ReviewInfo) ne može se ponoviti</entry>
 <entry key="rule|text|R-DFY-0OU">'Skupina ponuditelja kojoj je dodijeljen ugovor mora imati određeni pravni oblik' (BT-761-Lot) ne može se ponoviti</entry>
+<entry key="rule|text|R-DGA-09F">Jedan ili više kodova za 'Identifikacijska oznaka fondova EU-a' (BT-5011-Contract) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-DGG-B2D">'Datum javnog otvaranja' (BT-132(d)-Lot) mora biti u skladu sa sljedećim uzorkom: Date</entry>
 <entry key="rule|text|R-DH7-Q55">'Vrsta klasifikacije' (BT-26(a)-Lot) mora sadržavati vrijednost iz popisa oznaka (classification-type)</entry>
 <entry key="rule|text|R-DHB-GD6">'Obvezno navođenje podugovaranja' (BT-651-Lot) nije dopušten, kada: 'Obveza koju ponuditelj mora ispuniti u vezi s podugovaranjem' (BT-66) nije popunjeno</entry>
@@ -1433,7 +1471,6 @@
 <entry key="rule|text|R-EC1-IVM">'Službeno ime' (BT-500-Organization-TouchPoint) nije dopušten, kada: 'Tehnički ID kontaktnog mjesta (TPO-XXX)' (OPT-201-Organization-TouchPoint) nije popunjeno</entry>
 <entry key="rule|text|R-EC2-RC8">'Organizacija iz čijih se proračunskih sredstava plaća ugovor' (OPT-301-LotResult-Financing) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-ECG-BGM">'Opis' (BT-67(b)-Procedure) može biti samo na jednom od službenih jezika obavijesti</entry>
-<entry key="rule|text|R-ECS-9RO">Za sve obavijesti s istim 'Identifikacijska oznaka postupka' (BT-04), ako je 'Vrsta obrasca' (BT-03) 'Promjena', 'Datum slanja obavijesti' (BT-05) je kasnije od: 'Rok za primitak iskaza interesa' (BT-630), 'Rok za primitak zahtjeva za sudjelovanje' (BT-1311) ili 'Rok za zaprimanje ponuda' (BT-131) i 'Vrsta obrasca' (BT-03) izmijenjene obavijesti je 'Nadmetanje', onda se 'Glavni razlog promjene' (BT-140) mora razlikovati od „Izvorna obavijest je otkazana” i „Naručitelj namjerava otkazati izvornu obavijest”</entry>
 <entry key="rule|text|R-EDA-JIW">'Zemlja' (BT-514-Organization-TouchPoint) nije dopušten, kada: 'Službeno ime' (BT-500-Organization-TouchPoint) nije popunjeno</entry>
 <entry key="rule|text|R-EDG-COR">'Profil kupca' (BT-508-Procedure-Buyer) je obvezan</entry>
 <entry key="rule|text|R-EDO-Y5P">'Oznaka energetske učinkovitosti' (BT-812-LotResult) nije dopušten, kada: 'EED popis' (Osnova) (BT-811(a)-LotResult) nije postavljen na 'Oznaka energetske učinkovitosti'</entry>
@@ -1501,6 +1538,7 @@
 <entry key="rule|text|R-EY9-TNA">'Vrijednost najniže prihvatljive ponude' (BT-710-LotResult) nije dopušten, kada: 'Vrijednost najviše prihvatljive ponude' (BT-711-LotResult) nije popunjeno</entry>
 <entry key="rule|text|R-EYL-YTM">'Dodatna priroda ugovora' (BT-531-Part) mora sadržavati vrijednost iz popisa oznaka (contract-nature)</entry>
 <entry key="rule|text|R-EYM-XDV">'Elektroničko izdavanje računa' (BT-743-Lot) mora sadržavati vrijednost iz popisa oznaka (einvoicing)</entry>
+<entry key="rule|text|R-EZ4-9BN">Jedan ili više kodova za 'Oznaka cilja u pogledu kvalitete' (OPT-071-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-EZE-W7Q">'Poštanska adresa' (BT-510(b)-UBO) ne može se ponoviti</entry>
 <entry key="rule|text|R-EZS-9MF">'Kilometri usluga javnog prijevoza putnika' (OPP-080-Tender) ne može se ponoviti</entry>
 <entry key="rule|text|R-F0F-IJI">'Identifikacijska oznaka prethodnog postupka kojim se obrazlaže izravna dodjela' (BT-1252-Procedure) nije dopušten</entry>
@@ -1556,6 +1594,7 @@
 <entry key="rule|text|R-FIG-XB6">Ako je 'Pravna osnova' (BT-01) 'Direktiva 2014/25/EU', 'Postupak je ubrzan' (BT-106) može biti 'Da' samo ako je 'Vrsta postupka' (BT-105) 'Otvoren', 'Ograničen', 'Pregovarački s prethodnom objavom poziva na nadmetanje / natjecateljski uz pregovore' ili 'Natjecateljski dijalog'</entry>
 <entry key="rule|text|R-FII-O9O">'Opis' (BT-762-notice) ne smije biti duže od 6.000 znakova</entry>
 <entry key="rule|text|R-FIS-JDP">'Konačni korisni vlasnik' (OPT-160-UBO) nije dopušten</entry>
+<entry key="rule|text|R-FJC-YA8">Jedan ili više kodova za 'Dodatna priroda ugovora' (BT-531-Part) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-FJL-G72">'Poštanska adresa' (BT-5101(b)-Part) ne smije biti duže od 400 znakova</entry>
 <entry key="rule|text|R-FJN-SJW">Ako je 'Vrsta obavijesti' (BT-02) 'Obavijest o postojanju kvalifikacijskog sustava', onda 'Podvrsta obavijesti' (OPP-070) mora biti 15</entry>
 <entry key="rule|text|R-FKQ-L9Q">Jezik mora biti određen za 'Opis' (BT-777-Lot)</entry>
@@ -1571,6 +1610,7 @@
 <entry key="rule|text|R-FN7-Y5E">'Adresa dokumentacije o nabavi' (BT-15-Lot) nije dopušten</entry>
 <entry key="rule|text|R-FO2-OOM">'Raspodjela prihoda' (OPP-032-Tender) ne može se ponoviti</entry>
 <entry key="rule|text|R-FO6-V3G">'E-pošta' (BT-506-Organization-Company) mora biti u skladu sa sljedećim uzorkom: Email</entry>
+<entry key="rule|text|R-FOG-SJL"></entry>
 <entry key="rule|text|R-FOQ-UWA">Jezik mora biti određen za 'Dodatne informacije' (BT-45-Lot)</entry>
 <entry key="rule|text|R-FPA-DWD">Ako je 'Vrsta obavijesti' (BT-02) 'Obavijest o nadmetanju ili koncesiji – standardni režim', onda 'Podvrsta obavijesti' (OPP-070) mora biti 16, 17, 18, 19 ili E3</entry>
 <entry key="rule|text|R-FQ2-UTZ">'Tehnički ID ponude' (OPT-321-Tender) mora biti u skladu sa sljedećim uzorkom: TenderID</entry>
@@ -1591,6 +1631,7 @@
 <entry key="rule|text|R-FX1-3BK">'Organizacija koja pruža dodatne informacije o postupku javne nabave' (OPT-301-Part-AddInfo) ne može se ponoviti</entry>
 <entry key="rule|text|R-FXF-GC1">'Zemlja' (BT-5141-Lot) nije dopušten, kada: 'Mjesto izvršenja – Geografski opseg' (BT-727-Lot) je 'Bilo gdje' ili 'Bilo gdje u Europskom gospodarskom prostoru'</entry>
 <entry key="rule|text|R-FXL-HEO">'Broj kriterija za dodjelu' (BT-541-LotsGroup-ThresholdNumber) ne može se ponoviti</entry>
+<entry key="rule|text|R-FXS-FBD">Jedan ili više kodova za 'Identifikator odjeljka obavijesti o pravnoj zaštiti (preispitivanju)' (BT-786-Review) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-FXT-O0Z">'Opis' (BT-777-Lot-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-FYY-0NE">'Ponuditelj mora dostaviti ponude za sve grupe' (BT-763-Procedure) ne može se ponoviti</entry>
 <entry key="rule|text|R-FZ8-OB8">'Datum objave' (OPP-123-Business) je obvezan</entry>
@@ -1614,6 +1655,7 @@
 <entry key="rule|text|R-G4L-Y99">Atribut 'listName' treba biti prisutan za 'EED popis' (BT-811(a)-LotResult-List)</entry>
 <entry key="rule|text|R-G4U-DH2">'Poštanska adresa' (BT-5101(b)-Procedure) ne može se ponoviti</entry>
 <entry key="rule|text|R-G51-FB4">'Mjesto izvršenja – Geografski opseg' (BT-727-Procedure) nije dopušten</entry>
+<entry key="rule|text|R-G5B-4D6">Jedan ili više kodova za 'Dodatna klasifikacija' (BT-263-Part) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-G6N-V7J">'Identifikator odjeljka' (BT-13716-notice) nije dopušten</entry>
 <entry key="rule|text|R-G6R-MLP">'ID dokumenta poreznog zakonodavstva' (OPT-111-Lot-FiscalLegis) ne može se ponoviti</entry>
 <entry key="rule|text|R-G6W-L0L">'Isključujući razlozi' (BT-806-Procedure) mora sadržavati vrijednost iz popisa oznaka (exclusion-grounds-source)</entry>
@@ -1641,6 +1683,7 @@
 <entry key="rule|text|R-GC6-X8V">'Opis izmjena' (BT-202-Contract) mora biti prisutno na svim službenim jezicima obavijesti</entry>
 <entry key="rule|text|R-GCQ-AYE">'Stranka koja natječe' (OPT-310-Tender) mora biti u skladu sa sljedećim uzorkom: TenderPartyID</entry>
 <entry key="rule|text|R-GCU-EMY">'Visina isplata u okviru ponude' (BT-779-Tender) nije dopušten</entry>
+<entry key="rule|text|R-GCW-JSQ">Jedan ili više kodova za 'Specifična mjera IPI' (BT-685-LotResult) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-GDR-P7A">'Naziv' (BT-632-Lot) ne smije biti duže od 400 znakova</entry>
 <entry key="rule|text|R-GE6-KC0">'Opis' (BT-745-Lot-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-GFD-SH3">'Opis' (BT-540-Lot) ne smije biti duže od 6.000 znakova</entry>
@@ -1696,6 +1739,7 @@
 <entry key="rule|text|R-GYM-04B">Jezik mora biti određen za 'Pravni oblik koji mora imati skupina ponuditelja kojoj je dodijeljen ugovor' (BT-76-Lot)</entry>
 <entry key="rule|text|R-GYS-QL9">'Predviđeni datum objave poziva na nadmetanje u okviru ovog postupka' (BT-127-notice) nije dopušten</entry>
 <entry key="rule|text|R-H1B-C4O">Atribut 'listName' treba biti prisutan za 'Šifra za raspodjelu prihoda od prodaje ulaznica' (OPP-035-Tender-List)</entry>
+<entry key="rule|text|R-H1O-WM9">Jedan ili više kodova za 'Jezici na kojima je dokumentacija o nabavi (ili njezin dio) neslužbeno dostupna' (BT-737-Part) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-H1W-J6T">'Financijski aspekti' (BT-77-Lot) može biti samo na jednom od službenih jezika obavijesti</entry>
 <entry key="rule|text|R-H1X-510">'Dodatno pokriće kupca' (BT-111-Lot) ne smije biti duže od 6.000 znakova</entry>
 <entry key="rule|text|R-H28-5VO">'Identifikator postupka pravne zaštite (preispitivanja)' (BT-784-Review) ne smije biti duže od 100 znakova</entry>
@@ -1808,6 +1852,7 @@
 <entry key="rule|text|R-I74-V9N">'Obrazloženje nemogućnosti elektroničkog podnošenja' (BT-19-Lot) mora sadržavati vrijednost iz popisa oznaka (no-esubmission-justification)</entry>
 <entry key="rule|text|R-I7G-1DZ">'Rezultat, ID grupe' (BT-13713-LotResult) moraju biti povezani s postojećim 'Grupa' (BT-137-Tender)</entry>
 <entry key="rule|text|R-I7I-20Q">'Izvršenje je rezervirano za određenu profesiju. Referenca na pravnu osnovu' (OPT-070-Lot) mora biti prisutno na svim službenim jezicima obavijesti</entry>
+<entry key="rule|text|R-I7U-HEX"></entry>
 <entry key="rule|text|R-I7U-TJA">'Jezici na kojima je dokumentacija o nabavi (ili njezin dio) neslužbeno dostupna' (BT-737-Lot) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-I82-B1Z">Jezik mora biti određen za 'Opis' (BT-67(b)-Procedure)</entry>
 <entry key="rule|text|R-I8A-14Q">'Identifikator fondova EU-a' (BT-5010-Lot) ne može se ponoviti</entry>
@@ -1819,6 +1864,7 @@
 <entry key="rule|text|R-I9A-UIE">'Organizacija koja obrađuje ponude' (OPT-301-Part-TenderEval) mora biti u skladu sa sljedećim uzorkom: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-I9F-1WR">'Dodatne pojedinosti o financijskim sredstvima EU-a' (BT-6140-Lot-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-I9N-17I">'Potrebno je uvjerenje o sigurnosnoj provjeri' (BT-578-Lot) ne smije imati vodeće ili završne praznine</entry>
+<entry key="rule|text|R-IA8-2MI">Jedan ili više kodova za 'Državljanstvo vlasnika' (BT-706-UBO) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-IAB-TIB">'Zemlja – podregija (NUTS)' (BT-507-Business) nije dopušten</entry>
 <entry key="rule|text|R-IAO-UZA">'Adresa dokumentacije o nabavi' (BT-15-Lot) mora biti u skladu sa sljedećim uzorkom: URL</entry>
 <entry key="rule|text|R-IAP-K2Y">Ako 'Priroda ugovora' (BT-23) je 'Usluge' i 'Vrsta klasifikacije' (BT-26) je CPV, tada 'Glavna klasifikacija' (BT-262) mora početi s 49 do 98</entry>
@@ -1836,6 +1882,7 @@
 <entry key="rule|text|R-IDO-DNT">Organizacija koja djeluje kao glavni izvođač ne može imati 'Ostale kontaktne točke'</entry>
 <entry key="rule|text|R-IDP-M6E">'Svaki ugovor o uslugama nakon natječaja bit će dodijeljan jednom od pobjednika natječaja' (BT-41-Lot) je obvezan</entry>
 <entry key="rule|text|R-IE4-78B">'Ova grupa ponovno će se pokrenuti' (BT-634-Lot) mora sadržavati vrijednost iz popisa oznaka (indicator)</entry>
+<entry key="rule|text|R-IE5-RYC">Jedan ili više kodova za 'Pravna osnova iz Direktive o čistim vozilima za utvrđivanje kategorije postupka nabave koja se primjenjuje' (BT-735-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-IEQ-Y52">'Izuzetak od primjene mjere IPI' (BT-687-LotResult) ne može se ponoviti</entry>
 <entry key="rule|text|R-IEU-4Q4">'Organizacija ili specifična kontaktna točka' (OPT-301-Lot-ReviewInfo-Scheme) mora sadržavati vrijednost iz popisa oznaka (player-type)</entry>
 <entry key="rule|text|R-IF7-MO3">'Glavna klasifikacija' (BT-262-Part) je obvezan</entry>
@@ -1865,6 +1912,7 @@
 <entry key="rule|text|R-IO8-427">'Kupac zadržava pravo dodjele ugovora na temelju početnih ponuda bez daljnjih pregovora' (BT-120-Lot) ne može se ponoviti</entry>
 <entry key="rule|text|R-IOH-BFA">'Drugo obrazloženje' (BT-135-Procedure) može biti prisutno samo jednom za svaki jezik</entry>
 <entry key="rule|text|R-IOS-9NX">'Opis kazni i nagrada' (OPP-034-Tender) mora biti prisutno na svim službenim jezicima obavijesti</entry>
+<entry key="rule|text|R-IOZ-EX2">Jedan ili više kodova za 'Identifikator fondova EU-a' (BT-5010-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-IP8-TT8">'Obrazloženje' (BT-755-Lot) je obvezan, kada: Kriteriji pristupačnosti nisu uključeni s obrazloženjem.</entry>
 <entry key="rule|text|R-IQ0-79Q">'Zemlja – podregija (NUTS)' (BT-5071-Procedure) mora odgovarati jednom od NUTS kodova za specificirani 'Zemlja' (BT-5141-Procedure)</entry>
 <entry key="rule|text|R-IQ6-ORT">'Web adresa zakonodavstva o zaštiti okoliša' (OPT-120-Part-EnvironLegis) ne može se ponoviti</entry>
@@ -1918,6 +1966,7 @@
 <entry key="rule|text|R-J61-TQ6">Jezik mora biti određen za 'Dodatno pokriće kupca' (BT-111-Lot)</entry>
 <entry key="rule|text|R-J67-ID9">'Vrsta postupka' (BT-105-Procedure) mora sadržavati vrijednost iz popisa oznaka (procedure-type-22)</entry>
 <entry key="rule|text|R-J6A-ZY4">'Opis' (BT-122-Lot) nije dopušten</entry>
+<entry key="rule|text|R-J7E-Z3K">Jedan ili više kodova za 'Isključujući razlozi' (BT-806-Procedure) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-J7T-D1R">'Oznaka obrazloženja neobjavljivanja' (BT-197-notice) nije dopušten, kada: 'Polje se objavljuje kasnije' (BT-195-notice) je prazno</entry>
 <entry key="rule|text|R-J7W-X4X">'ID dokumenta zakonodavstva o zapošljavanju' (OPT-113-Part-EmployLegis) ne može se ponoviti</entry>
 <entry key="rule|text|R-J81-2RF">'Naziv' (BT-632-Part) ne smije biti duže od 400 znakova</entry>
@@ -1950,6 +1999,7 @@
 <entry key="rule|text|R-JHH-8H4">'Poštanska adresa' (BT-510(c)-Organization-TouchPoint) nije dopušten</entry>
 <entry key="rule|text|R-JHH-W2J">'Priroda ugovora' (BT-23-Lot) je obvezan</entry>
 <entry key="rule|text|R-JHP-6IR">'Kupac' (OPT-300-Procedure-Buyer) ne može se ponoviti</entry>
+<entry key="rule|text|R-JI0-FGD">Jedan ili više kodova za 'Organizacija koja izvršava plaćanje' (OPT-301-LotResult-Paying) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-JJ6-NWN">'Datum registracije' (OPP-113-Business-European) nije dopušten, kada: Primjenjuje se na registraciju poduzeća u EU-u</entry>
 <entry key="rule|text|R-JJ9-LJU">'Vrsta zaprimljenih ponuda ili zahtjeva' (BT-760-LotResult) je obvezan, kada: Vrijednost odabrana za 'Status odabira pobjednika' (BT-142-LotResult) nije jednaka 'Pobjednik još nije odabran, ali natječaj je još uvijek u tijeku.', i (vrijednost odabrana za 'Status odabira pobjednika' (BT-142-LotResult) nije jednaka 'Pobjednik nije odabran i natječaj je zatvoren.' ili 'Razlog zbog kojeg nije odabran pobjednik' (BT-144-LotResult) nije jednaka 'Nisu zaprimljene ponude, zahtjevi za sudjelovanje ili projekti'), i (ne radi se o ugovoru unutar 'Okvirni sporazum bez ponovne provedbe nadmetanja').</entry>
 <entry key="rule|text|R-JJO-Y8P">Atribut 'schemeName' treba biti prisutan za 'Registracijski broj' (BT-501-Business-National-Scheme)</entry>
@@ -1976,6 +2026,7 @@
 <entry key="rule|text|R-JQM-K79">'Poštanska adresa' (BT-5101(a)-Part) ne može se ponoviti</entry>
 <entry key="rule|text|R-JRA-L3U">'Procijenjeni prihodi od kupca koji je dodijelio koncesiju' (BT-160-Tender-Currency) mora sadržavati vrijednost iz popisa oznaka (currency)</entry>
 <entry key="rule|text|R-JS1-NVO">'Vrsta klasifikacije' (BT-26(m)-Part) mora sadržavati vrijednost iz popisa oznaka (classification-type)</entry>
+<entry key="rule|text|R-JS4-9RM">Jedan ili više kodova za 'Pružatelj usluga javne nabave' (OPT-300-Procedure-SProvider) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-JS4-MVI">Statistika primljenih ponuda: 'Primljene ponude ili zahtjevi za sudjelovanje' (BT-146) ne smije biti manje od zbroja zaprimljenih ponuda neprihvatljivih (BT-741) i primljenih neprovjerenih ponuda (BT-742)</entry>
 <entry key="rule|text|R-JSY-DPU">'Postupak će se odvijati u uzastopnim fazama. Nakon druge faze, neki sudionici mogu biti eliminirani u svakoj sljedećoj fazi.' (BT-52-Lot) ne može se ponoviti</entry>
 <entry key="rule|text|R-JT4-6G1">'Poštanska adresa' (BT-510(c)-Business) nije dopušten, kada: 'Poštanska adresa' (BT-510(b)-Business) nije popunjeno</entry>
@@ -1983,6 +2034,7 @@
 <entry key="rule|text|R-JU1-PZN">'Minimalan broj natjecatelja koji će biti pozvani u drugu fazu postupka' (BT-50-Lot) je obvezan, kada: 'Vrsta postupka' (BT-105) nije 'Otvoren', 'Ostali postupci od jedne faze' ili 'Pregovarački bez prethodnog poziva na nadmetanje'.</entry>
 <entry key="rule|text|R-JU4-93S">'Razdoblje tijekom kojeg ponuda mora ostati valjana' (BT-98-Lot) je obvezan, kada: 'Vrsta postupka' (BT-105-Procedure) je 'Otvoren'</entry>
 <entry key="rule|text|R-JUK-VQC">'Faks' (BT-739-Business) mora biti u skladu sa sljedećim uzorkom: PhoneNumber</entry>
+<entry key="rule|text|R-JV0-5SU">Jedan ili više kodova za 'Pravna osnova iz Direktive o čistim vozilima za utvrđivanje kategorije postupka nabave koja se primjenjuje' (BT-735-LotResult) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-JVA-772">'Rezervirano sudjelovanje' (BT-71-Part) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-JVP-HA1">'Opis' (BT-24-Procedure-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-JVS-OT0">'Središnje tijelo za nabavu koje dodjeljuje javne ugovore ili sklapa okvirne sporazume za radove, robu ili usluge namijenjene drugim kupcima' (OPP-051-Organization) mora sadržavati vrijednost iz popisa oznaka (indicator)</entry>
@@ -1995,6 +2047,7 @@
 <entry key="rule|text|R-JY1-HQZ">'Broj podnositelja pritužbe' (BT-712(a)-LotResult) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-JY3-XUO">'Jezici na kojima je dokumentacija o nabavi (ili njezin dio) neslužbeno dostupna' (BT-737-Part) ne može se ponoviti</entry>
 <entry key="rule|text|R-JY6-ZCA">'Primjenjuje se dinamički sustav nabave' (BT-766-Lot) nije dopušten</entry>
+<entry key="rule|text|R-JZ8-LHZ"></entry>
 <entry key="rule|text|R-JZT-ARM">Jezik mora biti određen za 'Obrazloženje nenavođenja ponderiranja kriterija za dodjelu' (BT-733-LotsGroup)</entry>
 <entry key="rule|text|R-K2B-HVV">'Dodatne informacije' (BT-772-Lot) može biti prisutno samo jednom za svaki jezik</entry>
 <entry key="rule|text|R-K2D-YUJ">Ako je 'Vrsta obavijesti' (BT-02) 'Obavijest o izmjeni ugovora', onda 'Podvrsta obavijesti' (OPP-070) mora biti 38, 39 ili 40</entry>
@@ -2018,6 +2071,7 @@
 <entry key="rule|text|R-K82-PDC">Atribut 'currencyID' treba biti prisutan za 'Maksimalna vrijednost okvirnog sporazuma' (BT-271-LotsGroup-Currency)</entry>
 <entry key="rule|text|R-K83-E0W">'Vrsta nepravilnosti za koju se traži pravna zaštita (preispitivanje)' (BT-791-Review) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-K8J-Z02">'Identifikacijska oznaka ugovora' (BT-150-Contract) ne smije biti duže od 100 znakova</entry>
+<entry key="rule|text|R-K9C-3NQ">Jedan ili više kodova za 'Vrsta pravnog lijeka zatraženog u postupku pravne zaštite (preispitivanja)' (BT-792-Review) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-K9C-M9T">'Svaki ugovor o uslugama nakon natječaja bit će dodijeljan jednom od pobjednika natječaja' (BT-41-Lot) mora sadržavati vrijednost iz popisa oznaka (indicator)</entry>
 <entry key="rule|text|R-K9F-94S">'Opis kriterija odabira' (BT-750-Lot) nije dopušten</entry>
 <entry key="rule|text|R-K9N-G9A">'Obrazloženje trajanja okvirnog sporazuma' (BT-109-Lot) nije dopušten, kada: Trajanje grupe mora biti dulje od četiri godine</entry>
@@ -2035,6 +2089,7 @@
 <entry key="rule|text|R-KCK-FII">'Opis promjena' (BT-141(a)-notice) nije dopušten, kada: 'Identifikator odjeljka' (BT-13716-notice) nije popunjeno</entry>
 <entry key="rule|text|R-KCP-BOB">Atribut 'schemeName' treba biti prisutan za 'Organizacija koja ispunjava ovu ulogu' (OPT-300-Contract-Signatory-Scheme)</entry>
 <entry key="rule|text|R-KDE-3U3">Atribut 'schemeName' treba biti prisutan za 'Identifikator tijela za pregled' (BT-807-Review-Scheme)</entry>
+<entry key="rule|text|R-KDN-YQK"></entry>
 <entry key="rule|text|R-KDS-XM8">'Organizacija za preispitivanje (pravnu zaštitu)' (OPT-301-Lot-ReviewOrg) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-KDT-87Z">Atribut 'listName' treba biti prisutan za 'Postupak je ubrzan' (BT-106-Procedure-List)</entry>
 <entry key="rule|text|R-KDY-JH5">'Veličina gospodarskog subjekta' (BT-165-Organization-Company) ne može se ponoviti</entry>
@@ -2154,6 +2209,7 @@
 <entry key="rule|text|R-LRO-7N2">Ako je 'Vrsta obavijesti' (BT-02) 'Obavijest o rezultatima projektnog natječaja', onda 'Podvrsta obavijesti' (OPP-070) mora biti 36 ili 37</entry>
 <entry key="rule|text|R-LRR-EKP">'Financijski aspekti' (BT-77-Lot) može biti prisutno samo jednom za svaki jezik</entry>
 <entry key="rule|text|R-LS1-XHT">'Opis' (BT-24-Procedure) može biti samo na jednom od službenih jezika obavijesti</entry>
+<entry key="rule|text|R-LSI-MIJ">Jedan ili više kodova za 'Razlog za izmjenu' (BT-200-Contract) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-LSL-GT5">'Tel.' (BT-503-UBO) ne može se ponoviti</entry>
 <entry key="rule|text|R-LSQ-KB2">Vrijednosti za redoslijed važnosti u 'Broj kriterija za dodjelu' (BT-541) moraju biti cijeli brojevi</entry>
 <entry key="rule|text|R-LSR-W0O">'Varijante' (BT-63-Lot) mora sadržavati vrijednost iz popisa oznaka (permission)</entry>
@@ -2175,6 +2231,7 @@
 <entry key="rule|text|R-LWO-QQO">Ako je 'Rezervirano sudjelovanje' (BT-71) 'Sudjelovanje je rezervirano za organizacije koje pružaju javne usluge i ispunjavaju druge relevantne uvjete prema zakonodavstvu.', tada 'Trajanje' (BT-36) mora biti manje od ili jednako tri godine ili 'Datum početka' (BT-536) mora biti prije 'Datum završetka trajanja' (BT-537) za najviše tri godine</entry>
 <entry key="rule|text|R-LX4-GC8">'Postupak će se odvijati u uzastopnim fazama. Nakon druge faze, neki sudionici mogu biti eliminirani u svakoj sljedećoj fazi.' (BT-52-Lot) nije dopušten, kada: 'Vrsta postupka' (BT-105) je 'Otvoren' ili 'Ostali postupci od jedne faze' ili 'Pregovarački bez prethodnog poziva na nadmetanje'</entry>
 <entry key="rule|text|R-LY5-Y08">'Kontaktna točka' (BT-502-Organization-Company) ne može se ponoviti</entry>
+<entry key="rule|text|R-LYL-6W2"></entry>
 <entry key="rule|text|R-LYN-FA4">'Organizacija koja prima ponude' (OPT-301-Part-TenderReceipt) nije dopušten</entry>
 <entry key="rule|text|R-LYW-6GA">'Dodatne informacije' (BT-728-Part) može biti samo na jednom od službenih jezika obavijesti</entry>
 <entry key="rule|text|R-LZZ-5XE">'Faks' (BT-739-UBO) nije dopušten, kada: 'Službeno ime' (BT-500-UBO) nije popunjeno</entry>
@@ -2182,6 +2239,7 @@
 <entry key="rule|text|R-M0D-1YQ">Atribut 'listName' treba biti prisutan za 'Obrazloženje nemogućnosti elektroničkog podnošenja' (BT-19-Lot-List)</entry>
 <entry key="rule|text|R-M0R-60V">'Poštanski broj' (BT-5121-Lot) nije dopušten, kada: 'Grad' (BT-5131) nije popunjeno</entry>
 <entry key="rule|text|R-M0S-4UQ">'Datum povlačenja zahtjeva za pravnu zaštitu (preispitivanje)' (BT-797-Review) nije dopušten, kada: 'Povlačenje zahtjeva za pravnu zaštitu (preispitivanje)' (BT-796-Review) nije postavljen na 'da'</entry>
+<entry key="rule|text|R-M0W-ZDV">Jedan ili više kodova za 'Jezici na kojima je dokumentacija o nabavi službeno dostupna' (BT-708-Part) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-M0Y-T7P">'Datum odabira pobjednika' (BT-1451-Contract) nije dopušten, kada: 'Tehnički ID ugovora' (OPT-316-Contract) nije popunjeno</entry>
 <entry key="rule|text|R-M1R-PVG">'Zemlja – podregija (NUTS)' (BT-507-Organization-TouchPoint) je obvezan, kada: 'Zemlja' (BT-514-Organization-TouchPoint) ima oznake NUTS.</entry>
 <entry key="rule|text|R-M1W-HGJ">'Opis' (BT-554-Tender) može biti samo na jednom od službenih jezika obavijesti</entry>
@@ -2233,6 +2291,7 @@
 <entry key="rule|text|R-MJ6-YA8">'Vrijednost Maksimalan broj sudionika' (BT-113-Lot) mora biti viša od ili jednaka 0. 'Vrijednost Maksimalan broj sudionika' (BT-113-Lot) mora biti niža od ili jednaka 9999</entry>
 <entry key="rule|text|R-MJS-M95">'Opis metode koja se primjenjuje ako se ponderiranje ne može izraziti na temelju kriterija' (BT-543-LotsGroup) nije dopušten, kada: 'Broj kriterija za dodjelu' (BT-541-LotsGroup) nije prazno</entry>
 <entry key="rule|text|R-MKN-TDC">'Djelatnost javnog naručitelja' (BT-10-Procedure-Buyer) mora sadržavati vrijednost iz popisa oznaka (authority-activity)</entry>
+<entry key="rule|text|R-MKU-QPQ">Jedan ili više kodova za 'Vrsta nepravilnosti za koju se traži pravna zaštita (preispitivanje)' (BT-791-Review) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-MKU-T6V">'Poštanski broj' (OPP-111-Business) je obvezan, kada: 'Registracijski broj' (BT-501-Business-European) je popunjen.</entry>
 <entry key="rule|text|R-MKV-GB2">'Vrsta klasifikacije' (BT-26(m)-Lot) nije dopušten, kada: 'Glavna klasifikacija' (BT-262-Lot) nije popunjeno</entry>
 <entry key="rule|text|R-MLA-LYX">'Krajnja točka za razmjenu informacija (URL)' (BT-509-Organization-TouchPoint) ne može se ponoviti</entry>
@@ -2274,6 +2333,7 @@
 <entry key="rule|text|R-MXP-FJO">'Adresa za podnošenje' (BT-18-Lot) mora biti u skladu sa sljedećim uzorkom: URL</entry>
 <entry key="rule|text|R-MXX-HJ9">'Priroda usluga prijevoza' (OPP-040-Procedure) ne može se ponoviti</entry>
 <entry key="rule|text|R-MY2-0SB">'Tehnički ID ugovora' (OPT-316-Contract) mora biti u skladu sa sljedećim uzorkom: ContractID</entry>
+<entry key="rule|text|R-MYC-2V3">'Glavna klasifikacija' (BT-262-Lot) i 'Dodatna klasifikacija' (BT-263-Lot) moraju biti različiti</entry>
 <entry key="rule|text|R-MYZ-6HR">'Primjenjuju se mjere instrumenta za međunarodnu javnu nabavu' (BT-684-Lot) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-MZJ-ZZT">Atribut 'listName' treba biti prisutan za 'Priroda usluga prijevoza' (OPP-040-Procedure-List)</entry>
 <entry key="rule|text|R-MZK-ZYT">'Maksimalna vrijednost okvirnog sporazuma' (BT-709-LotResult) nije dopušten, kada: Nije uključen okvirni sporazum</entry>
@@ -2302,6 +2362,7 @@
 <entry key="rule|text|R-N84-P14">'Maksimalna vrijednost okvirnog sporazuma' (BT-271-Procedure) ne može se ponoviti</entry>
 <entry key="rule|text|R-N8K-ETT">'Maksimalna vrijednost okvirnih sporazuma u ovoj obavijesti' (BT-118-NoticeResult) nije dopušten</entry>
 <entry key="rule|text|R-N8L-J6D">'Opis' (BT-95-Lot) nije dopušten, kada: 'Riječ je o javnoj nabavi koja se ponavlja' (BT-94-Lot) nije 'da'</entry>
+<entry key="rule|text|R-N8O-ZTD">Jedan ili više kodova za 'Rezervirano sudjelovanje' (BT-71-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-N8R-LJM">'Primjena kriterija pristupačnosti za osobe s invaliditetom u tehničkim specifikacijama' (BT-754-Lot) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-N8Z-537">'Pobjednik je uvršten na uređeno tržište' (BT-746-Organization) ne može se ponoviti</entry>
 <entry key="rule|text|R-N98-U8D">'Skupina neobjavljenih informacija' (BT-195-notice) ne može se ponoviti</entry>
@@ -2321,6 +2382,7 @@
 <entry key="rule|text|R-NC5-EDU">'Pravna osnova postupka' (BT-01-notice) mora sadržavati vrijednost iz popisa oznaka (legal-basis-4)</entry>
 <entry key="rule|text|R-NCJ-HEI">'Referenca na ugovor' (OPT-315-LotResult) nije dopušten, kada: 'Status odabira pobjednika' (BT-142-LotResult) nije 'Odabran je najmanje jedan pobjednik.'; 'Tehnički ID rezultata lota (RES-XXX)' (OPT-322) nije popunjeno</entry>
 <entry key="rule|text|R-ND0-BYD">'Internet' (BT-505-Organization-Company) ne može se ponoviti</entry>
+<entry key="rule|text|R-NDT-RX2"></entry>
 <entry key="rule|text|R-NDZ-7WH">'Identifikator podnositelja zahtjeva za pregled' (BT-808-Review) nije dopušten, kada: 'Zahtjev za pravnu zaštitu (preispitivanje) ili s tim povezana odluka' (BT-783-Review) nije prisutan</entry>
 <entry key="rule|text|R-NE3-BFZ">'Dodatna priroda ugovora' (BT-531-Procedure) nije dopušten, kada: 'Priroda ugovora' (BT-23-Procedure) nije popunjeno</entry>
 <entry key="rule|text|R-NEB-QC8">'Poštanska adresa' (BT-510(b)-Organization-TouchPoint) nije dopušten</entry>
@@ -2335,18 +2397,17 @@
 <entry key="rule|text|R-NGI-VCO">'Vrsta pružene usluge' (OPT-030-Procedure-SProvider) ne može se ponoviti</entry>
 <entry key="rule|text|R-NGV-GYI">'Elektronička dražba održava se na sljedećoj adresi' (BT-123-Lot) nije dopušten, kada: 'Primjenjuje se elektronička dražba' (BT-767-Lot) nije 'da'</entry>
 <entry key="rule|text|R-NGY-CKS">Jezik mora biti određen za 'Naslov pravne zaštite (preispitivanja)' (BT-788-Review)</entry>
-<entry key="rule|text|R-NHJ-EEF">Ako je 'Pravna osnova' (BT-01) 'Direktiva 2014/24/EU' ili 'Uredba (EU, Euratom) 2018/1046', a 'Vrsta obavijesti' (BT-02) je 'Obavijest o nadmetanju ili koncesiji – standardni režim' i 'Vrsta postupka' (BT-105) je 'Ograničen', onda 'Minimalan broj natjecatelja koji će biti pozvani u drugu fazu postupka' (BT-50) mora biti veće od četiri</entry>
 <entry key="rule|text|R-NHL-J8N">'Maksimalna vrijednost okvirnog sporazuma' (BT-271-Lot) nije dopušten, kada: Ne postoji okvirni sporazum u grupi</entry>
 <entry key="rule|text|R-NHM-QS9">'Naslov' (BT-21-Procedure) nije dopušten</entry>
 <entry key="rule|text|R-NHR-1G9">'Primjenjuju se mjere instrumenta za međunarodnu javnu nabavu' (BT-684-Lot) ne može se ponoviti</entry>
 <entry key="rule|text|R-NHX-M6G">Jezik mora biti određen za 'Opis' (BT-762-notice)</entry>
+<entry key="rule|text|R-NI6-766">Jedan ili više kodova za 'Dodatna klasifikacija' (BT-263-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-NIF-YFB">'E-pošta' (BT-506-Organization-TouchPoint) ne može se ponoviti</entry>
 <entry key="rule|text|R-NII-VGS">'Maksimalna vrijednost okvirnih sporazuma unutar te skupine grupa' (BT-156-NoticeResult) ne može se ponoviti</entry>
 <entry key="rule|text|R-NIK-TDL">'Dodatna priroda ugovora' (BT-531-Lot) nije dopušten</entry>
 <entry key="rule|text|R-NJ3-HMC">'Naslov publikacije' (OPP-120-Business) je obvezan</entry>
 <entry key="rule|text|R-NJF-SY5">'Šifra za raspodjelu prihoda od prodaje ulaznica' (OPP-035-Tender) nije dopušten</entry>
 <entry key="rule|text|R-NJK-AW2">'Opis opcija' (BT-54-Lot) može biti prisutno samo jednom za svaki jezik</entry>
-<entry key="rule|text|R-NK0-YUT">Ako je 'Pravna osnova' (BT-01) 'Direktiva 2014/24/EU', a 'Vrsta obavijesti' (BT-02) je 'Obavijest o nadmetanju ili koncesiji – standardni režim' i 'Vrsta postupka' (BT-105) je 'Partnerstvo za inovacije', onda 'Minimalan broj natjecatelja koji će biti pozvani u drugu fazu postupka' (BT-50) mora biti veće od dva</entry>
 <entry key="rule|text|R-NKJ-0QQ">'Djelatnost naručitelja' (BT-610-Procedure-Buyer) je obvezan</entry>
 <entry key="rule|text|R-NLB-1WP">'Razdoblje tijekom kojeg ponuda mora ostati valjana' (OPA-98-Lot-Number) nije dopušten, kada: Vrijednost 'Vrsta postupka' (BT-105) nije jednaka 'Otvoren' ili 'Ostali postupci od jedne faze'</entry>
 <entry key="rule|text|R-NM6-ZNV">'Javna nabava inovativnih rješenja' (BT-776-Lot) ne može se ponoviti</entry>
@@ -2356,11 +2417,13 @@
 <entry key="rule|text|R-NO4-JU5">'Mjere stranih subvencija' (BT-682-Tender) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-NO5-2UV">'EED popis (osnova)' (BT-811(a)-Lot) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-NPA-RR6">'Opis' (BT-732-Lot-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
+<entry key="rule|text|R-NPB-DVC"></entry>
 <entry key="rule|text|R-NQR-1YP">'Identifikacijska oznaka postupka' (BT-04-notice) je obvezan</entry>
 <entry key="rule|text|R-NQS-0BU">'Središnje tijelo za nabavu koje nabavlja robu i/ili usluge namijenjene drugim kupcima' (OPP-052-Organization) mora sadržavati vrijednost iz popisa oznaka (indicator)</entry>
 <entry key="rule|text|R-NR2-XSY">'Ova obavijest sadržava informacije relevantne za' (OPP-100-Business) ne može se ponoviti</entry>
 <entry key="rule|text|R-NRA-9OD">'Tehnički ID organizacije (ORG-XXX)' (OPT-200-Organization-Company) mora biti u skladu sa sljedećim uzorkom: OrganizationID</entry>
 <entry key="rule|text|R-NRM-M6T">'Opis' (BT-24-Lot) mora biti prisutno na svim službenim jezicima obavijesti</entry>
+<entry key="rule|text|R-NRO-EET"></entry>
 <entry key="rule|text|R-NRP-9LX">'Dodatne informacije' (BT-300-Procedure) može biti samo na jednom od službenih jezika obavijesti</entry>
 <entry key="rule|text|R-NS6-OYF">'Mjesto izvršenja – Geografski opseg' (BT-727-Part) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-NSE-K67">'Dodatne pojedinosti o financijskim sredstvima EU-a' (BT-6140-Lot) nije dopušten</entry>
@@ -2406,7 +2469,9 @@
 <entry key="rule|text|R-O6D-MVO">'Naslov' (BT-21-Procedure-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-O6I-37D">'Izvršenje je rezervirano za određenu profesiju. Referenca na pravnu osnovu' (OPT-070-Lot) je obvezan, kada: 'Ugovor se mora izvršiti u okviru programa zaštićenih radnih mjesta' (BT-736-Lot) je 'da'.</entry>
 <entry key="rule|text|R-O7H-UC3">'Opis metode koja se primjenjuje ako se ponderiranje ne može izraziti na temelju kriterija' (BT-543-LotsGroup) mora biti prisutno na svim službenim jezicima obavijesti</entry>
+<entry key="rule|text|R-O7M-33I">Jedan ili više kodova za 'Id broja prethodne obavijesti o dodjeli ugovora' (BT-1501(n)-Contract) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-O7T-C62">Statistika primljenih ponuda: Ukupan broj primljenih 'Ponude' (BT-759-LotResult[BT-760-LotResult = tenders]) mora biti najmanje 1 ako je partija dodijeljena i najmanje 1 ugovor je potpisan</entry>
+<entry key="rule|text|R-O7Z-LMR"></entry>
 <entry key="rule|text|R-O8D-DU9">'Trajanje' (BT-36-Part-Unit) mora sadržavati vrijednost iz popisa oznaka (duration-unit)</entry>
 <entry key="rule|text|R-O8T-P6S">'Naziv' (BT-734-LotsGroup) može biti prisutno samo jednom za svaki jezik</entry>
 <entry key="rule|text|R-O9X-JA8">'Opis' (BT-540-Lot) nije dopušten</entry>
@@ -2452,6 +2517,7 @@
 <entry key="rule|text|R-OO2-8CS">'Poštanski broj' (BT-512-Organization-Company) je obvezan, kada: Država organizacije (BT-514-Organization-Company) koristi poštanske brojeve</entry>
 <entry key="rule|text|R-OO4-S8S">'Razlozi povlačenja zahtjeva za pravnu zaštitu (preispitivanje)' (BT-798-Review-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-OOP-5JO">'Procijenjena vrijednost bez PDV-a' (BT-27-LotsGroup) ne može se ponoviti</entry>
+<entry key="rule|text|R-OOW-K37">Jedan ili više kodova za 'Identifikator odjeljka' (BT-13716-notice) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-OP5-SFT">'Opis razloga za isključenje' (BT-67(b)-Procedure-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-OPB-4YL">'Opis opcija' (BT-54-Lot) nije dopušten</entry>
 <entry key="rule|text|R-OPL-XZL">'Datum registracije' (OPP-113-Business-European) mora biti u skladu sa sljedećim uzorkom: Date</entry>
@@ -2467,12 +2533,14 @@
 <entry key="rule|text|R-OTN-KIC">'Drugo obrazloženje' (BT-135-Procedure) nije dopušten</entry>
 <entry key="rule|text|R-OTT-AB2">'Rok za zaprimanje odgovora' (BT-800(t)-Lot) nije dopušten</entry>
 <entry key="rule|text|R-OUJ-1QW">'Rok za dobivanje uvjerenja o sigurnosnoj provjeri' (BT-78-Lot) ne može se ponoviti</entry>
+<entry key="rule|text|R-OUU-3K9">Jedan ili više kodova za 'Vrsta zaprimljenih ponuda ili zahtjeva' (BT-760-LotResult) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-OVA-H2C">Ako je 'Podvrsta obavijesti' (OPP-070) 'T02', tada 'Status odabira pobjednika' (BT-142-LotResult) mora biti 'Odabran je najmanje jedan pobjednik.'</entry>
 <entry key="rule|text|R-OVA-HI2">'Skupina ponuditelja kojoj je dodijeljen ugovor mora imati određeni pravni oblik' (BT-761-Lot) nije dopušten</entry>
 <entry key="rule|text|R-OVA-Z75">'Program financijskih sredstava EU-a' (BT-7220-Lot) mora sadržavati vrijednost iz popisa oznaka (eu-programme)</entry>
 <entry key="rule|text|R-OVZ-GEM">'Opis' (BT-09(b)-Procedure) je obvezan, kada: 'Primjenjivo prekogranično pravo' (BT-09(a)-Procedure) je ispunjeno.</entry>
 <entry key="rule|text|R-OW7-8QY">'Pravna osnova postupka' (BT-01-notice) mora sadržavati vrijednost iz popisa oznaka (legal-basis-26)</entry>
 <entry key="rule|text|R-OWD-66B">Atribut 'listName' treba biti prisutan za 'Pravni oblik kupca' (BT-11-Procedure-Buyer-List)</entry>
+<entry key="rule|text|R-OWU-D67">Jedan ili više kodova za 'Sektor djelatnosti' (OPP-105-Business) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-OWX-IL9">'Tehnički ID primljene ponude' (OPT-320-LotResult) nije dopušten</entry>
 <entry key="rule|text|R-OXE-TG2">Potponuditelj ne može djelovati kao 'Organizacija koja pruža više informacija o postupcima preispitivanja (pravne zaštite)'</entry>
 <entry key="rule|text|R-OXK-VNA">'Poštanska adresa' (BT-510(c)-UBO) ne može se ponoviti</entry>
@@ -2557,6 +2625,8 @@
 <entry key="rule|text|R-PJD-QD1">'Vrsta klasifikacije' (BT-26(a)-Procedure) mora sadržavati vrijednost iz popisa oznaka (classification-type)</entry>
 <entry key="rule|text|R-PJF-HTA">'Datum završetka trajanja' (BT-537-Lot) nije dopušten, kada: 'Datum početka' (BT-536-Lot) i 'Trajanje – ostalo' (BT-538-Lot) su prisutni, ili 'Datum početka' (BT-536-Lot) i 'Trajanje' (BT-36-Lot) su prisutni, ili 'Trajanje – ostalo' (BT-538-Lot) je prisutan i jednak 'Neograničen'</entry>
 <entry key="rule|text|R-PJU-PM5">Atribut 'listName' treba biti prisutan za 'Oznaka izvršenja zahtjeva' (OPT-060-Lot-List)</entry>
+<entry key="rule|text|R-PJV-Y9S"></entry>
+<entry key="rule|text|R-PJW-Z6O">Jedan ili više kodova za 'Organizacija koja ispunjava ovu ulogu' (OPT-302-Organization) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-PJX-WS0">Vrijednosti za redoslijed važnosti u 'Broj kriterija za dodjelu' (BT-541) moraju biti cijeli brojevi</entry>
 <entry key="rule|text|R-PK3-69D">Atribut 'listName' treba biti prisutan za 'Trajanje – ostalo' (BT-538-Lot-List)</entry>
 <entry key="rule|text|R-PL0-I58">'Vrsta pružene usluge' (OPT-030-Procedure-SProvider) je obvezan, kada: Pružatelj usluga je identificiran.</entry>
@@ -2571,6 +2641,7 @@
 <entry key="rule|text|R-PPJ-5TI">'Poštanska adresa' (BT-5101(c)-Procedure) ne može se ponoviti</entry>
 <entry key="rule|text|R-PPJ-YHZ">'Pravna osnova postupka' (BT-01-notice) mora sadržavati vrijednost iz popisa oznaka (legal-basis-x02)</entry>
 <entry key="rule|text|R-PQ5-GN0">'Jezici na kojima se mogu podnijeti ponude ili zahtjevi za sudjelovanje' (BT-97-Lot) ne smije imati vodeće ili završne praznine</entry>
+<entry key="rule|text|R-PQC-1EJ">'Program financijskih sredstava EU-a' (BT-7220-Lot) nije dopušten, kada: expression|name|933</entry>
 <entry key="rule|text|R-PQX-OB8">'Rok za primitak zahtjeva za sudjelovanje' (BT-1311) mora biti jednako 'Datum završetka trajanja' (BT-537) za dinamički sustav nabave</entry>
 <entry key="rule|text|R-PR7-YHL">'Vrijednost podugovaranja' (BT-553-Tender-Currency) mora sadržavati vrijednost iz popisa oznaka (currency)</entry>
 <entry key="rule|text|R-PRU-G8G">'Organizacija koja prima ponude' (OPT-301-Lot-TenderReceipt) nije dopušten</entry>
@@ -2690,6 +2761,7 @@
 <entry key="rule|text|R-QTW-KPY">'Registracijski broj' (BT-501-Business-European) nije dopušten</entry>
 <entry key="rule|text|R-QU2-JJ2">Potponuditelj ne može djelovati kao 'Organizacija koja potpisuje ugovor'</entry>
 <entry key="rule|text|R-QUR-467">'Naslov' (BT-21-Procedure) je obvezan</entry>
+<entry key="rule|text|R-QUV-5GN">Jedan ili više kodova za 'Uključene grupe' (BT-1375-Procedure) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-QV7-V0B">'Obrazloženje trajanja okvirnog sporazuma' (BT-109-Lot) je obvezan, kada: Trajanje grupe nije dulje od 7 godina.</entry>
 <entry key="rule|text|R-QVH-SKK">Svaki primatelj ponude (OPT-301-Lot-TenderReceipt) ili (OPT-301-Part-TenderReceipt)mora odgovarati jednoj od definiranih organizacija(OPT-200-Organization-Company), druge kontaktne točke (OPT-201-Organization-Touchpoint)</entry>
 <entry key="rule|text|R-QVU-VYH">'Broj podnositelja pritužbe' (BT-712(a)-LotResult) nije dopušten</entry>
@@ -2704,6 +2776,7 @@
 <entry key="rule|text|R-QZ8-IC0">'Datum objave' (OPP-123-Business) mora biti u skladu sa sljedećim uzorkom: Date</entry>
 <entry key="rule|text|R-QZB-ETK">'Pristup nekim dokumentima javne nabave je ograničen' (BT-14-Part) ne može se ponoviti</entry>
 <entry key="rule|text|R-QZO-2Q1">'ID dokumenta nabave' (OPT-140-Part) nije dopušten</entry>
+<entry key="rule|text|R-QZV-MQW">Jedan ili više kodova za 'Podugovaratelj (podizvođač radova)' (OPT-301-Tenderer-SubCont) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-R0C-TRC">'Pravna osnova iz Direktive o čistim vozilima za utvrđivanje kategorije postupka nabave koja se primjenjuje' (BT-735-Lot) ne može se ponoviti</entry>
 <entry key="rule|text|R-R0J-MWK">'Trajanje ugovora produljuje se zbog ključne imovine potrebne za pružanje usluge' (OPP-020-Contract) mora sadržavati vrijednost iz popisa oznaka (indicator)</entry>
 <entry key="rule|text|R-R15-KUU">'Dodatne informacije' (BT-45-Lot-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
@@ -2869,8 +2942,10 @@
 <entry key="rule|text|R-SRL-CUE">Atribut 'currencyID' treba biti prisutan za 'Kazne zbog manjkavosti u provedbi ponude' (BT-782-Tender-Currency)</entry>
 <entry key="rule|text|R-SRM-SIE">'Ponude su rangirane' (BT-1711-Tender) mora sadržavati vrijednost iz popisa oznaka (indicator)</entry>
 <entry key="rule|text|R-SRT-IVR">'Drugo obrazloženje' (BT-135-Procedure) može biti samo na jednom od službenih jezika obavijesti</entry>
+<entry key="rule|text|R-SRW-OX5"></entry>
 <entry key="rule|text|R-SRY-PPE">'U drugu fazu postupka može se pozvati samo ograničen broj natjecatelja' (BT-661-Lot) ne može se ponoviti</entry>
 <entry key="rule|text|R-SS6-YEM">'Datum promjene dokumentacije javne nabave' (BT-719-notice) mora biti u skladu sa sljedećim uzorkom: Date</entry>
+<entry key="rule|text|R-SS8-TXS"></entry>
 <entry key="rule|text|R-SSR-MQA">Sve vrijednosti redoslijeda važnosti u 'Broj kriterija za dodjelu' (BT-541) moraju biti manje ili jednake ukupnom broju pojavljivanja</entry>
 <entry key="rule|text|R-ST8-ZKH">'Trajanje – ostalo' (BT-538-Lot) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-STU-Y0J">'Naslov' (BT-21-LotsGroup) nije dopušten</entry>
@@ -2945,7 +3020,6 @@
 <entry key="rule|text|R-THI-6J9">'Pristup nekim dokumentima javne nabave je ograničen' (BT-14-Part) nije dopušten</entry>
 <entry key="rule|text|R-THN-2EH">'Organizacija koja pruža više informacija o postupcima preispitivanja (pravne zaštite)' (OPT-301-Lot-ReviewInfo) je obvezan, kada: 'Informacije o rokovima za preispitivanje' (BT-99-Lot) nije popunjen</entry>
 <entry key="rule|text|R-TI7-MI3">'Zemlja' (BT-5141-Lot) mora sadržavati vrijednost iz popisa oznaka (country)</entry>
-<entry key="rule|text|R-TIF-EJ9">Ako se 'Pravna osnova' (BT-01) razlikuje od 'Ostalo', onda 'Plaćanje će biti elektroničko' (BT-93) mora biti 'Da'</entry>
 <entry key="rule|text|R-TIJ-YEM">'Dodatne informacije' (BT-45-Lot) može biti samo na jednom od službenih jezika obavijesti</entry>
 <entry key="rule|text|R-TIM-FW1">'Drugo obrazloženje' (BT-135-Procedure) je obvezan, kada: 'Obrazloženje izravne dodjele ugovora' (BT-136-Result) nije popunjeno.</entry>
 <entry key="rule|text|R-TIX-LG5">'Opis' (BT-732-Lot) ne smije biti duže od 6.000 znakova</entry>
@@ -3008,6 +3082,7 @@
 <entry key="rule|text|R-U42-PTX">'Pravni oblik koji mora imati skupina ponuditelja kojoj je dodijeljen ugovor' (BT-76-Lot) mora biti prisutno na svim službenim jezicima obavijesti</entry>
 <entry key="rule|text|R-U4G-HRO">'Tel.' (BT-503-Organization-TouchPoint) nije dopušten</entry>
 <entry key="rule|text|R-U4U-H53">'Kod' (BT-67(a)-Procedure) mora sadržavati vrijednost iz popisa oznaka (exclusion-ground)</entry>
+<entry key="rule|text|R-U5C-1IG">Jedan ili više kodova za 'Vrsta navodne nepravilnosti' (BT-636-LotResult) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-U67-LR2">'Oznaka kazni i nagrada' (OPP-033-Tender) ne može se ponoviti</entry>
 <entry key="rule|text|R-U6R-3XA">'Maksimalna vrijednost okvirnog sporazuma' (BT-271-Procedure) nije dopušten, kada: Ne postoji okvirni sporazum ni u jednoj grupi</entry>
 <entry key="rule|text|R-U7F-U45">'Vrijeme javnog otvaranja' (BT-132(t)-Lot) mora biti u skladu sa sljedećim uzorkom: Time</entry>
@@ -3075,6 +3150,7 @@
 <entry key="rule|text|R-UW7-5K0">'Naknada za podnošenje zahtjeva za pravnu zaštitu (preispitivanje)' (BT-795-Review) mora biti u skladu sa sljedećim uzorkom: AmountValue</entry>
 <entry key="rule|text|R-UX0-FK9">Atribut 'listName' treba biti prisutan za 'Potreban je napredan ili kvalificirani elektronički potpis ili pečat (kako je definirano u Uredbi (EU) br. 910/2014)' (BT-744-Lot-List)</entry>
 <entry key="rule|text|R-UX9-G3Z">'Riječ je o alternativnoj ponudi' (BT-193-Tender) nije dopušten, kada: Postupak za grupu je završen i ugovor nije dodijeljen</entry>
+<entry key="rule|text|R-UXA-3RW"></entry>
 <entry key="rule|text|R-UZN-BY6">'Vrsta navodne nepravilnosti' (BT-636-LotResult) ne može se ponoviti</entry>
 <entry key="rule|text|R-UZN-OE3">'Izvor kriterija za odabir' (BT-821-Lot) ne može se ponoviti</entry>
 <entry key="rule|text|R-V00-H0E">'Veličina gospodarskog subjekta' (BT-165-Organization-Company) ne smije imati vodeće ili završne praznine</entry>
@@ -3207,6 +3283,7 @@
 <entry key="rule|text|R-W4X-DYE">Statistika primljenih ponuda: Ukupan broj 'Ponude ponuditelja registriranih u zemljama izvan Europskog gospodarskog prostora' (BT-760-LotResult = t-no-eea) mora biti naveden točno jednom</entry>
 <entry key="rule|text|R-W50-182">'Dodatne informacije' (OPP-130-Business-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
 <entry key="rule|text|R-W5D-ELV">Atribut 'listName' treba biti prisutan za 'EED primjenjivo' (BT-810-Lot-List)</entry>
+<entry key="rule|text|R-W5K-4JH"></entry>
 <entry key="rule|text|R-W5K-89C">'Rok za dobivanje uvjerenja o sigurnosnoj provjeri' (BT-78-Lot) nije dopušten, kada: 'Potrebno je uvjerenje o sigurnosnoj provjeri' (BT-578) je 'ne'</entry>
 <entry key="rule|text|R-W5U-HTX">'Postupak će se odvijati u uzastopnim fazama. Nakon druge faze, neki sudionici mogu biti eliminirani u svakoj sljedećoj fazi.' (BT-52-Lot) je obvezan, kada: 'Vrsta postupka' (BT-105) ne smije biti 'Natjecateljski dijalog', 'Partnerstvo za inovacije'; 'Pregovarački s prethodnom objavom poziva na nadmetanje / natjecateljski uz pregovore'</entry>
 <entry key="rule|text|R-W5Y-YUF">'Mjesto izvršenja – Geografski opseg' (BT-727-Part) mora sadržavati vrijednost iz popisa oznaka (other-place-service)</entry>
@@ -3214,6 +3291,7 @@
 <entry key="rule|text|R-W67-ZZ1">'Na kriterijima će se temeljiti odabir natjecatelja koji će biti pozvani u drugu fazu postupka' (BT-40-Lot) je obvezan, kada: 'U drugu fazu postupka može se pozvati samo ograničen broj natjecatelja' (BT-661-Lot) je 'da' i obavijest je identificirana kao 'Izvor kriterija za odabir'.</entry>
 <entry key="rule|text|R-W6N-0Q2">Jezik mora biti određen za 'Dodatne informacije' (BT-300-Procedure)</entry>
 <entry key="rule|text|R-W70-F9B">'Tehnički ID ponude' (OPT-321-Tender) nije dopušten</entry>
+<entry key="rule|text|R-W77-VOF">Jedan ili više kodova za 'Identifikacijska oznaka prethodne obavijesti' (BT-125(i)-Part) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-W79-U40">Potponuditelj ne može djelovati kao 'Organizacija koja osigurava izvanmrežni pristup dokumentaciji o nabavi'</entry>
 <entry key="rule|text|R-W7R-5S9">Atribut 'listName' treba biti prisutan za 'Skupina ponuditelja kojoj je dodijeljen ugovor mora imati određeni pravni oblik' (BT-761-Lot-List)</entry>
 <entry key="rule|text|R-W8E-8OB">Glavni ponuditelj ne može djelovati kao 'Organizacija koja pruža informacije o općem regulatornom okviru u vezi s porezima primjenjivom u mjestu u kojem se ugovor treba izvršiti'</entry>
@@ -3277,7 +3355,9 @@
 <entry key="rule|text|R-WTY-2GL">'URL' (BT-124-Part) nije dopušten</entry>
 <entry key="rule|text|R-WU0-SUR">'Vrijednost za skupinu u okvirnom sporazumu – identifikatori grupa' (BT-556-NoticeResult) nije dopušten</entry>
 <entry key="rule|text|R-WUC-CEM">'Procijenjeni prihodi od kupca koji je dodijelio koncesiju' (BT-160-Tender) je obvezan, kada: 'Tehnički ID ponude' (OPT-321-Tender) je popunjeno.</entry>
+<entry key="rule|text|R-WUG-3YV"></entry>
 <entry key="rule|text|R-WUI-CVI">'Elektroničko podnošenje' (BT-17-Lot) mora sadržavati vrijednost iz popisa oznaka (esubmission)</entry>
+<entry key="rule|text|R-WV1-9BB">Jedan ili više kodova za 'Obvezno navođenje podugovaranja' (BT-651-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-WVK-2NX">'Krajnja točka za razmjenu informacija (URL)' (BT-509-Organization-TouchPoint) nije dopušten, kada: 'Tehnički ID kontaktnog mjesta (TPO-XXX)' (OPT-201-Organization-TouchPoint) nije popunjeno</entry>
 <entry key="rule|text|R-WVW-6J2">'Približna vrijednost okvirnih sporazuma' (BT-1118-NoticeResult) ne može se ponoviti</entry>
 <entry key="rule|text|R-WW2-LM3">'Obrazloženje nemogućnosti elektroničkog podnošenja' (BT-19-Lot) nije dopušten</entry>
@@ -3303,6 +3383,7 @@
 <entry key="rule|text|R-X5E-5CA">'Pravni oblik kupca' (BT-11-Procedure-Buyer) nije dopušten</entry>
 <entry key="rule|text|R-X5I-W0F">'Internet' (BT-505-Organization-Company) ne smije biti duže od 400 znakova</entry>
 <entry key="rule|text|R-X5K-F36">'Opis' (BT-745-Lot) nije dopušten</entry>
+<entry key="rule|text|R-X5L-7IK">Jedan ili više kodova za 'Priroda usluga prijevoza' (OPP-040-Procedure) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-X5U-WHH">'Poštanska adresa' (BT-5101(c)-Part) ne smije biti duže od 400 znakova</entry>
 <entry key="rule|text|R-X5Z-YE6">'Zemlja' (BT-514-Organization-Company) mora sadržavati vrijednost iz popisa oznaka (country)</entry>
 <entry key="rule|text|R-X64-71L">'Uvjeti koji se odnose na izvršenje ugovora' (BT-70-Lot) ne smije biti duže od 6.000 znakova</entry>
@@ -3324,6 +3405,7 @@
 <entry key="rule|text|R-XCI-08U">'Metoda za izračun procijenjene vrijednosti koncesije' (BT-163-Tender) može biti samo na jednom od službenih jezika obavijesti</entry>
 <entry key="rule|text|R-XCS-EPU">'Broj je ponder' (BT-7531-Lot) nije dopušten</entry>
 <entry key="rule|text|R-XCV-Q2O">'Opis' (BT-24-Lot) nije dopušten</entry>
+<entry key="rule|text|R-XCZ-W1A"></entry>
 <entry key="rule|text|R-XDN-62E">Svaka uputa na ponudu od (OPT-320-LotResult) mora odgovarati jednoj od definiranih ponuda (OPT-321-Tender)</entry>
 <entry key="rule|text|R-XDW-0OS">'Priroda ugovora' (BT-23-Part) nije dopušten</entry>
 <entry key="rule|text|R-XE6-BDE">'Rok za zaprimanje ponuda' (BT-131(d)-Lot) ne može se ponoviti</entry>
@@ -3340,6 +3422,7 @@
 <entry key="rule|text|R-XIN-QAK">Za Obavijest o rezultatu, svaki Lot u obavijesti bez DPS-a i Okvirnog sporazuma, mora imati točno jedan pridruženi Rezultat Lota.</entry>
 <entry key="rule|text|R-XJ1-9AH">'Oznaka energetske učinkovitosti' (BT-812-LotResult) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-XJ1-LLY">'Trajanje' (OPA-36-Lot-Number) ne može se ponoviti</entry>
+<entry key="rule|text|R-XK4-A7C">Jedan ili više kodova za 'Kriteriji za zelenu javnu nabavu' (BT-805-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-XKG-C3J">'Skupina neobjavljenih informacija' (BT-195-notice) mora sadržavati vrijednost iz popisa oznaka (undisclosed-data-group)</entry>
 <entry key="rule|text|R-XL0-N2Q">'Verzija obavijesti' (BT-757-notice) mora biti u skladu sa sljedećim uzorkom: NoticeVersionID</entry>
 <entry key="rule|text|R-XL4-LC5">'Dodatno pokriće kupca' (BT-111-Lot-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
@@ -3367,6 +3450,7 @@
 <entry key="rule|text|R-XRY-8CI">'Identifikacijska oznaka dijela prethodne obavijesti' (BT-1251-Part) nije dopušten</entry>
 <entry key="rule|text|R-XSJ-HJS">'Vrsta klasifikacije' (BT-26(a)-Lot) nije dopušten</entry>
 <entry key="rule|text|R-XSU-3GA">'Sektor djelatnosti' (OPP-105-Business) ne smije imati vodeće ili završne praznine</entry>
+<entry key="rule|text|R-XT2-D3M"></entry>
 <entry key="rule|text|R-XTC-324">'Pravna osnova postupka' (BT-01-notice) mora sadržavati vrijednost iz popisa oznaka (legal-basis-12)</entry>
 <entry key="rule|text|R-XTO-IX7">Atribut 'listName' treba biti prisutan za 'EED mjera uštede' (OPT-081-LotResult-List)</entry>
 <entry key="rule|text|R-XVA-DRD">'Jamstvo je potrebno' (BT-751-Lot) mora sadržavati vrijednost iz popisa oznaka (tender-guarantee-required)</entry>
@@ -3391,6 +3475,7 @@
 <entry key="rule|text|R-Y03-TW0">'Rang za koji se dodjeljuje nagrada' (BT-44-Lot) ne može se ponoviti</entry>
 <entry key="rule|text|R-Y08-4SY">'Ponuditelj' (OPT-300-Tenderer) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-Y18-QDF">'Uvjeti koji se odnose na izvršenje ugovora' (BT-70-Lot-Language) mora sadržavati vrijednost iz popisa oznaka (eu-official-language)</entry>
+<entry key="rule|text|R-Y1J-EJJ">'Identifikator fondova EU-a' (BT-5010-Lot) nije dopušten, kada: expression|name|933</entry>
 <entry key="rule|text|R-Y1S-RV1">'Broj kriterija za dodjelu' (BT-541-LotsGroup-ThresholdNumber) je obvezan, kada: 'Opis' - 'Kriterij za dodjelu' (BT-540-LotsGroup) je prisutan i 'Broj kriterija za dodjelu' – 'Broj je ponder' (BT-541-LotsGroup-WeightNumber), 'Broj kriterija za dodjelu' – 'Broj je fiksna vrijednost' (BT-541-LotsGroup-FixedNumber) &amp; 'Opis metode koja se primjenjuje ako se ponderiranje ne može izraziti na temelju kriterija' (BT-543-LotsGroup) nisu prisutni</entry>
 <entry key="rule|text|R-Y1T-IX7">Atribut 'listName' treba biti prisutan za 'Djelatnost naručitelja' (BT-610-Procedure-Buyer-List)</entry>
 <entry key="rule|text|R-Y2N-9QI">'Vrsta postupka' (BT-105-Procedure) mora sadržavati vrijednost iz popisa oznaka (procedure-type-16)</entry>
@@ -3474,6 +3559,7 @@
 <entry key="rule|text|R-YWS-I8K">'Organizacija koja pruža informacije o poreznom zakonodavstvu' (OPT-301-Part-FiscalLegis) ne može se ponoviti</entry>
 <entry key="rule|text|R-YY1-6NF">Atribut 'listName' treba biti prisutan za 'Priroda ugovora' (BT-23-Part-List)</entry>
 <entry key="rule|text|R-Z0J-AVA">'Poštanska adresa' (BT-5101(b)-Procedure) ne smije biti duže od 400 znakova</entry>
+<entry key="rule|text|R-Z0L-43E">Jedan ili više kodova za 'Jezici na kojima se mogu podnijeti ponude ili zahtjevi za sudjelovanje' (BT-97-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-Z0X-7DD">Ako je 'Vrsta obavijesti' (BT-02) 'Obavijest o dodjeli ugovora ili koncesije – blagi režim', onda 'Podvrsta obavijesti' (OPP-070) mora biti 33, 34 ili 35</entry>
 <entry key="rule|text|R-Z10-F9I">'Datum završetka trajanja' (BT-537-Part) nije dopušten, kada: 'Datum početka' (BT-536-Part) i 'Trajanje – ostalo' (BT-538-Part) su prisutni, ili 'Datum početka' (BT-536-Part) i 'Trajanje' (BT-36-Part) su prisutni, ili 'Trajanje – ostalo' (BT-538-Part) je prisutan i jednak 'Neograničen'</entry>
 <entry key="rule|text|R-Z16-FZ0">'Identifikacijska oznaka prethodne obavijesti' (BT-125(i)-Lot) nije dopušten</entry>
@@ -3499,6 +3585,7 @@
 <entry key="rule|text|R-Z6L-4OI">'Obrazloženje nenavođenja ponderiranja kriterija za dodjelu' (BT-733-LotsGroup) može biti samo na jednom od službenih jezika obavijesti</entry>
 <entry key="rule|text|R-Z6N-98M">'Naslov pravne zaštite (preispitivanja)' (BT-788-Review) ne smije biti duže od 400 znakova</entry>
 <entry key="rule|text|R-Z76-WVJ">'Opis' (BT-24-LotsGroup) nije dopušten</entry>
+<entry key="rule|text|R-Z78-71V">Jedan ili više kodova za 'Program financijskih sredstava EU-a' (BT-7220-Lot) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-Z7F-8J9">'Organizacija ili specifična kontaktna točka' (OPT-301-Lot-TenderEval-Scheme) mora sadržavati vrijednost iz popisa oznaka (player-type)</entry>
 <entry key="rule|text|R-Z7I-C3B">'Organizacija ili specifična kontaktna točka' (OPT-301-Part-AddInfo-Scheme) mora sadržavati vrijednost iz popisa oznaka (player-type)</entry>
 <entry key="rule|text|R-Z81-MNC">'Vrsta' (BT-539-LotsGroup) nije dopušten, kada: ID grupe nije popunjen</entry>
@@ -3563,6 +3650,7 @@
 <entry key="rule|text|R-ZRC-29B">'Organizacija za postupke mirenja' (OPT-301-Lot-Mediator) mora biti u skladu sa sljedećim uzorkom: OrgOrTouchPointID</entry>
 <entry key="rule|text|R-ZRL-17B">'Mjesto' (BT-133-Lot) nije dopušten, kada: 'Vrsta postupka' (BT-105-Procedure) nije 'Otvoren'</entry>
 <entry key="rule|text|R-ZSL-9LA">'Opis financijskog jamstva' (BT-75-Lot) može biti samo na jednom od službenih jezika obavijesti</entry>
+<entry key="rule|text|R-ZSN-03P">Jedan ili više kodova za 'Identifikator podnositelja zahtjeva za pregled' (BT-808-Review) upotrebljava se više puta.</entry>
 <entry key="rule|text|R-ZSO-7ZC">'Minimalan postotak vrijednosti ugovora koji ugovaratelj mora podugovoriti' (BT-64-Lot) ne može se ponoviti</entry>
 <entry key="rule|text|R-ZTB-9VZ">'Dodatne informacije' (BT-300-Part) može biti prisutno samo jednom za svaki jezik</entry>
 <entry key="rule|text|R-ZTO-4LO">'Postupak je ubrzan' (BT-106-Procedure) ne smije imati vodeće ili završne praznine</entry>
