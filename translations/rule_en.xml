@@ -1471,7 +1471,6 @@
 <entry key="rule|text|R-EC1-IVM">'Official name' (BT-500-Organization-TouchPoint) is not allowed when: 'Touch point technical ID (TPO-XXX)' (OPT-201-Organization-TouchPoint) is not filled in</entry>
 <entry key="rule|text|R-EC2-RC8">'Organisation whose budget is used to pay for the contract' (OPT-301-LotResult-Financing) must not have leading or trailing whitespace</entry>
 <entry key="rule|text|R-ECG-BGM">'Description' (BT-67(b)-Procedure) can only be in one of the official languages of the notice</entry>
-<entry key="rule|text|R-ECS-9RO">For all notices with the same 'Procedure identifier' (BT-04), if 'Form type' (BT-03) is 'Change', 'Notice dispatch date' (BT-05) is later than: 'Deadline for receipt of expressions of interest' (BT-630), 'Deadline for receipt of requests to participate' (BT-1311) or 'Deadline for receipt of tenders' (BT-131) and 'Form type' (BT-03) of the changed notice is 'Competition', then 'Main reason for change' (BT-140) must be different from 'The original notice is cancelled' and 'The buyer intends to cancel the original notice'</entry>
 <entry key="rule|text|R-EDA-JIW">'Country' (BT-514-Organization-TouchPoint) is not allowed when: 'Official name' (BT-500-Organization-TouchPoint) is not filled in</entry>
 <entry key="rule|text|R-EDG-COR">'Buyer profile' (BT-508-Procedure-Buyer) is mandatory</entry>
 <entry key="rule|text|R-EDO-Y5P">'Energy efficiency label' (BT-812-LotResult) is not allowed when: 'EED list' (Basis) (BT-811(a)-LotResult) is not set to 'Energy Label'</entry>

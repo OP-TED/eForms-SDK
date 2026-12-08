@@ -1471,7 +1471,6 @@
 <entry key="rule|text|R-EC1-IVM">'Úradný názov' (BT-500-Organization-TouchPoint) nie je povolené, keď: 'Technické ID kontaktného miesta (TPO-XXX)' (OPT-201-Organization-TouchPoint) nie je vyplnený</entry>
 <entry key="rule|text|R-EC2-RC8">'Organizácia, ktorej rozpočet sa používa na úhradu zákazky' (OPT-301-LotResult-Financing) nesmie mať na začiatku ani na konci medzery</entry>
 <entry key="rule|text|R-ECG-BGM">'Opis' (BT-67(b)-Procedure) môže byť len v jednom z úradných jazykov oznámenia</entry>
-<entry key="rule|text|R-ECS-9RO">V prípade všetkých oznámení s rovnakým 'Identifikátor postupu' (BT-04), ak 'Typ formulára' (BT-03) je 'Zmena', 'Dátum odoslania oznámenia' (BT-05) je neskorší ako: 'Lehota na predkladanie vyjadrení záujmu' (BT-630), 'Lehota na prijímanie žiadostí o účasť' (BT-1311) alebo 'Lehota na prijímanie ponúk' (BT-131) a 'Typ formulára' (BT-03) zmeneného oznámenia je 'Súťaž', potom 'Hlavný dôvod zmeny' (BT-140) musí byť iný ako „Pôvodné oznámenie je zrušené“ a „Kupujúci má v úmysle zrušiť pôvodné oznámenie“</entry>
 <entry key="rule|text|R-EDA-JIW">'Krajina' (BT-514-Organization-TouchPoint) nie je povolené, keď: 'Úradný názov' (BT-500-Organization-TouchPoint) nie je vyplnený</entry>
 <entry key="rule|text|R-EDG-COR">'Profil kupujúceho' (BT-508-Procedure-Buyer) je povinné</entry>
 <entry key="rule|text|R-EDO-Y5P">'Štítok energetickej efektívnosti' (BT-812-LotResult) nie je povolené, keď: 'Zoznam EED' (Základ) (BT-811(a)-LotResult) nie je nastavený na 'Energetický štítok'</entry>

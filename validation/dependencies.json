@@ -2729,7 +2729,7 @@
     },
     "requiredBy" : {
       "assert" : {
-        "fields" : [ "BT-1375-Procedure", "BT-630(t)-Lot", "BT-1311(d)-Lot", "BT-631-Lot", "BT-05(a)-notice" ]
+        "fields" : [ "BT-1375-Procedure", "BT-630(t)-Lot", "BT-1311(d)-Lot", "BT-631-Lot" ]
       }
     }
   }, {
@@ -5617,7 +5617,7 @@
     },
     "requiredBy" : {
       "assert" : {
-        "fields" : [ "BT-1375-Procedure", "BT-131(t)-Lot", "BT-1311(d)-Lot", "BT-132(d)-Lot", "BT-05(a)-notice" ]
+        "fields" : [ "BT-1375-Procedure", "BT-131(t)-Lot", "BT-1311(d)-Lot", "BT-132(d)-Lot" ]
       }
     }
   }, {
@@ -5693,7 +5693,7 @@
     },
     "requiredBy" : {
       "assert" : {
-        "fields" : [ "BT-1375-Procedure", "BT-630(d)-Lot", "BT-131(d)-Lot", "BT-1311(t)-Lot", "BT-05(a)-notice" ]
+        "fields" : [ "BT-1375-Procedure", "BT-630(d)-Lot", "BT-131(d)-Lot", "BT-1311(t)-Lot" ]
       }
     }
   }, {
@@ -11175,10 +11175,6 @@
       }, {
         "ruleId" : "R-DRK-DGG",
         "nodes" : [ "ND-Root" ]
-      }, {
-        "ruleId" : "R-ECS-9RO",
-        "fields" : [ "BT-758-notice", "BT-630(d)-Lot", "BT-131(d)-Lot", "BT-1311(d)-Lot", "BT-140-notice" ],
-        "nodes" : [ "ND-Root" ]
       } ]
     },
     "requiredBy" : {
@@ -12916,7 +12912,7 @@
     },
     "requiredBy" : {
       "assert" : {
-        "fields" : [ "BT-634-Lot", "BT-634-Procedure", "BT-05(a)-notice", "BT-762-notice", "BT-140-notice-List" ]
+        "fields" : [ "BT-634-Lot", "BT-634-Procedure", "BT-762-notice", "BT-140-notice-List" ]
       }
     }
   }, {
@@ -12938,7 +12934,7 @@
     },
     "requiredBy" : {
       "assert" : {
-        "fields" : [ "BT-13716-notice", "BT-630(d)-Lot", "BT-131(d)-Lot", "BT-1311(d)-Lot", "BT-05(a)-notice", "BT-127-notice", "BT-140-notice" ]
+        "fields" : [ "BT-13716-notice", "BT-630(d)-Lot", "BT-131(d)-Lot", "BT-1311(d)-Lot", "BT-127-notice", "BT-140-notice" ]
       }
     }
   }, {

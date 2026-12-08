@@ -1471,7 +1471,6 @@
 <entry key="rule|text|R-EC1-IVM">'Oficiālais nosaukums' (BT-500-Organization-TouchPoint) nav atļauts, kad: 'Kontaktpunkta tehniskais ID (TPO-XXX)' (OPT-201-Organization-TouchPoint) nav aizpildīta</entry>
 <entry key="rule|text|R-EC2-RC8">'Organizācija, kuras budžetu izmanto, lai samaksātu par līgumu' (OPT-301-LotResult-Financing) nedrīkst būt sākuma vai beigu atstarpes</entry>
 <entry key="rule|text|R-ECG-BGM">'Apraksts' (BT-67(b)-Procedure) var būt tikai vienā no paziņojuma oficiālajām valodām</entry>
-<entry key="rule|text|R-ECS-9RO">Attiecībā uz visiem paziņojumiem ar tādu pašu 'Procedūras identifikators' (BT-04), ja 'Veidlapas tips' (BT-03) ir 'Izmaiņas', 'Paziņojuma nosūtīšanas datums' (BT-05) ir vēlāks par: 'Ieinteresētības apstiprinājumu saņemšanas termiņš' (BT-630), 'Dalības pieprasījumu saņemšanas termiņš' (BT-1311) vai 'Piedāvājumu saņemšanas termiņš' (BT-131), un mainītā paziņojuma 'Veidlapas tips' (BT-03) ir 'Konkurss', tad 'Galvenais izmaiņu iemesls' (BT-140) jāatšķiras no “Sākotnējais paziņojums tiek atcelts” un “Pircējs plāno atcelt sākotnējo paziņojumu” vērtības</entry>
 <entry key="rule|text|R-EDA-JIW">'Valsts' (BT-514-Organization-TouchPoint) nav atļauts, kad: 'Oficiālais nosaukums' (BT-500-Organization-TouchPoint) nav aizpildīta</entry>
 <entry key="rule|text|R-EDG-COR">'Pircēja profils' (BT-508-Procedure-Buyer) ir obligāts</entry>
 <entry key="rule|text|R-EDO-Y5P">'Energoefektivitātes etiķete' (BT-812-LotResult) nav atļauts, kad: 'EED saraksts' (Pamats) (BT-811(a)-LotResult) nav iestatīts uz 'Energomarķējums'</entry>

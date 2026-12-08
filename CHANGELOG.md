@@ -37,6 +37,7 @@ This pre-release contains the following changes since alpha.6. The EFX language 
 
 - Two rules on the organisations that finance or pay for a contract (R-8KH-1QO, R-JI0-FGD) now apply to each lot result instead of each lot.
 - Two rules on the statistics of received submissions (R-VXR-RRM, R-W4X-DYE) now apply only when the type of received submissions (BT-760) is given.
+- The rule on the deadlines for change notices (R-ECS-9RO) is removed for now, as in SDK 1.16.1, where it is BR-BT-00005-0151. It rejected more change notices than intended.
 
 ### Translations
 

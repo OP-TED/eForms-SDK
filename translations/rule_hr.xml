@@ -1471,7 +1471,6 @@
 <entry key="rule|text|R-EC1-IVM">'Službeno ime' (BT-500-Organization-TouchPoint) nije dopušten, kada: 'Tehnički ID kontaktnog mjesta (TPO-XXX)' (OPT-201-Organization-TouchPoint) nije popunjeno</entry>
 <entry key="rule|text|R-EC2-RC8">'Organizacija iz čijih se proračunskih sredstava plaća ugovor' (OPT-301-LotResult-Financing) ne smije imati vodeće ili završne praznine</entry>
 <entry key="rule|text|R-ECG-BGM">'Opis' (BT-67(b)-Procedure) može biti samo na jednom od službenih jezika obavijesti</entry>
-<entry key="rule|text|R-ECS-9RO">Za sve obavijesti s istim 'Identifikacijska oznaka postupka' (BT-04), ako je 'Vrsta obrasca' (BT-03) 'Promjena', 'Datum slanja obavijesti' (BT-05) je kasnije od: 'Rok za primitak iskaza interesa' (BT-630), 'Rok za primitak zahtjeva za sudjelovanje' (BT-1311) ili 'Rok za zaprimanje ponuda' (BT-131) i 'Vrsta obrasca' (BT-03) izmijenjene obavijesti je 'Nadmetanje', onda se 'Glavni razlog promjene' (BT-140) mora razlikovati od „Izvorna obavijest je otkazana” i „Naručitelj namjerava otkazati izvornu obavijest”</entry>
 <entry key="rule|text|R-EDA-JIW">'Zemlja' (BT-514-Organization-TouchPoint) nije dopušten, kada: 'Službeno ime' (BT-500-Organization-TouchPoint) nije popunjeno</entry>
 <entry key="rule|text|R-EDG-COR">'Profil kupca' (BT-508-Procedure-Buyer) je obvezan</entry>
 <entry key="rule|text|R-EDO-Y5P">'Oznaka energetske učinkovitosti' (BT-812-LotResult) nije dopušten, kada: 'EED popis' (Osnova) (BT-811(a)-LotResult) nije postavljen na 'Oznaka energetske učinkovitosti'</entry>

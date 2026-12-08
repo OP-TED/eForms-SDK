@@ -17074,10 +17074,6 @@ WITH ND-Root
     AS ERROR R-YN8-HNM
     FOR BT-02-notice
     IN *;
-  ASSERT ((BT-758-notice is present) and ((every date:$x in BT-630(d)-Lot satisfies BT-05(a)-notice > $x) or (every date:$x in BT-131(d)-Lot satisfies BT-05(a)-notice > $x) or (every date:$x in BT-1311(d)-Lot satisfies BT-05(a)-notice > $x)) and not(BT-140-notice == 'cancel')) or not((BT-758-notice is present) and ((every date:$x in BT-630(d)-Lot satisfies BT-05(a)-notice > $x) or (every date:$x in BT-131(d)-Lot satisfies BT-05(a)-notice > $x) or (every date:$x in BT-1311(d)-Lot satisfies BT-05(a)-notice > $x)))
-    AS ERROR R-ECS-9RO
-    FOR BT-05(a)-notice
-    IN *;
   WHEN BT-758-notice is not present
   ASSERT (BT-127-notice > BT-05(a)-notice) or not(BT-127-notice is present) or not(BT-05(a)-notice is present)
     AS ERROR R-BR5-WS6
