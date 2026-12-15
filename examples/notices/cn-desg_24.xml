@@ -208,9 +208,6 @@
 		<cac:MainCommodityClassification>
 			<cbc:ItemClassificationCode listName="cpv">71000000</cbc:ItemClassificationCode>
 		</cac:MainCommodityClassification>
-		<cac:AdditionalCommodityClassification>
-			<cbc:ItemClassificationCode listName="cpv">71000000</cbc:ItemClassificationCode>
-		</cac:AdditionalCommodityClassification>
 		<cac:RealizedLocation>
 			<cac:Address>
 				<cbc:CountrySubentityCode listName="nuts">FRF12</cbc:CountrySubentityCode>
@@ -334,9 +331,6 @@
 			<cac:MainCommodityClassification>
 				<cbc:ItemClassificationCode listName="cpv">71000000</cbc:ItemClassificationCode>
 			</cac:MainCommodityClassification>
-			<cac:AdditionalCommodityClassification>
-				<cbc:ItemClassificationCode listName="cpv">71000000</cbc:ItemClassificationCode>
-			</cac:AdditionalCommodityClassification>
 			<cac:RealizedLocation>
 				<cac:Address>
 					<cbc:CountrySubentityCode listName="nuts">FRF12</cbc:CountrySubentityCode>

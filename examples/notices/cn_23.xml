@@ -180,9 +180,6 @@
 		<cac:MainCommodityClassification>
 			<cbc:ItemClassificationCode listName="cpv">85312110</cbc:ItemClassificationCode>
 		</cac:MainCommodityClassification>
-		<cac:AdditionalCommodityClassification>
-			<cbc:ItemClassificationCode listName="cpv">85312110</cbc:ItemClassificationCode>
-		</cac:AdditionalCommodityClassification>
 		<cac:RealizedLocation>
 			<cac:Address>
 				<cbc:CountrySubentityCode listName="nuts">FRB04</cbc:CountrySubentityCode>
