@@ -24,178 +24,152 @@
    <svrl:ns-prefix-in-attribute-values prefix="fn" uri="http://www.w3.org/2005/xpath-functions"/>
    <svrl:active-pattern id="EFORMS-validation-stage-1a"/>
    <svrl:fired-rule context="/*"/>
-   <svrl:failed-assert id="P-0002"
+   <svrl:active-pattern id="EFORMS-validation-stage-1a-4"/>
+   <svrl:fired-rule context="/*"/>
+   <svrl:failed-assert id="R-TMP-005"
                        location="/pin:PriorInformationNotice"
                        role="ERROR"
-                       test="($noticeSubType = ('1', '2', '3', 'X01', 'X02') and count(cac:ProcurementProjectLot) = 0) or (not(cbc:NoticeTypeCode/text() = ('1', '2', '3', 'X01', 'X02')) and count(cac:ProcurementProjectLot) &gt; 0)">
-      <svrl:text>
-			rule|text|P-0002
-		</svrl:text>
-   </svrl:failed-assert>
-   <svrl:active-pattern id="EFORMS-validation-stage-1b-4"/>
-   <svrl:fired-rule context="/*[$noticeSubType = '4']"/>
-   <svrl:failed-assert id="ND-Part-4"
-                       location="/pin:PriorInformationNotice"
-                       role="ERROR"
-                       test="count(cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']) &gt; 0">
-      <svrl:text>rule|text|ND-Part-4</svrl:text>
-      <svrl:diagnostic-reference diagnostic="ND-Part" see="node:ND-Part">
+                       test="exists(cac:ProcurementProjectLot[cbc:ID/@schemeName='Part'])">
+      <svrl:text>rule|text|R-TMP-005</svrl:text>
+      <svrl:diagnostic-reference diagnostic="ND-Root_ND-Part" see="node:ND-Part">
          <svrl:text>cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']</svrl:text>
       </svrl:diagnostic-reference>
    </svrl:failed-assert>
-   <svrl:failed-assert id="ND-ProcedureProcurementScope-4"
+   <svrl:active-pattern id="EFORMS-validation-stage-1m"/>
+   <svrl:active-pattern id="EFORMS-validation-stage-2a"/>
+   <svrl:fired-rule context="/*"/>
+   <svrl:failed-assert id="R-EL4-0YI"
                        location="/pin:PriorInformationNotice"
                        role="ERROR"
-                       test="count(cac:ProcurementProject) &gt; 0">
-      <svrl:text>rule|text|ND-ProcedureProcurementScope-4</svrl:text>
-      <svrl:diagnostic-reference diagnostic="ND-ProcedureProcurementScope"
-                                 see="node:ND-ProcedureProcurementScope">
-         <svrl:text>cac:ProcurementProject</svrl:text>
-      </svrl:diagnostic-reference>
-   </svrl:failed-assert>
-   <svrl:fired-rule context="/*/cac:ContractingParty[$noticeSubType = '4']"/>
-   <svrl:fired-rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension[$noticeSubType = '4']"/>
-   <svrl:failed-assert id="ND-Organizations-4"
-                       location="/pin:PriorInformationNotice/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension"
-                       role="ERROR"
-                       test="count(efac:Organizations) &gt; 0">
-      <svrl:text>rule|text|ND-Organizations-4</svrl:text>
-      <svrl:diagnostic-reference diagnostic="ND-Organizations" see="node:ND-Organizations">
-         <svrl:text>efac:Organizations</svrl:text>
-      </svrl:diagnostic-reference>
-   </svrl:failed-assert>
-   <svrl:active-pattern id="EFORMS-validation-stage-2a-4"/>
-   <svrl:fired-rule context="/*[$noticeSubType = '4']"/>
-   <svrl:failed-assert id="BR-BT-00005-0059"
-                       location="/pin:PriorInformationNotice"
-                       role="ERROR"
-                       test="count(cbc:IssueTime) &gt; 0">
-      <svrl:text>rule|text|BR-BT-00005-0059</svrl:text>
-      <svrl:diagnostic-reference diagnostic="BT-05_b_-notice" see="field:BT-05(b)-notice">
+                       test="exists(cbc:IssueTime)">
+      <svrl:text>rule|text|R-EL4-0YI</svrl:text>
+      <svrl:diagnostic-reference diagnostic="ND-Root_BT-05_b_-notice" see="field:BT-05(b)-notice">
          <svrl:text>cbc:IssueTime</svrl:text>
       </svrl:diagnostic-reference>
    </svrl:failed-assert>
-   <svrl:failed-assert id="BR-BT-00127-0007"
+   <svrl:failed-assert id="R-SXY-RXR"
                        location="/pin:PriorInformationNotice"
                        role="ERROR"
-                       test="count(cbc:PlannedDate) &gt; 0">
-      <svrl:text>rule|text|BR-BT-00127-0007</svrl:text>
-      <svrl:diagnostic-reference diagnostic="BT-127-notice" see="field:BT-127-notice">
-         <svrl:text>cbc:PlannedDate</svrl:text>
-      </svrl:diagnostic-reference>
-   </svrl:failed-assert>
-   <svrl:failed-assert id="BR-BT-00701-0007"
-                       location="/pin:PriorInformationNotice"
-                       role="ERROR"
-                       test="count(cbc:ID[@schemeName='notice-id']) &gt; 0">
-      <svrl:text>rule|text|BR-BT-00701-0007</svrl:text>
-      <svrl:diagnostic-reference diagnostic="BT-701-notice" see="field:BT-701-notice">
+                       test="exists(cbc:ID[@schemeName='notice-id'])">
+      <svrl:text>rule|text|R-SXY-RXR</svrl:text>
+      <svrl:diagnostic-reference diagnostic="ND-Root_BT-701-notice" see="field:BT-701-notice">
          <svrl:text>cbc:ID[@schemeName='notice-id']</svrl:text>
       </svrl:diagnostic-reference>
    </svrl:failed-assert>
-   <svrl:failed-assert id="BR-BT-00702-0007"
+   <svrl:failed-assert id="R-O32-XUP"
                        location="/pin:PriorInformationNotice"
                        role="ERROR"
-                       test="count(cbc:NoticeLanguageCode) &gt; 0">
-      <svrl:text>rule|text|BR-BT-00702-0007</svrl:text>
-      <svrl:diagnostic-reference diagnostic="BT-702_a_-notice" see="field:BT-702(a)-notice">
+                       test="exists(cbc:NoticeLanguageCode)">
+      <svrl:text>rule|text|R-O32-XUP</svrl:text>
+      <svrl:diagnostic-reference diagnostic="ND-Root_BT-702_a_-notice" see="field:BT-702(a)-notice">
          <svrl:text>cbc:NoticeLanguageCode</svrl:text>
       </svrl:diagnostic-reference>
    </svrl:failed-assert>
-   <svrl:failed-assert id="BR-BT-00757-0007"
+   <svrl:failed-assert id="R-EXI-MJD"
                        location="/pin:PriorInformationNotice"
                        role="ERROR"
-                       test="count(cbc:VersionID) &gt; 0">
-      <svrl:text>rule|text|BR-BT-00757-0007</svrl:text>
-      <svrl:diagnostic-reference diagnostic="BT-757-notice" see="field:BT-757-notice">
+                       test="exists(cbc:VersionID)">
+      <svrl:text>rule|text|R-EXI-MJD</svrl:text>
+      <svrl:diagnostic-reference diagnostic="ND-Root_BT-757-notice" see="field:BT-757-notice">
          <svrl:text>cbc:VersionID</svrl:text>
       </svrl:diagnostic-reference>
    </svrl:failed-assert>
-   <svrl:failed-assert id="BR-OPT-00001-0007"
+   <svrl:failed-assert id="R-ID6-SBY"
                        location="/pin:PriorInformationNotice"
                        role="ERROR"
-                       test="count(cbc:UBLVersionID) &gt; 0">
-      <svrl:text>rule|text|BR-OPT-00001-0007</svrl:text>
-      <svrl:diagnostic-reference diagnostic="OPT-001-notice" see="field:OPT-001-notice">
+                       test="exists(cbc:UBLVersionID)">
+      <svrl:text>rule|text|R-ID6-SBY</svrl:text>
+      <svrl:diagnostic-reference diagnostic="ND-Root_OPT-001-notice" see="field:OPT-001-notice">
          <svrl:text>cbc:UBLVersionID</svrl:text>
       </svrl:diagnostic-reference>
    </svrl:failed-assert>
-   <svrl:failed-assert id="BR-OPT-00002-0007"
+   <svrl:failed-assert id="R-SXJ-I8X"
                        location="/pin:PriorInformationNotice"
                        role="ERROR"
-                       test="count(cbc:CustomizationID) &gt; 0">
-      <svrl:text>rule|text|BR-OPT-00002-0007</svrl:text>
-      <svrl:diagnostic-reference diagnostic="OPT-002-notice" see="field:OPT-002-notice">
+                       test="exists(cbc:CustomizationID)">
+      <svrl:text>rule|text|R-SXJ-I8X</svrl:text>
+      <svrl:diagnostic-reference diagnostic="ND-Root_OPT-002-notice" see="field:OPT-002-notice">
          <svrl:text>cbc:CustomizationID</svrl:text>
       </svrl:diagnostic-reference>
    </svrl:failed-assert>
-   <svrl:fired-rule context="/*/cac:ContractingParty[$noticeSubType = '4']"/>
-   <svrl:failed-assert id="BR-BT-00010-0007"
-                       location="/pin:PriorInformationNotice/cac:ContractingParty"
-                       role="ERROR"
-                       test="count(cac:ContractingActivity/cbc:ActivityTypeCode[@listName='authority-activity']) &gt; 0">
-      <svrl:text>rule|text|BR-BT-00010-0007</svrl:text>
-      <svrl:diagnostic-reference diagnostic="BT-10-Procedure-Buyer" see="field:BT-10-Procedure-Buyer">
-         <svrl:text>cac:ContractingActivity/cbc:ActivityTypeCode[@listName='authority-activity']</svrl:text>
-      </svrl:diagnostic-reference>
-   </svrl:failed-assert>
-   <svrl:failed-assert id="BR-BT-00011-0007"
-                       location="/pin:PriorInformationNotice/cac:ContractingParty"
-                       role="ERROR"
-                       test="count(cac:ContractingPartyType/cbc:PartyTypeCode[@listName='buyer-legal-type']) &gt; 0">
-      <svrl:text>rule|text|BR-BT-00011-0007</svrl:text>
-      <svrl:diagnostic-reference diagnostic="BT-11-Procedure-Buyer" see="field:BT-11-Procedure-Buyer">
-         <svrl:text>cac:ContractingPartyType/cbc:PartyTypeCode[@listName='buyer-legal-type']</svrl:text>
-      </svrl:diagnostic-reference>
-   </svrl:failed-assert>
-   <svrl:fired-rule context="/*/cac:ContractingParty/cac:Party[$noticeSubType = '4']"/>
-   <svrl:failed-assert id="BR-OPT-00300-0107"
+   <svrl:fired-rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension"/>
+   <svrl:active-pattern id="EFORMS-validation-stage-2a-4"/>
+   <svrl:fired-rule context="/*/cac:ContractingParty/cac:Party"/>
+   <svrl:failed-assert id="R-CQO-BZK"
                        location="/pin:PriorInformationNotice/cac:ContractingParty/cac:Party"
                        role="ERROR"
-                       test="count(cac:PartyIdentification/cbc:ID) &gt; 0">
-      <svrl:text>rule|text|BR-OPT-00300-0107</svrl:text>
-      <svrl:diagnostic-reference diagnostic="OPT-300-Procedure-Buyer"
+                       test="exists(cac:PartyIdentification/cbc:ID)">
+      <svrl:text>rule|text|R-CQO-BZK</svrl:text>
+      <svrl:diagnostic-reference diagnostic="ND-Buyer_OPT-300-Procedure-Buyer"
                                  see="field:OPT-300-Procedure-Buyer">
          <svrl:text>cac:PartyIdentification/cbc:ID</svrl:text>
       </svrl:diagnostic-reference>
    </svrl:failed-assert>
-   <svrl:fired-rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension[$noticeSubType = '4']"/>
-   <svrl:active-pattern id="EFORMS-validation-stage-2b"/>
-   <svrl:fired-rule context="/*"/>
    <svrl:fired-rule context="/*/cac:ContractingParty"/>
-   <svrl:fired-rule context="/*/cac:ContractingParty/cac:Party"/>
-   <svrl:fired-rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension"/>
-   <svrl:active-pattern id="EFORMS-validation-stage-3a"/>
-   <svrl:fired-rule context="//*[not(child::*) and normalize-space(text()) = '']"/>
-   <svrl:failed-assert id="element-not-empty"
-                       location="/pin:PriorInformationNotice/cac:ContractingParty/cac:Party"
+   <svrl:failed-assert id="R-E5M-U84"
+                       location="/pin:PriorInformationNotice/cac:ContractingParty"
                        role="ERROR"
-                       test="false()">
-      <svrl:text>
-			rule|text|element-not-empty
-		</svrl:text>
+                       test="exists(cac:ContractingActivity[cbc:ActivityTypeCode/@listName='authority-activity']/cbc:ActivityTypeCode[@listName='authority-activity'])">
+      <svrl:text>rule|text|R-E5M-U84</svrl:text>
+      <svrl:diagnostic-reference diagnostic="ND-ContractingParty_BT-10-Procedure-Buyer"
+                                 see="field:BT-10-Procedure-Buyer">
+         <svrl:text>cac:ContractingActivity[cbc:ActivityTypeCode/@listName='authority-activity']/cbc:ActivityTypeCode[@listName='authority-activity']</svrl:text>
+      </svrl:diagnostic-reference>
    </svrl:failed-assert>
+   <svrl:failed-assert id="R-H9D-VB3"
+                       location="/pin:PriorInformationNotice/cac:ContractingParty"
+                       role="ERROR"
+                       test="exists(cac:ContractingPartyType[cbc:PartyTypeCode/@listName='buyer-legal-type']/cbc:PartyTypeCode[@listName='buyer-legal-type'])">
+      <svrl:text>rule|text|R-H9D-VB3</svrl:text>
+      <svrl:diagnostic-reference diagnostic="ND-ContractingParty_BT-11-Procedure-Buyer"
+                                 see="field:BT-11-Procedure-Buyer">
+         <svrl:text>cac:ContractingPartyType[cbc:PartyTypeCode/@listName='buyer-legal-type']/cbc:PartyTypeCode[@listName='buyer-legal-type']</svrl:text>
+      </svrl:diagnostic-reference>
+   </svrl:failed-assert>
+   <svrl:fired-rule context="/*"/>
+   <svrl:failed-assert id="R-FDI-85G"
+                       location="/pin:PriorInformationNotice"
+                       role="ERROR"
+                       test="exists(cbc:PlannedDate)">
+      <svrl:text>rule|text|R-FDI-85G</svrl:text>
+      <svrl:diagnostic-reference diagnostic="ND-Root_BT-127-notice" see="field:BT-127-notice">
+         <svrl:text>cbc:PlannedDate</svrl:text>
+      </svrl:diagnostic-reference>
+   </svrl:failed-assert>
+   <svrl:fired-rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension"/>
+   <svrl:active-pattern id="EFORMS-validation-stage-2b"/>
+   <svrl:fired-rule context="/*/cac:ContractingParty/cac:Party"/>
+   <svrl:fired-rule context="/*/cac:ContractingParty"/>
+   <svrl:fired-rule context="/*"/>
+   <svrl:fired-rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension"/>
    <svrl:active-pattern id="EFORMS-validation-stage-3b"/>
-   <svrl:fired-rule context="/*/cbc:IssueDate"/>
+   <svrl:fired-rule context="/*/cbc:RegulatoryDomain"/>
    <svrl:fired-rule context="/*/cbc:NoticeTypeCode"/>
    <svrl:fired-rule context="/*/cbc:NoticeTypeCode/@listName"/>
-   <svrl:fired-rule context="/*/cbc:RegulatoryDomain"/>
+   <svrl:fired-rule context="/*/cbc:IssueDate"/>
    <svrl:fired-rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeSubType/cbc:SubTypeCode"/>
-   <svrl:failed-assert id="OPP-070-notice-List_MA"
+   <svrl:failed-assert id="R-RTT-ZMX"
                        location="/pin:PriorInformationNotice/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeSubType/cbc:SubTypeCode"
                        role="ERROR"
-                       test="count(@listName) &gt; 0">
-      <svrl:text>rule|text|OPP-070-notice-List_MA</svrl:text>
+                       test="exists(@listName)">
+      <svrl:text>rule|text|R-RTT-ZMX</svrl:text>
+      <svrl:diagnostic-reference diagnostic="OPP-070-notice_OPP-070-notice-List"
+                                 see="field:OPP-070-notice-List">
+         <svrl:text>@listName</svrl:text>
+      </svrl:diagnostic-reference>
    </svrl:failed-assert>
    <svrl:active-pattern id="EFORMS-validation-stage-3b-4"/>
-   <svrl:fired-rule context="/*/cbc:RegulatoryDomain[$noticeSubType = '4']"/>
+   <svrl:fired-rule context="/*/cbc:RegulatoryDomain"/>
+   <svrl:active-pattern id="EFORMS-validation-stage-4"/>
+   <svrl:fired-rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension"/>
    <svrl:active-pattern id="EFORMS-validation-stage-4-4"/>
-   <svrl:fired-rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension[$noticeSubType = '4']"/>
-   <svrl:active-pattern id="EFORMS-validation-stage-4m"/>
    <svrl:active-pattern id="EFORMS-validation-stage-5"/>
-   <svrl:fired-rule context="/*"/>
-   <svrl:fired-rule context="/*/cac:ContractingParty"/>
    <svrl:fired-rule context="/*/cac:ContractingParty/cac:Party"/>
+   <svrl:fired-rule context="/*"/>
+   <svrl:fired-rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension"/>
+   <svrl:active-pattern id="EFORMS-validation-stage-5-4"/>
+   <svrl:fired-rule context="/*/cac:ContractingParty"/>
+   <svrl:fired-rule context="/*"/>
    <svrl:fired-rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension"/>
    <svrl:active-pattern id="EFORMS-validation-stage-5m"/>
 </svrl:schematron-output>
