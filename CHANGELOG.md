@@ -2,9 +2,16 @@
 
 These changes are on the `efx-2` branch and will be part of the next pre-release.
 
+- **Date-times in EFX**: a new data type, `date-time`, for a moment given by a date field and its time field. `BT-05(b)-notice:dateTime` joins a date field or a time field with the field that `fields/fwd/fields.json` pairs it with (`timeFieldId`, `dateFieldId`), and `current-date-time()` gives the current moment. A date-time minus a date-time gives a duration, and two date-times can be compared, for example to check that a notice was sent within the last day: `current-date-time() - BT-05(b)-notice:dateTime < P1D`. Templates display a date-time as its date followed by its time.
+- **New data type**: `fields/fwd/data-types.json` has the data type `date-time`, which no field uses.
+
 ## Changes in how EFX behaves
 
 - **Durations of hours compare correctly**: two durations are compared by adding both to the current date and time. Before, they were added to the current date only, which dropped their hours, so a duration of 1 hour and one of 23 hours were equal.
+
+## Changes in how EFX is written
+
+- **Date-times**: `date-time`, `dateTime` and `current-date-time` are new keywords in the expressions of rules and templates, so a template cannot be invoked by one of these names.
 
 # eForms SDK 2.0.0-alpha.7 release notes
 

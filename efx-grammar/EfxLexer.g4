@@ -401,6 +401,9 @@ Indicator: 'indicator';
 Dynamic: 'dynamic';
 Date: 'date';
 Time: 'time';
+// The type of a moment: a date with its time. No field has this type; it comes from the dateTime
+// property of a date or time field, or from current-date-time().
+DateTime: 'date-time';
 Duration: 'duration';
 INDEX: INDEX_KEYWORD;
 BY: BY_KEYWORD;
@@ -428,8 +431,8 @@ BETWEEN: 'BETWEEN';
 AND: 'AND';
 LIKE: 'LIKE';
 
-// Data types: indicator, number, text, code, date, time and duration are the keywords above; context
-// is a type for variables only.
+// Data types: indicator, number, text, code, date, time, date-time and duration are the keywords
+// above; context is a type for variables only.
 
 Context: 'context';
 
@@ -487,6 +490,7 @@ ConcatFunction: 'concat';
 StringJoinFunction: 'string-join';
 CurrentDateFunction: 'current-date';
 CurrentTimeFunction: 'current-time';
+CurrentDateTimeFunction: 'current-date-time';
 DayTimeDurationFunction: 'day-time-duration';
 YearMonthDurationFunction: 'year-month-duration';
 AddDurationFunction: 'add-duration';
@@ -520,6 +524,8 @@ IsMasked: 'isMasked';
 RawValue: 'rawValue';
 PreferredLanguage: 'preferredLanguage';
 PreferredLanguageText: 'preferredLanguageText';
+// The token DateTime is the type keyword date-time, so this one carries the word Property.
+DateTimeProperty: 'dateTime';
 
 // API call keywords
 EndpointInExpression: ENDPOINT_KEYWORD -> type(ENDPOINT);
