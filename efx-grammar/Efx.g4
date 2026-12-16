@@ -874,8 +874,9 @@ linkBlock: StartHyperlinkBlock expression EndBlock;
 /**
  * A formatted expression block displays a value formatted according to its type: a number with up to
  * 9 decimals, a date or a time in the short style, and an amount, a measure or a duration followed by
- * its unit. A date-time is displayed as its date followed by its time, in the same style. Any other
- * value is displayed as it is.
+ * its unit. A calculated duration is displayed as its months, or as its days with up to 1 decimal, so
+ * that 1 day and 21 hours is 1.9 days. A date-time is displayed as its date followed by its time, in
+ * the same style. Any other value is displayed as it is.
  *
  * When the block contains only a field identifier, ${BT-00-Number}, or is the value of the
  * context field, $value, the field is formatted according to the type of the field; any other

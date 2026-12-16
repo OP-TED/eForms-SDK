@@ -8,6 +8,8 @@ These changes are on the `efx-2` branch and will be part of the next pre-release
 ## Changes in how EFX behaves
 
 - **Durations of hours compare correctly**: two durations are compared by adding both to the current date and time. Before, they were added to the current date only, which dropped their hours, so a duration of 1 hour and one of 23 hours were equal.
+- **Calculated durations of days**: a template displays a calculated duration of days, such as the difference between two dates or two date-times, as days with up to one decimal, so that its hours are not lost: 1 day and 21 hours is displayed as 1.9 days. Before, it was displayed as whole days. This also changes the difference between two dates in different time zones, such as winter time and summer time: 59 days and 23 hours is now displayed as 60 days, where it was displayed as 59.
+- **Numbers with a number of decimals**: a number displayed with a number of decimals, such as `${BT-27-Procedure|2}`, is rounded half up, as the EFX function `round` does, and the label of its unit agrees with the rounded number. Before, a number exactly halfway was rounded to the even result: 0.125 with `|2` was displayed as 0.12, and is now displayed as 0.13. Other numbers displayed without a number of decimals are not affected.
 
 ## Changes in how EFX is written
 
