@@ -1,3 +1,11 @@
+# Changes since 2.0.0-alpha.7
+
+These changes are on the `efx-2` branch and will be part of the next pre-release.
+
+## Changes in how EFX behaves
+
+- **Durations of hours compare correctly**: two durations are compared by adding both to the current date and time. Before, they were added to the current date only, which dropped their hours, so a duration of 1 hour and one of 23 hours were equal.
+
 # eForms SDK 2.0.0-alpha.7 release notes
 
 SDK 2.0.0-alpha.7 is the seventh in a series of pre-releases of the upcoming eForms SDK 2.0.0, building on alpha.1 to alpha.6.
