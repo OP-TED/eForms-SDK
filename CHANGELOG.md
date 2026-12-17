@@ -2,7 +2,7 @@
 
 These changes are on the `efx-2` branch and will be part of the next pre-release.
 
-- **Date-times in EFX**: a new data type, `date-time`, for a moment given by a date field and its time field. `BT-05(b)-notice:dateTime` joins a date field or a time field with the field that `fields/fwd/fields.json` pairs it with (`timeFieldId`, `dateFieldId`), and `current-date-time()` gives the current moment. A date-time minus a date-time gives a duration, and two date-times can be compared, for example to check that a notice was sent within the last day: `current-date-time() - BT-05(b)-notice:dateTime < P1D`. Templates display a date-time as its date followed by its time.
+- **Date-times in EFX**: a new data type, `date-time`, for a moment given by a date field and its time field. `BT-05(b)-notice:dateTime` joins a date field or a time field with the field that `fields/fwd/fields.json` pairs it with (`timeFieldId`, `dateFieldId`), and `current-date-time()` gives the current moment. A date-time minus a date-time gives a duration, and two date-times can be compared. A duration can be added to a date-time or subtracted from it, with `+` and `-` as for dates or with `add-duration` and `subtract-duration`, for example to check that a notice was sent within the last day: `BT-05(b)-notice:dateTime > current-date-time() - P1D`. Templates display a date-time as its date followed by its time.
 - **New data type**: `fields/fwd/data-types.json` has the data type `date-time`, which no field uses.
 
 ## Changes in how EFX behaves

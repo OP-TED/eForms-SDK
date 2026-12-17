@@ -374,7 +374,9 @@ timeFunction
  * field (BT-05(a)-notice:dateTime), which joins the field with the field that the SDK pairs it with.
  * The date-time has the timezone of the time: the timezone of the date is always ignored, also
  * when the two differ. When the date or the time is missing, there is no date-time.
- * A date-time minus a date-time gives a duration, and two date-times can be compared.
+ * A date-time minus a date-time gives a duration, and two date-times can be compared. A date-time
+ * plus or minus a duration gives a date-time, with the operators or with add-duration and
+ * subtract-duration, which are listed with the date functions.
  */
 dateTimeFunction
     : CurrentDateTimeFunction OpenParenthesis CloseParenthesis                                              # currentDateTimeFunction
