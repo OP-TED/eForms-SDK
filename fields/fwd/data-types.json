@@ -35,6 +35,12 @@
     "maskingValue" : "1970-01-01Z",
     "displayTypes" : [ "TEXTBOX" ]
   }, {
+    "type" : "date-time",
+    "description" : "Date and time value with timezone. No field has this type.",
+    "valueType" : "dateTime",
+    "maskingValue" : "1970-01-01T00:00:00Z",
+    "displayTypes" : [ "TEXTBOX" ]
+  }, {
     "type" : "duration",
     "description" : "DateTime duration",
     "valueType" : "integer",

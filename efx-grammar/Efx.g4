@@ -125,7 +125,7 @@ sequenceParameterValue: stringSequenceLiteral | numericSequenceLiteral | dateSeq
  * The declared type of a variable, parameter or function: a primitive, and a star for a sequence.
  */
 typeDeclaration: primitiveType Star?;
-primitiveType: Text | Indicator | Number | Date | Time | Duration;
+primitiveType: Text | Indicator | Number | Date | Time | DateTime | Duration;
 
 /**************************************
   Expressions
@@ -154,6 +154,7 @@ expression
     | variableReference ColonColon linkedFieldReference                 # fieldFromContextExpression
     | variableReference ColonColon simpleNodeReference                  # nodeFromContextExpression
     | expression Colon RawValue                                         # rawValueExpression
+    | expression Colon DateTimeProperty                                 # dateTimeExpression
     | expression Colon PreferredLanguage                                # preferredLanguageExpression
     | expression Colon PreferredLanguageText                            # preferredLanguageTextExpression
     | expression operator=(Star | Slash | Percent) expression           # multiplicativeExpression
@@ -286,6 +287,7 @@ builtInFunction
     | stringFunction
     | dateFunction
     | timeFunction
+    | dateTimeFunction
     | durationFunction
     | sequenceFunction
     ;
@@ -364,6 +366,18 @@ dateFunction
 timeFunction
     : Time                  OpenParenthesis expression CloseParenthesis                                     # timeConversionFunction
     | CurrentTimeFunction   OpenParenthesis CloseParenthesis                                                # currentTimeFunction
+    ;
+
+/*
+ * A date-time is a moment: a date with its time. EFX has no date-time literal and no field of this
+ * type. A date-time comes from current-date-time(), or from the dateTime property of a date or time
+ * field (BT-05(a)-notice:dateTime), which joins the field with the field that the SDK pairs it with.
+ * The date-time has the timezone of the time: the timezone of the date is always ignored, also
+ * when the two differ. When the date or the time is missing, there is no date-time.
+ * A date-time minus a date-time gives a duration, and two date-times can be compared.
+ */
+dateTimeFunction
+    : CurrentDateTimeFunction OpenParenthesis CloseParenthesis                                              # currentDateTimeFunction
     ;
 
 durationFunction
@@ -860,7 +874,9 @@ linkBlock: StartHyperlinkBlock expression EndBlock;
 /**
  * A formatted expression block displays a value formatted according to its type: a number with up to
  * 9 decimals, a date or a time in the short style, and an amount, a measure or a duration followed by
- * its unit. Any other value is displayed as it is.
+ * its unit. A calculated duration is displayed as its months, or as its days with up to 1 decimal, so
+ * that 1 day and 21 hours is 1.9 days. A date-time is displayed as its date followed by its time, in
+ * the same style. Any other value is displayed as it is.
  *
  * When the block contains only a field identifier, ${BT-00-Number}, or is the value of the
  * context field, $value, the field is formatted according to the type of the field; any other

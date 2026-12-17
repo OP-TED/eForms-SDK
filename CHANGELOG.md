@@ -1,3 +1,20 @@
+# Changes since 2.0.0-alpha.7
+
+These changes are on the `efx-2` branch and will be part of the next pre-release.
+
+- **Date-times in EFX**: a new data type, `date-time`, for a moment given by a date field and its time field. `BT-05(b)-notice:dateTime` joins a date field or a time field with the field that `fields/fwd/fields.json` pairs it with (`timeFieldId`, `dateFieldId`), and `current-date-time()` gives the current moment. A date-time minus a date-time gives a duration, and two date-times can be compared, for example to check that a notice was sent within the last day: `current-date-time() - BT-05(b)-notice:dateTime < P1D`. Templates display a date-time as its date followed by its time.
+- **New data type**: `fields/fwd/data-types.json` has the data type `date-time`, which no field uses.
+
+## Changes in how EFX behaves
+
+- **Durations of hours compare correctly**: two durations are compared by adding both to the current date and time. Before, they were added to the current date only, which dropped their hours, so a duration of 1 hour and one of 23 hours were equal.
+- **Calculated durations of days**: a template displays a calculated duration of days, such as the difference between two dates or two date-times, as days with up to one decimal, so that its hours are not lost: 1 day and 21 hours is displayed as 1.9 days. Before, it was displayed as whole days. This also changes the difference between two dates in different time zones, such as winter time and summer time: 59 days and 23 hours is now displayed as 60 days, where it was displayed as 59.
+- **Numbers with a number of decimals**: a number displayed with a number of decimals, such as `${BT-27-Procedure|2}`, is rounded half up, as the EFX function `round` does, and the label of its unit agrees with the rounded number. Before, a number exactly halfway was rounded to the even result: 0.125 with `|2` was displayed as 0.12, and is now displayed as 0.13. Other numbers displayed without a number of decimals are not affected.
+
+## Changes in how EFX is written
+
+- **Date-times**: `date-time`, `dateTime` and `current-date-time` are new keywords in the expressions of rules and templates, so a template cannot be invoked by one of these names.
+
 # eForms SDK 2.0.0-alpha.7 release notes
 
 SDK 2.0.0-alpha.7 is the seventh in a series of pre-releases of the upcoming eForms SDK 2.0.0, building on alpha.1 to alpha.6.
