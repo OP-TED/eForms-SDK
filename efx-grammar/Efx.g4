@@ -189,7 +189,7 @@ iteratorExpression
   Literals
  **************************************/
 
-literal: stringLiteral | numericLiteral | booleanLiteral | dateLiteral | timeLiteral | durationLiteral;
+literal: stringLiteral | numericLiteral | booleanLiteral | dateLiteral | timeLiteral | dateTimeLiteral | durationLiteral;
 
 stringLiteral: StringLiteral | UuidV4Literal;
 numericLiteral: Minus? (IntegerLiteral | DecimalLiteral);
@@ -198,6 +198,7 @@ trueBooleanLiteral: ALWAYS | TRUE;
 falseBooleanLiteral: NEVER | FALSE;
 dateLiteral: DateLiteral;
 timeLiteral: TimeLiteral;
+dateTimeLiteral: DateTimeLiteral;
 durationLiteral: DayTimeDurationLiteral | YearMonthDurationLiteral;
 
 // Sequence literals
@@ -369,9 +370,10 @@ timeFunction
     ;
 
 /*
- * A date-time is a moment: a date with its time. EFX has no date-time literal and no field of this
- * type. A date-time comes from current-date-time(), or from the dateTime property of a date or time
- * field (BT-05(a)-notice:dateTime), which joins the field with the field that the SDK pairs it with.
+ * A date-time is a moment: a date with its time. No field has this type. A date-time comes from a
+ * literal (2026-12-17T10:00:00Z), from date-time(text), from current-date-time(), or from the
+ * dateTime property of a date or time field (BT-05(a)-notice:dateTime), which joins the field with
+ * the field that the SDK pairs it with.
  * The date-time has the timezone of the time: the timezone of the date is always ignored, also
  * when the two differ. When the date or the time is missing, there is no date-time.
  * A date-time minus a date-time gives a duration, and two date-times can be compared. A date-time
@@ -379,7 +381,8 @@ timeFunction
  * subtract-duration, which are listed with the date functions.
  */
 dateTimeFunction
-    : CurrentDateTimeFunction OpenParenthesis CloseParenthesis                                              # currentDateTimeFunction
+    : DateTime                OpenParenthesis expression CloseParenthesis                                   # dateTimeConversionFunction
+    | CurrentDateTimeFunction OpenParenthesis CloseParenthesis                                              # currentDateTimeFunction
     ;
 
 durationFunction
