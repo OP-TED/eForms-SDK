@@ -118,8 +118,8 @@ parameterDeclaration: typeDeclaration Colon VariablePrefix parameterName=Identif
 // A parameter value is a literal written on its own, so the EFX lexer must start in EXPRESSION mode
 // to recognise it.
 parameterValue: (scalarParameterValue | sequenceParameterValue) EOF;
-scalarParameterValue: stringLiteral | numericLiteral | dateLiteral | timeLiteral | durationLiteral | booleanLiteral;
-sequenceParameterValue: stringSequenceLiteral | numericSequenceLiteral | dateSequenceLiteral | timeSequenceLiteral | durationSequenceLiteral | booleanSequenceLiteral;
+scalarParameterValue: stringLiteral | numericLiteral | dateLiteral | timeLiteral | dateTimeLiteral | durationLiteral | booleanLiteral;
+sequenceParameterValue: stringSequenceLiteral | numericSequenceLiteral | dateSequenceLiteral | timeSequenceLiteral | dateTimeSequenceLiteral | durationSequenceLiteral | booleanSequenceLiteral;
 
 /*
  * The declared type of a variable, parameter or function: a primitive, and a star for a sequence.
@@ -207,6 +207,7 @@ booleanSequenceLiteral: OpenBracket booleanLiteral (Comma booleanLiteral)* Close
 numericSequenceLiteral: OpenBracket numericLiteral (Comma numericLiteral)* CloseBracket;
 dateSequenceLiteral: OpenBracket dateLiteral (Comma dateLiteral)* CloseBracket;
 timeSequenceLiteral: OpenBracket timeLiteral (Comma timeLiteral)* CloseBracket;
+dateTimeSequenceLiteral: OpenBracket dateTimeLiteral (Comma dateTimeLiteral)* CloseBracket;
 durationSequenceLiteral: OpenBracket durationLiteral (Comma durationLiteral)* CloseBracket;
 
 /**************************************
