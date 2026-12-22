@@ -401,8 +401,9 @@ Indicator: 'indicator';
 Dynamic: 'dynamic';
 Date: 'date';
 Time: 'time';
-// The type of a moment: a date with its time. No field has this type; it comes from the dateTime
-// property of a date or time field, or from current-date-time().
+// The type of a moment: a date with its time, and the function that reads one from a text. No
+// field has this type; it comes from the dateTime property of a date or time field, from a
+// literal, from date-time(text) or from current-date-time().
 DateTime: 'date-time';
 Duration: 'duration';
 INDEX: INDEX_KEYWORD;
@@ -524,7 +525,8 @@ IsMasked: 'isMasked';
 RawValue: 'rawValue';
 PreferredLanguage: 'preferredLanguage';
 PreferredLanguageText: 'preferredLanguageText';
-// The token DateTime is the type keyword date-time, so this one carries the word Property.
+// The token DateTime is the type keyword and function name date-time, so this one carries the word
+// Property.
 DateTimeProperty: 'dateTime';
 
 // API call keywords
@@ -565,6 +567,7 @@ IntegerLiteral: DIGIT+;
 DecimalLiteral: DIGIT* '.' DIGIT+;
 StringLiteral: ('"' DQUOTE_CHAR_SEQ? '"') | ('\'' SQUOTE_CHAR_SEQ? '\'');
 UuidV4Literal: '{' HEX4 HEX4 '-' HEX4 '-' HEX4 '-' HEX4 '-' HEX4 HEX4 HEX4 '}';
+DateTimeLiteral: DIGIT DIGIT DIGIT DIGIT '-' DIGIT DIGIT '-' DIGIT DIGIT 'T' DIGIT DIGIT Colon DIGIT DIGIT Colon DIGIT DIGIT (ZONE | 'Z');
 DateLiteral: DIGIT DIGIT DIGIT DIGIT '-' DIGIT DIGIT '-' DIGIT DIGIT (ZONE | 'Z');
 TimeLiteral: DIGIT DIGIT Colon DIGIT DIGIT Colon DIGIT DIGIT (ZONE | 'Z');
 
