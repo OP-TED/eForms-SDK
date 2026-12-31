@@ -49,7 +49,7 @@
 <entry key="business-entity|description|LotDuration">Duration with additional info, specific to Lot context</entry>
 <entry key="business-entity|description|LotProcurementScope">Full procurement scope for Lot level with all properties including options, renewals, and strategic procurement</entry>
 <entry key="business-entity|description|LotResult">Outcome of the procurement procedure for a given lot (BG-137)</entry>
-<entry key="business-entity|description|LotTenderingProcess">TenderingProcess with Lot-specific properties</entry>
+<entry key="business-entity|description|LotTenderingProcess">Tendering process for a lot of a procurement procedure</entry>
 <entry key="business-entity|description|LotTenderingTerms">TenderingTerms with Lot-specific properties</entry>
 <entry key="business-entity|description|LotsGroup">Group of Lots related information (partial)</entry>
 <entry key="business-entity|description|LotsGroupProcurementScope">Procurement scope for LotsGroup level with framework value and SME suitability</entry>
@@ -62,15 +62,13 @@
 <entry key="business-entity|description|Organisation">An organisation involved in procurement</entry>
 <entry key="business-entity|description|Part">Procurement project part (procedure without lots)</entry>
 <entry key="business-entity|description|PartProcurementScope">Procurement scope for Part level with classification and SME suitability properties</entry>
-<entry key="business-entity|description|PartTenderingProcess">TenderingProcess for Part context (inherits base properties)</entry>
+<entry key="business-entity|description|PartTenderingProcess">Tendering process for a part of a procurement procedure</entry>
 <entry key="business-entity|description|PayerParty">An organisation acting as payer for a procurement result</entry>
 <entry key="business-entity|description|PerformanceAddress">Address for place of performance</entry>
 <entry key="business-entity|description|PlaceOfPerformance">Place where the contract will be performed, including address and additional information</entry>
 <entry key="business-entity|description|PreviousPlanningRef">Reference to a previous planning notice</entry>
-<entry key="business-entity|description|PrivacySettings">Privacy control for withholdable fields</entry>
 <entry key="business-entity|description|Prize">Prize or reward in a design contest</entry>
 <entry key="business-entity|description|Procedure">Tendering process properties for the procurement procedure (BG-6 partial)</entry>
-<entry key="business-entity|description|ProcedureTenderingProcess">TenderingProcess for Notice/Procedure context</entry>
 <entry key="business-entity|description|ProcurementDocument">Reference to a procurement document with access and language information</entry>
 <entry key="business-entity|description|ProcurementScope">Procurement scope: what is being procured, classifications, value, duration</entry>
 <entry key="business-entity|description|QualityTarget">Quality target for contract execution</entry>
@@ -91,7 +89,6 @@
 <entry key="business-entity|description|TenderSubcontracting">Subcontracting details for a tender (BG-180)</entry>
 <entry key="business-entity|description|Tenderer">An organisation acting as a member of a tendering party</entry>
 <entry key="business-entity|description|TenderingParty">A group of organisations that jointly submitted a tender</entry>
-<entry key="business-entity|description|TenderingProcess">How the tendering process works: submission, deadlines, framework, auction</entry>
 <entry key="business-entity|description|TenderingTerms">Terms and conditions: funding, requirements, criteria, documents</entry>
 <entry key="business-entity|description|ThresholdParameter">Threshold numeric parameter for award criterion</entry>
 <entry key="business-entity|description|Touchpoint">A contact point within an organisation</entry>
@@ -163,10 +160,8 @@
 <entry key="business-entity|name|PerformanceAddress">Performance Address</entry>
 <entry key="business-entity|name|PlaceOfPerformance">Place of Performance</entry>
 <entry key="business-entity|name|PreviousPlanningRef">Previous Planning Reference</entry>
-<entry key="business-entity|name|PrivacySettings">Privacy Settings</entry>
 <entry key="business-entity|name|Prize">Prize</entry>
 <entry key="business-entity|name|Procedure">Procedure</entry>
-<entry key="business-entity|name|ProcedureTenderingProcess">Procedure Tendering Process</entry>
 <entry key="business-entity|name|ProcurementDocument">Procurement Document</entry>
 <entry key="business-entity|name|ProcurementScope">Procurement Scope</entry>
 <entry key="business-entity|name|QualityTarget">Quality Target</entry>
@@ -187,7 +182,6 @@
 <entry key="business-entity|name|TenderSubcontracting">Tender Subcontracting</entry>
 <entry key="business-entity|name|Tenderer">Tenderer</entry>
 <entry key="business-entity|name|TenderingParty">Tendering party</entry>
-<entry key="business-entity|name|TenderingProcess">Tendering Process</entry>
 <entry key="business-entity|name|TenderingTerms">Tendering Terms</entry>
 <entry key="business-entity|name|ThresholdParameter">Threshold Parameter</entry>
 <entry key="business-entity|name|Touchpoint">Touchpoint</entry>

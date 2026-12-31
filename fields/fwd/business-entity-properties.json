@@ -144,73 +144,38 @@
   }, {
     "name" : "_lookup_mediator_",
     "entityId" : "AppealTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "_lookup_reviewInformationProvider_",
     "entityId" : "AppealTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "_lookup_reviewOrganisation_",
     "entityId" : "AppealTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "mediator",
     "entityId" : "AppealTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false
   }, {
     "name" : "reviewInformationProvider",
     "entityId" : "AppealTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false
   }, {
     "name" : "reviewOrganisation",
     "entityId" : "AppealTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_description_",
-    "entityId" : "AwardCriterion",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_fixedNumber_",
-    "entityId" : "AwardCriterion",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_fixedType_",
-    "entityId" : "AwardCriterion",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_name_",
-    "entityId" : "AwardCriterion",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_type_",
-    "entityId" : "AwardCriterion",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_weightingType_",
-    "entityId" : "AwardCriterion",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_weightNumber_",
-    "entityId" : "AwardCriterion",
-    "entityType" : "PrivacySettings",
     "repeatable" : false
   }, {
     "name" : "description",
@@ -240,7 +205,7 @@
     "name" : "thresholds",
     "entityId" : "AwardCriterion",
     "entityType" : "ThresholdParameter",
-    "repeatable" : false
+    "repeatable" : true
   }, {
     "name" : "type",
     "entityId" : "AwardCriterion",
@@ -258,16 +223,6 @@
     "entityId" : "AwardCriterion",
     "businessTermId" : "BT-541",
     "dataType" : "number",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_awardCriteriaComplicated_",
-    "entityId" : "AwardingTerms",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_awardCriteriaOrderJustification_",
-    "entityId" : "AwardingTerms",
-    "entityType" : "PrivacySettings",
     "repeatable" : false
   }, {
     "name" : "awardCriteria",
@@ -605,7 +560,7 @@
     "entityType" : "Section",
     "businessTermId" : "BT-13716",
     "dataType" : "id-ref",
-    "repeatable" : true
+    "repeatable" : false
   }, {
     "name" : "code",
     "entityId" : "ChangeReason",
@@ -1083,21 +1038,6 @@
     "dataType" : "code",
     "repeatable" : false
   }, {
-    "name" : "_privacy_code_",
-    "entityId" : "DirectAwardJustification",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_justification_",
-    "entityId" : "DirectAwardJustification",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_previousProcedureIdentifier_",
-    "entityId" : "DirectAwardJustification",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
     "name" : "code",
     "entityId" : "DirectAwardJustification",
     "businessTermId" : "BT-136",
@@ -1296,7 +1236,7 @@
   }, {
     "name" : "_lookup_issuerOrganisation_",
     "entityId" : "EmploymentLegislation",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "documentIdentifier",
@@ -1307,7 +1247,7 @@
   }, {
     "name" : "issuerOrganisation",
     "entityId" : "EmploymentLegislation",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false
@@ -1320,7 +1260,7 @@
   }, {
     "name" : "_lookup_issuerOrganisation_",
     "entityId" : "EnvironmentalLegislation",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "documentIdentifier",
@@ -1331,7 +1271,7 @@
   }, {
     "name" : "issuerOrganisation",
     "entityId" : "EnvironmentalLegislation",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false
@@ -1376,7 +1316,7 @@
     "entityId" : "ExclusionGroundsSource",
     "businessTermId" : "BT-806",
     "dataType" : "code",
-    "repeatable" : true
+    "repeatable" : false
   }, {
     "name" : "_lookup_self_",
     "entityId" : "FinancingParty",
@@ -1466,7 +1406,7 @@
   }, {
     "name" : "_lookup_issuerOrganisation_",
     "entityId" : "FiscalLegislation",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "documentIdentifier",
@@ -1477,7 +1417,7 @@
   }, {
     "name" : "issuerOrganisation",
     "entityId" : "FiscalLegislation",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false
@@ -1533,7 +1473,7 @@
     "dataType" : "url",
     "repeatable" : false
   }, {
-    "name" : "_lookup_groupIdentifier_",
+    "name" : "_lookup_groupReference_",
     "entityId" : "GroupComposition",
     "entityType" : "LotsGroup",
     "repeatable" : false
@@ -1543,11 +1483,12 @@
     "entityType" : "Lot",
     "repeatable" : false
   }, {
-    "name" : "groupIdentifier",
+    "name" : "groupReference",
     "entityId" : "GroupComposition",
+    "entityType" : "LotsGroup",
     "businessTermId" : "BT-330",
     "dataType" : "id-ref",
-    "repeatable" : true
+    "repeatable" : false
   }, {
     "name" : "lotReferences",
     "entityId" : "GroupComposition",
@@ -1556,29 +1497,14 @@
     "dataType" : "id-ref",
     "repeatable" : true
   }, {
-    "name" : "_lookup_lotReferences_",
+    "name" : "_lookup_groupReference_",
     "entityId" : "GroupFrameworkValue",
-    "entityType" : "Lot",
+    "entityType" : "LotsGroup",
     "repeatable" : false
   }, {
-    "name" : "_privacy_lotReferences_",
+    "name" : "groupReference",
     "entityId" : "GroupFrameworkValue",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_maximumAmount_",
-    "entityId" : "GroupFrameworkValue",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_reestimatedValue_",
-    "entityId" : "GroupFrameworkValue",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "lotReferences",
-    "entityId" : "GroupFrameworkValue",
-    "entityType" : "Lot",
+    "entityType" : "LotsGroup",
     "businessTermId" : "BT-556",
     "dataType" : "id-ref",
     "repeatable" : false
@@ -1605,7 +1531,7 @@
     "entityId" : "IPIAppliedMeasure",
     "businessTermId" : "BT-685",
     "dataType" : "code",
-    "repeatable" : true
+    "repeatable" : false
   }, {
     "name" : "overridingReason",
     "entityId" : "IPIAppliedMeasure",
@@ -1621,7 +1547,7 @@
   }, {
     "name" : "_lookup_issuerOrganisation_",
     "entityId" : "LegislationReference",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "documentIdentifier",
@@ -1631,7 +1557,7 @@
   }, {
     "name" : "issuerOrganisation",
     "entityId" : "LegislationReference",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false
@@ -1653,16 +1579,11 @@
     "dataType" : "id",
     "repeatable" : false
   }, {
-    "name" : "appealTerms",
-    "entityId" : "Lot",
-    "entityType" : "AppealTerms",
-    "repeatable" : false
-  }, {
     "name" : "identifier",
     "entityId" : "Lot",
     "businessTermId" : "BT-137",
     "dataType" : "id",
-    "repeatable" : true
+    "repeatable" : false
   }, {
     "name" : "procurementScope",
     "entityId" : "Lot",
@@ -1681,25 +1602,25 @@
   }, {
     "name" : "_lookup_mediator_",
     "entityId" : "LotAppealTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false,
     "inherits" : "AppealTerms"
   }, {
     "name" : "_lookup_reviewInformationProvider_",
     "entityId" : "LotAppealTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false,
     "inherits" : "AppealTerms"
   }, {
     "name" : "_lookup_reviewOrganisation_",
     "entityId" : "LotAppealTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false,
     "inherits" : "AppealTerms"
   }, {
     "name" : "mediator",
     "entityId" : "LotAppealTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false,
@@ -1713,7 +1634,7 @@
   }, {
     "name" : "reviewInformationProvider",
     "entityId" : "LotAppealTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false,
@@ -1721,23 +1642,11 @@
   }, {
     "name" : "reviewOrganisation",
     "entityId" : "LotAppealTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false,
     "inherits" : "AppealTerms"
-  }, {
-    "name" : "_privacy_awardCriteriaComplicated_",
-    "entityId" : "LotAwardingTerms",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false,
-    "inherits" : "AwardingTerms"
-  }, {
-    "name" : "_privacy_awardCriteriaOrderJustification_",
-    "entityId" : "LotAwardingTerms",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false,
-    "inherits" : "AwardingTerms"
   }, {
     "name" : "awardCriteria",
     "entityId" : "LotAwardingTerms",
@@ -2016,46 +1925,6 @@
     "entityType" : "Tender",
     "repeatable" : false
   }, {
-    "name" : "_privacy_complaintsCode_",
-    "entityId" : "LotResult",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_complaintsCount_",
-    "entityId" : "LotResult",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_frameworkMaximumAmount_",
-    "entityId" : "LotResult",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_frameworkReestimatedAmount_",
-    "entityId" : "LotResult",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_maximumAmount_",
-    "entityId" : "LotResult",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_minimumAmount_",
-    "entityId" : "LotResult",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_notAwardedReason_",
-    "entityId" : "LotResult",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_winnerChosen_",
-    "entityId" : "LotResult",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
     "name" : "complaintsCode",
     "entityId" : "LotResult",
     "businessTermId" : "BT-712",
@@ -2193,7 +2062,7 @@
     "entityId" : "LotsGroup",
     "businessTermId" : "BT-137",
     "dataType" : "id",
-    "repeatable" : true
+    "repeatable" : false
   }, {
     "name" : "procurementScope",
     "entityId" : "LotsGroup",
@@ -2478,27 +2347,27 @@
   }, {
     "name" : "_lookup_additionalInformationParty_",
     "entityId" : "LotTenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "_lookup_documentProviderParty_",
     "entityId" : "LotTenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "_lookup_tenderEvaluationParty_",
     "entityId" : "LotTenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "_lookup_tenderRecipientParty_",
     "entityId" : "LotTenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "additionalInformationParty",
     "entityId" : "LotTenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false,
@@ -2528,7 +2397,7 @@
   }, {
     "name" : "documentProviderParty",
     "entityId" : "LotTenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false,
@@ -2791,7 +2660,7 @@
   }, {
     "name" : "tenderEvaluationParty",
     "entityId" : "LotTenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false,
@@ -2799,7 +2668,7 @@
   }, {
     "name" : "tenderRecipientParty",
     "entityId" : "LotTenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false,
@@ -2862,11 +2731,6 @@
     "entityType" : "Section",
     "businessTermId" : "BT-1501",
     "dataType" : "id-ref",
-    "repeatable" : true
-  }, {
-    "name" : "_privacy_crossBorderLawDescription_",
-    "entityId" : "Notice",
-    "entityType" : "PrivacySettings",
     "repeatable" : false
   }, {
     "name" : "additionalInformation",
@@ -2879,7 +2743,7 @@
     "entityId" : "Notice",
     "businessTermId" : "BT-702",
     "dataType" : "code",
-    "repeatable" : false
+    "repeatable" : true
   }, {
     "name" : "businessCapability",
     "entityId" : "Notice",
@@ -3064,6 +2928,12 @@
     "entityType" : "Procedure",
     "repeatable" : false
   }, {
+    "name" : "procedureIdentifier",
+    "entityId" : "Notice",
+    "businessTermId" : "BT-04",
+    "dataType" : "id",
+    "repeatable" : false
+  }, {
     "name" : "procurementMainNature",
     "entityId" : "Notice",
     "businessTermId" : "BT-23",
@@ -3113,11 +2983,6 @@
     "entityId" : "Notice",
     "businessTermId" : "OPP-070",
     "dataType" : "code",
-    "repeatable" : false
-  }, {
-    "name" : "tenderingProcess",
-    "entityId" : "Notice",
-    "entityType" : "ProcedureTenderingProcess",
     "repeatable" : false
   }, {
     "name" : "transportServiceType",
@@ -3225,21 +3090,6 @@
     "repeatable" : false,
     "inherits" : "ProcurementScope"
   }, {
-    "name" : "_privacy_frameworkApproxValue_",
-    "entityId" : "NoticeResult",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_frameworkMaximumValue_",
-    "entityId" : "NoticeResult",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_totalValue_",
-    "entityId" : "NoticeResult",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
     "name" : "contracts",
     "entityId" : "NoticeResult",
     "entityType" : "Contract",
@@ -3346,16 +3196,11 @@
     "dataType" : "url",
     "repeatable" : false
   }, {
-    "name" : "appealTerms",
-    "entityId" : "Part",
-    "entityType" : "AppealTerms",
-    "repeatable" : false
-  }, {
     "name" : "identifier",
     "entityId" : "Part",
     "businessTermId" : "BT-137",
     "dataType" : "id",
-    "repeatable" : true
+    "repeatable" : false
   }, {
     "name" : "procurementScope",
     "entityId" : "Part",
@@ -3644,7 +3489,7 @@
     "entityId" : "PlaceOfPerformance",
     "businessTermId" : "BT-728",
     "dataType" : "text-multilingual",
-    "repeatable" : true
+    "repeatable" : false
   }, {
     "name" : "address",
     "entityId" : "PlaceOfPerformance",
@@ -3663,30 +3508,6 @@
     "dataType" : "text",
     "repeatable" : false
   }, {
-    "name" : "justificationCode",
-    "entityId" : "PrivacySettings",
-    "businessTermId" : "BT-197",
-    "dataType" : "code",
-    "repeatable" : false
-  }, {
-    "name" : "justificationDescription",
-    "entityId" : "PrivacySettings",
-    "businessTermId" : "BT-196",
-    "dataType" : "text-multilingual",
-    "repeatable" : false
-  }, {
-    "name" : "privacyCode",
-    "entityId" : "PrivacySettings",
-    "businessTermId" : "BT-195",
-    "dataType" : "code",
-    "repeatable" : false
-  }, {
-    "name" : "publicationDate",
-    "entityId" : "PrivacySettings",
-    "businessTermId" : "BT-198",
-    "dataType" : "date",
-    "repeatable" : false
-  }, {
     "name" : "otherRewards",
     "entityId" : "Prize",
     "businessTermId" : "BT-45",
@@ -3703,26 +3524,6 @@
     "entityId" : "Prize",
     "businessTermId" : "BT-644",
     "dataType" : "amount",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_acceleratedCode_",
-    "entityId" : "Procedure",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_acceleratedProcedureJustification_",
-    "entityId" : "Procedure",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_procedureFeatures_",
-    "entityId" : "Procedure",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_procedureType_",
-    "entityId" : "Procedure",
-    "entityType" : "PrivacySettings",
     "repeatable" : false
   }, {
     "name" : "acceleratedCode",
@@ -3748,10 +3549,10 @@
     "dataType" : "indicator",
     "repeatable" : false
   }, {
-    "name" : "identifier",
+    "name" : "isProcedureRelaunch",
     "entityId" : "Procedure",
-    "businessTermId" : "BT-04",
-    "dataType" : "id",
+    "businessTermId" : "BT-634",
+    "dataType" : "indicator",
     "repeatable" : false
   }, {
     "name" : "lotsAllRequired",
@@ -3776,12 +3577,6 @@
     "entityId" : "Procedure",
     "businessTermId" : "BT-105",
     "dataType" : "code",
-    "repeatable" : false
-  }, {
-    "name" : "isProcedureRelaunch",
-    "entityId" : "ProcedureTenderingProcess",
-    "businessTermId" : "BT-634",
-    "dataType" : "indicator",
     "repeatable" : false
   }, {
     "name" : "documentIdentifier",
@@ -3866,16 +3661,6 @@
     "entityId" : "QualityTarget",
     "businessTermId" : "OPT-072",
     "dataType" : "text-multilingual",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_code_",
-    "entityId" : "ReceivedSubmissionsStatistics",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_count_",
-    "entityId" : "ReceivedSubmissionsStatistics",
-    "entityType" : "PrivacySettings",
     "repeatable" : false
   }, {
     "name" : "code",
@@ -4000,16 +3785,6 @@
     "repeatable" : false,
     "inherits" : "Organisation"
   }, {
-    "name" : "_privacy_code_",
-    "entityId" : "ReviewRequestsStatistics",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_count_",
-    "entityId" : "ReviewRequestsStatistics",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
     "name" : "code",
     "entityId" : "ReviewRequestsStatistics",
     "businessTermId" : "BT-636",
@@ -4024,11 +3799,12 @@
   }, {
     "name" : "_lookup_appealedSectionIdentifiers_",
     "entityId" : "ReviewStatus",
-    "entityType" : "Lot",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "appealedSectionIdentifiers",
     "entityId" : "ReviewStatus",
+    "entityType" : "Section",
     "businessTermId" : "BT-786",
     "dataType" : "id-ref",
     "repeatable" : true
@@ -4255,7 +4031,7 @@
     "entityId" : "ServiceProvider",
     "businessTermId" : "OPT-030",
     "dataType" : "code",
-    "repeatable" : true
+    "repeatable" : false
   }, {
     "name" : "touchpoints",
     "entityId" : "ServiceProvider",
@@ -4320,7 +4096,7 @@
   }, {
     "name" : "_lookup_mainContractors_",
     "entityId" : "SubContractor",
-    "entityType" : "Organisation",
+    "entityType" : "Tenderer",
     "repeatable" : false
   }, {
     "name" : "_lookup_self_",
@@ -4432,47 +4208,12 @@
   }, {
     "name" : "_lookup_lotReference_",
     "entityId" : "Tender",
-    "entityType" : "Lot",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "_lookup_tenderingPartyReference_",
     "entityId" : "Tender",
     "entityType" : "TenderingParty",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_concessionRevenueBuyer_",
-    "entityId" : "Tender",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_concessionRevenueUser_",
-    "entityId" : "Tender",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_concessionValueDescription_",
-    "entityId" : "Tender",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_isVariant_",
-    "entityId" : "Tender",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_originCountries_",
-    "entityId" : "Tender",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_rank_",
-    "entityId" : "Tender",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_value_",
-    "entityId" : "Tender",
-    "entityType" : "PrivacySettings",
     "repeatable" : false
   }, {
     "name" : "concessionRevenueBuyer",
@@ -4524,7 +4265,7 @@
   }, {
     "name" : "lotReference",
     "entityId" : "Tender",
-    "entityType" : "Lot",
+    "entityType" : "Section",
     "businessTermId" : "BT-13714",
     "dataType" : "id-ref",
     "repeatable" : false
@@ -4743,34 +4484,39 @@
   }, {
     "name" : "_lookup_additionalInformationParty_",
     "entityId" : "TenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "_lookup_documentProviderParty_",
     "entityId" : "TenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "_lookup_tenderEvaluationParty_",
     "entityId" : "TenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "_lookup_tenderRecipientParty_",
     "entityId" : "TenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "repeatable" : false
   }, {
     "name" : "additionalInformationParty",
     "entityId" : "TenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false
   }, {
+    "name" : "appealTerms",
+    "entityId" : "TenderingTerms",
+    "entityType" : "AppealTerms",
+    "repeatable" : false
+  }, {
     "name" : "documentProviderParty",
     "entityId" : "TenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false
@@ -4809,46 +4555,16 @@
   }, {
     "name" : "tenderEvaluationParty",
     "entityId" : "TenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
     "repeatable" : false
   }, {
     "name" : "tenderRecipientParty",
     "entityId" : "TenderingTerms",
-    "entityType" : "Organisation",
+    "entityType" : "Section",
     "businessTermId" : "OPT-301",
     "dataType" : "id-ref",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_code_",
-    "entityId" : "TenderSubcontracting",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_description_",
-    "entityId" : "TenderSubcontracting",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_isPercentageKnown_",
-    "entityId" : "TenderSubcontracting",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_isValueKnown_",
-    "entityId" : "TenderSubcontracting",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_percentage_",
-    "entityId" : "TenderSubcontracting",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_value_",
-    "entityId" : "TenderSubcontracting",
-    "entityType" : "PrivacySettings",
     "repeatable" : false
   }, {
     "name" : "code",
@@ -4885,16 +4601,6 @@
     "entityId" : "TenderSubcontracting",
     "businessTermId" : "BT-553",
     "dataType" : "amount",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_number_",
-    "entityId" : "ThresholdParameter",
-    "entityType" : "PrivacySettings",
-    "repeatable" : false
-  }, {
-    "name" : "_privacy_type_",
-    "entityId" : "ThresholdParameter",
-    "entityType" : "PrivacySettings",
     "repeatable" : false
   }, {
     "name" : "number",
@@ -4981,7 +4687,7 @@
     "entityId" : "VehicleProcurementDetail",
     "businessTermId" : "BT-723",
     "dataType" : "code",
-    "repeatable" : true
+    "repeatable" : false
   }, {
     "name" : "statistics",
     "entityId" : "VehicleProcurementDetail",

@@ -3,6 +3,17 @@ lexer grammar EfxLexer;
 channels { WHITESPACE }
 
 /*
+ * Token naming
+ * Name a token after the word or symbol it matches. If the name is taken, qualify it
+ * by kind, as in DateTimeProperty. Leave the meaning of the token to the parser.
+ * When another mode emits the same token, append In and the mode name to the rule
+ * name, as in EndBlockInLabel.
+ * When a symbol plays different roles in different modes, name each token after
+ * its role. Typically the rules share a fragment for the symbol. For example,
+ * NoOutlineNumber and HashPrefix both use SHARP to match '#'.
+ */
+
+/*
  * DEFAULT mode
  * ------------------------------------------------------------------------------------------------
  * This is the mode that the lexer starts in. In this mode, the lexer needs to identify the opening
@@ -74,7 +85,8 @@ OTHERWISE_REPORT: OTHERWISE_KEYWORD (TAB | SPACE | EOL)+ REPORT_KEYWORD -> pushM
 // The OTHERWISE keyword should switch the lexer to TEMPLATE mode. The DISPLAY keyword is optional.
 OTHERWISE: OTHERWISE_KEYWORD ((TAB | SPACE | EOL)+ DISPLAY_KEYWORD)? -> pushMode(TEMPLATE), pushMode(SKIP_WHITESPACE);
 DISPLAY: DISPLAY_KEYWORD (TAB | SPACE | EOL)+ -> pushMode(SKIP_WHITESPACE), pushMode(TEMPLATE);
-INVOKE: INVOKE_KEYWORD -> pushMode(EXPRESSION);
+// Read a template name such as Item-Row as an identifier, then its arguments as expressions.
+INVOKE: INVOKE_KEYWORD -> pushMode(EXPRESSION), pushMode(IDENTIFIER);
 
 MainSectionHeader: '---' '-'* (TAB | SPACE)* 'MAIN' (TAB | SPACE)* '---' '-'* EOL*;
 SummarySectionHeader: '---' '-'* (TAB | SPACE)* 'SUMMARY' (TAB | SPACE)* '---' '-'* EOL*;
@@ -116,7 +128,7 @@ StageHeaderEnd: (TAB | SPACE)* '---' '-'* EOL* -> popMode;
  */
 mode TEMPLATE_SECTION_HEADER;
 
-IdentifierInTemplateSectionHeader: LETTER ('-'? (LETTER | DIGIT)+)* -> type(Identifier);
+IdentifierInTemplateSectionHeader: Identifier -> type(Identifier);
 TemplateSectionHeaderEnd: (TAB | SPACE)* '---' '-'* EOL* -> popMode;
 
 /*
@@ -177,7 +189,7 @@ NewLine: (TAB | SPACE)* LINE_BREAK_ESC_SEQ (TAB | SPACE)*;
 
 WhenInTemplate: (TAB | SPACE | EOL)* WHEN_KEYWORD -> popMode, pushMode(EXPRESSION), type(WHEN);
 OtherwiseInTemplate: (TAB | SPACE | EOL)* OTHERWISE_KEYWORD ((TAB | SPACE | EOL)+ DISPLAY_KEYWORD)? (TAB | SPACE)* -> type(OTHERWISE);
-InvokeInTemplate: (TAB | SPACE | EOL)* INVOKE_KEYWORD -> popMode, pushMode(EXPRESSION), type(INVOKE);
+InvokeInTemplate: (TAB | SPACE | EOL)* INVOKE_KEYWORD -> popMode, pushMode(EXPRESSION), pushMode(IDENTIFIER), type(INVOKE);
 
 CharacterReference: '&' ('#' ([0-9]+ | [xX] [0-9A-Fa-f]+) | [a-zA-Z]+) ';';
 
@@ -190,10 +202,8 @@ ColonInTemplate: (TAB | SPACE)* ':' (TAB | SPACE)* -> type(Colon);
 // missing semicolon is reported on that line.
 EndOfLine: EOL+ -> popMode;
 
-ShorthandFieldValueReferenceFromContextField: DOLLAR Value;
-ShorthandIndirectLabelReferenceFromContextField: SHARP Value;
-
-LabelTypeInTemplate: SHARP LabelType -> type(LabelType);
+DollarValue: DOLLAR Value;
+HashValue: SHARP Value;
 
 StartExpressionBlock: DOLLAR LBRACE -> pushMode(EXPRESSION);
 StartLabelBlock: SHARP LBRACE -> pushMode(LABEL);
@@ -234,7 +244,9 @@ EndBlockInFormat: RBRACE -> popMode, type(EndBlock);
 /*
  * LABEL mode
  * ------------------------------------------------------------------------------------------------
- * This lexer mode is used for label blocks in EFX templates #{...}.
+ * The parser assigns a role to each part of a label. A literal part has no internal syntax.
+ * ${...} computes a key, a part or the pluraliser. In #{{...}} the inner braces contain
+ * a field reference. In both cases the first closing brace restores LABEL.
  */
 
 mode LABEL;
@@ -242,64 +254,12 @@ mode LABEL;
 Pipe: '|';
 Semicolon: ';';
 
-EndBlockInLabel: RBRACE -> popMode, type(EndBlock);
+StartExpressionBlockInLabel: DOLLAR LBRACE -> type(StartExpressionBlock), pushMode(EXPRESSION);
+StartIndirectLabelBlock: LBRACE -> pushMode(EXPRESSION);
+EndBlockInLabel: RBRACE -> type(EndBlock), popMode;
 
-StartExpressionBlockInLabel: DOLLAR LBRACE -> pushMode(EXPRESSION), type(StartExpressionBlock);
-
-
-AssetType
-    : AssetTypeBusinessTerm 
-    | AssetTypeField 
-    | AssetTypeNode
-    | AssetTypeGroup
-    | AssetTypeView 
-    | AssetTypeNotice 
-    | AssetTypeCodelist 
-    | AssetTypeCode 
-    | AssetTypeIndicator 
-    | AssetTypeAuxiliary 
-    | AssetTypeRule 
-    | AssetTypeExpression 
-    | AssetTypeInterval
-    | AssetTypePattern
-    ;
-
-AssetTypeBusinessTerm: 'business-term';
-AssetTypeField: 'field';
-AssetTypeNode: 'node';
-AssetTypeGroup: 'group';
-AssetTypeView: 'view';
-AssetTypeNotice: 'notice';
-AssetTypeCodelist: Codelist -> type(Codelist);
-AssetTypeCode: Code -> type(Code);
-AssetTypeIndicator: Indicator -> type(Indicator);
-AssetTypeAuxiliary: 'auxiliary';
-AssetTypeRule: 'rule';
-AssetTypeExpression: 'expression';
-AssetTypeInterval: 'interval';
-AssetTypePattern: 'pattern';
-
-LabelType
-    : LabelTypeName 
-    | LabelTypeWhenTrue 
-    | LabelTypeWhenFalse 
-    | LabelTypeDescription 
-    | LabelTypeHint 
-    | LabelTypeText 
-    | LabelTypeTemplate
-    ;
-
-LabelTypeName: 'name';
-LabelTypeWhenTrue: 'when-true';
-LabelTypeWhenFalse: 'when-false';
-LabelTypeDescription: 'description';
-LabelTypeHint: 'hint';
-LabelTypeText: Text -> type(Text);
-LabelTypeTemplate: 'template';
-
-FieldIdInLabel: FieldId -> type(FieldId);
-BtIdInLabel: BtId -> type(BtId);
-OtherAssetId: [a-z]+ ([-.] [a-z0-9]+)*;
+WhitespaceInLabel: [ \t]+ -> type(Whitespace), channel(HIDDEN);
+LabelPart: ~[ \t\r\n\f|;{}]+;
 
 /*
  * EXPRESSION mode
@@ -312,8 +272,10 @@ mode EXPRESSION;
 
 OpenParenthesis: '(';
 CloseParenthesis: ')';
-OpenBracket: '[';
-CloseBracket: ']';
+// Nested brackets restore the enclosing expression. Clients lexing an expression fragment
+// should enter EXPRESSION with pushMode so a stray closer has a mode to restore.
+OpenBracket: '[' -> pushMode(EXPRESSION);
+CloseBracket: ']' -> popMode;
 
 ColonColon: '::';
 
@@ -331,7 +293,7 @@ SemicolonInExpression: ';' -> popMode, type(Semicolon);
 // The DISPLAY keyword, as well as the OTHERWISE DISPLAY construct indicate that the expression block is completed and a template block follows.
 OtherwiseInExpression: OTHERWISE_KEYWORD ((TAB | SPACE | EOL)+ DISPLAY_KEYWORD)? -> popMode, pushMode(TEMPLATE), pushMode(SKIP_WHITESPACE), type(OTHERWISE);
 DisplayInExpression: DISPLAY_KEYWORD -> popMode, pushMode(TEMPLATE), pushMode(SKIP_WHITESPACE), type(DISPLAY);
-InvokeInExpression: INVOKE_KEYWORD -> type(INVOKE);
+InvokeInExpression: INVOKE_KEYWORD -> pushMode(IDENTIFIER), type(INVOKE);
 
 OtherwiseAssertInExpression: OTHERWISE_KEYWORD (TAB | SPACE | EOL)+ ASSERT_KEYWORD -> type(OTHERWISE_ASSERT);
 OtherwiseReportInExpression: OTHERWISE_KEYWORD (TAB | SPACE | EOL)+ REPORT_KEYWORD -> type(OTHERWISE_REPORT);
@@ -360,9 +322,11 @@ UnlessInExpression: UNLESS_KEYWORD -> type(UNLESS);
 And: 'and';
 Or: 'or';
 Is: 'is';
+At: 'at';
+Of: 'of';
 In: 'in';
-// IN starts the list of notice subtypes of a rule, which has a lexer mode of its own.
-IN: 'IN' -> popMode, pushMode(NOTICE_SUBTYPE_LIST);
+// Keep the surrounding expression on the stack until the token after IN identifies the clause.
+IN: 'IN' -> pushMode(NOTICE_SUBTYPE_LIST);
 Like: 'like';
 Present: 'present';
 Empty: 'empty';
@@ -509,10 +473,14 @@ SubsequenceFunction: 'subsequence';
 IndexOfFunction: 'index-of';
 PreferredLanguageFunction: 'preferred-language';
 PreferredLanguageTextFunction: 'preferred-language-text';
+
 // Linked field property keywords
 PublicationDate: 'publicationDate';
 JustificationCode: 'justificationCode';
 JustificationDescription: 'justificationDescription';
+// The stored key of an entity reference. After a dot, identifier is an ordinary property.
+IdentifierProperty: 'identifier';
+
 // Metadata property keywords
 PrivacyCode: 'privacyCode';
 // Computed property keywords
@@ -533,7 +501,6 @@ DateTimeProperty: 'dateTime';
 EndpointInExpression: ENDPOINT_KEYWORD -> type(ENDPOINT);
 CALL: 'CALL';
 API: 'API';
-At: 'at';
 AT: 'AT';
 ON: 'ON';
 WARN: 'WARN';
@@ -546,21 +513,67 @@ DayTimeDurationLiteral: '-'? 'P' IntegerLiteral ('W' | 'D');
 YearMonthDurationLiteral: '-'? 'P' IntegerLiteral ('Y' | 'M');
 
 
-FieldId: FIELD_IDENTIFIER;
-NodeId: NODE_IDENTIFIER;
+// Business term and rule IDs win ties with general IDs. A longer ID such as
+// BT-137-Lot still matches the complete data element.
+BtId: ('BT' | 'OPP' | 'OPT' | 'OPA') '-' [0-9]+;
+RuleIdentifier: 'R' '-' [a-zA-Z0-9][a-zA-Z0-9][a-zA-Z0-9] '-' [a-zA-Z0-9][a-zA-Z0-9][a-zA-Z0-9];
+
+// Only the symbol resolver knows whether an ID denotes a field or a node.
+DataElementId
+    : EFORMS_FIELD_IDENTIFIER
+    | EFORMS_NODE_IDENTIFIER
+//    | ESPD_FIELD_IDENTIFIER
+//    | ESPD_NODE_IDENTIFIER
+    | GENERAL_IDENTIFIER
+    | DELIMITED_IDENTIFIER
+    ;
+
+fragment EFORMS_FIELD_IDENTIFIER
+    : BtId ('(' ('BT-' DIGIT+ | [a-z]) ')')? ('-' LETTER (LETTER | DIGIT)*)+
+    ;
+
+fragment EFORMS_NODE_IDENTIFIER: 'ND-' [a-zA-Z0-9]+;
+
+/* ESPD paths are deferred pending review of how '/' interacts with division.
+// A full request path identifies the group, subgroup, question or requirement.
+// For example, C37_slc-abil-ref-work/RG1/RSG1/QSG1/Q1 names a question.
+fragment ESPD_CRITERION
+    : 'C' DIGIT DIGIT ('_OT')? '_' [a-z]+ ('-' [a-z]+)*
+    ;
+
+fragment ESPD_GROUP_PATH
+    : ESPD_CRITERION '/' ('RG' | 'QG') DIGIT+
+      ('/' ('RSG' | 'QSG') DIGIT+)*
+    ;
+
+fragment ESPD_NODE_IDENTIFIER: ESPD_CRITERION | ESPD_GROUP_PATH;
+fragment ESPD_FIELD_IDENTIFIER: ESPD_GROUP_PATH '/' ('RQ' | 'Q') DIGIT+;
+*/
+
+// A hyphen distinguishes a general ID such as Form-123 from an entity name.
+fragment GENERAL_IDENTIFIER
+    : [A-Z] (LETTER | DIGIT)* ('-' (LETTER | DIGIT)+)+
+    ;
+
+// Backticks enclose a nonempty ID on one line. Escape a backtick or backslash with a backslash.
+fragment DELIMITED_IDENTIFIER
+    : '`' ('\\' [`\\] | ~[`\\\r\n])+ '`'
+    ;
+
+Notice: 'notice';
+This: 'this';
+// Whitespace between a dot and its name is insignificant. Other prefixes stay adjacent to the name.
+Dot: '.' [ \t\r\n]* -> pushMode(IDENTIFIER);
+Arrow: '->';
 
 VariablePrefix: DOLLAR -> pushMode(IDENTIFIER);
 AtPrefix: AT_SIGN -> pushMode(IDENTIFIER);
 HashPrefix: SHARP -> pushMode(IDENTIFIER);
 FunctionPrefix: '?' -> pushMode(IDENTIFIER);
 
-BtId: ('BT' | 'OPP' | 'OPT' | 'OPA') '-' [0-9]+;
-fragment FIELD_IDENTIFIER: BtId ('(' (('BT' '-' [0-9]+) | [a-z]) ')')? ('-' ([a-zA-Z_] ([a-zA-Z_] | [0-9])*))+;
-fragment NODE_IDENTIFIER: 'ND' '-' [a-zA-Z0-9]+;
-RuleIdentifier: 'R' '-' [a-zA-Z0-9][a-zA-Z0-9][a-zA-Z0-9] '-' [a-zA-Z0-9][a-zA-Z0-9][a-zA-Z0-9];
-
-
-Identifier: LETTER ('-'? (LETTER | DIGIT)+)*;
+CapitalisedIdentifier: [A-Z] (LETTER | DIGIT)*;
+Identifier: LETTER NAME_TAIL;
+fragment NAME_TAIL: ('-'? (LETTER | DIGIT)+)*;
 
 IntegerLiteral: DIGIT+;
 // The digits before the decimal point are optional: 12.5, 0.25 and .5 are all decimal numbers.
@@ -606,9 +619,12 @@ WhitespaceInExpression: [ \t\r\n]+ -> channel(HIDDEN), type(Whitespace);
  */
 mode NOTICE_SUBTYPE_LIST;
 
-SemicolonInNoticeSubtypeList: ';' -> popMode, type(Semicolon);
+// The semicolon closes both the subtype list and the rule expression.
+SemicolonInNoticeSubtypeList: ';' -> popMode, popMode, type(Semicolon);
+// In ASSERT IN [...codelist], return to the expression and open an ordinary bracket.
 OpenBracketInNoticeSubtypeList: LBRACKET -> popMode, pushMode(EXPRESSION), type(OpenBracket);
-ScopeInNoticeSubtypeList: 'SCOPE' -> popMode, pushMode(EXPRESSION), type(SCOPE);
+// SCOPE closes only the list. Its own semicolon will close the expression.
+ScopeInNoticeSubtypeList: SCOPE -> popMode, type(SCOPE);
 AnyInNoticeSubtypeList: ANY_KEYWORD -> type(ANY);
 StarInNoticeSubtypeList: STAR -> type(Star);
 CommaInNoticeSubtypeList: COMMA -> type(Comma);
@@ -622,20 +638,19 @@ CommentInNoticeSubtypeList: COMMENT EOL* -> channel(HIDDEN), type(Comment);
 /*
  * IDENTIFIER
  * ------------------------------------------------------------------------------------------------
- * This mode is entered after prefixes like the ellipsis of a codelist reference (...), the hash
- * of a SCOPE flag (#) and VariablePrefix ($) to match the next token as an identifier, bypassing
- * keyword recognition. This avoids conflicts with keywords like 'indicator', 'notice', 'date',
- * etc. that are also valid codelist or variable names.
+ * After INVOKE, a dot or a prefix (..., #, $, @ or ?), read the next name without recognising
+ * keywords.
+ * The parser checks where each token is allowed.
  */
 
 mode IDENTIFIER;
-IdentifierAfterPrefix: LETTER ('-'? (LETTER | DIGIT)+)* -> popMode, type(Identifier);
+IdentifierAfterPrefix: Identifier -> popMode, type(Identifier);
 
 // Fragments
 fragment EOL: ('\r'? '\n' | '\r' | '\f');
 fragment LET_KEYWORD: 'LET';
 fragment WITH_KEYWORD: 'WITH';
-fragment INVOKE_KEYWORD: 'INVOKE';
+fragment INVOKE_KEYWORD: 'INVOKE' (SPACE | TAB | EOL | COMMENT)*;
 fragment DISPLAY_KEYWORD: 'DISPLAY';
 fragment WHEN_KEYWORD: 'WHEN';
 fragment UNLESS_KEYWORD: 'UNLESS';

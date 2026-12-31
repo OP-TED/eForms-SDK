@@ -1,29 +1,6 @@
 {
   "id" : "Notice",
   "properties" : [ {
-    "name" : "_privacy_crossBorderLawDescription_",
-    "type" : "entity",
-    "entityType" : "PrivacySettings",
-    "properties" : [ {
-      "name" : "justificationCode",
-      "type" : "primitive",
-      "primitiveType" : "code"
-    }, {
-      "name" : "justificationDescription",
-      "type" : "primitive",
-      "primitiveType" : "text-multilingual"
-    }, {
-      "name" : "privacyCode",
-      "type" : "primitive",
-      "primitiveType" : "code"
-    }, {
-      "name" : "publicationDate",
-      "type" : "primitive",
-      "fieldId" : "OPP-012-notice",
-      "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-      "primitiveType" : "date"
-    } ]
-  }, {
     "name" : "additionalInformation",
     "type" : "primitive",
     "fieldId" : "OPP-130-Business",
@@ -1453,7 +1430,7 @@
     "absoluteXpath" : "/*/cac:TenderingTerms/cac:LotDistribution/cac:LotsGroup",
     "entityType" : "GroupComposition",
     "properties" : [ {
-      "name" : "_lookup_groupIdentifier_",
+      "name" : "_lookup_groupReference_",
       "type" : "entity",
       "nodeId" : "ND-LotsGroup",
       "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']",
@@ -1465,7 +1442,7 @@
       "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']",
       "entityType" : "Lot"
     }, {
-      "name" : "groupIdentifier",
+      "name" : "groupReference",
       "type" : "primitive",
       "fieldId" : "BT-330-Procedure",
       "absoluteXpath" : "/*/cac:TenderingTerms/cac:LotDistribution/cac:LotsGroup/cbc:LotsGroupID",
@@ -1528,49 +1505,6 @@
     "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']",
     "entityType" : "Lot",
     "properties" : [ {
-      "name" : "appealTerms",
-      "type" : "entity",
-      "nodeId" : "ND-LotReviewTerms",
-      "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms",
-      "entityType" : "AppealTerms",
-      "properties" : [ {
-        "name" : "_lookup_mediator_",
-        "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
-      }, {
-        "name" : "_lookup_reviewInformationProvider_",
-        "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
-      }, {
-        "name" : "_lookup_reviewOrganisation_",
-        "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
-      }, {
-        "name" : "mediator",
-        "type" : "primitive",
-        "fieldId" : "OPT-301-Lot-Mediator",
-        "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms/cac:MediationParty/cac:PartyIdentification/cbc:ID",
-        "primitiveType" : "id-ref"
-      }, {
-        "name" : "reviewInformationProvider",
-        "type" : "primitive",
-        "fieldId" : "OPT-301-Lot-ReviewInfo",
-        "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms/cac:AppealInformationParty/cac:PartyIdentification/cbc:ID",
-        "primitiveType" : "id-ref"
-      }, {
-        "name" : "reviewOrganisation",
-        "type" : "primitive",
-        "fieldId" : "OPT-301-Lot-ReviewOrg",
-        "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms/cac:AppealReceiverParty/cac:PartyIdentification/cbc:ID",
-        "primitiveType" : "id-ref"
-      } ]
-    }, {
       "name" : "identifier",
       "type" : "primitive",
       "fieldId" : "BT-137-Lot",
@@ -1635,7 +1569,7 @@
         "type" : "entity",
         "nodeId" : "ND-LotDuration",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:PlannedPeriod",
-        "entityType" : "LotProcurementScope",
+        "entityType" : "LotDuration",
         "properties" : [ {
           "name" : "additionalInformation",
           "type" : "primitive",
@@ -1750,7 +1684,7 @@
         "type" : "entity",
         "nodeId" : "ND-LotPlacePerformance",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:RealizedLocation",
-        "entityType" : "LotProcurementScope",
+        "entityType" : "PlaceOfPerformance",
         "properties" : [ {
           "name" : "additionalInformation",
           "type" : "primitive",
@@ -1762,7 +1696,7 @@
           "type" : "entity",
           "nodeId" : "ND-LotPerformanceAddress",
           "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:RealizedLocation/cac:Address",
-          "entityType" : "PlaceOfPerformance",
+          "entityType" : "PerformanceAddress",
           "properties" : [ {
             "name" : "addressLine1",
             "type" : "primitive",
@@ -1830,7 +1764,7 @@
         "type" : "entity",
         "nodeId" : "ND-StrategicProcurementType",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:ProcurementAdditionalType[cbc:ProcurementTypeCode/@listName='strategic-procurement']",
-        "entityType" : "LotProcurementScope",
+        "entityType" : "StrategicProcurementType",
         "properties" : [ {
           "name" : "description",
           "type" : "primitive",
@@ -2048,7 +1982,7 @@
         "type" : "entity",
         "nodeId" : "ND-LotPreviousPlanning",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:NoticeDocumentReference",
-        "entityType" : "LotTenderingProcess",
+        "entityType" : "PreviousPlanningRef",
         "properties" : [ {
           "name" : "planNoticeReference",
           "type" : "primitive",
@@ -2108,27 +2042,19 @@
       "properties" : [ {
         "name" : "_lookup_additionalInformationParty_",
         "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
+        "entityType" : "Section"
       }, {
         "name" : "_lookup_documentProviderParty_",
         "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
+        "entityType" : "Section"
       }, {
         "name" : "_lookup_tenderEvaluationParty_",
         "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
+        "entityType" : "Section"
       }, {
         "name" : "_lookup_tenderRecipientParty_",
         "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
+        "entityType" : "Section"
       }, {
         "name" : "additionalInformationParty",
         "type" : "primitive",
@@ -2140,25 +2066,19 @@
         "type" : "entity",
         "nodeId" : "ND-LotReviewTerms",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms",
-        "entityType" : "AppealTerms",
+        "entityType" : "LotAppealTerms",
         "properties" : [ {
           "name" : "_lookup_mediator_",
           "type" : "entity",
-          "nodeId" : "ND-Organization",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-          "entityType" : "Organisation"
+          "entityType" : "Section"
         }, {
           "name" : "_lookup_reviewInformationProvider_",
           "type" : "entity",
-          "nodeId" : "ND-Organization",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-          "entityType" : "Organisation"
+          "entityType" : "Section"
         }, {
           "name" : "_lookup_reviewOrganisation_",
           "type" : "entity",
-          "nodeId" : "ND-Organization",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-          "entityType" : "Organisation"
+          "entityType" : "Section"
         }, {
           "name" : "mediator",
           "type" : "primitive",
@@ -2189,221 +2109,14 @@
         "type" : "entity",
         "nodeId" : "ND-AwardingTerms",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms",
-        "entityType" : "LotTenderingTerms",
+        "entityType" : "LotAwardingTerms",
         "properties" : [ {
-          "name" : "_privacy_awardCriteriaComplicated_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_awardCriteriaOrderJustification_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
           "name" : "awardCriteria",
           "type" : "entity",
           "nodeId" : "ND-LotAwardCriterion",
           "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion",
           "entityType" : "AwardCriterion",
           "properties" : [ {
-            "name" : "_privacy_description_",
-            "type" : "entity",
-            "entityType" : "PrivacySettings",
-            "properties" : [ {
-              "name" : "justificationCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "justificationDescription",
-              "type" : "primitive",
-              "primitiveType" : "text-multilingual"
-            }, {
-              "name" : "privacyCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "publicationDate",
-              "type" : "primitive",
-              "fieldId" : "OPP-012-notice",
-              "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-              "primitiveType" : "date"
-            } ]
-          }, {
-            "name" : "_privacy_fixedNumber_",
-            "type" : "entity",
-            "entityType" : "PrivacySettings",
-            "properties" : [ {
-              "name" : "justificationCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "justificationDescription",
-              "type" : "primitive",
-              "primitiveType" : "text-multilingual"
-            }, {
-              "name" : "privacyCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "publicationDate",
-              "type" : "primitive",
-              "fieldId" : "OPP-012-notice",
-              "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-              "primitiveType" : "date"
-            } ]
-          }, {
-            "name" : "_privacy_fixedType_",
-            "type" : "entity",
-            "entityType" : "PrivacySettings",
-            "properties" : [ {
-              "name" : "justificationCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "justificationDescription",
-              "type" : "primitive",
-              "primitiveType" : "text-multilingual"
-            }, {
-              "name" : "privacyCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "publicationDate",
-              "type" : "primitive",
-              "fieldId" : "OPP-012-notice",
-              "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-              "primitiveType" : "date"
-            } ]
-          }, {
-            "name" : "_privacy_name_",
-            "type" : "entity",
-            "entityType" : "PrivacySettings",
-            "properties" : [ {
-              "name" : "justificationCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "justificationDescription",
-              "type" : "primitive",
-              "primitiveType" : "text-multilingual"
-            }, {
-              "name" : "privacyCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "publicationDate",
-              "type" : "primitive",
-              "fieldId" : "OPP-012-notice",
-              "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-              "primitiveType" : "date"
-            } ]
-          }, {
-            "name" : "_privacy_type_",
-            "type" : "entity",
-            "entityType" : "PrivacySettings",
-            "properties" : [ {
-              "name" : "justificationCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "justificationDescription",
-              "type" : "primitive",
-              "primitiveType" : "text-multilingual"
-            }, {
-              "name" : "privacyCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "publicationDate",
-              "type" : "primitive",
-              "fieldId" : "OPP-012-notice",
-              "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-              "primitiveType" : "date"
-            } ]
-          }, {
-            "name" : "_privacy_weightingType_",
-            "type" : "entity",
-            "entityType" : "PrivacySettings",
-            "properties" : [ {
-              "name" : "justificationCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "justificationDescription",
-              "type" : "primitive",
-              "primitiveType" : "text-multilingual"
-            }, {
-              "name" : "privacyCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "publicationDate",
-              "type" : "primitive",
-              "fieldId" : "OPP-012-notice",
-              "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-              "primitiveType" : "date"
-            } ]
-          }, {
-            "name" : "_privacy_weightNumber_",
-            "type" : "entity",
-            "entityType" : "PrivacySettings",
-            "properties" : [ {
-              "name" : "justificationCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "justificationDescription",
-              "type" : "primitive",
-              "primitiveType" : "text-multilingual"
-            }, {
-              "name" : "privacyCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "publicationDate",
-              "type" : "primitive",
-              "fieldId" : "OPP-012-notice",
-              "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-              "primitiveType" : "date"
-            } ]
-          }, {
             "name" : "description",
             "type" : "primitive",
             "fieldId" : "BT-540-Lot",
@@ -2432,54 +2145,8 @@
             "type" : "entity",
             "nodeId" : "ND-LotAwardThresholdCriterionParameter",
             "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:AwardCriterionParameter[efbc:ParameterCode/@listName='number-threshold']",
-            "entityType" : "AwardCriterion",
+            "entityType" : "ThresholdParameter",
             "properties" : [ {
-              "name" : "_privacy_number_",
-              "type" : "entity",
-              "entityType" : "PrivacySettings",
-              "properties" : [ {
-                "name" : "justificationCode",
-                "type" : "primitive",
-                "primitiveType" : "code"
-              }, {
-                "name" : "justificationDescription",
-                "type" : "primitive",
-                "primitiveType" : "text-multilingual"
-              }, {
-                "name" : "privacyCode",
-                "type" : "primitive",
-                "primitiveType" : "code"
-              }, {
-                "name" : "publicationDate",
-                "type" : "primitive",
-                "fieldId" : "OPP-012-notice",
-                "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-                "primitiveType" : "date"
-              } ]
-            }, {
-              "name" : "_privacy_type_",
-              "type" : "entity",
-              "entityType" : "PrivacySettings",
-              "properties" : [ {
-                "name" : "justificationCode",
-                "type" : "primitive",
-                "primitiveType" : "code"
-              }, {
-                "name" : "justificationDescription",
-                "type" : "primitive",
-                "primitiveType" : "text-multilingual"
-              }, {
-                "name" : "privacyCode",
-                "type" : "primitive",
-                "primitiveType" : "code"
-              }, {
-                "name" : "publicationDate",
-                "type" : "primitive",
-                "fieldId" : "OPP-012-notice",
-                "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-                "primitiveType" : "date"
-              } ]
-            }, {
               "name" : "number",
               "type" : "primitive",
               "fieldId" : "BT-541-Lot-ThresholdNumber",
@@ -2602,7 +2269,7 @@
         "type" : "entity",
         "nodeId" : "ND-EEDProcurementDetailsLot",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:StrategicProcurement[efbc:ApplicableLegalBasis/@listName='eed-scope']/efac:StrategicProcurementInformation/efac:ProcurementDetails",
-        "entityType" : "LotTenderingTerms",
+        "entityType" : "EEDAsset",
         "properties" : [ {
           "name" : "assetCategory",
           "type" : "primitive",
@@ -2639,13 +2306,11 @@
         "type" : "entity",
         "nodeId" : "ND-LotEmploymentLegislation",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:EmploymentLegislationDocumentReference",
-        "entityType" : "LotTenderingTerms",
+        "entityType" : "EmploymentLegislation",
         "properties" : [ {
           "name" : "_lookup_issuerOrganisation_",
           "type" : "entity",
-          "nodeId" : "ND-Organization",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-          "entityType" : "Organisation"
+          "entityType" : "Section"
         }, {
           "name" : "documentIdentifier",
           "type" : "primitive",
@@ -2670,13 +2335,11 @@
         "type" : "entity",
         "nodeId" : "ND-LotEnvironmentalLegislation",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:EnvironmentalLegislationDocumentReference",
-        "entityType" : "LotTenderingTerms",
+        "entityType" : "EnvironmentalLegislation",
         "properties" : [ {
           "name" : "_lookup_issuerOrganisation_",
           "type" : "entity",
-          "nodeId" : "ND-Organization",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-          "entityType" : "Organisation"
+          "entityType" : "Section"
         }, {
           "name" : "documentIdentifier",
           "type" : "primitive",
@@ -2701,7 +2364,7 @@
         "type" : "entity",
         "nodeId" : "ND-Funding",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Funding",
-        "entityType" : "LotTenderingTerms",
+        "entityType" : "EUFunding",
         "properties" : [ {
           "name" : "details",
           "type" : "primitive",
@@ -2738,13 +2401,11 @@
         "type" : "entity",
         "nodeId" : "ND-LotFiscalLegislation",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:FiscalLegislationDocumentReference",
-        "entityType" : "LotTenderingTerms",
+        "entityType" : "FiscalLegislation",
         "properties" : [ {
           "name" : "_lookup_issuerOrganisation_",
           "type" : "entity",
-          "nodeId" : "ND-Organization",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-          "entityType" : "Organisation"
+          "entityType" : "Section"
         }, {
           "name" : "documentIdentifier",
           "type" : "primitive",
@@ -2865,7 +2526,7 @@
         "type" : "entity",
         "nodeId" : "ND-LotProcurementDocument",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:CallForTendersDocumentReference",
-        "entityType" : "LotTenderingTerms",
+        "entityType" : "ProcurementDocument",
         "properties" : [ {
           "name" : "documentIdentifier",
           "type" : "primitive",
@@ -2914,7 +2575,7 @@
         "type" : "entity",
         "nodeId" : "ND-QualityTarget",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:ContractExecutionRequirement[cbc:ExecutionRequirementCode/@listName='customer-service']",
-        "entityType" : "LotTenderingTerms",
+        "entityType" : "QualityTarget",
         "properties" : [ {
           "name" : "code",
           "type" : "primitive",
@@ -2975,7 +2636,7 @@
         "type" : "entity",
         "nodeId" : "ND-SelectionCriteria",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:SelectionCriteria",
-        "entityType" : "LotTenderingTerms",
+        "entityType" : "SelectionCriterion",
         "properties" : [ {
           "name" : "description",
           "type" : "primitive",
@@ -3043,7 +2704,7 @@
         "type" : "entity",
         "nodeId" : "ND-SubcontractingObligation",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AllowedSubcontractTerms[cbc:SubcontractingConditionsCode/@listName='subcontracting-obligation']",
-        "entityType" : "LotTenderingTerms",
+        "entityType" : "SubcontractingObligation",
         "properties" : [ {
           "name" : "maximumPercent",
           "type" : "primitive",
@@ -3132,219 +2793,12 @@
       "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingTerms/cac:AwardingTerms",
       "entityType" : "AwardingTerms",
       "properties" : [ {
-        "name" : "_privacy_awardCriteriaComplicated_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_awardCriteriaOrderJustification_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
         "name" : "awardCriteria",
         "type" : "entity",
         "nodeId" : "ND-LotsGroupAwardCriterion",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion",
-        "entityType" : "AwardingTerms",
+        "entityType" : "AwardCriterion",
         "properties" : [ {
-          "name" : "_privacy_description_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_fixedNumber_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_fixedType_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_name_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_type_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_weightingType_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_weightNumber_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
           "name" : "description",
           "type" : "primitive",
           "fieldId" : "BT-540-LotsGroup",
@@ -3373,54 +2827,8 @@
           "type" : "entity",
           "nodeId" : "ND-LotsGroupAwardThresholdCriterionParameter",
           "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:AwardCriterionParameter[efbc:ParameterCode/@listName='number-threshold']",
-          "entityType" : "AwardCriterion",
+          "entityType" : "ThresholdParameter",
           "properties" : [ {
-            "name" : "_privacy_number_",
-            "type" : "entity",
-            "entityType" : "PrivacySettings",
-            "properties" : [ {
-              "name" : "justificationCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "justificationDescription",
-              "type" : "primitive",
-              "primitiveType" : "text-multilingual"
-            }, {
-              "name" : "privacyCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "publicationDate",
-              "type" : "primitive",
-              "fieldId" : "OPP-012-notice",
-              "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-              "primitiveType" : "date"
-            } ]
-          }, {
-            "name" : "_privacy_type_",
-            "type" : "entity",
-            "entityType" : "PrivacySettings",
-            "properties" : [ {
-              "name" : "justificationCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "justificationDescription",
-              "type" : "primitive",
-              "primitiveType" : "text-multilingual"
-            }, {
-              "name" : "privacyCode",
-              "type" : "primitive",
-              "primitiveType" : "code"
-            }, {
-              "name" : "publicationDate",
-              "type" : "primitive",
-              "fieldId" : "OPP-012-notice",
-              "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-              "primitiveType" : "date"
-            } ]
-          }, {
             "name" : "number",
             "type" : "primitive",
             "fieldId" : "BT-541-LotsGroup-ThresholdNumber",
@@ -3822,49 +3230,6 @@
     "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']",
     "entityType" : "Part",
     "properties" : [ {
-      "name" : "appealTerms",
-      "type" : "entity",
-      "nodeId" : "ND-PartReviewTerms",
-      "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms",
-      "entityType" : "AppealTerms",
-      "properties" : [ {
-        "name" : "_lookup_mediator_",
-        "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
-      }, {
-        "name" : "_lookup_reviewInformationProvider_",
-        "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
-      }, {
-        "name" : "_lookup_reviewOrganisation_",
-        "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
-      }, {
-        "name" : "mediator",
-        "type" : "primitive",
-        "fieldId" : "OPT-301-Part-Mediator",
-        "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms/cac:MediationParty/cac:PartyIdentification/cbc:ID",
-        "primitiveType" : "id-ref"
-      }, {
-        "name" : "reviewInformationProvider",
-        "type" : "primitive",
-        "fieldId" : "OPT-301-Part-ReviewInfo",
-        "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms/cac:AppealInformationParty/cac:PartyIdentification/cbc:ID",
-        "primitiveType" : "id-ref"
-      }, {
-        "name" : "reviewOrganisation",
-        "type" : "primitive",
-        "fieldId" : "OPT-301-Part-ReviewOrg",
-        "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms/cac:AppealReceiverParty/cac:PartyIdentification/cbc:ID",
-        "primitiveType" : "id-ref"
-      } ]
-    }, {
       "name" : "identifier",
       "type" : "primitive",
       "fieldId" : "BT-137-Part",
@@ -3917,7 +3282,7 @@
         "type" : "entity",
         "nodeId" : "ND-PartDuration",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cac:PlannedPeriod",
-        "entityType" : "PartProcurementScope",
+        "entityType" : "Duration",
         "properties" : [ {
           "name" : "endDate",
           "type" : "primitive",
@@ -3984,7 +3349,7 @@
         "type" : "entity",
         "nodeId" : "ND-PartPlacePerformance",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cac:RealizedLocation",
-        "entityType" : "PartProcurementScope",
+        "entityType" : "PlaceOfPerformance",
         "properties" : [ {
           "name" : "additionalInformation",
           "type" : "primitive",
@@ -3996,7 +3361,7 @@
           "type" : "entity",
           "nodeId" : "ND-PartPerformanceAddress",
           "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cac:RealizedLocation/cac:Address",
-          "entityType" : "PlaceOfPerformance",
+          "entityType" : "PerformanceAddress",
           "properties" : [ {
             "name" : "addressLine1",
             "type" : "primitive",
@@ -4107,7 +3472,7 @@
         "type" : "entity",
         "nodeId" : "ND-PartPreviousPlanning",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingProcess/cac:NoticeDocumentReference",
-        "entityType" : "PartTenderingProcess",
+        "entityType" : "PreviousPlanningRef",
         "properties" : [ {
           "name" : "planNoticeReference",
           "type" : "primitive",
@@ -4131,33 +3496,62 @@
       "properties" : [ {
         "name" : "_lookup_additionalInformationParty_",
         "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
+        "entityType" : "Section"
       }, {
         "name" : "_lookup_documentProviderParty_",
         "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
+        "entityType" : "Section"
       }, {
         "name" : "_lookup_tenderEvaluationParty_",
         "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
+        "entityType" : "Section"
       }, {
         "name" : "_lookup_tenderRecipientParty_",
         "type" : "entity",
-        "nodeId" : "ND-Organization",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-        "entityType" : "Organisation"
+        "entityType" : "Section"
       }, {
         "name" : "additionalInformationParty",
         "type" : "primitive",
         "fieldId" : "OPT-301-Part-AddInfo",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AdditionalInformationParty/cac:PartyIdentification/cbc:ID",
         "primitiveType" : "id-ref"
+      }, {
+        "name" : "appealTerms",
+        "type" : "entity",
+        "nodeId" : "ND-PartReviewTerms",
+        "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms",
+        "entityType" : "AppealTerms",
+        "properties" : [ {
+          "name" : "_lookup_mediator_",
+          "type" : "entity",
+          "entityType" : "Section"
+        }, {
+          "name" : "_lookup_reviewInformationProvider_",
+          "type" : "entity",
+          "entityType" : "Section"
+        }, {
+          "name" : "_lookup_reviewOrganisation_",
+          "type" : "entity",
+          "entityType" : "Section"
+        }, {
+          "name" : "mediator",
+          "type" : "primitive",
+          "fieldId" : "OPT-301-Part-Mediator",
+          "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms/cac:MediationParty/cac:PartyIdentification/cbc:ID",
+          "primitiveType" : "id-ref"
+        }, {
+          "name" : "reviewInformationProvider",
+          "type" : "primitive",
+          "fieldId" : "OPT-301-Part-ReviewInfo",
+          "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms/cac:AppealInformationParty/cac:PartyIdentification/cbc:ID",
+          "primitiveType" : "id-ref"
+        }, {
+          "name" : "reviewOrganisation",
+          "type" : "primitive",
+          "fieldId" : "OPT-301-Part-ReviewOrg",
+          "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms/cac:AppealReceiverParty/cac:PartyIdentification/cbc:ID",
+          "primitiveType" : "id-ref"
+        } ]
       }, {
         "name" : "documentProviderParty",
         "type" : "primitive",
@@ -4169,13 +3563,11 @@
         "type" : "entity",
         "nodeId" : "ND-PartEmploymentLegislation",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:EmploymentLegislationDocumentReference",
-        "entityType" : "TenderingTerms",
+        "entityType" : "EmploymentLegislation",
         "properties" : [ {
           "name" : "_lookup_issuerOrganisation_",
           "type" : "entity",
-          "nodeId" : "ND-Organization",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-          "entityType" : "Organisation"
+          "entityType" : "Section"
         }, {
           "name" : "documentIdentifier",
           "type" : "primitive",
@@ -4200,13 +3592,11 @@
         "type" : "entity",
         "nodeId" : "ND-PartEnvironmentalLegislation",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:EnvironmentalLegislationDocumentReference",
-        "entityType" : "TenderingTerms",
+        "entityType" : "EnvironmentalLegislation",
         "properties" : [ {
           "name" : "_lookup_issuerOrganisation_",
           "type" : "entity",
-          "nodeId" : "ND-Organization",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-          "entityType" : "Organisation"
+          "entityType" : "Section"
         }, {
           "name" : "documentIdentifier",
           "type" : "primitive",
@@ -4231,13 +3621,11 @@
         "type" : "entity",
         "nodeId" : "ND-PartFiscalLegislation",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:FiscalLegislationDocumentReference",
-        "entityType" : "TenderingTerms",
+        "entityType" : "FiscalLegislation",
         "properties" : [ {
           "name" : "_lookup_issuerOrganisation_",
           "type" : "entity",
-          "nodeId" : "ND-Organization",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-          "entityType" : "Organisation"
+          "entityType" : "Section"
         }, {
           "name" : "documentIdentifier",
           "type" : "primitive",
@@ -4262,7 +3650,7 @@
         "type" : "entity",
         "nodeId" : "ND-PartProcurementDocument",
         "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:CallForTendersDocumentReference",
-        "entityType" : "TenderingTerms",
+        "entityType" : "ProcurementDocument",
         "properties" : [ {
           "name" : "documentIdentifier",
           "type" : "primitive",
@@ -4345,98 +3733,6 @@
     "absoluteXpath" : "/*/cac:TenderingProcess",
     "entityType" : "Procedure",
     "properties" : [ {
-      "name" : "_privacy_acceleratedCode_",
-      "type" : "entity",
-      "entityType" : "PrivacySettings",
-      "properties" : [ {
-        "name" : "justificationCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "justificationDescription",
-        "type" : "primitive",
-        "primitiveType" : "text-multilingual"
-      }, {
-        "name" : "privacyCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "publicationDate",
-        "type" : "primitive",
-        "fieldId" : "OPP-012-notice",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-        "primitiveType" : "date"
-      } ]
-    }, {
-      "name" : "_privacy_acceleratedProcedureJustification_",
-      "type" : "entity",
-      "entityType" : "PrivacySettings",
-      "properties" : [ {
-        "name" : "justificationCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "justificationDescription",
-        "type" : "primitive",
-        "primitiveType" : "text-multilingual"
-      }, {
-        "name" : "privacyCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "publicationDate",
-        "type" : "primitive",
-        "fieldId" : "OPP-012-notice",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-        "primitiveType" : "date"
-      } ]
-    }, {
-      "name" : "_privacy_procedureFeatures_",
-      "type" : "entity",
-      "entityType" : "PrivacySettings",
-      "properties" : [ {
-        "name" : "justificationCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "justificationDescription",
-        "type" : "primitive",
-        "primitiveType" : "text-multilingual"
-      }, {
-        "name" : "privacyCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "publicationDate",
-        "type" : "primitive",
-        "fieldId" : "OPP-012-notice",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-        "primitiveType" : "date"
-      } ]
-    }, {
-      "name" : "_privacy_procedureType_",
-      "type" : "entity",
-      "entityType" : "PrivacySettings",
-      "properties" : [ {
-        "name" : "justificationCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "justificationDescription",
-        "type" : "primitive",
-        "primitiveType" : "text-multilingual"
-      }, {
-        "name" : "privacyCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "publicationDate",
-        "type" : "primitive",
-        "fieldId" : "OPP-012-notice",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-        "primitiveType" : "date"
-      } ]
-    }, {
       "name" : "acceleratedCode",
       "type" : "primitive",
       "fieldId" : "BT-106-Procedure",
@@ -4455,75 +3751,6 @@
       "absoluteXpath" : "/*/cac:TenderingProcess/cac:ProcessJustification[cbc:ProcessReasonCode/@listName='direct-award-justification']",
       "entityType" : "DirectAwardJustification",
       "properties" : [ {
-        "name" : "_privacy_code_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_justification_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_previousProcedureIdentifier_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
         "name" : "code",
         "type" : "primitive",
         "fieldId" : "BT-136-Procedure",
@@ -4549,11 +3776,11 @@
       "absoluteXpath" : "/*/cac:TenderingProcess/cbc:TerminatedIndicator",
       "primitiveType" : "indicator"
     }, {
-      "name" : "identifier",
+      "name" : "isProcedureRelaunch",
       "type" : "primitive",
-      "fieldId" : "BT-04-notice",
-      "absoluteXpath" : "/*/cbc:ContractFolderID",
-      "primitiveType" : "id"
+      "fieldId" : "BT-634-Procedure",
+      "absoluteXpath" : "/*/cac:TenderingProcess/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efbc:ProcedureRelaunchIndicator",
+      "primitiveType" : "indicator"
     }, {
       "name" : "lotsAllRequired",
       "type" : "primitive",
@@ -4579,6 +3806,12 @@
       "absoluteXpath" : "/*/cac:TenderingProcess/cbc:ProcedureCode",
       "primitiveType" : "code"
     } ]
+  }, {
+    "name" : "procedureIdentifier",
+    "type" : "primitive",
+    "fieldId" : "BT-04-notice",
+    "absoluteXpath" : "/*/cbc:ContractFolderID",
+    "primitiveType" : "id"
   }, {
     "name" : "procurementMainNature",
     "type" : "primitive",
@@ -4662,7 +3895,7 @@
       "type" : "entity",
       "nodeId" : "ND-ProcedurePlacePerformanceAdditionalInformation",
       "absoluteXpath" : "/*/cac:ProcurementProject/cac:RealizedLocation",
-      "entityType" : "NoticeProcurementScope",
+      "entityType" : "PlaceOfPerformance",
       "properties" : [ {
         "name" : "additionalInformation",
         "type" : "primitive",
@@ -4674,7 +3907,7 @@
         "type" : "entity",
         "nodeId" : "ND-ProcedurePlacePerformance",
         "absoluteXpath" : "/*/cac:ProcurementProject/cac:RealizedLocation/cac:Address",
-        "entityType" : "PlaceOfPerformance",
+        "entityType" : "PerformanceAddress",
         "properties" : [ {
           "name" : "addressLine1",
           "type" : "primitive",
@@ -4757,75 +3990,6 @@
     "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult",
     "entityType" : "NoticeResult",
     "properties" : [ {
-      "name" : "_privacy_frameworkApproxValue_",
-      "type" : "entity",
-      "entityType" : "PrivacySettings",
-      "properties" : [ {
-        "name" : "justificationCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "justificationDescription",
-        "type" : "primitive",
-        "primitiveType" : "text-multilingual"
-      }, {
-        "name" : "privacyCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "publicationDate",
-        "type" : "primitive",
-        "fieldId" : "OPP-012-notice",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-        "primitiveType" : "date"
-      } ]
-    }, {
-      "name" : "_privacy_frameworkMaximumValue_",
-      "type" : "entity",
-      "entityType" : "PrivacySettings",
-      "properties" : [ {
-        "name" : "justificationCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "justificationDescription",
-        "type" : "primitive",
-        "primitiveType" : "text-multilingual"
-      }, {
-        "name" : "privacyCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "publicationDate",
-        "type" : "primitive",
-        "fieldId" : "OPP-012-notice",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-        "primitiveType" : "date"
-      } ]
-    }, {
-      "name" : "_privacy_totalValue_",
-      "type" : "entity",
-      "entityType" : "PrivacySettings",
-      "properties" : [ {
-        "name" : "justificationCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "justificationDescription",
-        "type" : "primitive",
-        "primitiveType" : "text-multilingual"
-      }, {
-        "name" : "privacyCode",
-        "type" : "primitive",
-        "primitiveType" : "code"
-      }, {
-        "name" : "publicationDate",
-        "type" : "primitive",
-        "fieldId" : "OPP-012-notice",
-        "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-        "primitiveType" : "date"
-      } ]
-    }, {
       "name" : "contracts",
       "type" : "entity",
       "nodeId" : "ND-SettledContract",
@@ -5237,82 +4401,13 @@
       "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:GroupFramework",
       "entityType" : "GroupFrameworkValue",
       "properties" : [ {
-        "name" : "_lookup_lotReferences_",
+        "name" : "_lookup_groupReference_",
         "type" : "entity",
-        "nodeId" : "ND-Lot",
-        "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']",
-        "entityType" : "Lot"
+        "nodeId" : "ND-LotsGroup",
+        "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']",
+        "entityType" : "LotsGroup"
       }, {
-        "name" : "_privacy_lotReferences_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_maximumAmount_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_reestimatedValue_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "lotReferences",
+        "name" : "groupReference",
         "type" : "primitive",
         "fieldId" : "BT-556-NoticeResult",
         "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:GroupFramework/efac:TenderLot/cbc:ID",
@@ -5354,190 +4449,6 @@
         "nodeId" : "ND-LotTender",
         "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender",
         "entityType" : "Tender"
-      }, {
-        "name" : "_privacy_complaintsCode_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_complaintsCount_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_frameworkMaximumAmount_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_frameworkReestimatedAmount_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_maximumAmount_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_minimumAmount_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_notAwardedReason_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_winnerChosen_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
       }, {
         "name" : "complaintsCode",
         "type" : "primitive",
@@ -6243,52 +5154,6 @@
         "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/efac:ReceivedSubmissionsStatistics",
         "entityType" : "ReceivedSubmissionsStatistics",
         "properties" : [ {
-          "name" : "_privacy_code_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_count_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
           "name" : "code",
           "type" : "primitive",
           "fieldId" : "BT-760-LotResult",
@@ -6308,52 +5173,6 @@
         "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/efac:AppealRequestsStatistics[efbc:StatisticsCode/@listName='irregularity-type']",
         "entityType" : "ReviewRequestsStatistics",
         "properties" : [ {
-          "name" : "_privacy_code_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_count_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
           "name" : "code",
           "type" : "primitive",
           "fieldId" : "BT-636-LotResult",
@@ -6438,9 +5257,9 @@
         "properties" : [ {
           "name" : "_lookup_mainContractors_",
           "type" : "entity",
-          "nodeId" : "ND-Organization",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization",
-          "entityType" : "Organisation"
+          "nodeId" : "ND-Tenderer",
+          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:TenderingParty/efac:Tenderer",
+          "entityType" : "Tenderer"
         }, {
           "name" : "_lookup_self_",
           "type" : "entity",
@@ -7021,176 +5840,13 @@
       "properties" : [ {
         "name" : "_lookup_lotReference_",
         "type" : "entity",
-        "nodeId" : "ND-Lot",
-        "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']",
-        "entityType" : "Lot"
+        "entityType" : "Section"
       }, {
         "name" : "_lookup_tenderingPartyReference_",
         "type" : "entity",
         "nodeId" : "ND-TenderingParty",
         "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:TenderingParty",
         "entityType" : "TenderingParty"
-      }, {
-        "name" : "_privacy_concessionRevenueBuyer_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_concessionRevenueUser_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_concessionValueDescription_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_isVariant_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_originCountries_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_rank_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
-      }, {
-        "name" : "_privacy_value_",
-        "type" : "entity",
-        "entityType" : "PrivacySettings",
-        "properties" : [ {
-          "name" : "justificationCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "justificationDescription",
-          "type" : "primitive",
-          "primitiveType" : "text-multilingual"
-        }, {
-          "name" : "privacyCode",
-          "type" : "primitive",
-          "primitiveType" : "code"
-        }, {
-          "name" : "publicationDate",
-          "type" : "primitive",
-          "fieldId" : "OPP-012-notice",
-          "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-          "primitiveType" : "date"
-        } ]
       }, {
         "name" : "concessionRevenueBuyer",
         "type" : "primitive",
@@ -7325,144 +5981,6 @@
         "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:SubcontractingTerm",
         "entityType" : "TenderSubcontracting",
         "properties" : [ {
-          "name" : "_privacy_code_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_description_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_isPercentageKnown_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_isValueKnown_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_percentage_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
-          "name" : "_privacy_value_",
-          "type" : "entity",
-          "entityType" : "PrivacySettings",
-          "properties" : [ {
-            "name" : "justificationCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "justificationDescription",
-            "type" : "primitive",
-            "primitiveType" : "text-multilingual"
-          }, {
-            "name" : "privacyCode",
-            "type" : "primitive",
-            "primitiveType" : "code"
-          }, {
-            "name" : "publicationDate",
-            "type" : "primitive",
-            "fieldId" : "OPP-012-notice",
-            "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:PublicationDate",
-            "primitiveType" : "date"
-          } ]
-        }, {
           "name" : "code",
           "type" : "primitive",
           "fieldId" : "BT-773-Tender",
@@ -7534,9 +6052,7 @@
     "properties" : [ {
       "name" : "_lookup_appealedSectionIdentifiers_",
       "type" : "entity",
-      "nodeId" : "ND-Lot",
-      "absoluteXpath" : "/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']",
-      "entityType" : "Lot"
+      "entityType" : "Section"
     }, {
       "name" : "appealedSectionIdentifiers",
       "type" : "primitive",
@@ -8210,19 +6726,6 @@
     "fieldId" : "OPP-070-notice",
     "absoluteXpath" : "/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeSubType/cbc:SubTypeCode",
     "primitiveType" : "code"
-  }, {
-    "name" : "tenderingProcess",
-    "type" : "entity",
-    "nodeId" : "ND-ProcedureTenderingProcess",
-    "absoluteXpath" : "/*/cac:TenderingProcess",
-    "entityType" : "ProcedureTenderingProcess",
-    "properties" : [ {
-      "name" : "isProcedureRelaunch",
-      "type" : "primitive",
-      "fieldId" : "BT-634-Procedure",
-      "absoluteXpath" : "/*/cac:TenderingProcess/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efbc:ProcedureRelaunchIndicator",
-      "primitiveType" : "indicator"
-    } ]
   }, {
     "name" : "transportServiceType",
     "type" : "primitive",
