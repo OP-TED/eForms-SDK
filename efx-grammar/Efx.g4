@@ -38,59 +38,23 @@ options { tokenVocab=EfxLexer;}
  **************************************/
 
 /*
- * A single-expression is typically used to evaluate a condition.
- * If you do not need to process EFX templates, then you can create a full EFX parser that parses these expressions.
- * A single-expression contains two parts: a context-declaration and an expression, or a selection.
+ * WITH selects context occurrences from the notice in document order.
+ * COMPUTE evaluates the expression once per occurrence, retaining repeated values.
+ * SELECT returns a path that selects each matching element or attribute once,
+ * in document order. SELECT is only available at the top level.
+ * If the context is empty, both forms give an empty result.
  *
- * Syntax: WITH context, params COMPUTE expression, or WITH context, params SELECT selection for a selector,
- * optionally followed by a semicolon
+ * WITH Lot COMPUTE .identifier  // the lot identifiers
+ * WITH Lot SELECT .identifier   // the elements that hold the lot identifiers
  */
 singleExpression
-    : WITH context=(FieldId | NodeId) (Comma parameterList)? (COMPUTE expression | SELECT selection) Semicolon? EOF
+    : WITH context=qualifiedReference (Comma parameterList)?
+      (COMPUTE expression | SELECT selection=qualifiedReference)
+      Semicolon? EOF
     ;
 
-/****************************************************************************** 
-  Expressions are matched when the lexical analyser is in EXPRESSION mode 
- ******************************************************************************/
-
-
-/* 
- * An expression-block starts with a $ and contains the expression to be evaluated inside curly braces, or it can be a LET expression or a shorthand reference.
- */
-expressionBlock
-    : standardExpressionBlock
-    | shorthandFieldValueReferenceFromContextField
-    ;
-
-standardExpressionBlock
-    : LET expression Semicolon
-    | StartExpressionBlock expression EndBlock // for backward compatibility
-    ;
-
-shorthandFieldValueReferenceFromContextField
-    : ShorthandFieldValueReferenceFromContextField
-    ;
-
-/*
- * The selection of a single expression (WITH ... SELECT). A selector yields the reference itself rather than its value: the translated selector identifies
- * the elements rather than reading them. It exists so that a host application can ask EFX where
- * something is, instead of what it contains.
- * The reference is resolved exactly as it would be in an expression: relative to the declared
- * context, unless written as an absolute reference. A selector may only appear at the top level;
- * it is not an expression and cannot be nested inside one.
- */
-
-selection
-    : fieldContext
-    | nodeContext
-    | attributeReference
-    ;
-
-// A selector is not an expression, so the attribute it selects keeps a rule of its own.
-attributeReference: fieldContext Slash AtPrefix attributeName=Identifier;
-
-functionInvocation: FunctionPrefix functionName=Identifier OpenParenthesis argumentList? CloseParenthesis;
-dynamicFunctionInvocation: functionInvocation;
+// A template function or an API function declared with LET, as in ?total().
+declaredFunctionInvocation: FunctionPrefix functionName=Identifier OpenParenthesis argumentList? CloseParenthesis;
 
 /**************************************
   Parameters & Arguments
@@ -101,14 +65,8 @@ dynamicFunctionInvocation: functionInvocation;
  */
 parameterList: parameterDeclaration (Comma parameterDeclaration)*;
 
-/*
- * Represents a list of arguments passed to a function.
- * Each argument can be any expression. The expression will
- * be evaluated and the result will be passed to the function through
- * the corresponding parameter.
- */
-argumentList: argument (Comma argument)*;
-argument: expression;
+// Function and template arguments are evaluated in the order written.
+argumentList: expression (Comma expression)*;
 
 parameterDeclaration: typeDeclaration Colon VariablePrefix parameterName=Identifier;
 
@@ -133,30 +91,17 @@ primitiveType: Text | Indicator | Number | Date | Time | DateTime | Duration;
 
 /*
  * Types and cardinality are not part of the grammar: the translator infers them.
- * Earlier alternatives bind tighter: the predicate x[c], the index x[at n] and the path steps,
+ * Earlier alternatives bind tighter: qualifiers such as x[c] and x[at n],
  * then * / %, then + -, then the conditions, each binding tighter than the ones listed after it,
  * then the comparisons, then and, then or. So a == b in c compares a with the result of b in c.
  * The prefix forms come last, so the expression after else, satisfies or return extends as far
  * to the right as it can: if c then 1 else 2 == 3 compares 2 with 3.
- * A context override, $c::BT-1, reads a field or a node from the element that a context variable
- * holds. Only a context variable can stand before the two colons.
- * A predicate keeps the elements of a sequence for which its condition holds; an index selects
- * the nth element of the whole sequence. The keyword at tells the two apart, so the parser
- * decides on the token after the bracket. After the name of a dictionary, the same brackets
- * hold the key to look up; the parser cannot tell a dictionary from a sequence, so the key is
- * read as a predicate and the translator decides.
+ * Each qualifier applies to the result of the preceding expression. For example,
+ * $entries[of $key][at 1] selects the first value that the dictionary gives for $key.
  */
 expression
     : OpenParenthesis expression CloseParenthesis                       # parenthesizedExpression
-    | expression OpenBracket predicate CloseBracket                     # predicateOrLookupExpression
-    | expression OpenBracket At expression CloseBracket                 # indexedExpression
-    | expression Slash AtPrefix attributeName=Identifier                # attributeExpression
-    | variableReference ColonColon linkedFieldReference                 # fieldFromContextExpression
-    | variableReference ColonColon simpleNodeReference                  # nodeFromContextExpression
-    | expression Colon RawValue                                         # rawValueExpression
-    | expression Colon DateTimeProperty                                 # dateTimeExpression
-    | expression Colon PreferredLanguage                                # preferredLanguageExpression
-    | expression Colon PreferredLanguageText                            # preferredLanguageTextExpression
+    | expression qualifier                                              # qualifiedExpression
     | expression operator=(Star | Slash | Percent) expression           # multiplicativeExpression
     | expression operator=(Plus | Minus) expression                     # additiveExpression
     | expression modifier=Not? In expression                            # membershipCondition
@@ -174,15 +119,17 @@ expression
     | OpenBracket expression (Comma expression)* CloseBracket           # listExpression
     | literal                                                           # literalExpression
     | reference                                                         # referenceExpression
-    | fieldProperty                                                     # fieldPropertyExpression
+    | declaredFunctionInvocation                                        # declaredFunctionInvocationExpression  // ?total()
+    | mention staticFieldProperty                                       # staticFieldPropertyExpression
+    | qualifiedReference instanceFieldProperty                          # instanceFieldPropertyExpression
     | codelistReference                                                 # codelistExpression
-    | builtInFunction                                                   # builtInFunctionExpression
+    | builtInFunctionInvocation                                         # builtInFunctionInvocationExpression   // count(Lot)
     ;
 
 iteratorList: iteratorExpression (Comma iteratorExpression)*;
 iteratorExpression
     : primitiveType Colon VariablePrefix variableName=Identifier In expression                    # valueIterator
-    | Context Colon VariablePrefix variableName=Identifier In (fieldContext | nodeContext)     # contextIterator
+    | Context Colon VariablePrefix variableName=Identifier In qualifiedReference                  # contextIterator
     ;
 
 /**************************************
@@ -214,61 +161,188 @@ durationSequenceLiteral: OpenBracket durationLiteral (Comma durationLiteral)* Cl
   References
  **************************************/
 
-/*
- * A reference is a reference and nothing more. A bracket after it, an attribute, a value property
- * and a context override after a context variable are alternatives of the expression rule above,
- * so the parser never has to look past a bracket to decide what it is reading.
- */
+// A reference can name a field or node directly, follow a link or read an attribute.
+// The compiler checks what it denotes where it is used.
 reference
-    : fieldReference
-    | nodeReference
-    | variableReference
-    | functionInvocation
+    : baseReference               // Tender.value
+    | linkedFieldReference        // Tender.value:publicationDate
+    | attributeReference          // Tender.value@currencyID
     ;
 
-fieldReference: absoluteFieldReference | linkedFieldReference;
-absoluteFieldReference: Slash linkedFieldReference;
-linkedFieldReference: simpleFieldReference (Colon linkedFieldProperty)?;
-simpleFieldReference: fieldId = FieldId;
-fieldMention: fieldId = FieldId (Colon linkedFieldProperty)?;
-// A linked field property names another field: the one linked to this field's privacy settings.
-linkedFieldProperty: PublicationDate | JustificationCode | JustificationDescription;
+// A base reference can include navigation or a qualified member path, as in Tender[at 2].value.
+// Each reference uses one notation. A predicate can contain a separate reference
+// in either notation, as in Lot[BT-137-Lot == 'LOT-0001'].identifier.
+baseReference
+    : referenceInFieldNotation    // BT-720-Tender, ND-Lot
+    | referenceInEntityNotation   // Tender.value, Lot
+    | variableReference           // $lot
+    ;
 
-nodeReference: absoluteNodeReference | simpleNodeReference;
-absoluteNodeReference: Slash simpleNodeReference;
-simpleNodeReference: NodeId;
+// Apply qualifiers in order. WITH establishes a context and SELECT returns a path.
+// INDEX, MASKED, instance field properties and indirect labels require a field.
+qualifiedReference
+    : reference qualifier*        // Tender.value[at 2]
+    ;
+
+// A data element ID is relative to the current context by default.
+// The SDK determines whether it names a field or a node. Backticks delimit IDs such as `item 1`.
+// Use / to start at the notice or $lot:: to start at a context variable.
+referenceInFieldNotation
+    : (Slash | variableReference ColonColon)? (id=DataElementId | navigation)
+    ;
+
+/*
+ * Navigation follows an id-ref from one field to another. The first field can be
+ * relative to the current context, absolute (/) or relative to a variable ($v::).
+ * The compiler requires a field on both sides of each arrow. The source must
+ * hold a reference to the entity that supplies the next field.
+ *
+ * BT-13713-LotResult -> BT-137-Lot reads the identifier of the referenced lot.
+ * OPT-300-Procedure-Buyer -> BT-500-Organization-Company reads the name that
+ * the buyer inherits from its organisation.
+ */
+// Qualifiers after the target apply to the result of the whole navigation.
+navigation
+    : (navigationOperand Arrow)+ target=DataElementId
+    ;
+
+navigationOperand: source=DataElementId qualifier*;     // BT-13713-LotResult[at 1]
+
+/*
+ * A reference in entity notation names an entity or a property. A leading dot omits "this".
+ * A variable by itself is a variable reference. From a field, name its enclosing
+ * entity before reading a sibling property, as in this.Lot.identifier.
+ */
+referenceInEntityNotation
+    : unqualifiedReferenceInEntityNotation              // notice.lots
+    | qualifiedReferenceInEntityNotation memberPath     // Lot[at 1].identifier
+    ;
+
+// The whole path when there are no qualifiers, or the part before the first qualifier.
+unqualifiedReferenceInEntityNotation
+    : (currentNotice | entityName | currentContext) memberPath?  // notice, Lot.identifier, this.identifier
+    | variableReference? memberPath                              // $lot.identifier, .identifier
+    ;
+
+// A qualifier selects the entity on its left before the next member is read.
+// Without a qualifier the next member belongs to the same path.
+// Final qualifiers belong to the expression or context, as in notice.lots[at 1].
+qualifiedReferenceInEntityNotation
+    : unqualifiedReferenceInEntityNotation qualifier+
+    | qualifiedReferenceInEntityNotation memberPath qualifier+
+    ;
+
+currentNotice: Notice;
+entityName: CapitalisedIdentifier;
+currentContext: This;
+
+// Leading names in a relative path can identify enclosing entities, as in this.Lot.identifier.
+// The path can end in a stored identifier, as in .lotReference:identifier.
+memberPath
+    : (Dot names+=Identifier)+ entityReferenceProperty?
+    | entityReferenceProperty
+    ;
+
+// Use :identifier to read the stored ID without following a reference.
+// For example, LotResult.lotReference:identifier reads the lot ID stored in the lot result.
+// WITH Buyer COMPUTE :identifier reads the organisation ID stored for the buyer.
+// Here :identifier is short for this:identifier.
+entityReferenceProperty: Colon IdentifierProperty;
+
+// Select the source occurrences before following the link. An attribute
+// with its own SDK field can also supply the link.
+linkedFieldReference
+    : (baseReference | (baseReference beforeAttribute+=qualifier*)? attribute)
+      beforeLink+=qualifier* linkedFieldProperty              // BT-720-Tender[at 2]:publicationDate
+    ;
+
+// An omitted subject means the current field or node. Only an attribute with
+// its own SDK field can establish a context.
+attributeReference
+    : ((baseReference | linkedFieldReference) qualifier*)? attribute  // $amount@currencyID
+    ;
+
+attribute: AtPrefix name=Identifier;                          // @currencyID
 
 variableReference: VariablePrefix variableName=Identifier;
 
 /*
- * Contexts are not expressions: a context declaration, an iterator over contexts, a dictionary
- * index and a selector take a field or a node, with its predicates and indexes in the order
- * written.
+ * Mentions identify SDK definitions. A mention never selects occurrences.
+ * FOR and direct labels can name a field or node. A static field property
+ * or field label shorthand requires the name to resolve to a field.
  */
-fieldContext: (absoluteFieldReference | linkedFieldReference) contextBracket*;
-nodeContext: (absoluteNodeReference | simpleNodeReference) contextBracket*;
-contextBracket: OpenBracket (predicate | At position=expression) CloseBracket;
-// The condition in brackets, or the key after the name of a dictionary.
-predicate: expression;
+mention
+    : mentionInFieldNotation
+    | mentionInEntityNotation
+    ;
+
+mentionInFieldNotation
+    : id=DataElementId attribute? linkedFieldProperty?     // ND-Lot, BT-720-Tender@currencyID
+    ;
+
+// Relative names use the current context. An attribute must have its own SDK field.
+// A linked property names the field that the SDK associates with the given field.
+mentionInEntityNotation
+    : (currentNotice | entityName | currentContext) memberPath? attribute? linkedFieldProperty?
+    | memberPath attribute? linkedFieldProperty?
+    | attribute linkedFieldProperty?
+    ;
 
 /*
- * The privacy properties of a field describe the field, not its value.
- * The four that say whether a field was withheld, is withheld, is disclosed or is masked can follow
- * a field with a predicate or an index, as after MASKED (see unlessMaskedTemplate). The predicate
- * or the index selects the occurrences that isMasked and isDisclosed look at:
- * BT-00-Text[BT-00-Code == 'x']:isMasked is true when any of the occurrences selected is masked,
- * and isDisclosed when none of them is. For a field with a withholding condition, all four look
- * only at the occurrences selected that satisfy the condition; for any other field, wasWithheld
- * and isWithheld depend only on what the notice withholds.
- * Whether a field can be withheld, and its privacy code, concern the field itself.
+ * Qualifiers
+ *
+ * [at n] selects a position in the sequence. [of key] selects by the instance
+ * identifier supplied by the SDK or by the key declared with BY for a dictionary.
+ * Both read their argument in the surrounding context.
+ * [is Entity] keeps matching occurrences and makes the entity's properties available.
+ * A predicate reads its condition in the context of each candidate.
  */
-fieldProperty
-    : withholdableField Colon WasWithheld                               # fieldWasWithheldProperty
-    | withholdableField Colon IsWithheld                                # fieldIsWithheldProperty
-    | withholdableField Colon IsDisclosed                               # fieldIsDisclosedProperty
-    | withholdableField Colon IsMasked                                  # fieldIsMaskedProperty
-    | fieldMention Colon IsWithholdable                                 # fieldIsWithholdableProperty
-    | fieldMention Colon PrivacyCode                                    # fieldPrivacyCodeProperty
+qualifier
+    : OpenBracket (indexer | keyLookup | filter) CloseBracket  // [at 1], [of $key], [is BuyerOrganisation]
+    ;
+
+indexer: At position=expression;       // [at 1]
+keyLookup: Of key=expression;          // [of 'LOT-0001'], [of $key]
+
+filter
+    : Is type=entityName                # typeFilter       // [is BuyerOrganisation]
+    | predicate=expression              # predicateFilter  // [.value > 100]
+    ;
+
+// A static property returns a value from the field definition, as in Tender.value:privacyCode.
+staticFieldProperty
+    : Colon (IsWithholdable | PrivacyCode)
+    ;
+
+/*
+ * An instance property returns a value for the selected field occurrences.
+ * The compiler checks the field type and the requirements of the property.
+ *
+ * The four privacy properties :wasWithheld, :isWithheld, :isDisclosed and :isMasked
+ * use the same selection as MASKED. For example, BT-00-Text[BT-00-Code == 'x']:isMasked
+ * is true if the information was withheld and any selected occurrence is masked.
+ * :isDisclosed is true if the information was withheld, its publication date
+ * has been reached and none of the selected occurrences is masked.
+ *
+ * If the field has a withholding condition, all four properties consider only the
+ * selected occurrences that satisfy it. Otherwise :wasWithheld and :isWithheld
+ * depend only on what the notice withholds and, for :isWithheld, the disclosure date.
+ */
+instanceFieldProperty
+    : Colon name=(WasWithheld
+                 | IsWithheld
+                 | IsDisclosed
+                 | IsMasked
+                 | RawValue
+                 | DateTimeProperty
+                 | PreferredLanguage
+                 | PreferredLanguageText)
+    ;
+
+// A linked property identifies another field. The surrounding construct
+// determines whether that field is mentioned or read, as in Tender.value:justificationCode.
+linkedFieldProperty
+    : Colon (PublicationDate | JustificationCode | JustificationDescription)
     ;
 
 codelistReference
@@ -283,7 +357,7 @@ codelistReference
  * One alternative per built-in function, grouped by what it returns. The translator resolves the
  * arguments against the built-in's signatures.
  */
-builtInFunction
+builtInFunctionInvocation
     : booleanFunction
     | numericFunction
     | stringFunction
@@ -426,7 +500,7 @@ contextDeclarationBlock
     : (variableList Comma)? contextDeclaration (Comma variableList)?
     ;
 
-contextDeclaration: contextVariableInitializer | fieldContext | nodeContext;
+contextDeclaration: contextVariableInitializer | qualifiedReference;   // WITH $lot
 
 variableList: variableInitializer (Comma variableInitializer)*;
 
@@ -439,12 +513,14 @@ variableList: variableInitializer (Comma variableInitializer)*;
  * This is because only one contextVariableInitializer is allowed in a contextDeclarationBlock.
  */
 variableInitializer
-    : typeDeclaration Colon VariablePrefix variableName=Identifier Assignment expression          # typedVariableInitializer
-    | Dynamic Colon VariablePrefix variableName=Identifier Assignment dynamicFunctionInvocation  # dynamicVariableInitializer
+    : typeDeclaration Colon VariablePrefix variableName=Identifier Assignment expression                   # typedVariableInitializer
+    | Dynamic Colon VariablePrefix variableName=Identifier Assignment declaredFunctionInvocation           # dynamicVariableInitializer
     ;
 
-// Context variable initializer - only accept fieldContext or nodeContext
-contextVariableInitializer:     Context Colon VariablePrefix variableName=Identifier Assignment (fieldContext | nodeContext);
+// A context variable holds the field or node selected by its initializer.
+contextVariableInitializer
+    : Context Colon VariablePrefix variableName=Identifier Assignment qualifiedReference  // context:$copy = $lot
+    ;
 
 // ================================================================
 //  EFX Validation Rules
@@ -640,13 +716,10 @@ ruleId
     ;
 
 /*
- * FOR clause specifies which field or node this rule validates.
- * Can target a field or a node (associated with a form group).
- * This is used to organize validators by target for efficient lookup.
+ * FOR names the field or node the rule validates. A behaviour such as
+ * IS NOT EMPTY tests the named field or node in the context established by WITH.
  */
-forClause
-    : FOR (simpleFieldReference | simpleNodeReference)
-    ;
+forClause: FOR mention;
 
 /*
  * OTHERWISE clause provides an alternative assertion or report when all WHEN conditions are false.
@@ -809,8 +882,10 @@ globalDeclaration
 
 
 
+// Look up the values by the declared key with $dictionary[of key].
 dictionaryDeclaration: LET VariablePrefix dictionaryName=Identifier index=dictionaryIndexClause key=dictionaryKeyClause Semicolon;
-dictionaryIndexClause: INDEX field=fieldContext;
+// INDEX must select a field.
+dictionaryIndexClause: INDEX qualifiedReference;
 dictionaryKeyClause: BY expression;
 
 /* 
@@ -884,10 +959,10 @@ linkBlock: StartHyperlinkBlock expression EndBlock;
  * that 1 day and 21 hours is 1.9 days. A date-time is displayed as its date followed by its time, in
  * the same style. Any other value is displayed as it is.
  *
- * When the block contains only a field identifier, ${BT-00-Number}, or is the value of the
- * context field, $value, the field is formatted according to the type of the field; any other
- * expression, ${BT-00-Number * 2}, according to the type of its result. The field identifier is
- * listed first, so that it takes precedence over the general expression.
+ * A reference displays the selected field with its unit and privacy settings. Parentheses,
+ * predicates and indexes preserve the field. The translator checks the endpoint of a path
+ * to distinguish a field from a node. Other expressions, such as ${BT-00-Number * 2},
+ * are formatted according to the type of the result.
  *
  * Format options can follow a pipe: a number of decimals, from 0 to 9, optionally followed by the
  * keyword no-unit; one of the keywords short, medium or long; the keyword no-unit alone; or the
@@ -896,10 +971,10 @@ linkBlock: StartHyperlinkBlock expression EndBlock;
  * translator.
  */
 formattedExpressionBlock
-    : StartExpressionBlock FieldId formatOptions? EndBlock      # fieldExpressionBlock          // ${BT-00-Number|2}
-    | StartExpressionBlock expression formatOptions? EndBlock   # computedExpressionBlock       // ${BT-00-Number * 2|2}
-    | ShorthandFieldValueReferenceFromContextField              # contextFieldExpressionBlock   // $value
+    : StartExpressionBlock expression formatOptions? EndBlock # formattedValueExpressionBlock
+    | DollarValue                                             # contextFieldExpressionBlock
     ;
+
 formatOptions
     : Pipe FormatDecimals FormatNoUnit?
     | Pipe formatStyle
@@ -931,39 +1006,38 @@ textBlock: Whitespace | FreeText | OtherEscapeSequence | CharacterReference;
  * #value is a shortcut for the label of the value of the context field.
  */
 labelBlock
-    : StartLabelBlock labelId (Semicolon pluraliser)? EndBlock    # labelReference
-    | ShorthandIndirectLabelReferenceFromContextField              # shorthandIndirectLabelReferenceFromContextField
+    : StartLabelBlock labelId (Semicolon pluraliser=expressionBlock)? EndBlock  # labelReference
+    | HashValue                                                                 # shorthandIndirectLabelReferenceFromContextField
     ;
 
 /*
- * A label id has three parts: an asset type, a label type and an asset id. The asset type can be
- * left out when it can be inferred from the asset id, and then the label type can be left out too.
- * Any part can be computed by an expression block, and so can the whole label id.
- * A label type alone, as in #{name}, is a shortcut for a label of the context field or node.
+ * A full label names an asset type, a label type and an asset ID. Any of these parts or the
+ * entire key can be computed. Only an explicit field, node or indicator takes a literal ID
+ * that the compiler resolves as a mention. Other literal IDs are opaque.
  *
- * A first part computed by an expression block is the asset type, the label type or the whole
- * label id, depending on what follows it.
+ * A shorthand requires a declared label type. The current context supplies the asset unless
+ * a second part names a business term or field. Both shorthand parts are literal.
+ * An indirect label reads a field's value, so its reference can select occurrences.
  */
 labelId
-    : AssetType Pipe labelType Pipe assetId                                   # standardLabelId                     // #{field|name|BT-00-Text}
-    | LabelType Pipe (BtId | FieldId)                                         # shorthandLabelId                    // #{name|BT-00}, #{name|BT-00-Text}
-    | LabelType                                                               # shorthandLabelIdFromContext         // #{name}
-    | FieldId                                                                 # shorthandIndirectLabelId            // #{BT-00-Text}
-    | expressionBlock (Pipe (labelType Pipe assetId | BtId | FieldId))?       # labelIdStartingWithExpressionBlock  // #{${...}}, #{${...}|name|BT-00-Text}, #{${...}|BT-00}, #{${...}|BT-00-Text}
+    : literalAssetType Pipe labelType Pipe assetId                       # standardLabelId          // #{field|name|Lot.identifier}
+    | literalLabelType (Pipe literalAssetId)?                            # shorthandLabelId         // #{name}, #{name|BT-541}
+    | expressionBlock (Pipe labelType Pipe assetId)?                     # computedLabelId          // #{${$key}}, #{${$type}|name|id}
+    | StartIndirectLabelBlock qualifiedReference EndBlock                # shorthandIndirectLabelId // #{{.buyerLegalType}}
     ;
 
-labelType: LabelType | expressionBlock;
-assetId
-    : BtId                  // The assetId can be a business term identifier  
-    | FieldId               // The assetId can be a field identifier
-    | otherAssetId
-    | expressionBlock       // The assetId can be computed by an expression
-    ;
+// A leading expression is a complete key or an asset type, depending on the following pipe.
+literalAssetType: LabelPart;
+literalLabelType: LabelPart;
+literalAssetId: LabelPart;
+labelType: literalLabelType | expressionBlock;
+assetId: literalAssetId | expressionBlock;
 
-// We allow otherAssetId to be any identifier, including the ones used for AssetType or LabelType
-otherAssetId: OtherAssetId | AssetType | LabelType;
+// A symbolic asset ID names a field, node or business term. Read the entire ID in EXPRESSION mode.
+symbolicAssetId: (mention | BtId) EOF;
 
-pluraliser: expressionBlock;
+// An expression block supplies a label key, a part of that key or its pluraliser.
+expressionBlock: StartExpressionBlock expression EndBlock;
 
 chooseNormalTemplate
     : whenMaskedTemplate (whenNormalTemplate+ otherwiseNormalTemplate? | otherwiseNormalTemplate)
@@ -994,10 +1068,9 @@ otherwiseInvokeTemplate: OTHERWISE invokeTemplate;
  * non-disclosure information of the fields, which the viewer displays in the place of the
  * content.
  *
- * Each field can be followed by a predicate or an index, which selects the occurrences of the
- * field that the line displays. Only these occurrences are asked whether they are masked, as when
- * a template displays the field itself: an occurrence that the line does not display, such as the
- * name of another organisation, does not hide the line.
+ * Apply each field's qualifiers in the order written. Only the selected occurrences
+ * are tested for masking. For example, a masked name of another organisation
+ * does not hide the line.
  *   WITH ND-ReviewStatus, text:$id = BT-807-Review
  *     UNLESS MASKED BT-500-Organization-Company[OPT-200-Organization-Company == $id]
  *     DISPLAY #{field|name|BT-500-Organization-Company}: ${concat(BT-500-Organization-Company[OPT-200-Organization-Company == $id]:preferredLanguageText, ' (', $id, ')')};
@@ -1013,10 +1086,9 @@ otherwiseInvokeTemplate: OTHERWISE invokeTemplate;
  *   WITH BT-00-Indicator WHEN MASKED BT-00-Indicator DISPLAY #{name}
  *     WHEN BT-00-Indicator == TRUE DISPLAY #{name}: #{code|name|indicator.true};
  */
-unlessMaskedTemplate: UNLESS MASKED withholdableFields DISPLAY caption=templateFragment Colon content=templateFragment;
-whenMaskedTemplate: WHEN MASKED withholdableFields DISPLAY caption=templateFragment?;
-withholdableFields: withholdableField (Comma withholdableField)*;
-withholdableField: simpleFieldReference contextBracket?;
+unlessMaskedTemplate: UNLESS MASKED maskedFields DISPLAY caption=templateFragment Colon content=templateFragment;
+whenMaskedTemplate: WHEN MASKED maskedFields DISPLAY caption=templateFragment?;
+maskedFields: qualifiedReference (Comma qualifiedReference)*;
 
 functionDeclaration
     : LET typeDeclaration Colon FunctionPrefix functionName=Identifier

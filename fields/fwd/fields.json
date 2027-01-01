@@ -1392,7 +1392,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "condition" : "WITH ND-NoticeResult COMPUTE BT-1118-NoticeResult is present",
-        "value" : "WITH ND-NoticeResult COMPUTE (not(BT-1561-NoticeResult is present) and (every text:$faEstCurr in (BT-660-LotResult/@currencyID) satisfies $faEstCurr == BT-1118-NoticeResult/@currencyID) and (((BT-1118-NoticeResult >= sum(BT-660-LotResult)) and ((BT-1118-NoticeResult - sum(BT-660-LotResult)) <= (1.00 * count(BT-660-LotResult)))) or ((BT-1118-NoticeResult <= sum(BT-660-LotResult)) and ((sum(BT-660-LotResult) - BT-1118-NoticeResult) <= (1.00 * count(BT-660-LotResult)))))) or (BT-1561-NoticeResult is present) or not(every text:$faEst in (BT-660-LotResult/@currencyID) satisfies $faEst == BT-1118-NoticeResult/@currencyID)",
+        "value" : "WITH ND-NoticeResult COMPUTE (not(BT-1561-NoticeResult is present) and (every text:$faEstCurr in (BT-660-LotResult@currencyID) satisfies $faEstCurr == BT-1118-NoticeResult@currencyID) and (((BT-1118-NoticeResult >= sum(BT-660-LotResult)) and ((BT-1118-NoticeResult - sum(BT-660-LotResult)) <= (1.00 * count(BT-660-LotResult)))) or ((BT-1118-NoticeResult <= sum(BT-660-LotResult)) and ((sum(BT-660-LotResult) - BT-1118-NoticeResult) <= (1.00 * count(BT-660-LotResult)))))) or (BT-1561-NoticeResult is present) or not(every text:$faEst in (BT-660-LotResult@currencyID) satisfies $faEst == BT-1118-NoticeResult@currencyID)",
         "severity" : "ERROR",
         "message" : "rule|text|R-4FB-BWG"
       }, {
@@ -15713,7 +15713,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "condition" : "WITH ND-LotResult COMPUTE (BT-710-LotResult is present) and (BT-711-LotResult is present)",
-        "value" : "WITH ND-LotResult COMPUTE BT-710-LotResult/@currencyID == BT-711-LotResult/@currencyID",
+        "value" : "WITH ND-LotResult COMPUTE BT-710-LotResult@currencyID == BT-711-LotResult@currencyID",
         "severity" : "ERROR",
         "message" : "rule|text|R-7DT-YS4"
       }, {

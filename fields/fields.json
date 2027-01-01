@@ -534,7 +534,7 @@
   }, {
     "id" : "LotTenderingProcess",
     "name" : "Lot Tendering Process",
-    "description" : "TenderingProcess with Lot-specific properties",
+    "description" : "Tendering process for a lot of a procurement procedure",
     "labelId" : "business-entity|name|LotTenderingProcess",
     "repeatable" : false,
     "changeIdentification" : {
@@ -691,7 +691,7 @@
   }, {
     "id" : "PartTenderingProcess",
     "name" : "Part Tendering Process",
-    "description" : "TenderingProcess for Part context (inherits base properties)",
+    "description" : "Tendering process for a part of a procurement procedure",
     "labelId" : "business-entity|name|PartTenderingProcess",
     "repeatable" : false,
     "changeIdentification" : {
@@ -740,16 +740,6 @@
       "useInstanceIdentifier" : false
     }
   }, {
-    "id" : "PrivacySettings",
-    "name" : "Privacy Settings",
-    "description" : "Privacy control for withholdable fields",
-    "labelId" : "business-entity|name|PrivacySettings",
-    "repeatable" : false,
-    "changeIdentification" : {
-      "identifyInChangeNotice" : false,
-      "useInstanceIdentifier" : false
-    }
-  }, {
     "id" : "Prize",
     "name" : "Prize",
     "description" : "Prize or reward in a design contest",
@@ -771,16 +761,6 @@
       "identifyInChangeNotice" : true,
       "useInstanceIdentifier" : false,
       "changeIdentifier" : "PROCEDURE"
-    }
-  }, {
-    "id" : "ProcedureTenderingProcess",
-    "name" : "Procedure Tendering Process",
-    "description" : "TenderingProcess for Notice/Procedure context",
-    "labelId" : "business-entity|name|ProcedureTenderingProcess",
-    "repeatable" : false,
-    "changeIdentification" : {
-      "identifyInChangeNotice" : false,
-      "useInstanceIdentifier" : false
     }
   }, {
     "id" : "ProcurementDocument",
@@ -1015,16 +995,6 @@
       "schemeName" : "tendering-party",
       "identifierFieldId" : "OPT-210-Tenderer",
       "captionFieldId" : "OPT-211-Tenderer"
-    }
-  }, {
-    "id" : "TenderingProcess",
-    "name" : "Tendering Process",
-    "description" : "How the tendering process works: submission, deadlines, framework, auction",
-    "labelId" : "business-entity|name|TenderingProcess",
-    "repeatable" : false,
-    "changeIdentification" : {
-      "identifyInChangeNotice" : false,
-      "useInstanceIdentifier" : false
     }
   }, {
     "id" : "TenderingTerms",
@@ -3708,7 +3678,7 @@
     "xpathRelative" : "cbc:ContractFolderID",
     "xsdSequenceOrder" : [ { "cbc:ContractFolderID" : 9 } ],
     "type" : "id",
-    "businessEntityId" : "Procedure",
+    "businessEntityId" : "Notice",
     "legalType" : "IDENTIFIER",
     "repeatable" : {
       "value" : false,
@@ -4475,7 +4445,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "condition" : "WITH ND-NoticeResult COMPUTE BT-1118-NoticeResult is present",
-        "value" : "WITH ND-NoticeResult COMPUTE (not(BT-1561-NoticeResult is present) and (every text:$faEstCurr in (BT-660-LotResult/@currencyID) satisfies $faEstCurr == BT-1118-NoticeResult/@currencyID) and (((BT-1118-NoticeResult >= sum(BT-660-LotResult)) and ((BT-1118-NoticeResult - sum(BT-660-LotResult)) <= (1.00 * count(BT-660-LotResult)))) or ((BT-1118-NoticeResult <= sum(BT-660-LotResult)) and ((sum(BT-660-LotResult) - BT-1118-NoticeResult) <= (1.00 * count(BT-660-LotResult)))))) or (BT-1561-NoticeResult is present) or not(every text:$faEst in (BT-660-LotResult/@currencyID) satisfies $faEst == BT-1118-NoticeResult/@currencyID)",
+        "value" : "WITH ND-NoticeResult COMPUTE (not(BT-1561-NoticeResult is present) and (every text:$faEstCurr in (BT-660-LotResult@currencyID) satisfies $faEstCurr == BT-1118-NoticeResult@currencyID) and (((BT-1118-NoticeResult >= sum(BT-660-LotResult)) and ((BT-1118-NoticeResult - sum(BT-660-LotResult)) <= (1.00 * count(BT-660-LotResult)))) or ((BT-1118-NoticeResult <= sum(BT-660-LotResult)) and ((sum(BT-660-LotResult) - BT-1118-NoticeResult) <= (1.00 * count(BT-660-LotResult)))))) or (BT-1561-NoticeResult is present) or not(every text:$faEst in (BT-660-LotResult@currencyID) satisfies $faEst == BT-1118-NoticeResult@currencyID)",
         "severity" : "ERROR",
         "message" : "rule|text|R-4FB-BWG"
       }, {
@@ -18017,7 +17987,7 @@
     "xpathRelative" : "efbc:ProcedureRelaunchIndicator",
     "xsdSequenceOrder" : [ { "efbc:ProcedureRelaunchIndicator" : 4 } ],
     "type" : "indicator",
-    "businessEntityId" : "Notice",
+    "businessEntityId" : "Procedure",
     "legalType" : "INDICATOR",
     "repeatable" : {
       "value" : false,
@@ -19780,7 +19750,7 @@
       "severity" : "ERROR",
       "constraints" : [ {
         "condition" : "WITH ND-LotResult COMPUTE (BT-710-LotResult is present) and (BT-711-LotResult is present)",
-        "value" : "WITH ND-LotResult COMPUTE BT-710-LotResult/@currencyID == BT-711-LotResult/@currencyID",
+        "value" : "WITH ND-LotResult COMPUTE BT-710-LotResult@currencyID == BT-711-LotResult@currencyID",
         "severity" : "ERROR",
         "message" : "rule|text|R-7DT-YS4"
       }, {

@@ -10,7 +10,7 @@ LET indicator:?exists-common-value(text*:$seq1, text*:$seq2) = (count(value-inte
 --- TEMPLATE currency-value ---
 LET text:$field-pred, text:$field;
 DISPLAY #{field|name|${$field}}: ${format-number(number($field-pred), '###,##0.##')};
-// #{${concat('code|name|currency.', ${$field/@currencyID})}}
+// #{${concat('code|name|currency.', ${$field@currencyID})}}
 
 --- TEMPLATE role-and-name ---
 LET text:$label-id, text:$org-tpo-id;
@@ -34,7 +34,7 @@ UNLESS MASKED BT-500-Organization-Company[OPT-200-Organization-Company in $org-i
 --- MAIN ---
 9 WITH ND-Root DISPLAY #{auxiliary|text|object}; // 9 Object
 	WITH ND-Root DISPLAY #{auxiliary|text|legal-basis}:; // Legal basis
-		WITH BT-01-notice DISPLAY #{BT-01-notice}; // Regulation reference
+		WITH BT-01-notice DISPLAY #{{BT-01-notice}}; // Regulation reference
 		WITH OPP-100-Business DISPLAY #{name|OPP-100}: #value; // This notice contains information relevant to
 	1 WITH ND-Root DISPLAY #{auxiliary|text|company}; // 9.1 Name and address of the company-society
 		WITH BT-500-Business DISPLAY #{name|BT-500}: $value; // Official name
@@ -75,7 +75,7 @@ UNLESS MASKED BT-500-Organization-Company[OPT-200-Organization-Company in $org-i
 	WITH OPP-131-Business DISPLAY #{name|OPP-131}: $value; // Sender's email address
 	WITH BT-05(a)-notice DISPLAY #{field|name|BT-05(a)-notice}: ${BT-05(a)-notice} ${BT-05(b)-notice} ; // Notice dispatch date and time
 	WITH BT-803(d)-notice DISPLAY #{field|name|BT-803(d)-notice}: ${BT-803(d)-notice} ${BT-803(t)-notice} ; // Notice dispatch date (eSender)
-	WITH BT-702(a)-notice DISPLAY #{field|name|BT-702(a)-notice}: #{BT-702(a)-notice} #{BT-702(b)-notice} ; // Languages in which this notice is officially available
+	WITH BT-702(a)-notice DISPLAY #{field|name|BT-702(a)-notice}: #{{BT-702(a)-notice}} #{{BT-702(b)-notice}} ; // Languages in which this notice is officially available
 	WITH OPP-010-notice DISPLAY #{name}: $value; // Notice publication number
 	WITH OPP-011-notice DISPLAY #{name}: $value; // OJ S issue number
 	WITH OPP-012-notice DISPLAY #{name}: $value; // Publication date
@@ -83,10 +83,10 @@ UNLESS MASKED BT-500-Organization-Company[OPT-200-Organization-Company in $org-i
 --- HEADER ---
 // The header of the notice, as the TED website shows it: the publication number and the form type,
 // then the country of registration and the title of the announcement.
-#HEADING WITH ND-Root WHEN OPP-010-notice is present DISPLAY ${format-number(number(substring(OPP-010-notice, 1, 8)), '0')}-${substring(OPP-010-notice, 10, 4)} - #{BT-03-notice} OTHERWISE DISPLAY #{BT-03-notice}; // Publication number - form type
-#SUBHEADING WITH ND-Root WHEN OPP-112-Business is present DISPLAY #{OPP-112-Business} – ${OPP-121-Business} OTHERWISE DISPLAY #{BT-514-Business} – ${OPP-121-Business}; // Country of registration – title of the announcement
+#HEADING WITH ND-Root WHEN OPP-010-notice is present DISPLAY ${format-number(number(substring(OPP-010-notice, 1, 8)), '0')}-${substring(OPP-010-notice, 10, 4)} - #{{BT-03-notice}} OTHERWISE DISPLAY #{{BT-03-notice}}; // Publication number - form type
+#SUBHEADING WITH ND-Root WHEN OPP-112-Business is present DISPLAY #{{OPP-112-Business}} – ${OPP-121-Business} OTHERWISE DISPLAY #{{BT-514-Business}} – ${OPP-121-Business}; // Country of registration – title of the announcement
 #TITLE WITH OPP-121-Business DISPLAY $value; // Title of the announcement
-#COUNTRY WITH ND-Root WHEN OPP-112-Business is present DISPLAY #{field|name|OPP-112-Business}: #{OPP-112-Business} OTHERWISE DISPLAY #{field|name|BT-514-Business}: #{BT-514-Business}; // Country of registration
+#COUNTRY WITH ND-Root WHEN OPP-112-Business is present DISPLAY #{field|name|OPP-112-Business}: #{{OPP-112-Business}} OTHERWISE DISPLAY #{field|name|BT-514-Business}: #{{BT-514-Business}}; // Country of registration
 #FORM-TYPE WITH BT-03-notice DISPLAY #{name}: #value; // Form type
 #NOTICE-TYPE WITH BT-02-notice WHEN BT-758-notice is present DISPLAY #{name}: #value - #{auxiliary|text|change-notice} OTHERWISE DISPLAY #{name}: #value; // Notice type, followed by "Change notice" when the notice changes another one, as the TED website shows it
 #PUBLICATION-NUMBER WITH OPP-010-notice DISPLAY #{name}: $value; // Publication number

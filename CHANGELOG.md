@@ -4,8 +4,18 @@ These changes are on the `efx-2` branch and will be part of the next pre-release
 
 - **Date-times in EFX**: a new data type, `date-time`, for a moment given by a date field and its time field. `BT-05(b)-notice:dateTime` joins a date field or a time field with the field that `fields/fwd/fields.json` pairs it with (`timeFieldId`, `dateFieldId`), and `current-date-time()` gives the current moment. A date-time literal is written as a date without its time zone, the letter `T` and a time with its time zone, such as `2026-12-17T10:00:00Z`; `date-time(...)` reads a date-time from a text in the same form, where fractions of a second and the time zone are optional, and `text(...)` writes one in that form, with fractions of a second and a time zone only when the date-time has them. A single expression can have date-time parameters, whose values are date-time literals. A date-time minus a date-time gives a duration, and two date-times can be compared. A duration can be added to a date-time or subtracted from it, with `+` and `-` as for dates or with `add-duration` and `subtract-duration`, for example to check that a notice was sent in the last 24 hours: `BT-05(b)-notice:dateTime >= current-date-time() - P1D and BT-05(b)-notice:dateTime <= current-date-time()`. `year`, `month`, `day`, `hours`, `minutes` and `seconds` also read the parts of a date-time, in its own time zone. Templates display a date-time as its date followed by its time.
 - **New data type**: `fields/fwd/data-types.json` has the data type `date-time`, which no field uses.
+- **The procedure identifier** (BT-04) now belongs to the notice. Use `notice.procedureIdentifier` in place of `notice.procedure.identifier`. The field belongs to the notice and can be present without a tendering process.
+- **Procurement relaunch** (`BT-634-Procedure`) now belongs to `Procedure`. Use `notice.procedure.isProcedureRelaunch` in place of `notice.tenderingProcess.isProcedureRelaunch`. The `ProcedureTenderingProcess` type and the `tenderingProcess` property on `Notice` have been removed.
+- **Tendering processes** for parts and lots keep their existing properties and paths. The empty `TenderingProcess` type has been removed. `PartTenderingProcess` now has no parent, and `LotTenderingProcess` still extends it.
+- **Appeal terms** now belong to the tendering terms of both lots and parts. Use `Lot.tenderingTerms.appealTerms` and `Part.tenderingTerms.appealTerms` in place of `Lot.appealTerms` and `Part.appealTerms`. The lot's appeal terms also include `reviewDeadlineDescription` (`BT-99-Lot`).
+- **References with several possible targets** now point to `Section`. Choose the target before reading its properties, for example `Tender.lotReference[is LotsGroup].identifier` or `Lot.tenderingTerms.documentProviderParty[is Touchpoint].name`.
+- **References to a group of lots** are now called `groupReference`. Use `GroupComposition.groupReference` in place of `GroupComposition.groupIdentifier` and `GroupFrameworkValue.groupReference` in place of `GroupFrameworkValue.lotReferences`. Both refer to one `LotsGroup`. `GroupComposition.lotReferences` still lists the individual lots.
+- **Entity types in the notice composition** now match the property declarations. For example, `notice.lots.procurementScope.duration` has type `LotDuration`.
+- **Main contractors** in `SubContractor.mainContractors` now resolve to `ND-Tenderer` in the subcontractor's own tendering party. Use `.mainContractors.isLeader` for their role in that party and `.mainContractors.name` for their organisation names.
 
 ## Changes in how EFX behaves
+
+- **Validation dependencies** in `validation/dependencies.json` now include the repeatable groups that contain the fields and nodes a rule reads. This includes the subject of a semantic assertion such as `ASSERT IS NOT EMPTY`. Only repeatable groups appear as node dependencies. A non-repeatable node can still be a validation target. When a group is added or removed, use the node's `requiredBy.assert` entries to find the affected validation targets.
 
 - **Negative durations in weeks**: `-P2W` is now negative, as `-P14D` is: added to a date or a date-time, it moves it two weeks back. Before, the toolkit lost the minus sign.
 - **Values of expression parameters**: the value passed for a parameter of a single expression must have the type of the parameter, and a list is refused for a parameter that takes a single value. Before, any literal was accepted.
@@ -15,7 +25,9 @@ These changes are on the `efx-2` branch and will be part of the next pre-release
 
 ## Changes in how EFX is written
 
-- **Date-times**: `date-time`, `dateTime` and `current-date-time` are new keywords in the expressions of rules and templates, so a template cannot be invoked by one of these names.
+- **Indirect labels** use double braces around the field reference. Replace `#{BT-23-Procedure}` with `#{{BT-23-Procedure}}`. A pluraliser follows the inner brace, as in `#{{BT-23-Procedure};${2}}`. Keep `#value` for the current field.
+- **Direct labels** accept custom asset types and label types in the full form. Each literal part excludes spaces, tabs, line breaks, vertical bars, semicolons and braces. Use a string expression for text such as `#{auxiliary|text|${'Item 42'}}`. Short forms require a declared literal label type. Replace `#{${$type}|BT-137-Lot}` with `#{field|${$type}|BT-137-Lot}`.
+- **Template names** follow the same identifier rules in declarations and after `INVOKE`. The new date-time keywords `date-time`, `dateTime` and `current-date-time` can also be template names.
 
 # eForms SDK 2.0.0-alpha.7 release notes
 

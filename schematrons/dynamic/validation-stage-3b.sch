@@ -5,13 +5,13 @@
         <assert id="R-CYH-KBE" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 100">rule|text|R-CYH-KBE</assert>
     </rule>
     <rule context="/*/cac:TenderingTerms/cac:ProcurementLegislationDocumentReference[not(cbc:ID/text()=('CrossBorderLaw','LocalLegalBasis'))]/cbc:ID/@schemeName">
-        <assert id="R-BTL-QDO" role="ERROR" test="string-length(../@schemeName) &lt;= 100">rule|text|R-BTL-QDO</assert>
+        <assert id="R-BTL-QDO" role="ERROR" test="string-length(.) &lt;= 100">rule|text|R-BTL-QDO</assert>
     </rule>
     <rule context="/*/cac:TenderingTerms/cac:ProcurementLegislationDocumentReference[not(cbc:ID/text()=('CrossBorderLaw','LocalLegalBasis'))]/cbc:DocumentDescription">
         <assert id="R-Z8C-UWA" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-Z8C-UWA</assert>
     </rule>
     <rule context="/*/cac:TenderingTerms/cac:ProcurementLegislationDocumentReference[not(cbc:ID/text()=('CrossBorderLaw','LocalLegalBasis'))]/cbc:DocumentDescription/@languageID">
-        <assert id="R-39P-JU5" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-39P-JU5</assert>
+        <assert id="R-39P-JU5" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-39P-JU5</assert>
     </rule>
     <rule context="/*/cac:TenderingTerms/cac:ProcurementLegislationDocumentReference[cbc:ID/text()='LocalLegalBasis']/cbc:ID">
         <assert id="R-8GT-FPD" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-8GT-FPD</assert>
@@ -20,7 +20,7 @@
         <assert id="R-4KL-SBN" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-4KL-SBN</assert>
     </rule>
     <rule context="/*/cac:TenderingTerms/cac:ProcurementLegislationDocumentReference[cbc:ID/text()='LocalLegalBasis']/cbc:DocumentDescription/@languageID">
-        <assert id="R-VB0-SB0" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-VB0-SB0</assert>
+        <assert id="R-VB0-SB0" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-VB0-SB0</assert>
     </rule>
     <rule context="/*/cbc:RegulatoryDomain">
         <assert id="R-F73-H6C" role="ERROR" test="./normalize-space(text()) = ('31985R2137','32001R2157','32003R1435','32007R1370','32009L0081','32014L0023','32014L0024','32014L0025','32024R2509','other')">rule|text|R-F73-H6C</assert>
@@ -32,7 +32,7 @@
         <assert id="R-ZI0-536" role="ERROR" diagnostics="BT-02-notice_BT-03-notice" test="exists(@listName)">rule|text|R-ZI0-536</assert>
     </rule>
     <rule context="/*/cbc:NoticeTypeCode/@listName">
-        <assert id="R-R6Z-YRR" role="ERROR" test="../@listName = ('bri','competition','completion','consultation','cont-modif','dir-awa-pre','planning','result')">rule|text|R-R6Z-YRR</assert>
+        <assert id="R-R6Z-YRR" role="ERROR" test=". = ('bri','competition','completion','consultation','cont-modif','dir-awa-pre','planning','result')">rule|text|R-R6Z-YRR</assert>
     </rule>
     <rule context="/*/cbc:ContractFolderID">
         <assert id="R-3U8-D7E" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-3U8-D7E</assert>
@@ -57,7 +57,7 @@
         <assert id="R-P5Y-CZB" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 1000">rule|text|R-P5Y-CZB</assert>
     </rule>
     <rule context="/*/cac:TenderingTerms/cac:ProcurementLegislationDocumentReference[cbc:ID/text()='CrossBorderLaw']/cbc:DocumentDescription/@languageID">
-        <assert id="R-L2R-PTE" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-L2R-PTE</assert>
+        <assert id="R-L2R-PTE" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-L2R-PTE</assert>
     </rule>
     <rule context="/*/cac:ContractingParty/cac:ContractingActivity[cbc:ActivityTypeCode/@listName='authority-activity']/cbc:ActivityTypeCode[@listName='authority-activity']">
         <assert id="R-7LF-L7K" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-7LF-L7K</assert>
@@ -78,7 +78,7 @@
         <assert id="R-43Y-FZE" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-43Y-FZE</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:FrameworkAgreement/cbc:Justification/@languageID">
-        <assert id="R-4ZM-110" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-4ZM-110</assert>
+        <assert id="R-4ZM-110" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-4ZM-110</assert>
     </rule>
     <rule context="/*/cac:ContractingParty/cac:ContractingPartyType[cbc:PartyTypeCode/@listName='buyer-legal-type']/cbc:PartyTypeCode[@listName='buyer-legal-type']">
         <assert id="R-MUQ-WKG" role="ERROR" test="./normalize-space(text()) = ('body-pl','body-pl-cga','body-pl-la','body-pl-ra','cga','def-cont','eu-ins-bod-ag','int-org','la','org-sub','org-sub-cga','org-sub-la','org-sub-ra','pub-undert','pub-undert-cga','pub-undert-la','pub-undert-ra','ra','spec-rights-entity')">rule|text|R-MUQ-WKG</assert>
@@ -89,14 +89,14 @@
         <assert id="R-H1X-510" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-H1X-510</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:FrameworkAgreement/cac:SubsequentProcessTenderRequirement[cbc:Name/text()='buyer-categories']/cbc:Description/@languageID">
-        <assert id="R-XL4-LC5" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-XL4-LC5</assert>
+        <assert id="R-XL4-LC5" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-XL4-LC5</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efbc:OverallApproximateFrameworkContractsAmount">
         <assert id="R-ERH-YUJ" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-ERH-YUJ</assert>
         <assert id="R-RCE-69I" role="ERROR" diagnostics="BT-1118-NoticeResult_BT-1118-NoticeResult-Currency" test="exists(@currencyID)">rule|text|R-RCE-69I</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efbc:OverallApproximateFrameworkContractsAmount/@currencyID">
-        <assert id="R-5BO-WLD" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-5BO-WLD</assert>
+        <assert id="R-5BO-WLD" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-5BO-WLD</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:FrameworkAgreement/cbc:MaximumOperatorQuantity">
         <assert id="R-MJ6-YA8" role="ERROR" test="./number() &gt;= 0 and ./number() &lt;= 9999">rule|text|R-MJ6-YA8</assert>
@@ -113,7 +113,7 @@
         <assert id="R-Q0V-CUG" role="ERROR" diagnostics="BT-118-NoticeResult_BT-118-NoticeResult-Currency" test="exists(@currencyID)">rule|text|R-Q0V-CUG</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efbc:OverallMaximumFrameworkContractsAmount/@currencyID">
-        <assert id="R-Z1M-RUD" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-Z1M-RUD</assert>
+        <assert id="R-Z1M-RUD" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-Z1M-RUD</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/efbc:DPSTerminationIndicator">
         <assert id="R-5BC-0WP" role="ERROR" test="string(./(normalize-space(text()) = ('true', '1'))) = ('false','true')">rule|text|R-5BC-0WP</assert>
@@ -125,7 +125,7 @@
         <assert id="R-0XQ-D8N" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-0XQ-D8N</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:AuctionTerms/cbc:Description/@languageID">
-        <assert id="R-HWA-NKV" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-HWA-NKV</assert>
+        <assert id="R-HWA-NKV" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-HWA-NKV</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:AuctionTerms/cbc:AuctionURI">
         <assert id="R-PIW-F64" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-PIW-F64</assert>
@@ -196,25 +196,25 @@
         <assert id="R-YBD-4SD" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 1000">rule|text|R-YBD-4SD</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:OpenTenderEvent/cac:OccurenceLocation/cbc:Description/@languageID">
-        <assert id="R-ZUR-O50" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-ZUR-O50</assert>
+        <assert id="R-ZUR-O50" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-ZUR-O50</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:OpenTenderEvent/cbc:Description">
         <assert id="R-1J0-JTT" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-1J0-JTT</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:OpenTenderEvent/cbc:Description/@languageID">
-        <assert id="R-IYX-S9B" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-IYX-S9B</assert>
+        <assert id="R-IYX-S9B" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-IYX-S9B</assert>
     </rule>
     <rule context="/*/cac:TenderingProcess/cac:ProcessJustification[cbc:ProcessReasonCode/@listName='direct-award-justification']/cbc:ProcessReason">
         <assert id="R-COZ-CTV" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-COZ-CTV</assert>
     </rule>
     <rule context="/*/cac:TenderingProcess/cac:ProcessJustification[cbc:ProcessReasonCode/@listName='direct-award-justification']/cbc:ProcessReason/@languageID">
-        <assert id="R-Q79-CS0" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-Q79-CS0</assert>
+        <assert id="R-Q79-CS0" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-Q79-CS0</assert>
     </rule>
     <rule context="/*/cac:TenderingProcess/cac:ProcessJustification[cbc:ProcessReasonCode/@listName='accelerated-procedure']/cbc:ProcessReason">
         <assert id="R-MVV-4PP" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 4000">rule|text|R-MVV-4PP</assert>
     </rule>
     <rule context="/*/cac:TenderingProcess/cac:ProcessJustification[cbc:ProcessReasonCode/@listName='accelerated-procedure']/cbc:ProcessReason/@languageID">
-        <assert id="R-ZY2-2HB" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-ZY2-2HB</assert>
+        <assert id="R-ZY2-2HB" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-ZY2-2HB</assert>
     </rule>
     <rule context="/*/cac:TenderingProcess/cac:ProcessJustification[cbc:ProcessReasonCode/@listName='direct-award-justification']/cbc:ProcessReasonCode">
         <assert id="R-7AV-ICK" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-7AV-ICK</assert>
@@ -247,7 +247,7 @@
         <assert id="R-180-91S" role="ERROR" diagnostics="BT-13714-Tender_BT-13714-Tender-Scheme" test="exists(@schemeName)">rule|text|R-180-91S</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:TenderLot/cbc:ID/@schemeName">
-        <assert id="R-SZC-ZA0" role="ERROR" test="../@schemeName = ('Lot','LotsGroup')">rule|text|R-SZC-ZA0</assert>
+        <assert id="R-SZC-ZA0" role="ERROR" test=". = ('Lot','LotsGroup')">rule|text|R-SZC-ZA0</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Changes/efac:Change/efac:ChangedSection/efbc:ChangedSectionIdentifier">
         <assert id="R-E20-58A" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-E20-58A</assert>
@@ -275,7 +275,7 @@
         <assert id="R-4CD-L4U" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-4CD-L4U</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Changes/efac:Change/efbc:ChangeDescription/@languageID">
-        <assert id="R-HL8-H35" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-HL8-H35</assert>
+        <assert id="R-HL8-H35" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-HL8-H35</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/cbc:TenderResultCode">
         <assert id="R-3ZW-OUH" role="ERROR" test="./normalize-space(text()) = ('clos-nw','open-nw','selec-w')">rule|text|R-3ZW-OUH</assert>
@@ -327,21 +327,21 @@
         <assert id="R-TA5-LR3" role="ERROR" diagnostics="BT-156-NoticeResult_BT-156-NoticeResult-Currency" test="exists(@currencyID)">rule|text|R-TA5-LR3</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:GroupFramework/efbc:GroupFrameworkMaximumValueAmount/@currencyID">
-        <assert id="R-GVO-L5F" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-GVO-L5F</assert>
+        <assert id="R-GVO-L5F" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-GVO-L5F</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:GroupFramework/efbc:GroupFrameworkReestimatedValueAmount">
         <assert id="R-3K4-290" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-3K4-290</assert>
         <assert id="R-HE0-ZZE" role="ERROR" diagnostics="BT-1561-NoticeResult_BT-1561-NoticeResult-Currency" test="exists(@currencyID)">rule|text|R-HE0-ZZE</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:GroupFramework/efbc:GroupFrameworkReestimatedValueAmount/@currencyID">
-        <assert id="R-GJ8-8AX" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-GJ8-8AX</assert>
+        <assert id="R-GJ8-8AX" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-GJ8-8AX</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingProcess/cac:FrameworkAgreement/cbc:EstimatedMaximumValueAmount">
         <assert id="R-G2M-G9Z" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-G2M-G9Z</assert>
         <assert id="R-Z3O-6PI" role="ERROR" diagnostics="BT-157-LotsGroup_BT-157-LotsGroup-Currency" test="exists(@currencyID)">rule|text|R-Z3O-6PI</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingProcess/cac:FrameworkAgreement/cbc:EstimatedMaximumValueAmount/@currencyID">
-        <assert id="R-7AA-KT0" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-7AA-KT0</assert>
+        <assert id="R-7AA-KT0" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-7AA-KT0</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization/efac:Company/cac:PostalAddress/cbc:Department">
         <assert id="R-6CW-YTF" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 1000">rule|text|R-6CW-YTF</assert>
@@ -354,27 +354,27 @@
         <assert id="R-FC9-XNA" role="ERROR" diagnostics="BT-160-Tender_BT-160-Tender-Currency" test="exists(@currencyID)">rule|text|R-FC9-XNA</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:ConcessionRevenue/efbc:RevenueBuyerAmount/@currencyID">
-        <assert id="R-JRA-L3U" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-JRA-L3U</assert>
+        <assert id="R-JRA-L3U" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-JRA-L3U</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/cbc:TotalAmount">
         <assert id="R-I5U-5H8" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-I5U-5H8</assert>
         <assert id="R-7ED-45P" role="ERROR" diagnostics="BT-161-NoticeResult_BT-161-NoticeResult-Currency" test="exists(@currencyID)">rule|text|R-7ED-45P</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/cbc:TotalAmount/@currencyID">
-        <assert id="R-QNT-MN8" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-QNT-MN8</assert>
+        <assert id="R-QNT-MN8" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-QNT-MN8</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:ConcessionRevenue/efbc:RevenueUserAmount">
         <assert id="R-MC5-URR" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-MC5-URR</assert>
         <assert id="R-QYZ-RWL" role="ERROR" diagnostics="BT-162-Tender_BT-162-Tender-Currency" test="exists(@currencyID)">rule|text|R-QYZ-RWL</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:ConcessionRevenue/efbc:RevenueUserAmount/@currencyID">
-        <assert id="R-XX3-9J6" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-XX3-9J6</assert>
+        <assert id="R-XX3-9J6" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-XX3-9J6</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:ConcessionRevenue/efbc:ValueDescription">
         <assert id="R-A8E-QZT" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-A8E-QZT</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:ConcessionRevenue/efbc:ValueDescription/@languageID">
-        <assert id="R-AQQ-US1" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-AQQ-US1</assert>
+        <assert id="R-AQQ-US1" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-AQQ-US1</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization/efac:Company/efbc:CompanySizeCode">
         <assert id="R-3GP-E68" role="ERROR" test="./normalize-space(text()) = ('large','medium','micro','small','sme')">rule|text|R-3GP-E68</assert>
@@ -418,7 +418,7 @@
         <assert id="R-TPY-NX4" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-TPY-NX4</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeInformationNondisclosure/efac:NondisclosureJustification/efbc:NondisclosureJustificationDescription/@languageID">
-        <assert id="R-05S-DXB" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-05S-DXB</assert>
+        <assert id="R-05S-DXB" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-05S-DXB</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeInformationNondisclosure/efac:NondisclosureJustification/efbc:NondisclosureJustificationCode">
         <assert id="R-1JM-ZLS" role="ERROR" test="./normalize-space(text()) = ('eo-int','fair-comp','law-enf','oth-int','rd-ser')">rule|text|R-1JM-ZLS</assert>
@@ -434,37 +434,37 @@
         <assert id="R-EL1-BF7" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-EL1-BF7</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:ContractModification/efac:ChangeReason/efbc:ReasonDescription/@languageID">
-        <assert id="R-V3N-R6D" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-V3N-R6D</assert>
+        <assert id="R-V3N-R6D" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-V3N-R6D</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:ContractModification/efac:Change/efbc:ChangeDescription">
         <assert id="R-BGM-O8Y" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-BGM-O8Y</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:ContractModification/efac:Change/efbc:ChangeDescription/@languageID">
-        <assert id="R-CZK-Y6T" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-CZK-Y6T</assert>
+        <assert id="R-CZK-Y6T" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-CZK-Y6T</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cbc:Name">
         <assert id="R-DK1-F0Y" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-DK1-F0Y</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cbc:Name/@languageID">
-        <assert id="R-TTO-75W" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-TTO-75W</assert>
+        <assert id="R-TTO-75W" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-TTO-75W</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:ProcurementProject/cbc:Name">
         <assert id="R-XEB-2FU" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-XEB-2FU</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:ProcurementProject/cbc:Name/@languageID">
-        <assert id="R-D92-E3B" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-D92-E3B</assert>
+        <assert id="R-D92-E3B" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-D92-E3B</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cbc:Name">
         <assert id="R-IBF-369" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-IBF-369</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cbc:Name/@languageID">
-        <assert id="R-CSB-D0R" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-CSB-D0R</assert>
+        <assert id="R-CSB-D0R" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-CSB-D0R</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cbc:Name">
         <assert id="R-RE6-8LJ" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-RE6-8LJ</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cbc:Name/@languageID">
-        <assert id="R-O6D-MVO" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-O6D-MVO</assert>
+        <assert id="R-O6D-MVO" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-O6D-MVO</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cbc:ID">
         <assert id="R-FW5-EN9" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 100">rule|text|R-FW5-EN9</assert>
@@ -505,46 +505,46 @@
         <assert id="R-A0L-XIT" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-A0L-XIT</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cbc:Description/@languageID">
-        <assert id="R-HT1-KOK" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-HT1-KOK</assert>
+        <assert id="R-HT1-KOK" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-HT1-KOK</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:ProcurementProject/cbc:Description">
         <assert id="R-3WI-XVA" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-3WI-XVA</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:ProcurementProject/cbc:Description/@languageID">
-        <assert id="R-BEP-51Z" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-BEP-51Z</assert>
+        <assert id="R-BEP-51Z" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-BEP-51Z</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cbc:Description">
         <assert id="R-PGS-WTU" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-PGS-WTU</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cbc:Description/@languageID">
-        <assert id="R-3MC-ZA0" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-3MC-ZA0</assert>
+        <assert id="R-3MC-ZA0" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-3MC-ZA0</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cbc:Description">
         <assert id="R-7MF-QL9" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-7MF-QL9</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cbc:Description/@languageID">
-        <assert id="R-JVP-HA1" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-JVP-HA1</assert>
+        <assert id="R-JVP-HA1" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-JVP-HA1</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cbc:EstimatedOverallContractQuantity">
         <assert id="R-44I-E3V" role="ERROR" diagnostics="BT-25-Lot_BT-625-Lot" test="exists(@unitCode)">rule|text|R-44I-E3V</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:AdditionalCommodityClassification/cbc:ItemClassificationCode/@listName">
-        <assert id="R-DH7-Q55" role="ERROR" test="../@listName = ('cpv')">rule|text|R-DH7-Q55</assert>
+        <assert id="R-DH7-Q55" role="ERROR" test=". = ('cpv')">rule|text|R-DH7-Q55</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cac:AdditionalCommodityClassification/cbc:ItemClassificationCode/@listName">
-        <assert id="R-MA3-4D5" role="ERROR" test="../@listName = ('cpv')">rule|text|R-MA3-4D5</assert>
+        <assert id="R-MA3-4D5" role="ERROR" test=". = ('cpv')">rule|text|R-MA3-4D5</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cac:AdditionalCommodityClassification/cbc:ItemClassificationCode/@listName">
-        <assert id="R-PJD-QD1" role="ERROR" test="../@listName = ('cpv')">rule|text|R-PJD-QD1</assert>
+        <assert id="R-PJD-QD1" role="ERROR" test=". = ('cpv')">rule|text|R-PJD-QD1</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:MainCommodityClassification/cbc:ItemClassificationCode/@listName">
-        <assert id="R-G2A-M8J" role="ERROR" test="../@listName = ('cpv')">rule|text|R-G2A-M8J</assert>
+        <assert id="R-G2A-M8J" role="ERROR" test=". = ('cpv')">rule|text|R-G2A-M8J</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cac:MainCommodityClassification/cbc:ItemClassificationCode/@listName">
-        <assert id="R-JS1-NVO" role="ERROR" test="../@listName = ('cpv')">rule|text|R-JS1-NVO</assert>
+        <assert id="R-JS1-NVO" role="ERROR" test=". = ('cpv')">rule|text|R-JS1-NVO</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cac:MainCommodityClassification/cbc:ItemClassificationCode/@listName">
-        <assert id="R-BYY-BZS" role="ERROR" test="../@listName = ('cpv')">rule|text|R-BYY-BZS</assert>
+        <assert id="R-BYY-BZS" role="ERROR" test=". = ('cpv')">rule|text|R-BYY-BZS</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:MainCommodityClassification/cbc:ItemClassificationCode">
         <assert id="R-SPS-406" role="ERROR" diagnostics="BT-262-Lot_BT-26_m_-Lot" test="exists(@listName)">rule|text|R-SPS-406</assert>
@@ -581,73 +581,73 @@
         <assert id="R-LPQ-K23" role="ERROR" diagnostics="BT-27-Lot_BT-27-Lot-Currency" test="exists(@currencyID)">rule|text|R-LPQ-K23</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:RequestedTenderTotal/cbc:EstimatedOverallContractAmount/@currencyID">
-        <assert id="R-KH7-VHU" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-KH7-VHU</assert>
+        <assert id="R-KH7-VHU" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-KH7-VHU</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:ProcurementProject/cac:RequestedTenderTotal/cbc:EstimatedOverallContractAmount">
         <assert id="R-HLY-DKH" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-HLY-DKH</assert>
         <assert id="R-WCE-Q64" role="ERROR" diagnostics="BT-27-LotsGroup_BT-27-LotsGroup-Currency" test="exists(@currencyID)">rule|text|R-WCE-Q64</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:ProcurementProject/cac:RequestedTenderTotal/cbc:EstimatedOverallContractAmount/@currencyID">
-        <assert id="R-MAZ-1P1" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-MAZ-1P1</assert>
+        <assert id="R-MAZ-1P1" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-MAZ-1P1</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cac:RequestedTenderTotal/cbc:EstimatedOverallContractAmount">
         <assert id="R-3P7-WBA" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-3P7-WBA</assert>
         <assert id="R-OKT-YQ7" role="ERROR" diagnostics="BT-27-Part_BT-27-Part-Currency" test="exists(@currencyID)">rule|text|R-OKT-YQ7</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cac:RequestedTenderTotal/cbc:EstimatedOverallContractAmount/@currencyID">
-        <assert id="R-E37-M1K" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-E37-M1K</assert>
+        <assert id="R-E37-M1K" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-E37-M1K</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cac:RequestedTenderTotal/cbc:EstimatedOverallContractAmount">
         <assert id="R-1O8-CWT" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-1O8-CWT</assert>
         <assert id="R-PUX-N6I" role="ERROR" diagnostics="BT-27-Procedure_BT-27-Procedure-Currency" test="exists(@currencyID)">rule|text|R-PUX-N6I</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cac:RequestedTenderTotal/cbc:EstimatedOverallContractAmount/@currencyID">
-        <assert id="R-3J4-X6J" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-3J4-X6J</assert>
+        <assert id="R-3J4-X6J" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-3J4-X6J</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:RequestedTenderTotal/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efbc:FrameworkMaximumAmount">
         <assert id="R-4WN-3NT" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-4WN-3NT</assert>
         <assert id="R-JK6-BRS" role="ERROR" diagnostics="BT-271-Lot_BT-271-Lot-Currency" test="exists(@currencyID)">rule|text|R-JK6-BRS</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:RequestedTenderTotal/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efbc:FrameworkMaximumAmount/@currencyID">
-        <assert id="R-6F2-5CB" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-6F2-5CB</assert>
+        <assert id="R-6F2-5CB" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-6F2-5CB</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:ProcurementProject/cac:RequestedTenderTotal/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efbc:FrameworkMaximumAmount">
         <assert id="R-26Y-2C8" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-26Y-2C8</assert>
         <assert id="R-K82-PDC" role="ERROR" diagnostics="BT-271-LotsGroup_BT-271-LotsGroup-Currency" test="exists(@currencyID)">rule|text|R-K82-PDC</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:ProcurementProject/cac:RequestedTenderTotal/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efbc:FrameworkMaximumAmount/@currencyID">
-        <assert id="R-XMI-51G" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-XMI-51G</assert>
+        <assert id="R-XMI-51G" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-XMI-51G</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cac:RequestedTenderTotal/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efbc:FrameworkMaximumAmount">
         <assert id="R-W8T-0RM" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-W8T-0RM</assert>
         <assert id="R-6FU-JL7" role="ERROR" diagnostics="BT-271-Procedure_BT-271-Procedure-Currency" test="exists(@currencyID)">rule|text|R-6FU-JL7</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cac:RequestedTenderTotal/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efbc:FrameworkMaximumAmount/@currencyID">
-        <assert id="R-4VC-986" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-4VC-986</assert>
+        <assert id="R-4VC-986" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-4VC-986</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cbc:Note">
         <assert id="R-XPR-YIL" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 10000">rule|text|R-XPR-YIL</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cbc:Note/@languageID">
-        <assert id="R-JM7-JBS" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-JM7-JBS</assert>
+        <assert id="R-JM7-JBS" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-JM7-JBS</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:ProcurementProject/cbc:Note">
         <assert id="R-1PK-KV1" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 10000">rule|text|R-1PK-KV1</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:ProcurementProject/cbc:Note/@languageID">
-        <assert id="R-C9R-U66" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-C9R-U66</assert>
+        <assert id="R-C9R-U66" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-C9R-U66</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cbc:Note">
         <assert id="R-FEJ-0T9" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 10000">rule|text|R-FEJ-0T9</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cbc:Note/@languageID">
-        <assert id="R-2I8-KXE" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-2I8-KXE</assert>
+        <assert id="R-2I8-KXE" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-2I8-KXE</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cbc:Note">
         <assert id="R-ZVX-DJ2" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 10000">rule|text|R-ZVX-DJ2</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cbc:Note/@languageID">
-        <assert id="R-BPV-E69" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-BPV-E69</assert>
+        <assert id="R-BPV-E69" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-BPV-E69</assert>
     </rule>
     <rule context="/*/cac:TenderingTerms/cac:LotDistribution/cbc:MaximumLotsSubmittedNumeric">
         <assert id="R-O4H-NQX" role="ERROR" test="./number() &gt;= 0 and ./number() &lt;= 9999">rule|text|R-O4H-NQX</assert>
@@ -676,14 +676,14 @@
         <assert id="R-X0N-7WL" role="ERROR" diagnostics="BT-36-Lot_BT-36-Lot-Unit" test="exists(@unitCode)">rule|text|R-X0N-7WL</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:PlannedPeriod/cbc:DurationMeasure/@unitCode">
-        <assert id="R-4W6-K38" role="ERROR" test="../@unitCode = ('DAY','MONTH','WEEK','YEAR')">rule|text|R-4W6-K38</assert>
+        <assert id="R-4W6-K38" role="ERROR" test=". = ('DAY','MONTH','WEEK','YEAR')">rule|text|R-4W6-K38</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cac:PlannedPeriod/cbc:DurationMeasure">
         <assert id="R-Z3A-QC9" role="ERROR" test="fn:matches(normalize-space(./text()), '^([0-9]+)$')">rule|text|R-Z3A-QC9</assert>
         <assert id="R-24L-VH7" role="ERROR" diagnostics="BT-36-Part_BT-36-Part-Unit" test="exists(@unitCode)">rule|text|R-24L-VH7</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cac:PlannedPeriod/cbc:DurationMeasure/@unitCode">
-        <assert id="R-O8D-DU9" role="ERROR" test="../@unitCode = ('DAY','MONTH','WEEK','YEAR')">rule|text|R-O8D-DU9</assert>
+        <assert id="R-O8D-DU9" role="ERROR" test=". = ('DAY','MONTH','WEEK','YEAR')">rule|text|R-O8D-DU9</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:SelectionCriteria/efbc:SecondStageIndicator">
         <assert id="R-8JW-OE9" role="ERROR" test="string(./(normalize-space(text()) = ('true', '1'))) = ('false','true')">rule|text|R-8JW-OE9</assert>
@@ -702,7 +702,7 @@
         <assert id="R-P81-T9C" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-P81-T9C</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:Prize/cbc:Description/@languageID">
-        <assert id="R-R15-KUU" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-R15-KUU</assert>
+        <assert id="R-R15-KUU" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-R15-KUU</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:TechnicalCommitteePerson/cbc:FamilyName">
         <assert id="R-IGG-XRH" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-IGG-XRH</assert>
@@ -724,13 +724,13 @@
         <assert id="R-0E3-4LE" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-0E3-4LE</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization/efac:Company/cac:PartyName/cbc:Name/@languageID">
-        <assert id="R-P5P-5EL" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-P5P-5EL</assert>
+        <assert id="R-P5P-5EL" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-P5P-5EL</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization/efac:TouchPoint/cac:PartyName/cbc:Name">
         <assert id="R-NUB-5IN" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-NUB-5IN</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization/efac:TouchPoint/cac:PartyName/cbc:Name/@languageID">
-        <assert id="R-LFS-5S9" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-LFS-5S9</assert>
+        <assert id="R-LFS-5S9" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-LFS-5S9</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:UltimateBeneficialOwner/cbc:FamilyName">
         <assert id="R-A1A-DUZ" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-A1A-DUZ</assert>
@@ -1055,19 +1055,19 @@
         <assert id="R-CJ6-V60" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-CJ6-V60</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:ContractExtension/cbc:OptionsDescription/@languageID">
-        <assert id="R-9W3-L1F" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-9W3-L1F</assert>
+        <assert id="R-9W3-L1F" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-9W3-L1F</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion/cbc:Description">
         <assert id="R-GFD-SH3" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-GFD-SH3</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion/cbc:Description/@languageID">
-        <assert id="R-D47-R70" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-D47-R70</assert>
+        <assert id="R-D47-R70" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-D47-R70</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion/cbc:Description">
         <assert id="R-8JC-CXA" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-8JC-CXA</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion/cbc:Description/@languageID">
-        <assert id="R-IB8-2OG" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-IB8-2OG</assert>
+        <assert id="R-IB8-2OG" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-IB8-2OG</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:AwardCriterionParameter[efbc:ParameterCode/@listName='number-weight']/efbc:ParameterCode">
         <assert id="R-736-3O4" role="ERROR" test="./normalize-space(text()) = ('dec-exa','dec-mid','ord-imp','per-exa','per-mid','poi-exa','poi-mid')">rule|text|R-736-3O4</assert>
@@ -1103,26 +1103,26 @@
         <assert id="R-TEK-F90" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 1000">rule|text|R-TEK-F90</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cbc:CalculationExpression/@languageID">
-        <assert id="R-OF6-C8O" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-OF6-C8O</assert>
+        <assert id="R-OF6-C8O" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-OF6-C8O</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cbc:CalculationExpression">
         <assert id="R-DET-1J0" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 1000">rule|text|R-DET-1J0</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cbc:CalculationExpression/@languageID">
-        <assert id="R-YAX-YKR" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-YAX-YKR</assert>
+        <assert id="R-YAX-YKR" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-YAX-YKR</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:SubcontractingTerm/efbc:TermAmount">
         <assert id="R-TV8-MXV" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-TV8-MXV</assert>
         <assert id="R-67G-EPC" role="ERROR" diagnostics="BT-553-Tender_BT-553-Tender-Currency" test="exists(@currencyID)">rule|text|R-67G-EPC</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:SubcontractingTerm/efbc:TermAmount/@currencyID">
-        <assert id="R-PR7-YHL" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-PR7-YHL</assert>
+        <assert id="R-PR7-YHL" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-PR7-YHL</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:SubcontractingTerm/efbc:TermDescription">
         <assert id="R-EUB-XXX" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-EUB-XXX</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:SubcontractingTerm/efbc:TermDescription/@languageID">
-        <assert id="R-QFV-G67" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-QFV-G67</assert>
+        <assert id="R-QFV-G67" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-QFV-G67</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:GroupFramework/efac:TenderLot/cbc:ID">
         <assert id="R-3GY-WF2" role="ERROR" test="fn:matches(normalize-space(./text()), '^GLO-[0-9]{4}$')">rule|text|R-3GY-WF2</assert>
@@ -1133,7 +1133,7 @@
         <assert id="R-XZ8-L6F" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-XZ8-L6F</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:ContractExtension/cac:Renewal/cac:Period/cbc:Description/@languageID">
-        <assert id="R-DN5-F17" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-DN5-F17</assert>
+        <assert id="R-DN5-F17" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-DN5-F17</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:SecurityClearanceTerm/cbc:Code">
         <assert id="R-697-UT1" role="ERROR" test="./normalize-space(text()) = ('false','true')">rule|text|R-697-UT1</assert>
@@ -1158,13 +1158,13 @@
         <assert id="R-104-8VP" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-104-8VP</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:SettledContract/efac:Funding/cbc:Description/@languageID">
-        <assert id="R-4VF-JVN" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-4VF-JVN</assert>
+        <assert id="R-4VF-JVN" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-4VF-JVN</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Funding/cbc:Description">
         <assert id="R-Y82-A07" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-Y82-A07</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Funding/cbc:Description/@languageID">
-        <assert id="R-I9F-1WR" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-I9F-1WR</assert>
+        <assert id="R-I9F-1WR" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-I9F-1WR</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:CallForTendersDocumentReference/cac:Attachment[../cbc:DocumentType/text()='restricted-document']/cac:ExternalReference/cbc:URI">
         <assert id="R-13P-6KD" role="ERROR" test="fn:matches(normalize-space(./text()), '((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}([0-9])?\.))[\p{L}\p{N}\?!\./:;,\-_=#+*%@&quot;\(\)&amp;]+')">rule|text|R-13P-6KD</assert>
@@ -1175,7 +1175,7 @@
         <assert id="R-KW9-T3L" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-KW9-T3L</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cbc:EstimatedOverallContractQuantity/@unitCode">
-        <assert id="R-I8R-JQ8" role="ERROR" test="../@unitCode = ('GRM','H87','HUR','KGM','KMK','KTM','LTR','MGM','MLT','MTK','MTR','TNE')">rule|text|R-I8R-JQ8</assert>
+        <assert id="R-I8R-JQ8" role="ERROR" test=". = ('GRM','H87','HUR','KGM','KMK','KTM','LTR','MGM','MLT','MTK','MTR','TNE')">rule|text|R-I8R-JQ8</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cbc:VariantConstraintCode">
         <assert id="R-1SE-P4Q" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-1SE-P4Q</assert>
@@ -1220,7 +1220,7 @@
         <assert id="R-GKE-KT6" role="ERROR" diagnostics="BT-644-Lot_BT-644-Lot-Currency" test="exists(@currencyID)">rule|text|R-GKE-KT6</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:Prize/cbc:ValueAmount/@currencyID">
-        <assert id="R-6EE-NBV" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-6EE-NBV</assert>
+        <assert id="R-6EE-NBV" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-6EE-NBV</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AllowedSubcontractTerms[cbc:SubcontractingConditionsCode/@listName='subcontracting-obligation']/cbc:SubcontractingConditionsCode">
         <assert id="R-USS-U18" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-USS-U18</assert>
@@ -1237,7 +1237,7 @@
         <assert id="R-PYL-QN9" role="ERROR" diagnostics="BT-660-LotResult_BT-660-LotResult-Currency" test="exists(@currencyID)">rule|text|R-PYL-QN9</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/efac:FrameworkAgreementValues/efbc:ReestimatedValueAmount/@currencyID">
-        <assert id="R-MCF-D24" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-MCF-D24</assert>
+        <assert id="R-MCF-D24" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-MCF-D24</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:EconomicOperatorShortList/cbc:LimitationDescription">
         <assert id="R-YVD-NLZ" role="ERROR" test="string(./(normalize-space(text()) = ('true', '1'))) = ('false','true')">rule|text|R-YVD-NLZ</assert>
@@ -1251,7 +1251,7 @@
         <assert id="R-AYU-A97" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-AYU-A97</assert>
     </rule>
     <rule context="/*/cac:TenderingTerms/cac:TendererQualificationRequest[cac:SpecificTendererRequirement/cbc:TendererRequirementTypeCode/@listName='exclusion-ground']/cac:SpecificTendererRequirement/cbc:Description/@languageID">
-        <assert id="R-OP5-SFT" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-OP5-SFT</assert>
+        <assert id="R-OP5-SFT" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-OP5-SFT</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:ContractExecutionRequirement[cbc:ExecutionRequirementCode/@listName='fsr']/cbc:ExecutionRequirementCode">
         <assert id="R-7SJ-UWY" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-7SJ-UWY</assert>
@@ -1286,13 +1286,13 @@
         <assert id="R-O3Y-NFS" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-O3Y-NFS</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/efac:StrategicProcurement[efac:StrategicProcurementInformation/efac:AppliedMeasure/efbc:MeasureCode/@listName='international-procurement-instrument-measure']/efac:StrategicProcurementInformation/efac:AppliedMeasure/efac:MeasureException/efbc:ExceptionDescription/@languageID">
-        <assert id="R-PH7-GTA" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-PH7-GTA</assert>
+        <assert id="R-PH7-GTA" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-PH7-GTA</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:ContractExecutionRequirement[cbc:ExecutionRequirementCode/@listName='conditions']/cbc:Description">
         <assert id="R-X64-71L" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-X64-71L</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:ContractExecutionRequirement[cbc:ExecutionRequirementCode/@listName='conditions']/cbc:Description/@languageID">
-        <assert id="R-Y18-QDF" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-Y18-QDF</assert>
+        <assert id="R-Y18-QDF" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-Y18-QDF</assert>
     </rule>
     <rule context="/*/cbc:ID[@schemeName='notice-id']">
         <assert id="R-82H-T1S" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-82H-T1S</assert>
@@ -1332,7 +1332,7 @@
         <assert id="R-X1V-8RJ" role="ERROR" diagnostics="BT-709-LotResult_BT-709-LotResult-Currency" test="exists(@currencyID)">rule|text|R-X1V-8RJ</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/efac:FrameworkAgreementValues/cbc:MaximumValueAmount/@currencyID">
-        <assert id="R-11U-78G" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-11U-78G</assert>
+        <assert id="R-11U-78G" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-11U-78G</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:TendererQualificationRequest[not(cbc:CompanyLegalFormCode)][not(cac:SpecificTendererRequirement/cbc:TendererRequirementTypeCode[@listName='missing-info-submission'])][not(cac:SpecificTendererRequirement/cbc:TendererRequirementTypeCode[@listName='selection-criteria-source'])]/cac:SpecificTendererRequirement[cbc:TendererRequirementTypeCode/@listName='reserved-procurement']/cbc:TendererRequirementTypeCode">
         <assert id="R-2GS-I3E" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-2GS-I3E</assert>
@@ -1349,14 +1349,14 @@
         <assert id="R-VXS-3TI" role="ERROR" diagnostics="BT-710-LotResult_BT-710-LotResult-Currency" test="exists(@currencyID)">rule|text|R-VXS-3TI</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/cbc:LowerTenderAmount/@currencyID">
-        <assert id="R-A67-WSM" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-A67-WSM</assert>
+        <assert id="R-A67-WSM" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-A67-WSM</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/cbc:HigherTenderAmount">
         <assert id="R-CVQ-GBX" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-CVQ-GBX</assert>
         <assert id="R-0T1-7HD" role="ERROR" diagnostics="BT-711-LotResult_BT-711-LotResult-Currency" test="exists(@currencyID)">rule|text|R-0T1-7HD</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/cbc:HigherTenderAmount/@currencyID">
-        <assert id="R-S7G-EZ7" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-S7G-EZ7</assert>
+        <assert id="R-S7G-EZ7" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-S7G-EZ7</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/efac:AppealRequestsStatistics[efbc:StatisticsCode/@listName='review-type']/efbc:StatisticsCode">
         <assert id="R-JY1-HQZ" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-JY1-HQZ</assert>
@@ -1383,13 +1383,13 @@
         <assert id="R-KON-S77" role="ERROR" diagnostics="BT-720-Tender_BT-720-Tender-Currency" test="exists(@currencyID)">rule|text|R-KON-S77</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/cac:LegalMonetaryTotal/cbc:PayableAmount/@currencyID">
-        <assert id="R-S63-9RG" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-S63-9RG</assert>
+        <assert id="R-S63-9RG" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-S63-9RG</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:SettledContract/cbc:Title">
         <assert id="R-OY2-4I7" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-OY2-4I7</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:SettledContract/cbc:Title/@languageID">
-        <assert id="R-827-RDL" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-827-RDL</assert>
+        <assert id="R-827-RDL" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-827-RDL</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:SettledContract/efac:Funding/cbc:FundingProgramCode">
         <assert id="R-WRN-UUZ" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-WRN-UUZ</assert>
@@ -1431,19 +1431,19 @@
         <assert id="R-P7Y-1G1" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-P7Y-1G1</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:RealizedLocation/cbc:Description/@languageID">
-        <assert id="R-COQ-FNS" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-COQ-FNS</assert>
+        <assert id="R-COQ-FNS" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-COQ-FNS</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cac:RealizedLocation/cbc:Description">
         <assert id="R-F9J-TRJ" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-F9J-TRJ</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:ProcurementProject/cac:RealizedLocation/cbc:Description/@languageID">
-        <assert id="R-8IE-DLL" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-8IE-DLL</assert>
+        <assert id="R-8IE-DLL" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-8IE-DLL</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cac:RealizedLocation/cbc:Description">
         <assert id="R-0NX-0JD" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-0NX-0JD</assert>
     </rule>
     <rule context="/*/cac:ProcurementProject/cac:RealizedLocation/cbc:Description/@languageID">
-        <assert id="R-4HS-L2D" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-4HS-L2D</assert>
+        <assert id="R-4HS-L2D" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-4HS-L2D</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:SubcontractingTerm/efbc:ValueKnownIndicator">
         <assert id="R-AW7-D4W" role="ERROR" test="string(./(normalize-space(text()) = ('true', '1'))) = ('false','true')">rule|text|R-AW7-D4W</assert>
@@ -1455,31 +1455,31 @@
         <assert id="R-TIX-LG5" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-TIX-LG5</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:SecurityClearanceTerm/cbc:Description/@languageID">
-        <assert id="R-NPA-RR6" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-NPA-RR6</assert>
+        <assert id="R-NPA-RR6" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-NPA-RR6</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cbc:Description">
         <assert id="R-1MW-XOJ" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-1MW-XOJ</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cbc:Description/@languageID">
-        <assert id="R-T5O-FHL" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-T5O-FHL</assert>
+        <assert id="R-T5O-FHL" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-T5O-FHL</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cbc:Description">
         <assert id="R-RLR-W42" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-RLR-W42</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cbc:Description/@languageID">
-        <assert id="R-QJC-ND5" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-QJC-ND5</assert>
+        <assert id="R-QJC-ND5" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-QJC-ND5</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion/cbc:Name">
         <assert id="R-P44-NKJ" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-P44-NKJ</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion/cbc:Name/@languageID">
-        <assert id="R-LIR-64E" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-LIR-64E</assert>
+        <assert id="R-LIR-64E" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-LIR-64E</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion/cbc:Name">
         <assert id="R-6RB-LKE" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-6RB-LKE</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='LotsGroup']/cac:TenderingTerms/cac:AwardingTerms/cac:AwardingCriterion/cac:SubordinateAwardingCriterion/cbc:Name/@languageID">
-        <assert id="R-ZWU-SZ4" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-ZWU-SZ4</assert>
+        <assert id="R-ZWU-SZ4" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-ZWU-SZ4</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:StrategicProcurement[efbc:ApplicableLegalBasis/@listName='cvd-scope']/efac:StrategicProcurementInformation/efbc:ProcurementCategoryCode">
         <assert id="R-MSV-WI7" role="ERROR" test="./normalize-space(text()) = ('oth-serv-contr','pass-tran-serv','veh-acq')">rule|text|R-MSV-WI7</assert>
@@ -1547,7 +1547,7 @@
         <assert id="R-G0F-RE9" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-G0F-RE9</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingProcess/cac:ProcessJustification/cbc:Description/@languageID">
-        <assert id="R-GE6-KC0" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-GE6-KC0</assert>
+        <assert id="R-GE6-KC0" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-GE6-KC0</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Organizations/efac:Organization/efbc:ListedOnRegulatedMarketIndicator">
         <assert id="R-KC9-Y0L" role="ERROR" test="string(./(normalize-space(text()) = ('true', '1'))) = ('false','true')">rule|text|R-KC9-Y0L</assert>
@@ -1556,13 +1556,13 @@
         <assert id="R-BWE-0QK" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-BWE-0QK</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:RequiredFinancialGuarantee/cbc:Description/@languageID">
-        <assert id="R-ONU-AJS" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-ONU-AJS</assert>
+        <assert id="R-ONU-AJS" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-ONU-AJS</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:SelectionCriteria/cbc:Description">
         <assert id="R-BGM-TJW" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-BGM-TJW</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:SelectionCriteria/cbc:Description/@languageID">
-        <assert id="R-6D0-RYY" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-6D0-RYY</assert>
+        <assert id="R-6D0-RYY" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-6D0-RYY</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:RequiredFinancialGuarantee/cbc:GuaranteeTypeCode[@listName='tender-guarantee-required']">
         <assert id="R-82D-03L" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-82D-03L</assert>
@@ -1588,7 +1588,7 @@
         <assert id="R-LM0-1LO" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-LM0-1LO</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:ProcurementAdditionalType[cbc:ProcurementTypeCode/@listName='accessibility']/cbc:ProcurementType/@languageID">
-        <assert id="R-1E7-5YS" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-1E7-5YS</assert>
+        <assert id="R-1E7-5YS" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-1E7-5YS</assert>
     </rule>
     <rule context="/*/cac:TenderingProcess/cbc:TerminatedIndicator">
         <assert id="R-DOU-TVZ" role="ERROR" test="string(./(normalize-space(text()) = ('true', '1'))) = ('false','true')">rule|text|R-DOU-TVZ</assert>
@@ -1609,7 +1609,7 @@
         <assert id="R-1O3-REK" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-1O3-REK</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:TendererQualificationRequest[not(cac:SpecificTendererRequirement)]/cbc:CompanyLegalForm/@languageID">
-        <assert id="R-3AX-PED" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-3AX-PED</assert>
+        <assert id="R-3AX-PED" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-3AX-PED</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/efac:ReceivedSubmissionsStatistics/efbc:StatisticsCode">
         <assert id="R-EH7-3LQ" role="ERROR" test="./normalize-space(text()) = ('part-req','t-esubm','t-large','t-med','t-micro','t-no-eea','t-no-verif','t-oth-eea','t-small','t-sme','t-verif-inad','t-verif-inad-low','tenders')">rule|text|R-EH7-3LQ</assert>
@@ -1625,7 +1625,7 @@
         <assert id="R-FII-O9O" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-FII-O9O</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Changes/efac:ChangeReason/efbc:ReasonDescription/@languageID">
-        <assert id="R-X4Q-M8B" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-X4Q-M8B</assert>
+        <assert id="R-X4Q-M8B" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-X4Q-M8B</assert>
     </rule>
     <rule context="/*/cac:TenderingProcess/cbc:PartPresentationCode">
         <assert id="R-P12-7P3" role="ERROR" test="./normalize-space(text()) = ('all')">rule|text|R-P12-7P3</assert>
@@ -1672,7 +1672,7 @@
         <assert id="R-0KA-36J" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 1000">rule|text|R-0KA-36J</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:PaymentTerms/cbc:Note/@languageID">
-        <assert id="R-J0K-B67" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-J0K-B67</assert>
+        <assert id="R-J0K-B67" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-J0K-B67</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:TendererQualificationRequest[not(cbc:CompanyLegalFormCode)][not(cac:SpecificTendererRequirement/cbc:TendererRequirementTypeCode[@listName='reserved-procurement'])][not(cac:SpecificTendererRequirement/cbc:TendererRequirementTypeCode[@listName='selection-criteria-source'])]/cac:SpecificTendererRequirement[cbc:TendererRequirementTypeCode/@listName='missing-info-submission']/cbc:TendererRequirementTypeCode">
         <assert id="R-UPO-AC1" role="ERROR" test="./normalize-space(text()) = ('late-all','late-none','late-some')">rule|text|R-UPO-AC1</assert>
@@ -1683,7 +1683,7 @@
         <assert id="R-S9U-F5I" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-S9U-F5I</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:TendererQualificationRequest[not(cbc:CompanyLegalFormCode)][not(cac:SpecificTendererRequirement/cbc:TendererRequirementTypeCode[@listName='reserved-procurement'])][not(cac:SpecificTendererRequirement/cbc:TendererRequirementTypeCode[@listName='selection-criteria-source'])]/cac:SpecificTendererRequirement[cbc:TendererRequirementTypeCode/@listName='missing-info-submission']/cbc:Description/@languageID">
-        <assert id="R-77K-KT0" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-77K-KT0</assert>
+        <assert id="R-77K-KT0" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-77K-KT0</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:SubcontractingTerm/efbc:TermCode">
         <assert id="R-9ZW-0EQ" role="ERROR" test="./normalize-space(text()) = ('no','not-known','yes')">rule|text|R-9ZW-0EQ</assert>
@@ -1709,14 +1709,14 @@
         <assert id="R-VOD-U9T" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-VOD-U9T</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:ProcurementAdditionalType[cbc:ProcurementTypeCode/@listName='strategic-procurement']/cbc:ProcurementType/@languageID">
-        <assert id="R-FXT-O0Z" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-FXT-O0Z</assert>
+        <assert id="R-FXT-O0Z" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-FXT-O0Z</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:AggregatedAmounts/cbc:PaidAmount">
         <assert id="R-E4E-GPK" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-E4E-GPK</assert>
         <assert id="R-AAV-JL8" role="ERROR" diagnostics="BT-779-Tender_BT-779-Tender-Currency" test="exists(@currencyID)">rule|text|R-AAV-JL8</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:AggregatedAmounts/cbc:PaidAmount/@currencyID">
-        <assert id="R-XVU-M8V" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-XVU-M8V</assert>
+        <assert id="R-XVU-M8V" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-XVU-M8V</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cbc:LatestSecurityClearanceDate">
         <assert id="R-S1U-UPP" role="ERROR" test="fn:matches(normalize-space(./text()), '^((((1[6-9]|[2-9][0-9])[0-9]{2})-(((0[13578]|1[02]))-31|((0[13-9]|1[0-2])-(29|30))))|(((((1[6-9]|[2-9][0-9])(0[48]|[2468][048]|[13579][26])|((16|[2468][048]|[3579][26])00)))-02-29))|(((1[6-9]|[2-9][0-9])[0-9]{2})-((0[1-9])|(1[0-2]))-(0[1-9]|1[0-9]|2[0-8])))(Z|[-+]((0[0-9]|1[0-3]):([03]0|45)|14:00))$')">rule|text|R-S1U-UPP</assert>
@@ -1725,20 +1725,20 @@
         <assert id="R-1KD-XYE" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-1KD-XYE</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:AggregatedAmounts/efbc:PaidAmountDescription/@languageID">
-        <assert id="R-4QZ-Z3J" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-4QZ-Z3J</assert>
+        <assert id="R-4QZ-Z3J" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-4QZ-Z3J</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:PlannedPeriod/cbc:Description">
         <assert id="R-HVM-F88" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-HVM-F88</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:ProcurementProject/cac:PlannedPeriod/cbc:Description/@languageID">
-        <assert id="R-P2J-P5K" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-P2J-P5K</assert>
+        <assert id="R-P2J-P5K" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-P2J-P5K</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:AggregatedAmounts/efbc:PenaltiesAmount">
         <assert id="R-7YW-93Y" role="ERROR" test="fn:matches(normalize-space(./text()), '^-?[0-9]+(.[0-9]{2})?$')">rule|text|R-7YW-93Y</assert>
         <assert id="R-SRL-CUE" role="ERROR" diagnostics="BT-782-Tender_BT-782-Tender-Currency" test="exists(@currencyID)">rule|text|R-SRL-CUE</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:AggregatedAmounts/efbc:PenaltiesAmount/@currencyID">
-        <assert id="R-SLH-Q6P" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-SLH-Q6P</assert>
+        <assert id="R-SLH-Q6P" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-SLH-Q6P</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Appeals/efac:AppealInformation/efbc:AppealStageCode">
         <assert id="R-21L-9V9" role="ERROR" test="./normalize-space(text()) = ('dec','req')">rule|text|R-21L-9V9</assert>
@@ -1764,13 +1764,13 @@
         <assert id="R-Z6N-98M" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 400">rule|text|R-Z6N-98M</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Appeals/efac:AppealInformation/cbc:Title/@languageID">
-        <assert id="R-7IV-KN0" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-7IV-KN0</assert>
+        <assert id="R-7IV-KN0" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-7IV-KN0</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Appeals/efac:AppealInformation/cbc:Description">
         <assert id="R-8WF-MY8" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-8WF-MY8</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Appeals/efac:AppealInformation/cbc:Description/@languageID">
-        <assert id="R-O5J-75R" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-O5J-75R</assert>
+        <assert id="R-O5J-75R" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-O5J-75R</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cbc:RequiredCurriculaCode">
         <assert id="R-52D-QJT" role="ERROR" test="./normalize-space(text()) = ('not-requ','nyk','par-requ','t-requ')">rule|text|R-52D-QJT</assert>
@@ -1797,7 +1797,7 @@
         <assert id="R-DD9-7DM" role="ERROR" diagnostics="BT-793-Review_BT-793-Review-Currency" test="exists(@currencyID)">rule|text|R-DD9-7DM</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Appeals/efac:AppealInformation/efbc:AppealRemedyValue/@currencyID">
-        <assert id="R-M8C-A1Y" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-M8C-A1Y</assert>
+        <assert id="R-M8C-A1Y" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-M8C-A1Y</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Appeals/efac:AppealInformation/cbc:URI">
         <assert id="R-869-ZE9" role="ERROR" test="fn:matches(normalize-space(./text()), '((^(http|HTTP|https|HTTPS|ftp|FTP|ftps|FTPS|sftp|SFTP)://)|(^(w|W){3}([0-9])?\.))[\p{L}\p{N}\?!\./:;,\-_=#+*%@&quot;\(\)&amp;]+')">rule|text|R-869-ZE9</assert>
@@ -1808,7 +1808,7 @@
         <assert id="R-5X9-UZS" role="ERROR" diagnostics="BT-795-Review_BT-795-Review-Currency" test="exists(@currencyID)">rule|text|R-5X9-UZS</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Appeals/efac:AppealInformation/cbc:FeeAmount/@currencyID">
-        <assert id="R-01O-W3U" role="ERROR" test="../@currencyID = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-01O-W3U</assert>
+        <assert id="R-01O-W3U" role="ERROR" test=". = ('AED','AFN','ALL','AMD','AOA','ARS','AUD','AWG','AZN','BAM','BBD','BDT','BHD','BIF','BMD','BND','BOB','BRL','BSD','BTN','BWP','BYN','BZD','CAD','CDF','CHF','CLP','CNY','COP','CRC','CUP','CVE','CZK','DJF','DKK','DOP','DZD','EGP','ERN','ETB','EUR','FJD','FKP','GBP','GEL','GHS','GIP','GMD','GNF','GTQ','GYD','HKD','HNL','HTG','HUF','IDR','ILS','INR','IQD','IRR','ISK','JMD','JOD','JPY','KES','KGS','KHR','KMF','KPW','KRW','KWD','KYD','KZT','LAK','LBP','LKR','LRD','LSL','LYD','MAD','MDL','MGA','MKD','MMK','MNT','MOP','MRU','MUR','MVR','MWK','MXN','MYR','MZN','NAD','NGN','NIO','NOK','NPR','NZD','OMR','PAB','PEN','PGK','PHP','PKR','PLN','PYG','QAR','RON','RSD','RUB','RWF','SAR','SBD','SCR','SDG','SEK','SGD','SHP','SLE','SOS','SRD','SSP','STN','SVC','SYP','SZL','THB','TJS','TMT','TND','TOP','TRY','TTD','TWD','TZS','UAH','UGX','USD','USN','UYU','UZS','VES','VND','VUV','WST','XAF','XCD','XCG','XOF','XPF','YER','ZAR','ZMW')">rule|text|R-01O-W3U</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Appeals/efac:AppealInformation/efbc:WithdrawnAppealIndicator">
         <assert id="R-JP9-YR2" role="ERROR" test="string(./(normalize-space(text()) = ('true', '1'))) = ('false','true')">rule|text|R-JP9-YR2</assert>
@@ -1820,7 +1820,7 @@
         <assert id="R-AY8-F36" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-AY8-F36</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Appeals/efac:AppealInformation/efbc:WithdrawnAppealReasons/@languageID">
-        <assert id="R-OO4-S8S" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-OO4-S8S</assert>
+        <assert id="R-OO4-S8S" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-OO4-S8S</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Appeals/efac:AppealInformation/efac:AppealProcessingParty/efbc:AppealProcessingPartyTypeCode">
         <assert id="R-RA6-10Z" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-RA6-10Z</assert>
@@ -1842,7 +1842,7 @@
         <assert id="R-S1V-6N1" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-S1V-6N1</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:ContractExecutionRequirement[cbc:ExecutionRequirementCode/@listName='nda']/cbc:Description/@languageID">
-        <assert id="R-745-0Q8" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-745-0Q8</assert>
+        <assert id="R-745-0Q8" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-745-0Q8</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Appeals/efac:AppealInformation/cbc:ID">
         <assert id="R-CCC-1R8" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-CCC-1R8</assert>
@@ -1913,7 +1913,7 @@
         <assert id="R-RAR-58U" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-RAR-58U</assert>
     </rule>
     <rule context="/*/cac:TenderingProcess/cbc:Description/@languageID">
-        <assert id="R-5IH-8DU" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-5IH-8DU</assert>
+        <assert id="R-5IH-8DU" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-5IH-8DU</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:PostAwardProcess/cbc:ElectronicOrderUsageIndicator">
         <assert id="R-C4O-0A0" role="ERROR" test="string(./(normalize-space(text()) = ('true', '1'))) = ('false','true')">rule|text|R-C4O-0A0</assert>
@@ -1928,7 +1928,7 @@
         <assert id="R-23F-58R" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-23F-58R</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cbc:RecurringProcurementDescription/@languageID">
-        <assert id="R-8KH-I9M" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-8KH-I9M</assert>
+        <assert id="R-8KH-I9M" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-8KH-I9M</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:Language/cbc:ID">
         <assert id="R-0AQ-35G" role="ERROR" test="./normalize-space(text()) = ('AFR','AKA','AMH','ARA','AYM','AZE','BEL','BEN','BIS','BOD','BOS','BRE','BUL','CAT','CES','CHA','CNR','COR','COS','CYM','DAN','DEU','DIV','DZO','ELL','ENG','EST','EUS','EWE','FAO','FAS','FIJ','FIL','FIN','FRA','FRY','FUL','GLA','GLE','GLG','GLV','GRN','HAT','HAU','HEB','HIN','HMO','HRV','HSB','HUN','HYE','IBO','IND','ISL','ITA','JPN','KAL','KAT','KAZ','KHM','KIN','KIR','KON','KOR','KUR','LAO','LAT','LAV','LIN','LIT','LTZ','LUA','MAH','MAN','MIN','MKD','MLG','MLT','MON','MRI','MSA','MYA','NAU','NBL','NEP','NIU','NLD','NNO','NOB','NOR','NSO','NYA','OCI','OSS','PAN','PAP','PAU','POL','POR','PUS','QUE','RAR','ROH','ROM','RON','RUN','RUS','SAG','SCO','SIN','SLK','SLV','SME','SMO','SOM','SOT','SPA','SQI','SRP','SSW','SWA','SWE','TAM','TET','TGK','THA','TIR','TKL','TON','TPI','TSN','TSO','TUK','TUR','TVL','UKR','URD','UZB','VEN','VIE','WLN','WOL','XHO','YID','YOR','ZHO','ZUL')">rule|text|R-0AQ-35G</assert>
@@ -1939,13 +1939,13 @@
         <assert id="R-AH8-GEA" role="ERROR" diagnostics="BT-98-Lot_BT-98-Lot-Unit" test="exists(@unitCode)">rule|text|R-AH8-GEA</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:TenderValidityPeriod/cbc:DurationMeasure/@unitCode">
-        <assert id="R-1S2-4T4" role="ERROR" test="../@unitCode = ('DAY','MONTH','WEEK','YEAR')">rule|text|R-1S2-4T4</assert>
+        <assert id="R-1S2-4T4" role="ERROR" test=". = ('DAY','MONTH','WEEK','YEAR')">rule|text|R-1S2-4T4</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms/cac:PresentationPeriod/cbc:Description">
         <assert id="R-0KU-AJ3" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-0KU-AJ3</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms/cac:PresentationPeriod/cbc:Description/@languageID">
-        <assert id="R-Y95-HPO" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-Y95-HPO</assert>
+        <assert id="R-Y95-HPO" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-Y95-HPO</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:Publication/efbc:NoticePublicationID[@schemeName='ojs-notice-id']">
         <assert id="R-FRE-GV0" role="ERROR" test="fn:matches(normalize-space(./text()), '^([0-9]{1,8})-(19|20)[0-9][0-9]$')">rule|text|R-FRE-GV0</assert>
@@ -1967,7 +1967,7 @@
         <assert id="R-WLY-0Z1" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 4000">rule|text|R-WLY-0Z1</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:SettledContract/efac:DurationJustification/efac:AssetsList/efac:Asset/efbc:AssetDescription/@languageID">
-        <assert id="R-2EZ-KXZ" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-2EZ-KXZ</assert>
+        <assert id="R-2EZ-KXZ" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-2EZ-KXZ</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:SettledContract/efac:DurationJustification/efac:AssetsList/efac:Asset/efbc:AssetSignificance">
         <assert id="R-HB7-9BS" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 30">rule|text|R-HB7-9BS</assert>
@@ -1984,7 +1984,7 @@
         <assert id="R-ZP9-AWS" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-ZP9-AWS</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:ContractTerm[not(efbc:TermCode/text()='all-rev-tic')][efbc:TermCode/@listName='contract-detail']/efbc:TermDescription/@languageID">
-        <assert id="R-B6S-SAS" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-B6S-SAS</assert>
+        <assert id="R-B6S-SAS" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-B6S-SAS</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:ContractTerm[efbc:TermCode/@listName='rewards-penalties']/efbc:TermCode">
         <assert id="R-1SA-QC4" role="ERROR" test="./normalize-space(text()) = ('rew-pen')">rule|text|R-1SA-QC4</assert>
@@ -1995,7 +1995,7 @@
         <assert id="R-WBR-VAW" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-WBR-VAW</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:ContractTerm[efbc:TermCode/@listName='rewards-penalties']/efbc:TermDescription/@languageID">
-        <assert id="R-CIE-5NS" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-CIE-5NS</assert>
+        <assert id="R-CIE-5NS" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-CIE-5NS</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotTender/efac:ContractTerm[efbc:TermCode/text()='all-rev-tic']/efbc:TermCode">
         <assert id="R-67R-C9H" role="ERROR" test="./normalize-space(text()) = ('all-rev-tic')">rule|text|R-67R-C9H</assert>
@@ -2072,13 +2072,13 @@
         <assert id="R-KVJ-S2O" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 100">rule|text|R-KVJ-S2O</assert>
     </rule>
     <rule context="/*/cac:AdditionalDocumentReference/cbc:ID/@schemeName">
-        <assert id="R-Y5U-WGH" role="ERROR" test="string-length(../@schemeName) &lt;= 100">rule|text|R-Y5U-WGH</assert>
+        <assert id="R-Y5U-WGH" role="ERROR" test="string-length(.) &lt;= 100">rule|text|R-Y5U-WGH</assert>
     </rule>
     <rule context="/*/cbc:Note">
         <assert id="R-49A-VC1" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-49A-VC1</assert>
     </rule>
     <rule context="/*/cbc:Note/@languageID">
-        <assert id="R-W50-182" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-W50-182</assert>
+        <assert id="R-W50-182" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-W50-182</assert>
     </rule>
     <rule context="/*/cac:SenderParty/cac:Contact/cbc:ElectronicMail">
         <assert id="R-K7I-95O" role="ERROR" test="fn:matches(normalize-space(./text()), '^[\p{L}\p{N}!#$%&amp;''*+/=?_-]+(\.[\p{L}\p{N}!#$%&amp;''*+/=?_-]+)*@([\p{L}\p{N}]([\p{L}\p{N}_-]*[\p{L}\p{N}])?\.)+([\p{L}\p{N}]{2,})$')">rule|text|R-K7I-95O</assert>
@@ -2106,7 +2106,7 @@
         <assert id="R-JNV-O9R" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 4000">rule|text|R-JNV-O9R</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:ContractExecutionRequirement[cbc:ExecutionRequirementCode/@listName='reserved-execution']/cbc:Description/@languageID">
-        <assert id="R-KS5-WZD" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-KS5-WZD</assert>
+        <assert id="R-KS5-WZD" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-KS5-WZD</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:ContractExecutionRequirement[cbc:ExecutionRequirementCode/@listName='customer-service']/cbc:ExecutionRequirementCode">
         <assert id="R-RB9-Y2S" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-RB9-Y2S</assert>
@@ -2117,7 +2117,7 @@
         <assert id="R-E1X-EH1" role="ERROR" test="string-length(./normalize-space(text())) &lt;= 6000">rule|text|R-E1X-EH1</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:ContractExecutionRequirement[cbc:ExecutionRequirementCode/@listName='customer-service']/cbc:Description/@languageID">
-        <assert id="R-D80-EP9" role="ERROR" test="../@languageID = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-D80-EP9</assert>
+        <assert id="R-D80-EP9" role="ERROR" test=". = ('BUL','CES','DAN','DEU','ELL','ENG','EST','FIN','FRA','GLE','HRV','HUN','ITA','LAV','LIT','MLT','NLD','POL','POR','RON','SLK','SLV','SPA','SWE')">rule|text|R-D80-EP9</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/efac:StrategicProcurement[efac:StrategicProcurementInformation/efac:ProcurementDetails/efbc:AssetCategoryCode/@listName='energy-efficiency-item']/efac:StrategicProcurementInformation/efac:ProcurementDetails/efac:AssetMetric[efbc:AssetMetricCode/text()='nrg-con-yr']/efbc:AssetMetricCode">
         <assert id="R-G8A-PCD" role="ERROR" test="./normalize-space(text()) = ('nrg-con-yr','nrg-sav-yr')">rule|text|R-G8A-PCD</assert>
@@ -2247,7 +2247,7 @@
         <assert id="R-RH8-PAT" role="ERROR" diagnostics="OPT-301-Lot-AddInfo_OPT-301-Lot-AddInfo-Scheme" test="exists(@schemeName)">rule|text|R-RH8-PAT</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AdditionalInformationParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-853-P13" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-853-P13</assert>
+        <assert id="R-853-P13" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-853-P13</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:DocumentProviderParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-NBQ-6CA" role="ERROR" test="fn:matches(normalize-space(./text()), '^(ORG|TPO)-[0-9]{4}$')">rule|text|R-NBQ-6CA</assert>
@@ -2255,7 +2255,7 @@
         <assert id="R-XVK-FCN" role="ERROR" diagnostics="OPT-301-Lot-DocProvider_OPT-301-Lot-DocProvider-Scheme" test="exists(@schemeName)">rule|text|R-XVK-FCN</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:DocumentProviderParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-BEW-BA3" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-BEW-BA3</assert>
+        <assert id="R-BEW-BA3" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-BEW-BA3</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:EmploymentLegislationDocumentReference/cac:IssuerParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-3W4-5AQ" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-3W4-5AQ</assert>
@@ -2263,7 +2263,7 @@
         <assert id="R-EY4-0WL" role="ERROR" diagnostics="OPT-301-Lot-EmployLegis_OPT-301-Lot-EmployLegis-Scheme" test="exists(@schemeName)">rule|text|R-EY4-0WL</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:EmploymentLegislationDocumentReference/cac:IssuerParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-WN6-HD2" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-WN6-HD2</assert>
+        <assert id="R-WN6-HD2" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-WN6-HD2</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:EnvironmentalLegislationDocumentReference/cac:IssuerParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-CPH-QWO" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-CPH-QWO</assert>
@@ -2271,7 +2271,7 @@
         <assert id="R-93U-UIV" role="ERROR" diagnostics="OPT-301-Lot-EnvironLegis_OPT-301-Lot-EnvironLegis-Scheme" test="exists(@schemeName)">rule|text|R-93U-UIV</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:EnvironmentalLegislationDocumentReference/cac:IssuerParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-KZ7-H0U" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-KZ7-H0U</assert>
+        <assert id="R-KZ7-H0U" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-KZ7-H0U</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:FiscalLegislationDocumentReference/cac:IssuerParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-FV4-AP1" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-FV4-AP1</assert>
@@ -2279,7 +2279,7 @@
         <assert id="R-0OY-5YF" role="ERROR" diagnostics="OPT-301-Lot-FiscalLegis_OPT-301-Lot-FiscalLegis-Scheme" test="exists(@schemeName)">rule|text|R-0OY-5YF</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:FiscalLegislationDocumentReference/cac:IssuerParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-6YH-X2W" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-6YH-X2W</assert>
+        <assert id="R-6YH-X2W" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-6YH-X2W</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms/cac:MediationParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-574-8T1" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-574-8T1</assert>
@@ -2287,7 +2287,7 @@
         <assert id="R-C56-A9D" role="ERROR" diagnostics="OPT-301-Lot-Mediator_OPT-301-Lot-Mediator-Scheme" test="exists(@schemeName)">rule|text|R-C56-A9D</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms/cac:MediationParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-7UV-6DS" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-7UV-6DS</assert>
+        <assert id="R-7UV-6DS" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-7UV-6DS</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms/cac:AppealInformationParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-EE8-BZW" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-EE8-BZW</assert>
@@ -2295,7 +2295,7 @@
         <assert id="R-MN0-XHI" role="ERROR" diagnostics="OPT-301-Lot-ReviewInfo_OPT-301-Lot-ReviewInfo-Scheme" test="exists(@schemeName)">rule|text|R-MN0-XHI</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms/cac:AppealInformationParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-IEU-4Q4" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-IEU-4Q4</assert>
+        <assert id="R-IEU-4Q4" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-IEU-4Q4</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms/cac:AppealReceiverParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-9S7-OZ8" role="ERROR" test="fn:matches(normalize-space(./text()), '^(ORG|TPO)-[0-9]{4}$')">rule|text|R-9S7-OZ8</assert>
@@ -2303,7 +2303,7 @@
         <assert id="R-4RL-SP9" role="ERROR" diagnostics="OPT-301-Lot-ReviewOrg_OPT-301-Lot-ReviewOrg-Scheme" test="exists(@schemeName)">rule|text|R-4RL-SP9</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:AppealTerms/cac:AppealReceiverParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-WHL-4J5" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-WHL-4J5</assert>
+        <assert id="R-WHL-4J5" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-WHL-4J5</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:TenderEvaluationParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-EOJ-CBL" role="ERROR" test="fn:matches(normalize-space(./text()), '^(ORG|TPO)-[0-9]{4}$')">rule|text|R-EOJ-CBL</assert>
@@ -2311,7 +2311,7 @@
         <assert id="R-RWY-73M" role="ERROR" diagnostics="OPT-301-Lot-TenderEval_OPT-301-Lot-TenderEval-Scheme" test="exists(@schemeName)">rule|text|R-RWY-73M</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:TenderEvaluationParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-Z7F-8J9" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-Z7F-8J9</assert>
+        <assert id="R-Z7F-8J9" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-Z7F-8J9</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:TenderRecipientParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-821-MQ6" role="ERROR" test="fn:matches(normalize-space(./text()), '^(ORG|TPO)-[0-9]{4}$')">rule|text|R-821-MQ6</assert>
@@ -2319,7 +2319,7 @@
         <assert id="R-H9X-LG8" role="ERROR" diagnostics="OPT-301-Lot-TenderReceipt_OPT-301-Lot-TenderReceipt-Scheme" test="exists(@schemeName)">rule|text|R-H9X-LG8</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Lot']/cac:TenderingTerms/cac:TenderRecipientParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-6KC-T4N" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-6KC-T4N</assert>
+        <assert id="R-6KC-T4N" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-6KC-T4N</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:LotResult/cac:FinancingParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-EC2-RC8" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-EC2-RC8</assert>
@@ -2337,7 +2337,7 @@
         <assert id="R-ESY-MNL" role="ERROR" diagnostics="OPT-301-Part-AddInfo_OPT-301-Part-AddInfo-Scheme" test="exists(@schemeName)">rule|text|R-ESY-MNL</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AdditionalInformationParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-Z7I-C3B" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-Z7I-C3B</assert>
+        <assert id="R-Z7I-C3B" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-Z7I-C3B</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:DocumentProviderParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-AZE-TWJ" role="ERROR" test="fn:matches(normalize-space(./text()), '^(ORG|TPO)-[0-9]{4}$')">rule|text|R-AZE-TWJ</assert>
@@ -2345,7 +2345,7 @@
         <assert id="R-9ZY-O5O" role="ERROR" diagnostics="OPT-301-Part-DocProvider_OPT-301-Part-DocProvider-Scheme" test="exists(@schemeName)">rule|text|R-9ZY-O5O</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:DocumentProviderParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-CCH-94G" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-CCH-94G</assert>
+        <assert id="R-CCH-94G" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-CCH-94G</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:EmploymentLegislationDocumentReference/cac:IssuerParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-71J-V5T" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-71J-V5T</assert>
@@ -2353,7 +2353,7 @@
         <assert id="R-5KX-GVG" role="ERROR" diagnostics="OPT-301-Part-EmployLegis_OPT-301-Part-EmployLegis-Scheme" test="exists(@schemeName)">rule|text|R-5KX-GVG</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:EmploymentLegislationDocumentReference/cac:IssuerParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-S3V-9EA" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-S3V-9EA</assert>
+        <assert id="R-S3V-9EA" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-S3V-9EA</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:EnvironmentalLegislationDocumentReference/cac:IssuerParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-9RG-HDI" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-9RG-HDI</assert>
@@ -2361,7 +2361,7 @@
         <assert id="R-XWR-BY2" role="ERROR" diagnostics="OPT-301-Part-EnvironLegis_OPT-301-Part-EnvironLegis-Scheme" test="exists(@schemeName)">rule|text|R-XWR-BY2</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:EnvironmentalLegislationDocumentReference/cac:IssuerParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-VHW-JNU" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-VHW-JNU</assert>
+        <assert id="R-VHW-JNU" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-VHW-JNU</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:FiscalLegislationDocumentReference/cac:IssuerParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-88C-ZK4" role="ERROR" test="fn:matches(normalize-space(./text()), '^(ORG|TPO)-[0-9]{4}$')">rule|text|R-88C-ZK4</assert>
@@ -2369,7 +2369,7 @@
         <assert id="R-8T0-95V" role="ERROR" diagnostics="OPT-301-Part-FiscalLegis_OPT-301-Part-FiscalLegis-Scheme" test="exists(@schemeName)">rule|text|R-8T0-95V</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:FiscalLegislationDocumentReference/cac:IssuerParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-15W-Y6A" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-15W-Y6A</assert>
+        <assert id="R-15W-Y6A" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-15W-Y6A</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms/cac:MediationParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-14S-N55" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-14S-N55</assert>
@@ -2377,7 +2377,7 @@
         <assert id="R-EAR-A0Z" role="ERROR" diagnostics="OPT-301-Part-Mediator_OPT-301-Part-Mediator-Scheme" test="exists(@schemeName)">rule|text|R-EAR-A0Z</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms/cac:MediationParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-JBV-3XS" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-JBV-3XS</assert>
+        <assert id="R-JBV-3XS" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-JBV-3XS</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms/cac:AppealInformationParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-UM2-RFP" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-UM2-RFP</assert>
@@ -2385,7 +2385,7 @@
         <assert id="R-92R-MP5" role="ERROR" diagnostics="OPT-301-Part-ReviewInfo_OPT-301-Part-ReviewInfo-Scheme" test="exists(@schemeName)">rule|text|R-92R-MP5</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms/cac:AppealInformationParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-L5K-P7W" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-L5K-P7W</assert>
+        <assert id="R-L5K-P7W" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-L5K-P7W</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms/cac:AppealReceiverParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-20Q-NYU" role="ERROR" test="fn:matches(normalize-space(./text()), '^(ORG|TPO)-[0-9]{4}$')">rule|text|R-20Q-NYU</assert>
@@ -2393,7 +2393,7 @@
         <assert id="R-2HK-BGP" role="ERROR" diagnostics="OPT-301-Part-ReviewOrg_OPT-301-Part-ReviewOrg-Scheme" test="exists(@schemeName)">rule|text|R-2HK-BGP</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:AppealTerms/cac:AppealReceiverParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-BSA-6C2" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-BSA-6C2</assert>
+        <assert id="R-BSA-6C2" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-BSA-6C2</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:TenderEvaluationParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-8HR-4RN" role="ERROR" test="fn:matches(normalize-space(./text()), '^\P{Z}(.*\P{Z})?$')">rule|text|R-8HR-4RN</assert>
@@ -2401,7 +2401,7 @@
         <assert id="R-L7I-P9Y" role="ERROR" diagnostics="OPT-301-Part-TenderEval_OPT-301-Part-TenderEval-Scheme" test="exists(@schemeName)">rule|text|R-L7I-P9Y</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:TenderEvaluationParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-VGO-S2E" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-VGO-S2E</assert>
+        <assert id="R-VGO-S2E" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-VGO-S2E</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:TenderRecipientParty/cac:PartyIdentification/cbc:ID">
         <assert id="R-D8A-8PA" role="ERROR" test="fn:matches(normalize-space(./text()), '^(ORG|TPO)-[0-9]{4}$')">rule|text|R-D8A-8PA</assert>
@@ -2409,7 +2409,7 @@
         <assert id="R-QKW-K1F" role="ERROR" diagnostics="OPT-301-Part-TenderReceipt_OPT-301-Part-TenderReceipt-Scheme" test="exists(@schemeName)">rule|text|R-QKW-K1F</assert>
     </rule>
     <rule context="/*/cac:ProcurementProjectLot[cbc:ID/@schemeName='Part']/cac:TenderingTerms/cac:TenderRecipientParty/cac:PartyIdentification/cbc:ID/@schemeName">
-        <assert id="R-DYL-DDP" role="ERROR" test="../@schemeName = ('organization','touchpoint')">rule|text|R-DYL-DDP</assert>
+        <assert id="R-DYL-DDP" role="ERROR" test=". = ('organization','touchpoint')">rule|text|R-DYL-DDP</assert>
     </rule>
     <rule context="/*/ext:UBLExtensions/ext:UBLExtension/ext:ExtensionContent/efext:EformsExtension/efac:NoticeResult/efac:TenderingParty/efac:SubContractor/efac:MainContractor/cbc:ID">
         <assert id="R-BDI-O13" role="ERROR" test="fn:matches(normalize-space(./text()), '^ORG-[0-9]{4}$')">rule|text|R-BDI-O13</assert>
